@@ -1,0 +1,115 @@
+#new_text=P481152	#new_text=c.2.8.3.8
+# ID	FORM	SEGM	XPOSTAG	HEAD	DEPREL	MISC							# etcsl_id=c.2.8.3.8	
+# title=A hymn to Enlil for Samsu-iluna (Samsu-iluna H) -- a composite transliteration	
+# ID	FORM	SEGM	XPOSTAG	HEAD	DEPREL	MISC	
+# sent_id=t2838.p1	
+# sent_lines=1-2	
+a.1.1	zi-na	_	_	_	_	_	a.1.1	zi[life]	N	_	_	ETCSLLine=c2838.1|ePSD2=zi[life]N
+a.1.2	ni-da-ba	_	_	_	_	_	a.1.2	nidba[(food)_offering]	N	_	_	ETCSLLine=c2838.1
+a.1.3	SI	_	_	_	_	_	a.1.3	SI[SI]	_	_	_	ETCSLLine=c2838.1
+a.1.4	GA	_	_	_	_	_	a.1.4	GA[GA]	_	_	_	ETCSLLine=c2838.1
+a.1.5	x	_	_	_	_	_	a.1.5	_[_]	_	_	_	ETCSLLine=c2838.1
+a.2.1	e2-kur-sze3	_	_	_	_	_	a.2.1	Ekur[1]	TN	_	_	ETCSLLine=c2838.2|ETCSLForm=e2-kur-ce3|ePSD2=Ekur[1]TN
+a.2.2	nam-ku4-u2	_	_	_	_	_	a.2.2	kur[enter]	V	_	_	ETCSLLine=c2838.2|ePSD2=kur[enter]V/i
+# sent_id=t2838.p2	
+# sent_lines=3-8	
+a.3.1	e2-kur-re	_	_	_	_	_	a.3.1	Ekur[1]	TN	_	_	ETCSLLine=c2838.3|ePSD2=Ekur[1]TN
+a.3.2	e2	_	_	_	_	_	a.3.2	e[house]	N	_	_	ETCSLLine=c2838.3|ePSD2=e[house]N
+a.3.3	{d}en-lil2-ta	_	_	_	_	_	a.3.3	Enlil[1]	DN	_	_	ETCSLLine=c2838.3|Det={d}|ePSD2=Enlil[1]DN
+a.4A.1	sa-am-su-i-lu-na	_	_	_	_	_	a.4.1	Samsuiluna[1]	RN	_	_	ETCSLLine=c2838.4|ePSD2=Samsuʾiluna[01]RN
+a.4A.2	lugal	_	_	_	_	_	a.4.2	lugal[king]	N	_	_	ETCSLLine=c2838.4|ePSD2=lugal[king]N
+a.4A.3	kal-ga	_	_	_	_	_	a.4.3	kalag[strong]	V	_	_	ETCSLLine=c2838.4|ETCSLForm=kalag-ga|ePSD2=kalag[strong]V/i
+a.4A.4	ni	_	_	_	_	_	a.4.4	ni[fear]	N	_	_	ETCSLLine=c2838.4|ePSD2=ni[fear]N
+a.4A.5	x	_	_	_	_	_	a.4.5	_[_]	_	_	_	ETCSLLine=c2838.4
+a.4A.6	x	_	_	_	_	_	a.4.6	_[_]	_	_	_	ETCSLLine=c2838.4
+a.4A.7	ug3	_	_	_	_	_	a.4.7	ug[people]	N	_	_	ETCSLLine=c2838.4|ETCSLForm=uj3|ePSD2=uŋ[people]N
+a.4A.8	sza-ra	_	_	_	_	_	a.4.8	szar[numerous]	V	_	_	ETCSLLine=c2838.4|ETCSLForm=ca-ra|ePSD2=šar[numerous]V/i
+a.4A.9	an-du-ul	_	_	_	_	_	a.4.9	dul[cover]	V	_	_	ETCSLLine=c2838.4|ePSD2=dul[cover]V/t|Damaged=ul
+a.4B.1	sza	_	_	_	_	_	?	?	?	?	?	?
+a.4B.2	na-am-ri-ru-szu	_	_	_	_	_	?	?	?	?	?	?
+a.4B.3	ki-isz-sza-at	_	_	_	_	_	?	?	?	?	?	?
+a.4B.4	ni-szi	_	_	_	_	_	?	?	?	?	?	?
+a.4B.5	ka-at-mu	_	_	_	_	_	?	?	?	?	?	?
+a.5A.1	U2	_	_	_	_	_	a.5.1	U2[U2]	_	_	_	ETCSLLine=c2838.5|Damaged=U2
+a.5A.2	MA	_	_	_	_	_	a.5.2	MA[MA]	_	_	_	ETCSLLine=c2838.5|Damaged=MA
+a.5A.3	AG	_	_	_	_	_	a.5.3	AG[AG]	_	_	_	ETCSLLine=c2838.5|Damaged=AG
+a.5A.4	DU	_	_	_	_	_	a.5.4	DU[DU]	_	_	_	ETCSLLine=c2838.5|Damaged=DU
+a.5A.5	x	_	_	_	_	_	a.5.5	_[_]	_	_	_	ETCSLLine=c2838.5|Damaged=x
+a.5A.6	{d}en-lil2	_	_	_	_	_	a.5.6	Enlil[1]	DN	_	_	ETCSLLine=c2838.5|Det={d}|ePSD2=Enlil[1]DN|Damaged={d}en
+a.5A.7	ME	_	_	_	_	_	a.5.7	ME[ME]	_	_	_	ETCSLLine=c2838.5|Damaged=ME
+a.5A.8	AD	_	_	_	_	_	a.5.8	AD[AD]	_	_	_	ETCSLLine=c2838.5|Damaged=AD
+a.5A.9	x	_	_	_	_	_	a.5.9	_[_]	_	_	_	ETCSLLine=c2838.5|Damaged=x
+a.5B.1	mu-us,-s,i2	_	_	_	_	_	?	?	?	?	?	?
+a.5B.2	x	_	_	_	_	_	a.6.1	_[_]	_	_	_	ETCSLLine=c2838.6|Damaged=x
+a.5B.3	x	_	_	_	_	_	a.6.2	_[_]	_	_	_	ETCSLLine=c2838.6|Damaged=x
+a.5B.4	ni	_	_	_	_	_	?	?	?	?	?	?
+a.5B.5	...	_	_	_	_	_	?	?	?	?	?	?
+a.6.1	x	_	_	_	_	_	a.6.3	_[_]	_	_	_	ETCSLLine=c2838.6|Damaged=x
+a.6.2	x	_	_	_	_	_	a.6.4	_[_]	_	_	_	ETCSLLine=c2838.6|Damaged=x
+a.6.3	x	_	_	_	_	_	a.7.1	_[_]	_	_	_	ETCSLLine=c2838.7|Damaged=x
+a.6.4	...	_	_	_	_	_	?	?	?	?	?	?
+a.7.1	x	_	_	_	_	_	a.7.2	_[_]	_	_	_	ETCSLLine=c2838.7|Damaged=x
+a.7.2	x	_	_	_	_	_	a.7.3	_[_]	_	_	_	ETCSLLine=c2838.7|Damaged=x
+a.7.3	x	_	_	_	_	_	a.7.4	_[_]	_	_	_	ETCSLLine=c2838.7|Damaged=x
+a.7.4	...	_	_	_	_	_	?	?	?	?	?	?
+a.8.1	x	_	_	_	_	_	a.8.1	_[_]	_	_	_	ETCSLLine=c2838.8|Damaged=x
+a.8.2	x	_	_	_	_	_	a.8.2	_[_]	_	_	_	ETCSLLine=c2838.8|Damaged=x
+a.8.3	x	_	_	_	_	_	a.8.3	_[_]	_	_	_	ETCSLLine=c2838.8|Damaged=x
+a.8.4	...	_	_	_	_	_	?	?	?	?	?	?
+a.9A.1	x	_	_	_	_	_	a.8.4	_[_]	_	_	_	ETCSLLine=c2838.8|Damaged=x
+# sent_id=t2838.p3.s1	
+# sent_lines=9	
+?	*RETOK*-x	?	?	?	?	?	a.9.1	_[_]	_	_	_	ETCSLLine=c2838.9|Damaged=x
+a.9A.2	MI	_	_	_	_	_	a.9.2	MI[MI]	_	_	_	ETCSLLine=c2838.9|Damaged=MI
+a.9A.3	IR	_	_	_	_	_	a.9.3	IR[IR]	_	_	_	ETCSLLine=c2838.9|Damaged=IR
+a.9A.4	x	_	_	_	_	_	a.9.4	_[_]	_	_	_	ETCSLLine=c2838.9|Damaged=x
+a.9A.5	...	_	_	_	_	_	a.9.5	_[_]	_	_	_	ETCSLLine=c2838.9|Damaged=x
+a.9B.1	i-na	_	_	_	_	_	# sent_id=t2838.p3.s2	?	?	?	?	?
+a.9B.2	szu-s,i	_	_	_	_	_	# sent_lines=10	?	?	?	?	?
+a.9B.3	...	_	_	_	_	_	?	?	?	?	?	?
+a.10.1	kur2-kur2	_	_	_	_	_	a.10.1	kur[mountain]	N	_	_	ETCSLLine=c2838.10|ePSD2=kur[mountain]N|Damaged=kur2,kur2|FormType=RR
+a.10.2	AN	_	_	_	_	_	a.10.2	AN[AN]	_	_	_	ETCSLLine=c2838.10|Damaged=AN
+a.10.3	RU	_	_	_	_	_	a.10.3	RU[RU]	_	_	_	ETCSLLine=c2838.10|Damaged=RU
+a.10.4	GU	_	_	_	_	_	a.10.4	GU[GU]	_	_	_	ETCSLLine=c2838.10|Damaged=GU
+a.10.5	x	_	_	_	_	_	a.10.5	_[_]	_	_	_	ETCSLLine=c2838.10|Damaged=x
+a.10.6	...	_	_	_	_	_	a.10.6	_[_]	_	_	_	ETCSLLine=c2838.10|Damaged=x
+# sent_id=t2838.p3.s3	
+# sent_lines=11-12	
+a.11A.1	gar-zu	_	_	_	_	_	a.11.1	gal-zu[skilful]	AJ	_	_	ETCSLLine=c2838.11|ETCSLForm=jar-zu|Damaged=gar,zu
+a.11A.2	kasz	_	_	_	_	_	a.11.2	kasz[decision]	N	_	_	ETCSLLine=c2838.11|ETCSLForm=kac|ePSD2=kaš[decision]N|Damaged=kasz
+a.11A.3	ga2-ga2	_	_	_	_	_	a.11.3	gar[place]	V	_	_	ETCSLLine=c2838.11|ETCSLForm=ja2-ja2|ePSD2=ŋar[place]V/t|Damaged=ga2,ga2|FormType=rr
+a.11A.4	x	_	_	_	_	_	a.11.4	_[_]	_	_	_	ETCSLLine=c2838.11|Damaged=x
+a.11A.5	...	_	_	_	_	_	?	?	?	?	?	?
+a.11B.1	ka	_	_	_	_	_	?	?	?	?	?	?
+a.11B.2	at	_	_	_	_	_	?	?	?	?	?	?
+a.11B.3	te	_	_	_	_	_	?	?	?	?	?	?
+a.11B.4	em	_	_	_	_	_	?	?	?	?	?	?
+a.11B.5	e	_	_	_	_	_	?	?	?	?	?	?
+a.11B.6	mu	_	_	_	_	_	?	?	?	?	?	?
+a.11B.7	x	_	_	_	_	_	a.11.5	_[_]	_	_	_	ETCSLLine=c2838.11|Damaged=x
+a.11B.8	...	_	_	_	_	_	?	?	?	?	?	?
+a.11B.9	sza	_	_	_	_	_	?	?	?	?	?	?
+a.11B.10	|SZU.NIGIN|	_	_	_	_	_	?	?	?	?	?	?
+a.11B.11	ma-at	_	_	_	_	_	?	?	?	?	?	?
+a.11B.12	a-a-bi	_	_	_	_	_	?	?	?	?	?	?
+a.11B.13	i	_	_	_	_	_	?	?	?	?	?	?
+a.11B.14	x	_	_	_	_	_	?	?	?	?	?	?
+a.11B.15	...	_	_	_	_	_	?	?	?	?	?	?
+a.11B.16	na-as2-pa-at-ta-am	_	_	_	_	_	?	?	?	?	?	?
+a.11B.17	i-sza-ka-nu	_	_	_	_	_	?	?	?	?	?	?
+a.12A.1	sa-am-su-i-lu-na	_	_	_	_	_	a.12.1	Samsuiluna[1]	RN	_	_	ETCSLLine=c2838.12|ePSD2=Samsuʾiluna[01]RN|Damaged=sa,am,su,i,lu,na
+a.12A.2	mu-u2-a	_	_	_	_	_	a.12.2	muua[youth]	N	_	_	ETCSLLine=c2838.12|ePSD2=muʾuʾa[youth]N|Damaged=mu,u2,a
+a.12A.3	sa3	_	_	_	_	_	a.12.3	sag[good]	V	_	_	ETCSLLine=c2838.12|ePSD2=sag[good]V/i|Damaged=sa3
+a.12A.4	nir-gal2	_	_	_	_	_	a.12.4	nirgal[authoritative]	AJ	_	_	ETCSLLine=c2838.12|ETCSLForm=nir-jal2|ePSD2=nirŋal[authoritative]AJ|Damaged=nir,gal2
+a.12A.5	kalam-an-ni	_	_	_	_	_	a.12.5	kalam[land]	N	_	_	ETCSLLine=c2838.12|ePSD2=kalam[land]N|Damaged=kalam,an,ni
+# sent_id=t2838.p3.s4	
+# sent_lines=13	
+a.12B.1	sa-am-su-i-lu-na	_	_	_	_	_	a.13.1	Samsuiluna[1]	RN	_	_	ETCSLLine=c2838.13|ePSD2=Samsuʾiluna[01]RN|Damaged=sa,am,su,i,lu,na
+a.12B.2	SZUL	_	_	_	_	_	?	?	?	?	?	?
+a.12B.3	dam-qu	_	_	_	_	_	?	?	?	?	?	?
+a.12B.4	e-te-el-lum	_	_	_	_	_	?	?	?	?	?	?
+a.12B.5	sza	_	_	_	_	_	?	?	?	?	?	?
+a.12B.6	ma-ti-szu	_	_	_	_	_	?	?	?	?	?	?
+a.13.1	sa-am-su-i-lu-na	_	_	_	_	_	?	?	?	?	?	?
+a.13.2	za3-am-zu	_	_	_	_	_	a.13.2	zamin[lyre]	N	_	_	ETCSLLine=c2838.13|ePSD2=zamin[lyre]N|Damaged=za3,am,zu
+a.13.3	du10-ga	_	_	_	_	_	a.13.3	dug[good]	V	_	_	ETCSLLine=c2838.13|ETCSLForm=dug3-ga|ePSD2=dug[good]V/i|Damaged=du10,ga

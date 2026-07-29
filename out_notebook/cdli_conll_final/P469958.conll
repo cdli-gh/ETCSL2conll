@@ -1,0 +1,50 @@
+#new_text=P469958
+# ID	FORM	SEGM	XPOSTAG	HEAD	DEPREL	MISC
+# sent_id=t573.p1.s1
+# sent_lines=1-2
+a.1.1	nibru{ki}-ta-lu2	Nibrutalu[1]	PN	_	_	ETCSLLine=c573.1|Det={ki}|ePSD2=Nibrutalu[1]PN
+a.2.1	dumu	dumu[child]	N	_	_	ETCSLLine=c573.2|ePSD2=dumu[child]N
+a.2.2	lugal-szuba	Lugalszuba[1]	PN	_	_	ETCSLLine=c573.2|ETCSLForm=lugal-cuba|ePSD2=Lugalšuba[1]PN
+a.2.3	dam-gar3-ra-ke4	dam-gara3[merchant]	N	_	_	ETCSLLine=c573.2
+# sent_id=t573.p1.s2
+# sent_lines=3-6
+a.3.1	{d}nergal-ra	Nergal[1]	DN	_	_	ETCSLLine=c573.3|Det={d}|ePSD2=Nergal[1]DN
+a.4.1	ha-zi-in	hazin[ax]	N	_	_	ETCSLLine=c573.4|ePSD2=hazin[ax]N
+a.4.2	nagga	nagga[tin]	N	_	_	ETCSLLine=c573.4
+a.4.3	mu-na-ni-in-dim2	dim[create]	V	_	_	ETCSLLine=c573.4|ePSD2=dim[create]V/t
+a.5.1	gesz-bi	gesz[tree]	N	_	_	ETCSLLine=c573.5|ETCSLForm=jic-bi|ePSD2=ŋeš[tree]N
+a.5.2	{gesz}ar-ga-nu-um	arganum[conifer]	N	_	_	ETCSLLine=c573.5|Det={gesz}|ePSD2=arganum[conifer]N
+a.5.3	hur-sag-ga2	hursag[mountain]	N	_	_	ETCSLLine=c573.5|ETCSLForm=hur-saj-ja2|ePSD2=hursaŋ[mountain]N
+a.6.1	a-lal3-e	e-le-el[type_of_stone]	N	_	_	ETCSLLine=c573.6
+a.6.2	dirig-ga-am3	dirig[exceed]	V	_	_	ETCSLLine=c573.6|ePSD2=dirig[exceed]V/i
+# sent_id=t573.p1.s3
+# sent_lines=7-9
+a.7.1	na4-bi	na[stone]	N	_	_	ETCSLLine=c573.7|ePSD2=na[stone]N
+a.7.2	an-ta-sur-ra-am3	an-ta-sur-ra[type_of_stone]	N	_	_	ETCSLLine=c573.7
+a.8.1	gaba-ri	gabari[copy]	N	_	_	ETCSLLine=c573.8|ePSD2=gabari[copy]N
+a.8.2	nu-tuku-am3	tuku[acquire]	V	_	_	ETCSLLine=c573.8|ePSD2=tuku[acquire]V/t
+a.9.1	he2-sag3-ge	sag[beat]	V	_	_	ETCSLLine=c573.9|ePSD2=sag[beat]V/t
+a.9.2	a2-ni	a[arm]	N	_	_	ETCSLLine=c573.9|ePSD2=a[arm]N
+a.9.3	na-an-kusz2-u3	kuszu[tired]	V	_	_	ETCSLLine=c573.9|ETCSLForm=na-an-kuc2-u3|ePSD2=kušu[tired]V/i
+# sent_id=t573.p2.s1
+# sent_lines=10-11
+a.10.1	he2-eb2-ta-TAR-e	TAR[TAR]	V	_	_	ETCSLLine=c573.10
+a.11.1	ga-mu-na-ab-silim	silim[healthy]	V	_	_	ETCSLLine=c573.11|ePSD2=silim[healthy]V/i
+# sent_id=t573.p2.s2
+# sent_lines=12
+a.12.1	u2-gu	ugu[skull]	N	_	_	ETCSLLine=c573.12|ePSD2=ugu[skull]N
+a.12.2	he2-ni-ib-de2-e	de[pour]	V	_	_	ETCSLLine=c573.12|ePSD2=de[pour]V/t
+# sent_id=t573.p2.s3
+# sent_lines=13-16
+a.13.1	ki-bi	ki[place]	N	_	_	ETCSLLine=c573.13|ePSD2=ki[place]N
+a.13.2	ga-mu-na-ab-gi4	gi[turn]	V	_	_	ETCSLLine=c573.13|ePSD2=gi[turn]V/i
+a.14.1	u4	ud[sun]	N	_	_	ETCSLLine=c573.14|ETCSLForm=ud|ePSD2=ud[sun]N
+a.14.2	ti-la-ga2	til[live]	V	_	_	ETCSLLine=c573.14|ETCSLForm=til3-la-ja2|ePSD2=til[live]V/i
+a.14.3	igi	igi[eye]	N	_	_	ETCSLLine=c573.14|ePSD2=igi[eye]N
+a.14.4	hu-mu-un-du8	du[spread]	V	_	_	ETCSLLine=c573.14|ePSD2=du[spread]V/t
+a.15.1	u4	ud[sun]	N	_	_	ETCSLLine=c573.15|ETCSLForm=ud|ePSD2=ud[sun]N
+a.15.2	ba-ug7-en	usz[die]	V	_	_	ETCSLLine=c573.15|ePSD2=uš[die]V/i|FormType=plisg
+a.15.3	kur-ra	kur[mountain]	N	_	_	ETCSLLine=c573.15|ePSD2=kur[mountain]N
+a.16.1	a	a[water]	N	_	_	ETCSLLine=c573.16|ePSD2=a[water]N
+a.16.2	si-ga	sig[clear]	V	_	_	ETCSLLine=c573.16|ETCSLForm=sig9-ga|ePSD2=sig[clear]V/i
+a.16.3	hu-mu-un-na8-na8	nag[drink]	V	_	_	ETCSLLine=c573.16|ePSD2=naŋ[drink]V/t|FormType=rr

@@ -1,0 +1,172 @@
+#new_text=c.4.27.06
+# etcsl_id=c.4.27.06
+# title=A balbale to Ninurta (Ninurta F) -- a composite transliteration
+# ID	FORM	SEGM	XPOSTAG	HEAD	DEPREL	MISC
+# sent_id=t42706.p1.s1
+# sent_lines=1-2
+a.1.1	a	a[water]	N	_	_	ETCSLLine=c42706.1|ePSD2=a[water]N
+a.1.2	zi-da	zid[right]	AJ	_	_	ETCSLLine=c42706.1|ETCSLForm=zid-da|ePSD2=zid[right]V/i
+a.1.3	numun	numun[seed]	N	_	_	ETCSLLine=c42706.1|ePSD2=numun[seed]N
+a.1.4	zi-da	zid[right]	AJ	_	_	ETCSLLine=c42706.1|ETCSLForm=zid-da|ePSD2=zid[right]V/i
+a.2.1	lugal	lugal[king]	N	_	_	ETCSLLine=c42706.2|ePSD2=lugal[king]N
+a.2.2	{d}en-lil2-le	Enlil[1]	DN	_	_	ETCSLLine=c42706.2|Det={d}|ePSD2=Enlil[1]DN
+a.2.3	mu	mu[name]	N	_	_	ETCSLLine=c42706.2|ePSD2=mu[name]N
+a.2.4	pa3-da	pad[find]	V	_	_	ETCSLLine=c42706.2|ETCSLForm=pad3-da|ePSD2=pad[find]V/t
+# sent_id=t42706.p1.s2
+# sent_lines=3-4
+a.3.1	a	a[water]	N	_	_	ETCSLLine=c42706.3|ePSD2=a[water]N
+a.3.2	zi-zi-da	zid[right]	AJ	_	_	ETCSLLine=c42706.3|ETCSLForm=zid-zid-da|ePSD2=zid[right]V/i|FormType=RR
+a.3.3	numun	numun[seed]	N	_	_	ETCSLLine=c42706.3|ePSD2=numun[seed]N
+a.3.4	zi-zi-da	zid[right]	AJ	_	_	ETCSLLine=c42706.3|ETCSLForm=zid-zid-da|ePSD2=zid[right]V/i|FormType=RR
+a.4.1	{d}nin-urta	Ninurtak[1]	DN	_	_	ETCSLLine=c42706.4|Det={d}|ePSD2=Ninurtak[1]DN
+a.4.2	{d}en-lil2-le	Enlil[1]	DN	_	_	ETCSLLine=c42706.4|Det={d}|ePSD2=Enlil[1]DN
+a.4.3	mu	mu[name]	N	_	_	ETCSLLine=c42706.4|ePSD2=mu[name]N
+a.4.4	pa3-da	pad[find]	V	_	_	ETCSLLine=c42706.4|ETCSLForm=pad3-da|ePSD2=pad[find]V/t
+# sent_id=t42706.p1.s3
+# sent_lines=5
+a.5.1	lugal-gu10	lugal[king]	N	_	_	ETCSLLine=c42706.5|ETCSLForm=lugal-ju10|ePSD2=lugal[king]N
+a.5.2	mu-zu	mu[name]	N	_	_	ETCSLLine=c42706.5|ePSD2=mu[name]N
+a.5.3	ga-am3-pa3-da-de3	pad[find]	V	_	_	ETCSLLine=c42706.5|ETCSLForm=ga-am3-pad3-da-de3|ePSD2=pad[find]V/t
+# sent_id=t42706.p1.s4
+# sent_lines=6-7
+a.6.1	{d}nin-urta	Ninurtak[1]	DN	_	_	ETCSLLine=c42706.6|Det={d}|ePSD2=Ninurtak[1]DN
+a.6.2	ge26-e	ge26[I]	PD	_	_	ETCSLLine=c42706.6|ETCSLForm=je26-e|ETCSLType=personal
+a.6.3	lu2-zu	lu[person]	N	_	_	ETCSLLine=c42706.6|ePSD2=lu[person]N
+a.6.4	lu2-zu	lu[person]	N	_	_	ETCSLLine=c42706.6|ePSD2=lu[person]N
+a.7.1	ge26-e	ge26[I]	PD	_	_	ETCSLLine=c42706.7|ETCSLForm=je26-e|ETCSLType=personal
+a.7.2	mu-zu	mu[name]	N	_	_	ETCSLLine=c42706.7|ePSD2=mu[name]N
+a.7.3	ga-am3-pa3-da-de3	pad[find]	V	_	_	ETCSLLine=c42706.7|ETCSLForm=ga-am3-pad3-da-de3|ePSD2=pad[find]V/t
+# sent_id=t42706.p1.s5
+# sent_lines=8-9
+a.8.1	lugal-gu10	lugal[king]	N	_	_	ETCSLLine=c42706.8|ETCSLForm=lugal-ju10|ePSD2=lugal[king]N
+a.8.2	u8	u[ewe]	N	_	_	ETCSLLine=c42706.8|ePSD2=u[ewe]N
+a.8.3	sila4	sila[lamb]	N	_	_	ETCSLLine=c42706.8|ePSD2=sila[lamb]N
+a.8.4	na-an-tu-u4	utud[bear]	V	_	_	ETCSLLine=c42706.8|ETCSLForm=na-an-tu-ud|ePSD2=utud[bear]V/t
+a.9.1	u8	u[ewe]	N	_	_	ETCSLLine=c42706.9|ePSD2=u[ewe]N
+a.9.2	sila4	sila[lamb]	N	_	_	ETCSLLine=c42706.9|ePSD2=sila[lamb]N
+a.9.3	na-an-tu-u4	utud[bear]	V	_	_	ETCSLLine=c42706.9|ETCSLForm=na-an-tu-ud|ePSD2=utud[bear]V/t
+a.9.4	u8	u[ewe]	N	_	_	ETCSLLine=c42706.9|ePSD2=u[ewe]N
+a.9.5	udu-utua2	udu-utua2[breeding_ram]	N	_	_	ETCSLLine=c42706.9
+a.9.6	na-an-tu-u4	utud[bear]	V	_	_	ETCSLLine=c42706.9|ETCSLForm=na-an-tu-ud|ePSD2=utud[bear]V/t
+# sent_id=t42706.p1.s6
+# sent_lines=10-12
+a.10.1	ge26-e	ge26[I]	PD	_	_	ETCSLLine=c42706.10|ETCSLForm=je26-e|ETCSLType=personal
+a.10.2	mu-zu	mu[name]	N	_	_	ETCSLLine=c42706.10|ePSD2=mu[name]N
+a.10.3	ga-am3-pa3-da-de3	pad[find]	V	_	_	ETCSLLine=c42706.10|ETCSLForm=ga-am3-pad3-da-de3|ePSD2=pad[find]V/t
+a.11.1	lugal-gu10	lugal[king]	N	_	_	ETCSLLine=c42706.11|ETCSLForm=lugal-ju10|ePSD2=lugal[king]N
+a.11.2	ud5-e	ud[sun]	N	_	_	ETCSLLine=c42706.11|ePSD2=ud[sun]N
+a.11.3	masz2	masz[goat]	N	_	_	ETCSLLine=c42706.11|ETCSLForm=mac2|ePSD2=maš[goat]N
+a.11.4	na-an-tu-u4	utud[bear]	V	_	_	ETCSLLine=c42706.11|ETCSLForm=na-an-tu-ud|ePSD2=utud[bear]V/t
+a.12.1	ud5-e	ud[sun]	N	_	_	ETCSLLine=c42706.12|ePSD2=ud[sun]N
+a.12.2	masz2	masz[goat]	N	_	_	ETCSLLine=c42706.12|ETCSLForm=mac2|ePSD2=maš[goat]N
+a.12.3	na-an-tu-u4	utud[bear]	V	_	_	ETCSLLine=c42706.12|ETCSLForm=na-an-tu-ud|ePSD2=utud[bear]V/t
+a.12.4	masz2-ud5-da	masz2-ud5-da[breeding_goat]	N	_	_	ETCSLLine=c42706.12|ETCSLForm=mac2-ud5-da
+a.12.5	na-an-tu-u4	utud[bear]	V	_	_	ETCSLLine=c42706.12|ETCSLForm=na-an-tu-ud|ePSD2=utud[bear]V/t
+# sent_id=t42706.p1.s7
+# sent_lines=13-16
+a.13.1	ge26-e	ge26[I]	PD	_	_	ETCSLLine=c42706.13|ETCSLForm=je26-e|ETCSLType=personal
+a.13.2	mu-zu	mu[name]	N	_	_	ETCSLLine=c42706.13|ePSD2=mu[name]N
+a.13.3	ga-am3-pa3-da-de3	pad[find]	V	_	_	ETCSLLine=c42706.13|ETCSLForm=ga-am3-pad3-da-de3|ePSD2=pad[find]V/t
+a.14.1	lugal-gu10	lugal[king]	N	_	_	ETCSLLine=c42706.14|ETCSLForm=lugal-ju10|ePSD2=lugal[king]N
+a.14.2	ab2-e	ab[cow]	N	_	_	ETCSLLine=c42706.14|ePSD2=ab[cow]N
+a.14.3	amar	amar[young]	N	_	_	ETCSLLine=c42706.14|ePSD2=amar[young]N
+a.14.4	na-an-tu-u4	utud[bear]	V	_	_	ETCSLLine=c42706.14|ETCSLForm=na-an-tu-ud|ePSD2=utud[bear]V/t
+a.15.1	ab2-e	ab[cow]	N	_	_	ETCSLLine=c42706.15|ePSD2=ab[cow]N
+a.15.2	amar	amar[young]	N	_	_	ETCSLLine=c42706.15|ePSD2=amar[young]N
+a.15.3	na-an-tu-u4	utud[bear]	V	_	_	ETCSLLine=c42706.15|ETCSLForm=na-an-tu-ud|ePSD2=utud[bear]V/t
+a.15.4	ab2	ab[cow]	N	_	_	ETCSLLine=c42706.15|ePSD2=ab[cow]N
+a.15.5	gu4-ab2-ba	gud-ab2-ba[breeding_bull]	N	_	_	ETCSLLine=c42706.15|ETCSLForm=gud-ab2-ba
+a.15.6	na-an-tu-u4	utud[bear]	V	_	_	ETCSLLine=c42706.15|ETCSLForm=na-an-tu-ud|ePSD2=utud[bear]V/t
+a.16.1	ge26-e	ge26[I]	PD	_	_	ETCSLLine=c42706.16|ETCSLForm=je26-e|ETCSLType=personal
+a.16.2	mu-zu	mu[name]	N	_	_	ETCSLLine=c42706.16|ePSD2=mu[name]N
+a.16.3	ga-am3-pa3-da-de3	pad[find]	V	_	_	ETCSLLine=c42706.16|ETCSLForm=ga-am3-pad3-da-de3|ePSD2=pad[find]V/t
+# sent_id=t42706.p1.s8
+# sent_lines=17-19
+a.17.1	lugal-gu10	lugal[king]	N	_	_	ETCSLLine=c42706.17|ETCSLForm=lugal-ju10|ePSD2=lugal[king]N
+a.17.2	eme3	eme[donkey]	N	_	_	ETCSLLine=c42706.17|ePSD2=eme[donkey]N
+a.17.3	amar	amar[young]	N	_	_	ETCSLLine=c42706.17|ePSD2=amar[young]N
+a.17.4	na-an-tu-u4	utud[bear]	V	_	_	ETCSLLine=c42706.17|ETCSLForm=na-an-tu-ud|ePSD2=utud[bear]V/t
+a.18.1	eme3	eme[donkey]	N	_	_	ETCSLLine=c42706.18|ePSD2=eme[donkey]N
+a.18.2	amar	amar[young]	N	_	_	ETCSLLine=c42706.18|ePSD2=amar[young]N
+a.18.3	na-an-tu-u4	utud[bear]	V	_	_	ETCSLLine=c42706.18|ETCSLForm=na-an-tu-ud|ePSD2=utud[bear]V/t
+a.18.4	x	_[_]	_	_	_	ETCSLLine=c42706.18
+a.18.5	ansze	ansze[equid]	N	_	_	ETCSLLine=c42706.18|ETCSLForm=ance|ePSD2=anše[equid]N
+a.18.6	x	_[_]	_	_	_	ETCSLLine=c42706.18
+a.18.7	x-an-tu-u4	utud[bear]	V	_	_	ETCSLLine=c42706.18|ETCSLForm=x-an-tu-ud|ePSD2=utud[bear]V/t|Damaged=u4
+a.19.1	ge26-e	ge26[I]	PD	_	_	ETCSLLine=c42706.19|ETCSLForm=je26-e|Damaged=ge26,e|ETCSLType=personal
+a.19.2	mu-zu	mu[name]	N	_	_	ETCSLLine=c42706.19|ePSD2=mu[name]N|Damaged=mu,zu
+a.19.3	ga-am3-pa3-da-de3	pad[find]	V	_	_	ETCSLLine=c42706.19|ETCSLForm=ga-am3-pad3-da-de3|ePSD2=pad[find]V/t|Damaged=ga,am3,pa3,da,de3
+# sent_id=t42706.p1.s9
+# sent_lines=20
+a.20.1	lugal-gu10	lugal[king]	N	_	_	ETCSLLine=c42706.20|ETCSLForm=lugal-ju10|ePSD2=lugal[king]N|Damaged=lugal,gu10
+a.20.2	lu2-ulu3	lulu[man]	N	_	_	ETCSLLine=c42706.20|ePSD2=lulu[man]N|Damaged=lu2,ulu3
+a.20.3	dumu	dumu[child]	N	_	_	ETCSLLine=c42706.20|ePSD2=dumu[child]N|Damaged=dumu
+a.20.4	na-an-tu-u4	utud[bear]	V	_	_	ETCSLLine=c42706.20|ETCSLForm=na-an-tu-ud|ePSD2=utud[bear]V/t|Damaged=na,an,tu,u4
+# sent_id=t42706.p1.s10
+# sent_lines=21
+a.21.1	lu2-ulu3	lulu[man]	N	_	_	ETCSLLine=c42706.21|ePSD2=lulu[man]N|Damaged=lu2,ulu3
+a.21.2	dumu	dumu[child]	N	_	_	ETCSLLine=c42706.21|ePSD2=dumu[child]N|Damaged=dumu
+a.21.3	na-an-tu-u4	utud[bear]	V	_	_	ETCSLLine=c42706.21|ETCSLForm=na-an-tu-ud|ePSD2=utud[bear]V/t|Damaged=na,an,tu,u4
+a.21.4	{d}nin-urta	Ninurtak[1]	DN	_	_	ETCSLLine=c42706.21|Det={d}|ePSD2=Ninurtak[1]DN|Damaged={d}nin,urta
+a.21.5	lugal-e	lugal[king]	N	_	_	ETCSLLine=c42706.21|ePSD2=lugal[king]N|Damaged=lugal,e
+a.21.6	x	_[_]	_	_	_	ETCSLLine=c42706.21|Damaged=x
+# sent_id=t42706.p2.s1
+# sent_lines=22
+a.22.1	lugal-da	lugal[king]	N	_	_	ETCSLLine=c42706.22|ePSD2=lugal[king]N|Damaged=lugal,da
+a.22.2	gu	gu[neck]	N	_	_	ETCSLLine=c42706.22|ePSD2=gu[neck]N|Damaged=gu
+a.22.3	na-an-tu-u4	utud[bear]	V	_	_	ETCSLLine=c42706.22|ETCSLForm=na-an-tu-ud|ePSD2=utud[bear]V/t|Damaged=na,an,tu,u4
+# sent_id=t42706.p2.s2
+# sent_lines=23
+a.23.1	lugal-da	lugal[king]	N	_	_	ETCSLLine=c42706.23|ePSD2=lugal[king]N|Damaged=lugal,da
+a.23.2	sze	sze[barley]	N	_	_	ETCSLLine=c42706.23|ETCSLForm=ce|ePSD2=še[barley]N|Damaged=sze
+a.23.3	na-an-tu-u4	utud[bear]	V	_	_	ETCSLLine=c42706.23|ETCSLForm=na-an-tu-ud|ePSD2=utud[bear]V/t|Damaged=na,an,tu,u4
+# sent_id=t42706.p2.s3
+# sent_lines=24
+a.24.1	i7-da	id[river]	N	_	_	ETCSLLine=c42706.24|ETCSLForm=id2-da|ePSD2=id[river]N|Damaged=i7,da
+a.24.2	a-esztub	aesztub[flooding]	N	_	_	ETCSLLine=c42706.24|ETCSLForm=a-ectub|ePSD2=aʾeštub[flooding]N|Damaged=a,esztub
+a.24.3	mu-da-ab-si	si[fill]	V	_	_	ETCSLLine=c42706.24|ePSD2=si[fill]V/t|Damaged=mu,da,ab,si
+# sent_id=t42706.p2.s4
+# sent_lines=25
+a.25.1	a-sza3-ga	aszag[field]	N	_	_	ETCSLLine=c42706.25|ETCSLForm=a-cag4-ga|ePSD2=ašag[field]N|Damaged=a,sza3,ga
+a.25.2	sze	sze[barley]	N	_	_	ETCSLLine=c42706.25|ETCSLForm=ce|ePSD2=še[barley]N|Damaged=sze
+a.25.3	gu-nu	gunu[_]	N	_	_	ETCSLLine=c42706.25|ePSD2=gunu[~barley]AJ|Damaged=gu,nu
+a.25.4	mu-da-ab-mu2	mu[grow]	V	_	_	ETCSLLine=c42706.25|ePSD2=mu[grow]V/i|Damaged=mu,da,ab,mu2
+# sent_id=t42706.p2.s5
+# sent_lines=26
+a.26.1	ambar-ra	ambar[reed-bed]	N	_	_	ETCSLLine=c42706.26|ePSD2=ambar[reed-bed]N|Damaged=ambar,ra
+a.26.2	HI.SUHUR{ku6}	HI.SUHUR[type_of_carp]	N	_	_	ETCSLLine=c42706.26|Det={ku6}|Damaged=HI.SUHUR{ku6}
+a.26.3	suhur{ku6}	suhur[carp]	N	_	_	ETCSLLine=c42706.26|Det={ku6}|ePSD2=suhur[carp]N|Damaged=suhur{ku6}
+a.26.4	mu-da-ab-si	si[fill]	V	_	_	ETCSLLine=c42706.26|ePSD2=si[fill]V/t|Damaged=mu,da,ab,si
+# sent_id=t42706.p2.s6
+# sent_lines=27-28
+a.27.1	gesz-gi	geszgi[thicket]	N	_	_	ETCSLLine=c42706.27|ETCSLForm=jic-gi|ePSD2=ŋešgi[thicket]N|Damaged=gesz,gi
+a.27.2	gi	gi[reed]	N	_	_	ETCSLLine=c42706.27|ePSD2=gi[reed]N|Damaged=gi
+a.27.3	sumun	sumun[old]	V	_	_	ETCSLLine=c42706.27|ePSD2=sumun[old]V/i|Damaged=sumun
+a.27.4	gi	gi[reed]	N	_	_	ETCSLLine=c42706.27|ePSD2=gi[reed]N|Damaged=gi
+a.27.5	henbur	henbur[stalk]	N	_	_	ETCSLLine=c42706.27|ePSD2=henbur[stalk]N|Damaged=henbur
+a.27.6	mu-da-ab-mu2	mu[grow]	V	_	_	ETCSLLine=c42706.27|ePSD2=mu[grow]V/i|Damaged=mu,da,ab,mu2
+a.28.1	tir-tir	tir[forest]	N	_	_	ETCSLLine=c42706.28|ePSD2=tir[forest]N|Damaged=tir,tir|FormType=RR
+a.28.2	szeg9	szeg[brick]	N	_	_	ETCSLLine=c42706.28|ETCSLForm=ceg9|ePSD2=šeg[brick]N|Damaged=szeg9
+a.28.3	szeg9-bar	szegbar[animal]	N	_	_	ETCSLLine=c42706.28|ETCSLForm=ceg9-bar|ePSD2=šeŋbar[animal]N|Damaged=szeg9,bar
+a.28.4	mu-da-ab-si	si[fill]	V	_	_	ETCSLLine=c42706.28|ePSD2=si[fill]V/t|Damaged=mu,da,ab,si
+# sent_id=t42706.p2.s7
+# sent_lines=29
+a.29.1	an-edin-na	an-edin[high_plain]	N	_	_	ETCSLLine=c42706.29|Damaged=an,edin,na
+a.29.2	{gesz}masz-gurum	maszgurum[plant]	N	_	_	ETCSLLine=c42706.29|ETCSLForm={gesz}mac-gurum|Det={gesz}|ePSD2=mašgurum[plant]N|Damaged={gesz}masz,gurum
+a.29.3	mu-da-ab-mu2	mu[grow]	V	_	_	ETCSLLine=c42706.29|ePSD2=mu[grow]V/i|Damaged=mu,da,ab,mu2
+# sent_id=t42706.p2.s8
+# sent_lines=30
+a.30.1	pu2-{gesz}kiri6	pukiri[orchard]	N	_	_	ETCSLLine=c42706.30|Det={gesz}|ePSD2=pukiri[orchard]N|Damaged=pu2,{gesz}kiri6
+a.30.2	lal3	lal[syrup]	N	_	_	ETCSLLine=c42706.30|ePSD2=lal[syrup]N|Damaged=lal3
+a.30.3	gesztin	gesztin[vine]	N	_	_	ETCSLLine=c42706.30|ETCSLForm=jectin|ePSD2=ŋeštin[vine]N|Damaged=gesztin
+a.30.4	mu-da-ab-si	si[fill]	V	_	_	ETCSLLine=c42706.30|ePSD2=si[fill]V/t|Damaged=mu,da,ab,si
+# sent_id=t42706.p2.s9
+# sent_lines=31
+a.31.1	e2-gal-la	egal[palace]	N	_	_	ETCSLLine=c42706.31|ePSD2=egal[palace]N|Damaged=e2,gal,la
+a.31.2	zi	zi[life]	N	_	_	ETCSLLine=c42706.31|ePSD2=zi[life]N|Damaged=zi
+a.31.3	su3-u4-gal2	sudgal[long-lasting]	AJ	_	_	ETCSLLine=c42706.31|ETCSLForm=su3-ud-jal2|ePSD2=sudŋal[long-lasting]AJ|Damaged=su3,u4,gal2
+a.31.4	mu-da-ab-mu2	mu[grow]	V	_	_	ETCSLLine=c42706.31|ePSD2=mu[grow]V/i|Damaged=mu,da,ab,mu2
+# sent_id=t42706.p3
+# sent_lines=32
+a.32.1	bala-bala-e	balbale[subscript]	N	_	_	ETCSLLine=c42706.32|ETCSLForm=bal-bal-e|ePSD2=balbale[subscript]N|Damaged=bala,bala,e|FormType=RR
+a.32.2	{d}nin-urta-kam	Ninurtak[1]	DN	_	_	ETCSLLine=c42706.32|Det={d}|ePSD2=Ninurtak[1]DN|Damaged={d}nin,urta,kam

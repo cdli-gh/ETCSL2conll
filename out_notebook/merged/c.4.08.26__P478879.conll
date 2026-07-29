@@ -1,0 +1,310 @@
+#new_text=P478879	#new_text=c.4.08.26
+# ID	FORM	SEGM	XPOSTAG	HEAD	DEPREL	MISC							# etcsl_id=c.4.08.26	
+a.1.1	...	_	_	_	_	_	# title=A song of Inana and Dumuzid (Dumuzid-Inana Z) -- a composite transliteration	?	?	?	?	?
+# ID	FORM	SEGM	XPOSTAG	HEAD	DEPREL	MISC	
+a.2.1	...	_	_	_	_	_	a.1.1	ama[mother]	N	_	_	ETCSLLine=c40826.A.1|ePSD2=ama[mother]N
+?	*RETOK*-ugu-gu10	?	?	?	?	?	a.1.2	ugu[bear]	V	_	_	ETCSLLine=c40826.A.1|ETCSLForm=ugu-ju10|ePSD2=ugu[bear]V/t
+a.3.1	...	_	_	_	_	_	a.1.3	zae[you]	PD	_	_	ETCSLLine=c40826.A.1|ePSD2=zaʾe[you]IP|ETCSLType=personal
+a.4.1	...	_	_	_	_	_	a.1.4	ge26[I]	PD	_	_	ETCSLLine=c40826.A.1|ETCSLForm=ja2-a|ETCSLType=personal
+?	*RETOK*-im-mi-in-tu-u4-en	?	?	?	?	?	a.1.5	utud[bear]	V	_	_	ETCSLLine=c40826.A.1|ETCSLForm=im-mi-in-tu-ud-en|ePSD2=utud[bear]V/t
+?	*RETOK*-ga-sza-an-gal-gu10	?	?	?	?	?	a.2.1	Ningal[1]	DN	_	_	ETCSLLine=c40826.A.2|ETCSLForm=ga-ca-an-gal-ju10|Emesal=ga-sza-an-gal|ePSD2=Ningal[1]DN|Damaged=sza,an
+?	*RETOK*-za-a-ra	?	?	?	?	?	a.2.2	zae[you]	PD	_	_	ETCSLLine=c40826.A.2|ePSD2=zaʾe[you]IP|ETCSLType=personal
+a.5.1	...	_	_	_	_	_	a.2.3	ge26[I]	PD	_	_	ETCSLLine=c40826.A.2|ETCSLForm=ja2-a|ETCSLType=personal
+?	*RETOK*-im-mi-in-tu-u4-en	?	?	?	?	?	a.2.4	utud[bear]	V	_	_	ETCSLLine=c40826.A.2|ETCSLForm=im-mi-in-tu-ud-en|ePSD2=utud[bear]V/t
+a.6.1	x	_	_	_	_	_	a.3.1	_[_]	_	_	_	ETCSLLine=c40826.A.3
+?	*RETOK*-x-un-ma-al-e-en	?	?	?	?	?	a.3.2	gal[be]	V	_	_	ETCSLLine=c40826.A.3|Emesal=ma-al|ePSD2=ŋal[be]V/i
+?	*RETOK*-sza3-ab	?	?	?	?	?	a.3.3	szag[heart]	N	_	_	ETCSLLine=c40826.A.3|ETCSLForm=ca3-ab|Emesal=sza3-ab|ePSD2=šag[heart]N
+?	*RETOK*-ki-ig	?	?	?	?	?	a.3.4	ki[place]	N	_	_	ETCSLLine=c40826.A.3|Emesal=ki-ig|ePSD2=ki[place]N
+?	*RETOK*-ag2-ga2	?	?	?	?	?	a.3.5	ag[measure]	V	_	_	ETCSLLine=c40826.A.3|ETCSLForm=aj2-ja2|ePSD2=aŋ[measure]V/t
+?	*RETOK*-i3-du	?	?	?	?	?	a.3.6	gen[go]	V	_	_	ETCSLLine=c40826.A.3|ePSD2=ŋen[go]V/i|FormType=isg
+a.6.2	x	_	_	_	_	_	a.4.1	_[_]	_	_	_	ETCSLLine=c40826.A.4
+?	*RETOK*-x-da-ga2	?	?	?	?	?	a.4.2	_[_]	_	_	_	ETCSLLine=c40826.A.4|ETCSLForm=x-da-ja2|Damaged=da
+?	*RETOK*-sza3-ab	?	?	?	?	?	a.4.3	szag[heart]	N	_	_	ETCSLLine=c40826.A.4|ETCSLForm=ca3-ab|Emesal=sza3-ab|ePSD2=šag[heart]N
+?	*RETOK*-ki-ig	?	?	?	?	?	a.4.4	ki[place]	N	_	_	ETCSLLine=c40826.A.4|Emesal=ki-ig|ePSD2=ki[place]N
+?	*RETOK*-ag2-ga2	?	?	?	?	?	a.4.5	ag[measure]	V	_	_	ETCSLLine=c40826.A.4|ETCSLForm=aj2-ja2|ePSD2=aŋ[measure]V/t
+?	*RETOK*-bi2-du	?	?	?	?	?	a.4.6	gen[go]	V	_	_	ETCSLLine=c40826.A.4|ePSD2=ŋen[go]V/i|FormType=isg
+a.6.3	x	_	_	_	_	_	a.5.1	_[_]	_	_	_	ETCSLLine=c40826.A.5
+a.6.4	x	_	_	_	_	_	a.5.2	_[_]	_	_	_	ETCSLLine=c40826.A.5
+?	*RETOK*-de3-mu-un-szi-du	?	?	?	?	?	a.5.3	gen[go]	V	_	_	ETCSLLine=c40826.A.5|ETCSLForm=de3-mu-un-ci-du|ePSD2=ŋen[go]V/i
+?	*RETOK*-me-e	?	?	?	?	?	a.5.4	ge26[I]	PD	_	_	ETCSLLine=c40826.A.5|Emesal=me|ETCSLType=personal
+?	*RETOK*-mu-szi-hul2-en	?	?	?	?	?	a.5.5	hul[rejoice]	V	_	_	ETCSLLine=c40826.A.5|ETCSLForm=mu-ci-hul2-en|ePSD2=hul[rejoice]V/i
+?	*RETOK*-{d}du5-mu-zi	?	?	?	?	?	a.6.1	Dumuzid[1]	DN	_	_	ETCSLLine=c40826.A.6|ETCSLForm={d}du5-mu-zid|Det={d}|Emesal=du5-mu-zid|ePSD2=Dumuzid[1]DN|Damaged=zi
+?	*RETOK*-de3-mu-un-szi-du	?	?	?	?	?	a.6.2	gen[go]	V	_	_	ETCSLLine=c40826.A.6|ETCSLForm=de3-mu-un-ci-du|ePSD2=ŋen[go]V/i
+?	*RETOK*-me-e	?	?	?	?	?	a.6.3	ge26[I]	PD	_	_	ETCSLLine=c40826.A.6|Emesal=me|ETCSLType=personal
+?	*RETOK*-mu-da-hul2-en	?	?	?	?	?	a.6.4	hul[rejoice]	V	_	_	ETCSLLine=c40826.A.6|ePSD2=hul[rejoice]V/i
+a.6.5	x	_	_	_	_	_	a.7.1	_[_]	_	_	_	ETCSLLine=c40826.A.7
+a.7.1	x	_	_	_	_	_	a.7.2	_[_]	_	_	_	ETCSLLine=c40826.A.7
+a.7.2	ad-da-ni	_	_	_	_	_	a.7.3	GISZ[GISZ]	_	_	_	ETCSLLine=c40826.A.7|ETCSLForm=JIC
+?	*RETOK*-KU	?	?	?	?	?	a.7.4	KU[KU]	_	_	_	ETCSLLine=c40826.A.7
+a.7.3	kin-gi4-a-gin7	_	_	_	_	_	a.7.5	TUM[TUM]	_	_	_	ETCSLLine=c40826.A.7
+a.8.1	x	_	_	_	_	_	a.7.6	_[_]	_	_	_	ETCSLLine=c40826.A.7
+?	*RETOK*-me-e	?	?	?	?	?	a.7.7	ge26[I]	PD	_	_	ETCSLLine=c40826.A.7|Emesal=me|ETCSLType=personal
+?	*RETOK*-mu-na-x-BU	?	?	?	?	?	a.7.8	BU[BU]	_	_	_	ETCSLLine=c40826.A.7|Damaged=BU
+?	*RETOK*-{d}du5-mu-zi	?	?	?	?	?	a.8.1	Dumuzid[1]	DN	_	_	ETCSLLine=c40826.A.8|ETCSLForm={d}du5-mu-zid|Det={d}|Emesal=du5-mu-zid|ePSD2=Dumuzid[1]DN|Damaged={d}du5,mu,zi
+?	*RETOK*-de3-x	?	?	?	?	?	a.8.2	_[_]	_	_	_	ETCSLLine=c40826.A.8|Damaged=de3
+a.8.2	x	_	_	_	_	_	a.8.3	_[_]	_	_	_	ETCSLLine=c40826.A.8
+a.8.3	DA	_	_	_	_	_	?	?	?	?	?	?
+a.8.4	x	_	_	_	_	_	a.8.4	_[_]	_	_	_	ETCSLLine=c40826.A.8
+a.8.5	x-a-gu10	_	_	_	_	_	?	?	?	?	?	?
+a.8.6	kasz4	_	_	_	_	_	?	?	?	?	?	?
+a.8.7	...	_	_	_	_	_	?	?	?	?	?	?
+a.8.8	ga2-nu	_	_	_	_	_	?	?	?	?	?	?
+a.9.1	mussa-me	_	_	_	_	_	?	?	?	?	?	?
+a.9.2	u4	_	_	_	_	_	?	?	?	?	?	?
+a.9.3	...-zal	_	_	_	_	_	?	?	?	?	?	?
+a.10.1	mussa-me	_	_	_	_	_	?	?	?	?	?	?
+a.10.2	ge6	_	_	_	_	_	?	?	?	?	?	?
+a.10.3	...-sa2	_	_	_	_	_	?	?	?	?	?	?
+a.11.1	iti6	_	_	_	_	_	?	?	?	?	?	?
+a.11.2	e2-ba	_	_	_	_	_	?	?	?	?	?	?
+a.11.3	mi-ni-ib-ku4	_	_	_	_	_	?	?	?	?	?	?
+a.11.4	x	_	_	_	_	_	a.9.1	_[_]	_	_	_	ETCSLLine=c40826.A.9
+a.11.5	x	_	_	_	_	_	a.9.2	_[_]	_	_	_	ETCSLLine=c40826.A.9
+a.12.1	mul	_	_	_	_	_	?	?	?	?	?	?
+a.12.2	e2-ba	_	_	_	_	_	?	?	?	?	?	?
+a.12.3	mi-ni-ib-di4-di4-en	_	_	_	_	_	?	?	?	?	?	?
+a.13.1	mussa-me	_	_	_	_	_	?	?	?	?	?	?
+a.13.2	u4	_	_	_	_	_	?	?	?	?	?	?
+a.13.3	me-zal-la-gin7	_	_	_	_	_	?	?	?	?	?	?
+a.14.1	mussa-me	_	_	_	_	_	?	?	?	?	?	?
+a.14.2	ge6	_	_	_	_	_	?	?	?	?	?	?
+a.14.3	me-sa2-a-gin7	_	_	_	_	_	?	?	?	?	?	?
+a.15.1	iti6	_	_	_	_	_	?	?	?	?	?	?
+a.15.2	e2-ba	_	_	_	_	_	?	?	?	?	?	?
+a.15.3	mi-ni-ku4-ra-gin7	_	_	_	_	_	?	?	?	?	?	?
+a.16.1	mul	_	_	_	_	_	?	?	?	?	?	?
+a.16.2	e2-ba	_	_	_	_	_	?	?	?	?	?	?
+a.16.3	mi-ni-di4-di4-la2-gin7	_	_	_	_	_	?	?	?	?	?	?
+a.17.1	ig-ta	_	_	_	_	_	?	?	?	?	?	?
+a.17.2	sag-kul	_	_	_	_	_	?	?	?	?	?	?
+a.18.1	x	_	_	_	_	_	a.9.3	_[_]	_	_	_	ETCSLLine=c40826.A.9
+a.18.2	x-ra-si-il-le-en	_	_	_	_	_	# sent_id=t40826.p2.s1	?	?	?	?	?
+# sent_lines=1-2	
+a.18.3	x	_	_	_	_	_	a.1.1	_[_]	_	_	_	ETCSLLine=c40826.B.1
+a.19.1	...	_	_	_	_	_	?	?	?	?	?	?
+a.20.1	...	_	_	_	_	_	?	?	?	?	?	?
+a.21.1	...	_	_	_	_	_	?	?	?	?	?	?
+a.22.1	...	_	_	_	_	_	?	?	?	?	?	?
+a.23.1	...	_	_	_	_	_	?	?	?	?	?	?
+a.24.1	nin9	_	_	_	_	_	?	?	?	?	?	?
+a.24.2	gal-gu10	_	_	_	_	_	?	?	?	?	?	?
+a.24.3	...	_	_	_	_	_	?	?	?	?	?	?
+a.25.1	ze2-ba-gu10	_	_	_	_	_	?	?	?	?	?	?
+a.25.2	x	_	_	_	_	_	a.1.2	_[_]	_	_	_	ETCSLLine=c40826.B.1
+a.25.3	...	_	_	_	_	_	?	?	?	?	?	?
+a.25.4	zi3-de3	_	_	_	_	_	?	?	?	?	?	?
+a.25.5	...	_	_	_	_	_	?	?	?	?	?	?
+a.26.1	nin9	_	_	_	_	_	?	?	?	?	?	?
+a.26.2	gal-gu10	_	_	_	_	_	?	?	?	?	?	?
+a.26.3	da	_	_	_	_	_	?	?	?	?	?	?
+a.26.4	...-ta	_	_	_	_	_	?	?	?	?	?	?
+a.27.1	szesz	_	_	_	_	_	?	?	?	?	?	?
+a.27.2	i-bi2	_	_	_	_	_	?	?	?	?	?	?
+a.27.3	sa6-sa6-gu10	_	_	_	_	_	?	?	?	?	?	?
+a.28.1	x	_	_	_	_	_	a.1.3	_[_]	_	_	_	ETCSLLine=c40826.B.1
+a.28.2	x-ra-gu10	_	_	_	_	_	a.2.1	nitalam[spouse]	N	_	_	ETCSLLine=c40826.B.2|ETCSLForm=mu-ud-na-ju10|Emesal=mu-ud-na|Damaged=u4,na
+a.28.3	...-zi-in	_	_	_	_	_	?	?	?	?	?	?
+a.29.1	x	_	_	_	_	_	?	?	?	?	?	?
+a.29.2	x	_	_	_	_	_	?	?	?	?	?	?
+a.29.3	al	_	_	_	_	_	?	?	?	?	?	?
+a.29.4	gal2	_	_	_	_	_	?	?	?	?	?	?
+a.29.5	LU	_	_	_	_	_	?	?	?	?	?	?
+a.29.6	x	_	_	_	_	_	?	?	?	?	?	?
+a.29.7	x	_	_	_	_	_	?	?	?	?	?	?
+a.29.8	im-me	_	_	_	_	_	?	?	?	?	?	?
+a.29.9	x	_	_	_	_	_	?	?	?	?	?	?
+a.29.10	x	_	_	_	_	_	?	?	?	?	?	?
+a.30.1	bad3-si-me	_	_	_	_	_	?	?	?	?	?	?
+a.30.2	al-gal2	_	_	_	_	_	?	?	?	?	?	?
+a.30.3	bad3-si-me	_	_	_	_	_	?	?	?	?	?	?
+a.30.4	gul-lu	_	_	_	_	_	a.2.2	gu[neck]	N	_	_	ETCSLLine=c40826.B.2|ePSD2=gu[neck]N
+a.31.1	gidlam-me	_	_	_	_	_	?	?	?	?	?	?
+a.31.2	ag2	_	_	_	_	_	?	?	?	?	?	?
+a.31.3	kusz2-u3	_	_	_	_	_	?	?	?	?	?	?
+a.31.4	kusz2-u3	_	_	_	_	_	?	?	?	?	?	?
+a.32.1	szu	_	_	_	_	_	?	?	?	?	?	?
+a.32.2	u8-ub-dab5-be2-en	_	_	_	_	_	a.2.3	la[hang]	V	_	_	ETCSLLine=c40826.B.2|ETCSLForm=ja2-la2-e-en-de3-en|ePSD2=la[hang]V/t
+a.32.3	ta-me	_	_	_	_	_	# sent_id=t40826.p2.s2	?	?	?	?	?
+a.32.4	mu-un-gal2	_	_	_	_	_	# sent_lines=3	?	?	?	?	?
+a.33.1	szu	_	_	_	_	_	?	?	?	?	?	?
+a.33.2	e-ri-in-bar-re-esz	_	_	_	_	_	?	?	?	?	?	?
+a.33.3	e2-me-esz-e	_	_	_	_	_	?	?	?	?	?	?
+a.33.4	ga2-nu	_	_	_	_	_	a.3.1	gen[go]	V	_	_	ETCSLLine=c40826.B.3|ETCSLForm=ja2-nu|ePSD2=ŋen[go]V/i
+a.34.1	suhur-e	_	_	_	_	_	a.3.2	enedi[game]	N	_	_	ETCSLLine=c40826.B.3|ePSD2=enedi[game]N
+a.34.2	du7-gu10	_	_	_	_	_	a.3.3	dug[speak]	V	_	_	ETCSLLine=c40826.B.3|ePSD2=dug[speak]V/t|FormType=nfi
+a.34.3	suhur-e	_	_	_	_	_	?	?	?	?	?	?
+a.34.4	du7-gu10	_	_	_	_	_	?	?	?	?	?	?
+a.35.1	ze2-ba-gu10	_	_	_	_	_	?	?	?	?	?	?
+a.35.2	suhur-e	_	_	_	_	_	?	?	?	?	?	?
+a.35.3	du7-gu10	_	_	_	_	_	?	?	?	?	?	?
+a.36.1	mu-nim-mar-gin7	_	_	_	_	_	?	?	?	?	?	?
+a.36.2	suhur-e	_	_	_	_	_	?	?	?	?	?	?
+a.36.3	du7-gu10	_	_	_	_	_	?	?	?	?	?	?
+a.37.1	{gesz}szinig-gin7	_	_	_	_	_	a.3.4	hul[rejoice]	V	_	_	ETCSLLine=c40826.B.3|ePSD2=hul[rejoice]V/i|Damaged=hul2
+a.37.2	gu2	_	_	_	_	_	# sent_id=t40826.p2.s3	?	?	?	?	?
+# sent_lines=4	
+a.37.3	lum-lum-gu10	_	_	_	_	_	a.4.1	Amauszum[1]	DN	_	_	ETCSLLine=c40826.B.4|ETCSLForm={d}ama-ucum-ju10|Det={d}|ePSD2=Amaušum[1]DN
+a.37.4	suhur-e	_	_	_	_	_	?	?	?	?	?	?
+a.37.5	du7-gu10	_	_	_	_	_	?	?	?	?	?	?
+a.38.1	mu-ti-in	_	_	_	_	_	?	?	?	?	?	?
+a.38.2	suhur-za	_	_	_	_	_	?	?	?	?	?	?
+a.38.3	ukken-na	_	_	_	_	_	?	?	?	?	?	?
+a.38.4	du7-gu10	_	_	_	_	_	?	?	?	?	?	?
+a.39.1	ze2-ba-gu10	_	_	_	_	_	?	?	?	?	?	?
+a.39.2	gaba-me-a	_	_	_	_	_	?	?	?	?	?	?
+a.39.3	su-ub-bi	_	_	_	_	_	?	?	?	?	?	?
+a.40.1	gi-ru	_	_	_	_	_	?	?	?	?	?	?
+a.40.2	suhur-za	_	_	_	_	_	?	?	?	?	?	?
+a.40.3	ukken-na	_	_	_	_	_	?	?	?	?	?	?
+a.40.4	dugud-da	_	_	_	_	_	a.4.2	gu[neck]	N	_	_	ETCSLLine=c40826.B.4|ePSD2=gu[neck]N
+a.41.1	szesz	_	_	_	_	_	?	?	?	?	?	?
+a.41.2	i-bi2	_	_	_	_	_	?	?	?	?	?	?
+a.41.3	sa6-sa6-gu10	_	_	_	_	_	?	?	?	?	?	?
+a.41.4	gaba-me-a	_	_	_	_	_	?	?	?	?	?	?
+a.41.5	su-ub-bi	_	_	_	_	_	?	?	?	?	?	?
+a.42.1	sun4	_	_	_	_	_	?	?	?	?	?	?
+a.42.2	za-gin3-gu10	_	_	_	_	_	?	?	?	?	?	?
+a.42.3	suhur	_	_	_	_	_	?	?	?	?	?	?
+a.42.4	gakkul3-gu10	_	_	_	_	_	?	?	?	?	?	?
+a.43.1	sun4	_	_	_	_	_	?	?	?	?	?	?
+a.43.2	x	_	_	_	_	_	?	?	?	?	?	?
+a.43.3	za-gin3-gin7	_	_	_	_	_	?	?	?	?	?	?
+a.43.4	gun3-a-gu10	_	_	_	_	_	?	?	?	?	?	?
+a.44.1	suhur	_	_	_	_	_	?	?	?	?	?	?
+a.44.2	gakkul3-gin7	_	_	_	_	_	?	?	?	?	?	?
+a.44.3	gar-gar-ra-gu10	_	_	_	_	_	a.4.3	la[hang]	V	_	_	ETCSLLine=c40826.B.4|ETCSLForm=ja2-la2-e-en-de3-en|ePSD2=la[hang]V/t|Damaged=en,de3,en
+a.45.1	dim3	_	_	_	_	_	# sent_id=t40826.p2.s4	?	?	?	?	?
+a.45.2	zu2-gu10	_	_	_	_	_	# sent_lines=5	?	?	?	?	?
+a.45.3	me-dim2	_	_	_	_	_	?	?	?	?	?	?
+a.45.4	ku3-sig17-ga-gu10	_	_	_	_	_	?	?	?	?	?	?
+a.46.1	nig2	_	_	_	_	_	?	?	?	?	?	?
+a.46.2	nagar	_	_	_	_	_	?	?	?	?	?	?
+a.46.3	ku3-zu	_	_	_	_	_	a.5.1	gen[go]	V	_	_	ETCSLLine=c40826.B.5|ETCSLForm=ja2-nu|ePSD2=ŋen[go]V/i|Damaged=ga2,nu
+a.46.4	dim2-ma-gu10	_	_	_	_	_	?	?	?	?	?	?
+a.47.1	tibira	_	_	_	_	_	?	?	?	?	?	?
+a.47.2	ku3-zu	_	_	_	_	_	a.5.2	enedi[game]	N	_	_	ETCSLLine=c40826.B.5|ePSD2=enedi[game]N|Damaged=e,ne
+a.47.3	kin	_	_	_	_	_	a.5.3	dug[speak]	V	_	_	ETCSLLine=c40826.B.5|ePSD2=dug[speak]V/t|Damaged=di4|FormType=nfi
+a.47.4	ak-a-gu10	_	_	_	_	_	?	?	?	?	?	?
+a.48.1	ge	_	_	_	_	_	?	?	?	?	?	?
+a.48.2	nin9	_	_	_	_	_	?	?	?	?	?	?
+a.48.3	ki	_	_	_	_	_	?	?	?	?	?	?
+a.48.4	ag2-gu10	_	_	_	_	_	?	?	?	?	?	?
+a.48.5	ka-ka	_	_	_	_	_	?	?	?	?	?	?
+a.48.6	x	_	_	_	_	_	?	?	?	?	?	?
+a.48.7	ME	_	_	_	_	_	?	?	?	?	?	?
+a.48.8	RI	_	_	_	_	_	?	?	?	?	?	?
+a.48.9	MU	_	_	_	_	_	?	?	?	?	?	?
+a.48.10	ga-e	_	_	_	_	_	?	?	?	?	?	?
+a.49.1	ka-ka-ni-gin7	_	_	_	_	_	?	?	?	?	?	?
+a.49.2	gal4-la-ni	_	_	_	_	_	?	?	?	?	?	?
+a.49.3	du10-ga-am3	_	_	_	_	_	?	?	?	?	?	?
+a.50.1	gal4-la-ni-gin7	_	_	_	_	_	a.5.4	hul[rejoice]	V	_	_	ETCSLLine=c40826.B.5|ePSD2=hul[rejoice]V/i|Damaged=de3,hul2,en,de3,en
+a.50.2	ka-ka-ni	_	_	_	_	_	# sent_id=t40826.p2.s5	?	?	?	?	?
+a.50.3	du10-ga-am3	_	_	_	_	_	# sent_lines=6-7	?	?	?	?	?
+a.51.1	sig7-ge	_	_	_	_	_	?	?	?	?	?	?
+a.51.2	x	_	_	_	_	_	?	?	?	?	?	?
+a.51.3	...	_	_	_	_	_	?	?	?	?	?	?
+a.52.1	igi	_	_	_	_	_	?	?	?	?	?	?
+a.52.2	bi2-...	_	_	_	_	_	?	?	?	?	?	?
+a.53.1	TA	_	_	_	_	_	?	?	?	?	?	?
+a.53.2	...	_	_	_	_	_	?	?	?	?	?	?
+a.54.1	...	_	_	_	_	_	?	?	?	?	?	?
+a.55.1	x	_	_	_	_	_	?	?	?	?	?	?
+a.55.2	MASZ	_	_	_	_	_	?	?	?	?	?	?
+a.55.3	GUR-am3	_	_	_	_	_	?	?	?	?	?	?
+a.56.1	ka-ka	_	_	_	_	_	?	?	?	?	?	?
+a.56.2	inim	_	_	_	_	_	?	?	?	?	?	?
+a.56.3	ze2-ba	_	_	_	_	_	a.6.1	guli[friend]	N	_	_	ETCSLLine=c40826.B.6|ePSD2=guli[friend]N|Damaged=gu5,li
+a.56.4	he2-me-en	_	_	_	_	_	?	?	?	?	?	?
+a.57.1	bala	_	_	_	_	_	?	?	?	?	?	?
+a.57.2	u4	_	_	_	_	_	?	?	?	?	?	?
+a.57.3	sa6-ga	_	_	_	_	_	a.6.2	An[1]	DN	_	_	ETCSLLine=c40826.B.6|ePSD2=An[1]DN|Damaged=an,na
+a.57.4	e3	_	_	_	_	_	?	?	?	?	?	?
+a.57.5	he2-me-en	_	_	_	_	_	a.6.3	en[lord]	N	_	_	ETCSLLine=c40826.B.6|Emesal=u3-mu-un|ePSD2=en[lord]N|Damaged=u3,mu,un
+a.58.1	ezem	_	_	_	_	_	?	?	?	?	?	?
+a.58.2	sag-ki	_	_	_	_	_	?	?	?	?	?	?
+a.58.3	zalag-ga	_	_	_	_	_	?	?	?	?	?	?
+a.58.4	he2-me-en	_	_	_	_	_	?	?	?	?	?	?
+a.59.1	zabar-szu	_	_	_	_	_	?	?	?	?	?	?
+a.59.2	dadag-ga	_	_	_	_	_	?	?	?	?	?	?
+a.59.3	he2-me-en	_	_	_	_	_	?	?	?	?	?	?
+a.60.1	ki	_	_	_	_	_	?	?	?	?	?	?
+a.60.2	ag2	_	_	_	_	_	a.6.4	nig[thing]	N	_	_	ETCSLLine=c40826.B.6|ETCSLForm=aj2|Emesal=ag2|ePSD2=niŋ[thing]N|Damaged=ag2
+a.60.3	{d}mu-ul-lil2-la2	_	_	_	_	_	a.6.5	szag[heart]	N	_	_	ETCSLLine=c40826.B.6|ETCSLForm=ca3-ba-ju10|Emesal=sza3-ab|ePSD2=šag[heart]N|Damaged=sza3,ba,gu10
+?	*RETOK*-ur5	?	?	?	?	?	a.7.1	ur[liver]	N	_	_	ETCSLLine=c40826.B.7|ePSD2=ur[liver]N|Damaged=ur5
+?	*RETOK*-sa6-ge	?	?	?	?	?	a.7.2	sag[good]	V	_	_	ETCSLLine=c40826.B.7|ETCSLForm=sag9-ge|ePSD2=sag[good]V/i|Damaged=sa6,ge
+a.61.1	sza3	_	_	_	_	_	a.7.3	szag[heart]	N	_	_	ETCSLLine=c40826.B.7|ETCSLForm=cag4|ePSD2=šag[heart]N|Damaged=sza3
+a.61.2	dingir-za	_	_	_	_	_	?	?	?	?	?	?
+a.62.1	ge6-a	_	_	_	_	_	?	?	?	?	?	?
+a.62.2	ga2-nu	_	_	_	_	_	?	?	?	?	?	?
+a.62.3	ge6-a	_	_	_	_	_	?	?	?	?	?	?
+a.62.4	gub-ba	_	_	_	_	_	a.7.4	hul[rejoice]	V	_	_	ETCSLLine=c40826.B.7|ePSD2=hul[rejoice]V/i|Damaged=hul2,la
+a.63.1	{d}utu-da	_	_	_	_	_	a.7.5	Utu[1]	DN	_	_	ETCSLLine=c40826.B.7|Det={d}|ePSD2=Utu[1]DN|Damaged={d}utu,me
+?	*RETOK*-he2-me-en	?	?	?	?	?	a.7.6	me[be]	V	_	_	ETCSLLine=c40826.B.7|ePSD2=me[be]V/i|Damaged=he2,me,en
+# sent_id=t40826.p2.s6	
+# sent_lines=8-9	
+?	*RETOK*-u3-mu-un-ra	?	?	?	?	?	a.8.1	en[lord]	N	_	_	ETCSLLine=c40826.B.8|Emesal=u3-mu-un|ePSD2=en[lord]N|Damaged=u3,mu,un,ra
+?	*RETOK*-da-an-szi-gen	?	?	?	?	?	a.8.2	gen[go]	V	_	_	ETCSLLine=c40826.B.8|ETCSLForm=da-an-ci-jen|ePSD2=ŋen[go]V/i|Damaged=da,an,szi,gen
+?	*RETOK*-me-e	?	?	?	?	?	a.8.3	ge26[I]	PD	_	_	ETCSLLine=c40826.B.8|Emesal=me|Damaged=me,e|ETCSLType=personal
+?	*RETOK*-du5-mu-na-da-ab-du11	?	?	?	?	?	a.8.4	dug[speak]	V	_	_	ETCSLLine=c40826.B.8|ETCSLForm=du5-mu-na-da-ab-dug4|ePSD2=dug[speak]V/t|Damaged=du5,mu,na,da,ab,du11
+?	*RETOK*-u3-mu-un	?	?	?	?	?	a.9.1	en[lord]	N	_	_	ETCSLLine=c40826.B.9|Emesal=u3-mu-un|ePSD2=en[lord]N|Damaged=u3,mu,un
+?	*RETOK*-sza3-ab-ga2	?	?	?	?	?	a.9.2	szag[heart]	N	_	_	ETCSLLine=c40826.B.9|ETCSLForm=ca3-ab-ja2|Emesal=sza3-ab|ePSD2=šag[heart]N|Damaged=sza3,ab,ga2
+?	*RETOK*-me-e	?	?	?	?	?	a.9.3	ge26[I]	PD	_	_	ETCSLLine=c40826.B.9|Emesal=me|Damaged=me,e|ETCSLType=personal
+?	*RETOK*-du5-mu-ne-de-be2	?	?	?	?	?	a.9.4	dug[speak]	V	_	_	ETCSLLine=c40826.B.9|ePSD2=dug[speak]V/t|Damaged=du5,mu,ne,de,be2|FormType=ppli
+# sent_id=t40826.p3.s1	
+# sent_lines=10-11	
+?	*RETOK*-ki	?	?	?	?	?	a.10.1	ki[place]	N	_	_	ETCSLLine=c40826.B.10|ePSD2=ki[place]N|Damaged=ki
+?	*RETOK*-{d}mu-ul-lil2-da	?	?	?	?	?	a.10.2	Enlil[1]	DN	_	_	ETCSLLine=c40826.B.10|Det={d}|Emesal=mu-ul-lil2|ePSD2=Enlil[1]DN|Damaged={d}mu,ul,lil2,da
+?	*RETOK*-x	?	?	?	?	?	a.10.3	_[_]	_	_	_	ETCSLLine=c40826.B.10|Damaged=x
+?	*RETOK*-KU	?	?	?	?	?	a.10.4	KU[KU]	_	_	_	ETCSLLine=c40826.B.10|Damaged=KU
+?	*RETOK*-IM	?	?	?	?	?	a.10.5	IM[IM]	_	_	_	ETCSLLine=c40826.B.10|Damaged=IM
+a.63.2	ga2-nu	_	_	_	_	_	a.10.6	DI[DI]	_	_	_	ETCSLLine=c40826.B.10|Damaged=en
+?	*RETOK*-a-a-gu10	?	?	?	?	?	a.11.1	aya[father]	N	_	_	ETCSLLine=c40826.B.11|ETCSLForm=a-a-ju10|ePSD2=aya[father]N|Damaged=a,a,gu10
+a.63.3	{d}utu-da	_	_	_	_	_	a.11.2	Suen[1]	DN	_	_	ETCSLLine=c40826.B.11|Det={d}|ePSD2=Suen[1]DN|Damaged={d}suen,e
+?	*RETOK*-sza3-ge	?	?	?	?	?	a.11.3	szag[heart]	N	_	_	ETCSLLine=c40826.B.11|ETCSLForm=cag4-ge|ePSD2=šag[heart]N|Damaged=sza3,ge
+?	*RETOK*-bi2-in-pa3-de3-en	?	?	?	?	?	a.11.4	pad[find]	V	_	_	ETCSLLine=c40826.B.11|ETCSLForm=bi2-in-pad3-de3-en|ePSD2=pad[find]V/t|Damaged=bi2,in,pa3,de3,en
+# sent_id=t40826.p3.s2	
+# sent_lines=12-13	
+?	*RETOK*-sza3-ab-ga2	?	?	?	?	?	a.12.1	szag[heart]	N	_	_	ETCSLLine=c40826.B.12|ETCSLForm=ca3-ab-ja2|Emesal=sza3-ab|ePSD2=šag[heart]N|Damaged=sza3,ab,ga2
+?	*RETOK*-bi2-in-pa3-de3-en	?	?	?	?	?	a.12.2	pad[find]	V	_	_	ETCSLLine=c40826.B.12|ETCSLForm=bi2-in-pad3-de3-en|ePSD2=pad[find]V/t|Damaged=bi2,in,pa3,de3,en
+?	*RETOK*-me-e	?	?	?	?	?	a.12.3	ge26[I]	PD	_	_	ETCSLLine=c40826.B.12|Emesal=me|Damaged=me,e|ETCSLType=personal
+?	*RETOK*-mu-lu	?	?	?	?	?	a.12.4	lu[person]	N	_	_	ETCSLLine=c40826.B.12|Emesal=mu-lu|ePSD2=lu[person]N|Damaged=mu,lu
+?	*RETOK*-sza3-ba-gen	?	?	?	?	?	a.12.5	szag[heart]	N	_	_	ETCSLLine=c40826.B.12|ETCSLForm=ca3-ba-jen|Emesal=sza3-ab|ePSD2=šag[heart]N|Damaged=sza3,ba,gen
+?	*RETOK*-aga	?	?	?	?	?	a.13.1	aga[tiara]	N	_	_	ETCSLLine=c40826.B.13|ePSD2=aga[tiara]N|Damaged=aga
+?	*RETOK*-zi	?	?	?	?	?	a.13.2	zid[right]	AJ	_	_	ETCSLLine=c40826.B.13|ETCSLForm=zid|ePSD2=zid[right]V/i|Damaged=zi
+?	*RETOK*-men	?	?	?	?	?	a.13.3	men[tiara]	N	_	_	ETCSLLine=c40826.B.13|ePSD2=men[tiara]N|Damaged=men
+?	*RETOK*-ku3	?	?	?	?	?	a.13.4	kug[pure]	AJ	_	_	ETCSLLine=c40826.B.13|ETCSLForm=kug|ePSD2=kug[pure]V/i|Damaged=ku3
+?	*RETOK*-sag-za	?	?	?	?	?	a.13.5	sag[head]	N	_	_	ETCSLLine=c40826.B.13|ETCSLForm=saj-za|ePSD2=saŋ[head]N|Damaged=sag,za
+?	*RETOK*-ma-ra-ni-ma-al	?	?	?	?	?	a.13.6	gal[be]	V	_	_	ETCSLLine=c40826.B.13|Emesal=ma-al|ePSD2=ŋal[be]V/i|Damaged=ma,ra,ni,ma,al
+# sent_id=t40826.p3.s3	
+# sent_lines=14	
+?	*RETOK*-dim3-me-er	?	?	?	?	?	a.14.1	digir[deity]	N	_	_	ETCSLLine=c40826.B.14|Emesal=dim3-me-er|ePSD2=diŋir[deity]N|Damaged=dim3,me,er
+?	*RETOK*-gal-gal-e-ne	?	?	?	?	?	a.14.2	gal[big]	V	_	_	ETCSLLine=c40826.B.14|ePSD2=gal[big]V/i|Damaged=gal,gal,e,ne|FormType=RR
+?	*RETOK*-i-bi2-bi	?	?	?	?	?	a.14.3	igi[eye]	N	_	_	ETCSLLine=c40826.B.14|Emesal=i-bi2|ePSD2=igi[eye]N|Damaged=i,bi2,bi
+?	*RETOK*-sza-mu-un-gub-en	?	?	?	?	?	a.14.4	gub[stand]	V	_	_	ETCSLLine=c40826.B.14|ETCSLForm=ca-mu-un-gub-en|ePSD2=gub[stand]V/i|Damaged=sza,mu,un,gub,en
+# sent_id=t40826.p3.s4	
+# sent_lines=15-16	
+?	*RETOK*-{d}a-nun-na-ke4-ne	?	?	?	?	?	a.15.1	a-nun-na[Anuna]	DN	_	_	ETCSLLine=c40826.B.15|Det={d}|Damaged={d}a,nun,na,ke4,ne
+?	*RETOK*-mu-lu	?	?	?	?	?	a.15.2	lu[person]	N	_	_	ETCSLLine=c40826.B.15|Emesal=mu-lu|ePSD2=lu[person]N|Damaged=mu,lu
+?	*RETOK*-dalla	?	?	?	?	?	a.15.3	dalla[bright]	V	_	_	ETCSLLine=c40826.B.15|ePSD2=dalla[bright]V/i|Damaged=dalla
+?	*RETOK*-bi2-in-e3-a	?	?	?	?	?	a.15.4	e[leave]	V	_	_	ETCSLLine=c40826.B.15|ePSD2=e[leave]V/i|Damaged=bi2,in,e3,a
+?	*RETOK*-mu-u4-na-gu10	?	?	?	?	?	a.16.1	nitalam[spouse]	N	_	_	ETCSLLine=c40826.B.16|ETCSLForm=mu-ud-na-ju10|Emesal=mu-ud-na|Damaged=mu,u4,na,gu10
+a.63.4	gub-ba	_	_	_	_	_	a.16.2	gu[neck]	N	_	_	ETCSLLine=c40826.B.16|ePSD2=gu[neck]N|Damaged=gu2,da
+a.64.1	dingir-zu	_	_	_	_	_	?	?	?	?	?	?
+a.64.2	kaskal	_	_	_	_	_	?	?	?	?	?	?
+a.64.3	ha-ra-ab-se3-ge	_	_	_	_	_	a.16.3	la[hang]	V	_	_	ETCSLLine=c40826.B.16|ETCSLForm=ja2-la2-e-en-de3-en|ePSD2=la[hang]V/t|Damaged=ga2,la2,e,en,de3,en
+# sent_id=t40826.p3.s5	
+# sent_lines=17	
+?	*RETOK*-mu-nu2	?	?	?	?	?	a.17.1	gesznu[light]	N	_	_	ETCSLLine=c40826.B.17|Emesal=mu-nu2|ePSD2=ŋešnu[light]N|Damaged=mu,nu2
+?	*RETOK*-gi-rin-ga2-da	?	?	?	?	?	a.17.2	girin[carnelian]	N	_	_	ETCSLLine=c40826.B.17|ETCSLForm=gi-rin-ja2-da|ePSD2=girin[carnelian]N|Damaged=gi,rin,ga2,da
+?	*RETOK*-ga-ba-e-nu2-en-de3-en	?	?	?	?	?	a.17.3	nud[lie]	V	_	_	ETCSLLine=c40826.B.17|ePSD2=nud[lie]V/i|Damaged=ga,ba,e,nu2,en,de3,en
+# sent_id=t40826.p3.s6	
+# sent_lines=18	
+?	*RETOK*-{d}ama-uszum-gu10	?	?	?	?	?	a.18.1	Amauszum[1]	DN	_	_	ETCSLLine=c40826.B.18|ETCSLForm={d}ama-ucum-ju10|Det={d}|ePSD2=Amaušum[1]DN|Damaged={d}ama,uszum,gu10
+a.65.1	il2-la2	_	_	_	_	_	a.18.2	gu[neck]	N	_	_	ETCSLLine=c40826.B.18|ePSD2=gu[neck]N|Damaged=gu2,da
+?	*RETOK*-ga2-la2-e-en-de3-en	?	?	?	?	?	a.18.3	la[hang]	V	_	_	ETCSLLine=c40826.B.18|ETCSLForm=ja2-la2-e-en-de3-en|ePSD2=la[hang]V/t|Damaged=ga2,la2,e
+# sent_id=t40826.p3.s7	
+# sent_lines=19	
+a.65.2	du5-la2	_	_	_	_	_	a.19.1	gesznu[light]	N	_	_	ETCSLLine=c40826.B.19|Emesal=mu-nu2|ePSD2=ŋešnu[light]N
+?	*RETOK*-gi-rin-ga2-da	?	?	?	?	?	a.19.2	girin[carnelian]	N	_	_	ETCSLLine=c40826.B.19|ETCSLForm=gi-rin-ja2-da|ePSD2=girin[carnelian]N
+a.65.3	ha-ra-ab-sa2-sa2-en	_	_	_	_	_	a.19.3	nud[lie]	V	_	_	ETCSLLine=c40826.B.19|ePSD2=nud[lie]V/i

@@ -1,0 +1,130 @@
+#new_text=c.4.14.2
+# etcsl_id=c.4.14.2
+# title=A balbale to Nansze (Nansze B) -- a composite transliteration
+# ID	FORM	SEGM	XPOSTAG	HEAD	DEPREL	MISC
+a.1.1	x	_[_]	_	_	_	ETCSLLine=c4142.A.1
+a.1.2	x	_[_]	_	_	_	ETCSLLine=c4142.A.1
+a.1.3	szu	szu[hand]	N	_	_	ETCSLLine=c4142.A.1|ETCSLForm=cu|ePSD2=šu[hand]N
+a.1.4	du7-a	du[perfect]	V	_	_	ETCSLLine=c4142.A.1|ePSD2=du[perfect]V/i
+a.2.1	x	_[_]	_	_	_	ETCSLLine=c4142.A.2
+a.2.2	x	_[_]	_	_	_	ETCSLLine=c4142.A.2
+a.2.3	x	_[_]	_	_	_	ETCSLLine=c4142.A.2
+# sent_id=t4142.p2.s1
+# sent_lines=1
+a.1.1	ku6	kud[fish]	N	_	_	ETCSLLine=c4142.B.1|ePSD2=kud[fish]N
+a.1.2	gidru	gidru[scepter]	N	_	_	ETCSLLine=c4142.B.1|ETCSLForm=jidru|ePSD2=ŋidru[scepter]N
+a.1.3	szu-na	szu[hand]	N	_	_	ETCSLLine=c4142.B.1|ETCSLForm=cu-na|ePSD2=šu[hand]N
+a.1.4	na-mu-un-gal2	gal[be]	V	_	_	ETCSLLine=c4142.B.1|ETCSLForm=na-mu-un-jal2|ePSD2=ŋal[be]V/i
+a.1.5	me	me[Being]	N	_	_	ETCSLLine=c4142.B.1|ePSD2=me[Being]N
+a.1.6	x	_[_]	_	_	_	ETCSLLine=c4142.B.1
+# sent_id=t4142.p2.s2
+# sent_lines=2
+a.2.1	ku6	kud[fish]	N	_	_	ETCSLLine=c4142.B.2|ePSD2=kud[fish]N
+a.2.2	{kusz}e-sir2	esir[shoe]	N	_	_	ETCSLLine=c4142.B.2|Det={kusz}|ePSD2=esir[shoe]N
+a.2.3	giri3-na	giri[foot]	N	_	_	ETCSLLine=c4142.B.2|ETCSLForm=jiri3-na|ePSD2=ŋiri[foot]N
+a.2.4	na-mu-un-si	sig[put]	V	_	_	ETCSLLine=c4142.B.2|ETCSLForm=na-mu-un-sig9|ePSD2=sig[put]V/t
+a.2.5	me	me[Being]	N	_	_	ETCSLLine=c4142.B.2|ePSD2=me[Being]N
+a.2.6	x	_[_]	_	_	_	ETCSLLine=c4142.B.2
+# sent_id=t4142.p2.s3
+# sent_lines=3-4
+a.3.1	ku6	kud[fish]	N	_	_	ETCSLLine=c4142.B.3|ePSD2=kud[fish]N
+a.3.2	izi	izi[fire]	N	_	_	ETCSLLine=c4142.B.3|ePSD2=izi[fire]N
+a.3.3	ab-sza3-ga	abszag[~sea]	N	_	_	ETCSLLine=c4142.B.3|ETCSLForm=ab-cag4-ga|ePSD2=abšag[~sea]N
+a.3.4	na-mu-un-zalag-ge	zalag[shine]	V	_	_	ETCSLLine=c4142.B.3|ePSD2=zalag[shine]V/i
+a.3.5	me	me[Being]	N	_	_	ETCSLLine=c4142.B.3|ePSD2=me[Being]N
+a.3.6	x	_[_]	_	_	_	ETCSLLine=c4142.B.3
+a.4.1	ku6	kud[fish]	N	_	_	ETCSLLine=c4142.B.4|ePSD2=kud[fish]N
+a.4.2	sur9-re	surru[priest]	N	_	_	ETCSLLine=c4142.B.4|ePSD2=surru[priest]N
+a.4.3	mu-na-an-du12-am3	du[build]	V	_	_	ETCSLLine=c4142.B.4|ePSD2=du[build]V/t
+# sent_id=t4142.p2.s4
+# sent_lines=5
+a.5.1	ku6	kud[fish]	N	_	_	ETCSLLine=c4142.B.5|ePSD2=kud[fish]N
+a.5.2	gu4-de3	gud[ox]	N	_	_	ETCSLLine=c4142.B.5|ETCSLForm=gud-de3|ePSD2=gud[ox]N
+a.5.3	gu3	gu[voice]	N	_	_	ETCSLLine=c4142.B.5|ePSD2=gu[voice]N
+a.5.4	nun	nun[prince]	N	_	_	ETCSLLine=c4142.B.5|ePSD2=nun[prince]N
+a.5.5	mu-na-ab-be2	dug[speak]	V	_	_	ETCSLLine=c4142.B.5|ePSD2=dug[speak]V/t|FormType=ppli
+# sent_id=t4142.p2.s5
+# sent_lines=6
+a.6.1	ku6	kud[fish]	N	_	_	ETCSLLine=c4142.B.6|ePSD2=kud[fish]N
+a.6.2	tug2-ba13	tug2-ba13[type_of_garment]	N	_	_	ETCSLLine=c4142.B.6
+a.6.3	sza3-ge4	szag[heart]	N	_	_	ETCSLLine=c4142.B.6|ETCSLForm=cag4-ge4|ePSD2=šag[heart]N
+a.6.4	nam-mi-in-la2	la[hang]	V	_	_	ETCSLLine=c4142.B.6|ePSD2=la[hang]V/t
+# sent_id=t4142.p2.s6
+# sent_lines=7
+a.7.1	kasz4-kasz4{ku6}-e	kaszkasz[fish]	N	_	_	ETCSLLine=c4142.B.7|ETCSLForm=kac4-kac4{ku6}-e|Det={ku6}|ePSD2=kaškaš[fish]N|FormType=RR
+a.7.2	kasz4	kasz[run]	V	_	_	ETCSLLine=c4142.B.7|ETCSLForm=kac4|ePSD2=kaš[run]V/i
+a.7.3	mu-na-ab-kar-re	kar[flee]	V	_	_	ETCSLLine=c4142.B.7|ePSD2=kar[flee]V/i
+# sent_id=t4142.p2.s7
+# sent_lines=8
+a.8.1	gur4-gur4{ku6}-e	gurgur[fish]	N	_	_	ETCSLLine=c4142.B.8|Det={ku6}|ePSD2=gurgur[fish]N|Bound=L,e|Morph=ERG
+a.8.2	ab	ab[sea]	N	_	_	ETCSLLine=c4142.B.8|ePSD2=ab[sea]N
+a.8.3	mu-na-ab-gur4-gur4	gur[thick]	V	_	_	ETCSLLine=c4142.B.8|ePSD2=gur[thick]V/i|FormType=RR
+# sent_id=t4142.p2.s8
+# sent_lines=9
+a.9.1	gir2{ku6}-e	gir[fish]	N	_	_	ETCSLLine=c4142.B.9|ETCSLForm=jir2{ku6}-e|Det={ku6}|ePSD2=gir[fish]N|Bound=L,e|Morph=ERG
+a.9.2	ab	ab[sea]	N	_	_	ETCSLLine=c4142.B.9|ePSD2=ab[sea]N
+a.9.3	mu-na-ab-gir2-re	gir[flash]	V	_	_	ETCSLLine=c4142.B.9|ETCSLForm=mu-na-ab-jir2-re|ePSD2=ŋir[flash]V/i
+# sent_id=t4142.p2.s9
+# sent_lines=10
+a.10.1	agargara{ku6}	agargara[fish]	N	_	_	ETCSLLine=c4142.B.10|Det={ku6}|ePSD2=agargara[fish]N
+a.10.2	zar-re-esz	zar[sheaf]	N	_	_	ETCSLLine=c4142.B.10|ETCSLForm=zar-re-ec|ePSD2=zar[sheaf]N
+a.10.3	mu-un-du8-du8	du[spread]	V	_	_	ETCSLLine=c4142.B.10|ePSD2=du[spread]V/t|FormType=RR
+# sent_id=t4142.p2.s10
+# sent_lines=11
+a.11.1	ku6	kud[fish]	N	_	_	ETCSLLine=c4142.B.11|ePSD2=kud[fish]N
+a.11.2	NE	NE[NE]	_	_	_	ETCSLLine=c4142.B.11
+a.11.3	ab-ba	ab[sea]	N	_	_	ETCSLLine=c4142.B.11|ePSD2=ab[sea]N
+a.11.4	mu-na-ab-mu2-mu2	mu[grow]	V	_	_	ETCSLLine=c4142.B.11|ePSD2=mu[grow]V/i|FormType=RR
+# sent_id=t4142.p2.s11
+# sent_lines=12
+a.12.1	ku6	kud[fish]	N	_	_	ETCSLLine=c4142.B.12|ePSD2=kud[fish]N
+a.12.2	sim{muszen}	sim[swallow]	N	_	_	ETCSLLine=c4142.B.12|Det={muszen}|ePSD2=sim[swallow]N
+a.12.3	mu-na-ab-dal-dal-le-ne	dal[fly]	V	_	_	ETCSLLine=c4142.B.12|ePSD2=dal[fly]V/i|FormType=RR
+# sent_id=t4142.p3.s1
+# sent_lines=13-14
+a.13.1	ga-sza-an-gen	nin[lady]	N	_	_	ETCSLLine=c4142.B.13|ETCSLForm=ga-ca-an-jen|Emesal=ga-sza-an|ePSD2=nin[lady]N
+a.13.2	{gesz}ma2-gur8-sze3	magur[barge]	N	_	_	ETCSLLine=c4142.B.13|ETCSLForm={gesz}ma2-gur8-ce3|Det={gesz}|ePSD2=magur[barge]N|Bound=L,ece|Morph=TERM
+a.13.3	da-an-u5	u[ride]	V	_	_	ETCSLLine=c4142.B.13|ePSD2=u[ride]V/t
+a.13.4	me-e	ge26[I]	PD	_	_	ETCSLLine=c4142.B.13|Emesal=me|ETCSLType=personal
+a.13.5	e2-sze3	e[house]	N	_	_	ETCSLLine=c4142.B.13|ETCSLForm=e2-ce3|ePSD2=e[house]N
+a.13.6	da-an-u5	u[ride]	V	_	_	ETCSLLine=c4142.B.13|ePSD2=u[ride]V/t
+a.14.1	{gesz}ma2	ma[ship]	N	_	_	ETCSLLine=c4142.B.14|Det={gesz}|ePSD2=ma[ship]N
+a.14.2	si-bi	si[horn]	N	_	_	ETCSLLine=c4142.B.14|ePSD2=si[horn]N
+a.14.3	da-an-u5	u[ride]	V	_	_	ETCSLLine=c4142.B.14|ePSD2=u[ride]V/t
+a.14.4	me-e	ge26[I]	PD	_	_	ETCSLLine=c4142.B.14|Emesal=me|ETCSLType=personal
+a.14.5	e2-sze3	e[house]	N	_	_	ETCSLLine=c4142.B.14|ETCSLForm=e2-ce3|ePSD2=e[house]N
+a.14.6	da-an-u5	u[ride]	V	_	_	ETCSLLine=c4142.B.14|ePSD2=u[ride]V/t
+# sent_id=t4142.p3.s2
+# sent_lines=15-16
+a.15.1	a2-sumur3-bi	asumur[canopy]	N	_	_	ETCSLLine=c4142.B.15|ePSD2=asumur[canopy]N
+a.15.2	ku3-sig17	kugsig[gold]	N	_	_	ETCSLLine=c4142.B.15|ETCSLForm=kug-sig17|ePSD2=kugsig[gold]N
+a.15.3	szim	szim[aromatics]	N	_	_	ETCSLLine=c4142.B.15|ETCSLForm=cim|ePSD2=šim[aromatics]N
+a.15.4	{gesz}erin-da	erin[people]	N	_	_	ETCSLLine=c4142.B.15|Det={gesz}|ePSD2=erin[people]N|Bound=L,da|Morph=COM
+a.16.1	ab-ba	ab[sea]	N	_	_	ETCSLLine=c4142.B.16|ePSD2=ab[sea]N
+a.16.2	sza-mu-na-ab-gir2-gir2-re-dam	gir[flash]	V	_	_	ETCSLLine=c4142.B.16|ETCSLForm=ca-mu-na-ab-jir2-jir2-re-dam|ePSD2=ŋir[flash]V/i|FormType=RR
+# sent_id=t4142.p3.s3
+# sent_lines=17-18
+a.17.1	gesz-hum-bi	geszhum[bench]	N	_	_	ETCSLLine=c4142.B.17|ETCSLForm=jic-hum-bi|ePSD2=ŋešhum[bench]N
+a.17.2	iti6	itid[moon(light)]	N	_	_	ETCSLLine=c4142.B.17
+a.17.3	giri17-zal-am3	girizal[scalpel]	N	_	_	ETCSLLine=c4142.B.17|ePSD2=ŋirizal[scalpel]N
+a.18.1	ab-ba	ab[sea]	N	_	_	ETCSLLine=c4142.B.18|ePSD2=ab[sea]N
+a.18.2	sza-mu-na-ab-dadag-ge	dadag[bright]	V	_	_	ETCSLLine=c4142.B.18|ETCSLForm=ca-mu-na-ab-dadag-ge|ePSD2=dadag[bright]V/i|FormType=RR
+# sent_id=t4142.p3.s4
+# sent_lines=19
+a.19.1	mu-u4-na-gu10	nitalam[spouse]	N	_	_	ETCSLLine=c4142.B.19|ETCSLForm=mu-ud-na-ju10|Emesal=mu-ud-na
+a.19.2	mu-un-ku5	enkud[tax-collector]	N	_	_	ETCSLLine=c4142.B.19|ETCSLForm=mu-un-kud|Emesal=mu-un-kud|ePSD2=enkud[tax-collector]N
+a.19.3	ab-ba-ka	ab[sea]	N	_	_	ETCSLLine=c4142.B.19|ePSD2=ab[sea]N
+# sent_id=t4142.p3.s5
+# sent_lines=20-21
+a.20.1	u3-mu-un-dar-a	Nindara[1]	DN	_	_	ETCSLLine=c4142.B.20|Emesal=u3-mu-un-dar-a|ePSD2=Nindara[1]DN
+a.20.2	mu-un-ku5	enkud[tax-collector]	N	_	_	ETCSLLine=c4142.B.20|ETCSLForm=mu-un-kud|Emesal=mu-un-kud|ePSD2=enkud[tax-collector]N
+a.20.3	ab-ba-ka	ab[sea]	N	_	_	ETCSLLine=c4142.B.20|ePSD2=ab[sea]N
+a.21.1	e2	e[house]	N	_	_	ETCSLLine=c4142.B.21|ePSD2=e[house]N
+a.21.2	u4-bi	ud[sun]	N	_	_	ETCSLLine=c4142.B.21|ETCSLForm=ud-bi|ePSD2=ud[sun]N
+# sent_id=t4142.p3.s6
+# sent_lines=22
+a.22.1	a-a	aya[father]	N	_	_	ETCSLLine=c4142.B.22|ePSD2=aya[father]N
+# sent_id=t4142.p4
+# sent_lines=23
+a.23.1	bala-bala-e	balbale[subscript]	N	_	_	ETCSLLine=c4142.B.23|ETCSLForm=bal-bal-e|ePSD2=balbale[subscript]N|FormType=RR
+a.23.2	{d}nansze-kam	Nansze[1]	DN	_	_	ETCSLLine=c4142.B.23|ETCSLForm={d}nance-kam|Det={d}|ePSD2=Nanše[1]DN

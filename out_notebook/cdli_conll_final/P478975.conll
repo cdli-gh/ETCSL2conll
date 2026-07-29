@@ -1,0 +1,50 @@
+#new_text=P478975
+# ID	FORM	SEGM	XPOSTAG	HEAD	DEPREL	MISC
+# sent_id=t57a.p1.s1
+# sent_lines=1
+a.1.1	kiszib3	kiszib[seal]	N	_	_	ETCSLLine=c57a.1|ETCSLForm=kicib|ePSD2=kišib[seal]N
+a.1.2	mu	mu[name]	N	_	_	ETCSLLine=c57a.1|ePSD2=mu[name]N
+a.1.3	sar	sar[write]	V	_	_	ETCSLLine=c57a.1|ePSD2=sar[write]V/t
+a.1.4	ur-dun	UrDUN[1]	PN	_	_	ETCSLLine=c57a.1|ePSD2=UrDUN[1]PN
+a.1.5	dam-gar3-ra	dam-gara3[merchant]	N	_	_	ETCSLLine=c57a.1
+a.1.6	u2-gu	ugu[skull]	N	_	_	ETCSLLine=c57a.1|ePSD2=ugu[skull]N
+a.1.7	ba-an-de2	de[pour]	V	_	_	ETCSLLine=c57a.1|ePSD2=de[pour]V/t
+# sent_id=t57a.p1.s2
+# sent_lines=2-4
+a.2.1	inim	inim[word]	N	_	_	ETCSLLine=c57a.2|ePSD2=inim[word]N
+a.2.2	pu-uh2-ru-um-ma-ta	puhrum[assembly]	N	_	_	ETCSLLine=c57a.2|ePSD2=puhrum[assembly]N
+a.3.1	nimgir-e	nigir[herald]	N	_	_	ETCSLLine=c57a.3|ETCSLForm=nijir-e|ePSD2=niŋir[herald]N
+a.3.2	sila-sila-a	sila[street]	N	_	_	ETCSLLine=c57a.3|ePSD2=sila[street]N|FormType=RR
+a.3.3	si	si[horn]	N	_	_	ETCSLLine=c57a.3|ePSD2=si[horn]N
+a.3.4	gu3	gu[voice]	N	_	_	ETCSLLine=c57a.3|ePSD2=gu[voice]N
+a.3.5	ba-ni-in-ra	rah[beat]	V	_	_	ETCSLLine=c57a.3|ePSD2=rah[beat]V/t
+a.4.1	lu2	lu[person]	N	_	_	ETCSLLine=c57a.4|ePSD2=lu[person]N
+a.4.2	na-me	name[any]	PD	_	_	ETCSLLine=c57a.4|ePSD2=name[any]AJ|ETCSLType=indefinite
+a.4.3	nig2	nig[thing]	N	_	_	ETCSLLine=c57a.4|ETCSLForm=nij2|ePSD2=niŋ[thing]N
+a.4.4	na-me	name[any]	PD	_	_	ETCSLLine=c57a.4|ePSD2=name[any]AJ|ETCSLType=indefinite
+a.4.5	ugu-na	ugu[skull]	N	_	_	ETCSLLine=c57a.4|ePSD2=ugu[skull]N
+a.4.6	li-bi2-in-tuku	tuku[acquire]	V	_	_	ETCSLLine=c57a.4|ePSD2=tuku[acquire]V/t
+# sent_id=t57a.p2
+# sent_lines=5-12
+a.5.1	{disz}lu2-{d}suen-na	lu2-suen-na[Lu-Suena]	PN	_	_	ETCSLLine=c57a.5|Det={disz} {d}
+a.5.2	szagina	szagina[general]	N	_	_	ETCSLLine=c57a.5|ETCSLForm=cagina
+a.6.1	{disz}lugal-me-lam2	Lugalmelem[1]	PN	_	_	ETCSLLine=c57a.6|ePSD2=Lugalmelem[1]RN
+a.6.2	ensi2	ensik[ruler]	N	_	_	ETCSLLine=c57a.6|ePSD2=ensik[ruler]N
+a.6.3	sanga	sagga[official]	N	_	_	ETCSLLine=c57a.6|ETCSLForm=sajja|ePSD2=saŋŋa[official]N
+a.6a.1	KA-KA-ne-ne	KA[KA]	_	_	_	ETCSLLine=c57a.6A|FormType=RR
+a.6a.2	ba-an-me-esz	me[be]	V	_	_	ETCSLLine=c57a.6A|ETCSLForm=ba-an-me-ec|ePSD2=me[be]V/i
+a.6a.3	kiszib3-ba-ne-ne	kiszib[seal]	N	_	_	ETCSLLine=c57a.6A|ETCSLForm=kicib-ba-ne-ne|ePSD2=kišib[seal]N
+a.6a.4	in-x-esz	_[_]	_	_	_	ETCSLLine=c57a.6A|ETCSLForm=in-x-ec
+a.7.1	{disz}zu-zu	Zuzu[1]	PN	_	_	ETCSLLine=c57a.7|Det={disz}|ePSD2=Zuzu[1]PN|FormType=RR
+a.7.2	um-mi-a	ummia[expert]	N	_	_	ETCSLLine=c57a.7|ePSD2=ummia[expert]N
+a.8.1	{disz}si-du3	Sidu[1]	PN	_	_	ETCSLLine=c57a.8|Det={disz}|ePSD2=Sidu[1]PN
+a.8.2	dub-sar	dubsar[scribe]	N	_	_	ETCSLLine=c57a.8|ePSD2=dubsar[scribe]N
+a.9.1	{disz}al-lub	Allub[1]	PN	_	_	ETCSLLine=c57a.9|Det={disz}|ePSD2=Allub[1]PN
+a.9.2	agrig	agrig[steward]	N	_	_	ETCSLLine=c57a.9|ETCSLForm=ajrig|ePSD2=agrig[steward]N
+a.10.1	{disz}ba-an-sa6-ge-en	Bansagen[1]	PN	_	_	ETCSLLine=c57a.10|ETCSLForm={disz}ba-an-sag9-ge-en|Det={disz}|ePSD2=Bansagen[1]PN
+a.10.2	gala	gala[singer]	N	_	_	ETCSLLine=c57a.10|ePSD2=gala[singer]N
+a.10.3	sanga	_	_	_	_	_
+a.11.1	mul-li2-a	Ullia[1]	PN	_	_	ETCSLLine=c57a.11|Det={disz}|ePSD2=Ullia[1]PN
+a.11.2	ha-za-nu-um	hazanum[mayor]	N	_	_	ETCSLLine=c57a.11|ePSD2=hazanum[mayor]N
+a.12.1	nimgir	nigir[herald]	N	_	_	ETCSLLine=c57a.12|ETCSLForm=nijir|ePSD2=niŋir[herald]N
+a.12.2	lu2-ki-inim-ma-me	lu2-ki-inim-ma[witness]	N	_	_	ETCSLLine=c57a.12

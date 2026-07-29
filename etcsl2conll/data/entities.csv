@@ -1,0 +1,79 @@
+# ETCSL SGML entity -> CDLI-ATF mapping.
+#
+# kind:
+#   letter   - a character inside a transliterated form
+#   det      - a determinative; rendered as {..} in ATF
+#   subscr   - a sign index rendered as a trailing digit
+#   marker   - editorial bracket; dropped from FORM, recorded as a flag
+#   punct    - literal punctuation / sign-name operator
+#   meta     - Latin-1 char, header text only; never inside a form
+#
+# `atf` is emitted verbatim. Empty `atf` + kind=marker means "drop".
+# Conventions verified against the local CDLI export (search.atf):
+# sz=182251 hits, {gesz}=5724, {jesz}=0 -> CDLI writes s^ as `sz` and j~ as `g`.
+entity,atf,kind,note
+c,sz,letter,s with caron
+C,SZ,letter,S with caron
+g,g,letter,g with tilde (j~) - CDLI writes plain g
+G,G,letter,G with tilde
+h,h,letter,h with breve (h.)
+H,H,letter,H with breve
+s,"s,",letter,s with dot below
+S,"S,",letter,S with dot below
+t,"t,",letter,t with dot below
+T,"T,",letter,T with dot below
+aleph,',letter,aleph
+X,x,letter,horizontal ellipsis - illegible sign
+d,{d},det,divine determinative
+ki,{ki},det,place determinative
+jic,{gesz},det,wood determinative (j~esz)
+mucen,{muszen},det,bird determinative
+na4,{na4},det,stone determinative
+kuc,{kusz},det,leather determinative
+id2,{id2},det,watercourse determinative
+ku6,{ku6},det,fish determinative
+u2,{u2},det,plant determinative
+urud,{urud},det,copper determinative
+tug2,{tug2},det,textile determinative
+sar,{sar},det,garden/plant determinative
+dug,{dug},det,pot determinative
+gi,{gi},det,reed determinative
+lu2,{lu2},det,person determinative
+tum9,{tum9},det,wind determinative
+e2,{e2},det,building determinative
+kac,{kasz},det,beer determinative
+sa,{sa},det,sinew/net determinative
+im,{im},det,clay determinative
+ance,{ansze},det,equid determinative
+iku,{iku},det,field-area determinative
+uzu,{uzu},det,meat determinative
+ninda,{ninda},det,bread determinative
+udu,{udu},det,sheep determinative
+mu,{mu},det,year determinative
+cah2,{szah2},det,pig determinative
+mul,{mul},det,star determinative
+zabar,{zabar},det,bronze determinative
+gud,{gud},det,bovine determinative
+kur,{kur},det,land determinative
+m,{disz},det,male personal determinative
+f,{munus},det,female personal determinative
+s1,1,subscr,subscript 1
+s2,2,subscr,subscript 2
+s3,3,subscr,subscript 3
+s4,4,subscr,subscript 4
+s5,5,subscr,subscript 5
+s6,6,subscr,subscript 6
+s7,7,subscr,subscript 7
+s8,8,subscr,subscript 8
+s9,9,subscr,subscript 9
+times,x,punct,sign-name operator (KA x GAR)
+plus,+,punct,sign-name operator
+commat,@,punct,at sign
+sect,§,punct,section sign
+hr,,marker,horizontal ruling on tablet
+damb,,marker,damage begin
+dame,,marker,damage end
+suppb,,marker,supplied begin
+suppe,,marker,supplied end
+qryb,,marker,uncertain begin
+qrye,,marker,uncertain end

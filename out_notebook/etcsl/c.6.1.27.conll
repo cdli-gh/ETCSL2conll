@@ -1,0 +1,195 @@
+#new_text=c.6.1.27
+# etcsl_id=c.6.1.27
+# title=Proverbs: collection 27 -- a composite transliteration
+# ID	FORM	SEGM	XPOSTAG	HEAD	DEPREL	MISC
+a.1.1	x	_[_]	_	_	_	ETCSLLine=c6127.A.27.a1.1
+a.1.2	x	_[_]	_	_	_	ETCSLLine=c6127.A.27.a1.1
+a.2.1	ba-x	_[_]	_	_	_	ETCSLLine=c6127.A.27.a1.2
+a.3.1	KA	KA[KA]	_	_	_	ETCSLLine=c6127.A.27.a1.3
+a.3.2	x	_[_]	_	_	_	ETCSLLine=c6127.A.27.a1.3
+a.4.1	lu2-zuh	luzuha[thief]	N	_	_	ETCSLLine=c6127.A.27.a2.4|ePSD2=luzuha[thief]N|Damaged=zuh
+a.4.2	x	_[_]	_	_	_	ETCSLLine=c6127.A.27.a2.4|Damaged=x
+a.4.3	lu2	lu[person]	N	_	_	ETCSLLine=c6127.A.27.a2.4|ePSD2=lu[person]N|Damaged=lu2
+a.4.4	MUNUS	MUNUS[MUNUS]	_	_	_	ETCSLLine=c6127.A.27.a2.4|Damaged=MUNUS
+a.4.5	x	_[_]	_	_	_	ETCSLLine=c6127.A.27.a2.4|Damaged=x
+a.4.6	x	_[_]	_	_	_	ETCSLLine=c6127.A.27.a2.4|Damaged=x
+a.5.1	ge26-e	ge26[I]	PD	_	_	ETCSLLine=c6127.A.27.a2.5|ETCSLForm=je26-e|Damaged=ge26,e|ETCSLType=personal
+a.5.2	nu-x	_[_]	_	_	_	ETCSLLine=c6127.A.27.a2.5|Damaged=nu,x
+a.5.3	x	_[_]	_	_	_	ETCSLLine=c6127.A.27.a2.5|Damaged=x
+a.6.1	lu2	lu[person]	N	_	_	ETCSLLine=c6127.A.27.a3.6|ePSD2=lu[person]N|Damaged=lu2
+a.6.2	ka	kag[mouth]	N	_	_	ETCSLLine=c6127.A.27.a3.6|ePSD2=kag[mouth]N|Damaged=ka
+a.6.3	du3-da	du[build]	V	_	_	ETCSLLine=c6127.A.27.a3.6|ePSD2=du[build]V/t|Damaged=du3,da
+a.6.4	DI	DI[DI]	_	_	_	ETCSLLine=c6127.A.27.a3.6|Damaged=DI
+a.6.5	gesz	gesz[tree]	N	_	_	ETCSLLine=c6127.A.27.a3.6|ETCSLForm=jic|ePSD2=ŋeš[tree]N|Damaged=gesz
+a.6.6	x	_[_]	_	_	_	ETCSLLine=c6127.A.27.a3.6|Damaged=x
+a.6.7	x	_[_]	_	_	_	ETCSLLine=c6127.A.27.a3.6|Damaged=x
+a.7.1	{d}en-ki	Enki[1]	DN	_	_	ETCSLLine=c6127.A.27.a3.7|Det={d}|ePSD2=Enki[1]DN|Damaged={d}en,ki
+a.7.2	x	_[_]	_	_	_	ETCSLLine=c6127.A.27.a3.7|Damaged=x
+a.7.3	x	_[_]	_	_	_	ETCSLLine=c6127.A.27.a3.7|Damaged=x
+a.7.4	x	_[_]	_	_	_	ETCSLLine=c6127.A.27.a3.7|Damaged=x
+a.7.5	RI	RI[RI]	_	_	_	ETCSLLine=c6127.A.27.a3.7|Damaged=RI
+a.7.6	x	_[_]	_	_	_	ETCSLLine=c6127.A.27.a3.7|Damaged=x
+a.7.7	x	_[_]	_	_	_	ETCSLLine=c6127.A.27.a3.7|Damaged=x
+a.7.8	x	_[_]	_	_	_	ETCSLLine=c6127.A.27.a3.7|Damaged=x
+a.8.1	x-bi	_[_]	_	_	_	ETCSLLine=c6127.A.27.a3.8|Damaged=x,bi
+a.8.2	DI	DI[DI]	_	_	_	ETCSLLine=c6127.A.27.a3.8|Damaged=DI
+a.8.3	A	A[A]	_	_	_	ETCSLLine=c6127.A.27.a3.8|Damaged=A
+a.8.4	lu2	lu[person]	N	_	_	ETCSLLine=c6127.A.27.a3.8|ePSD2=lu[person]N|Damaged=lu2
+a.8.5	na-me	name[any]	PD	_	_	ETCSLLine=c6127.A.27.a3.8|ePSD2=name[any]AJ|Damaged=na|ETCSLType=indefinite
+a.8.6	he2-x	_[_]	_	_	_	ETCSLLine=c6127.A.27.a3.8|Damaged=x
+a.8.7	x	_[_]	_	_	_	ETCSLLine=c6127.A.27.a3.8|Damaged=x
+a.8.8	x	_[_]	_	_	_	ETCSLLine=c6127.A.27.a3.8|Damaged=x
+a.9.1	ne-e	nen[this]	PD	_	_	ETCSLLine=c6127.A.27.a3.9|ePSD2=nen[this]DP|Damaged=ne,e|ETCSLType=demonstrative
+a.9.2	x	_[_]	_	_	_	ETCSLLine=c6127.A.27.a3.9|Damaged=x
+a.9.3	x	_[_]	_	_	_	ETCSLLine=c6127.A.27.a3.9|Damaged=x
+a.10.1	lu2	lu[person]	N	_	_	ETCSLLine=c6127.A.27.a4.10|ePSD2=lu[person]N|Damaged=lu2
+a.10.2	AMAR	AMAR[AMAR]	_	_	_	ETCSLLine=c6127.A.27.a4.10|Damaged=AMAR
+a.10.3	DA	DA[DA]	_	_	_	ETCSLLine=c6127.A.27.a4.10|Damaged=DA
+a.10.4	DI-gin7	DI[DI]	_	_	_	ETCSLLine=c6127.A.27.a4.10|Damaged=DI,gin7
+a.10.5	x	_[_]	_	_	_	ETCSLLine=c6127.A.27.a4.10|Damaged=x
+a.10.6	lu2	lu[person]	N	_	_	ETCSLLine=c6127.A.27.a4.10|ePSD2=lu[person]N|Damaged=lu2
+a.10.7	x	_[_]	_	_	_	ETCSLLine=c6127.A.27.a4.10|Damaged=x
+a.1.1	sza3	szag[heart]	N	_	_	ETCSLLine=c6127.B.27.b1.1|ETCSLForm=cag4|ePSD2=šag[heart]N|Damaged=sza3
+a.1.2	nig2-tuku	nigtuku[rich]	AJ	_	_	ETCSLLine=c6127.B.27.b1.1|ETCSLForm=nij2-tuku|ePSD2=niŋtuku[rich]AJ|Damaged=nig2,tuku
+a.1.3	tu-ra-am3	tur[ill]	V	_	_	ETCSLLine=c6127.B.27.b1.1|ETCSLForm=tur5-ra-am3|ePSD2=tur[ill]V/i|Damaged=tu,ra,am3
+a.1.4	an-tu	tur[ill]	V	_	_	ETCSLLine=c6127.B.27.b1.1|ETCSLForm=an-tur5|ePSD2=tur[ill]V/i|Damaged=an
+a.1.5	x	_[_]	_	_	_	ETCSLLine=c6127.B.27.b1.1|Damaged=x
+a.2.1	sza3	szag[heart]	N	_	_	ETCSLLine=c6127.B.27.b1.2|ETCSLForm=cag4|ePSD2=šag[heart]N|Damaged=sza3
+a.2.2	dirig	dirig[exceed]	V	_	_	ETCSLLine=c6127.B.27.b1.2|ePSD2=dirig[exceed]V/i|Damaged=dirig
+a.2.3	tu-ra-am3	tur[ill]	V	_	_	ETCSLLine=c6127.B.27.b1.2|ETCSLForm=tur5-ra-am3|ePSD2=tur[ill]V/i|Damaged=tu,ra,am3
+a.2.4	an-tu	tur[ill]	V	_	_	ETCSLLine=c6127.B.27.b1.2|ETCSLForm=an-tur5|ePSD2=tur[ill]V/i|Damaged=an,tu
+a.2.5	x	_[_]	_	_	_	ETCSLLine=c6127.B.27.b1.2|Damaged=x
+a.3.1	a-na-asz-am3	anasz[why]	AV	_	_	ETCSLLine=c6127.B.27.b2.3|ETCSLForm=a-na-ac-am3|ePSD2=anaš[why?]QP|Damaged=a,na,asz,am3
+a.3.2	ur5-ur5-ra	ur[root]	N	_	_	ETCSLLine=c6127.B.27.b2.3|ePSD2=ur[root]N|Damaged=ur5,ur5,ra|FormType=RR
+a.3.3	di4-di4-la2-x	didi[single]	V	_	_	ETCSLLine=c6127.B.27.b2.3|ePSD2=didi[single]V/i|Damaged=di4,di4,la2
+a.4.1	gu2-un	gun[load]	N	_	_	ETCSLLine=c6127.B.27.b3.4|ePSD2=gun[load]N
+a.4.2	sig	sig[weak]	V	_	_	ETCSLLine=c6127.B.27.b3.4|ePSD2=sig[weak]V/i
+a.4.3	gu2	gu[neck]	N	_	_	ETCSLLine=c6127.B.27.b3.4|ePSD2=gu[neck]N
+a.4.4	i3-il2-la	il[raise]	V	_	_	ETCSLLine=c6127.B.27.b3.4|ePSD2=il[raise]V/t
+a.4.5	i3-gu4-u4-gu4-u4-dam	gud[jump]	V	_	_	ETCSLLine=c6127.B.27.b3.4|ETCSLForm=i3-gu4-ud-gu4-ud-dam|ePSD2=gud[jump]V/t|FormType=RR
+# sent_id=t6127.p8
+# sent_lines=5
+a.5.1	di-bi-ri	dabariri[liar]	N	_	_	ETCSLLine=c6127.B.27.b4.5|ePSD2=dabariri[liar]N
+a.5.2	inim	inim[word]	N	_	_	ETCSLLine=c6127.B.27.b4.5|ePSD2=inim[word]N
+a.5.3	mu-ni-in-ne-esz	dug[speak]	V	_	_	ETCSLLine=c6127.B.27.b4.5|ETCSLForm=mu-ni-in-ne-ec|ePSD2=dug[speak]V/t|FormType=ppli
+# sent_id=t6127.p9
+# sent_lines=6
+a.6.1	lu2	lu[person]	N	_	_	ETCSLLine=c6127.B.27.b5.6|ePSD2=lu[person]N
+a.6.2	e2-a-ne-ne	e[house]	N	_	_	ETCSLLine=c6127.B.27.b5.6|ePSD2=e[house]N
+a.6.3	u2-gu	ugu[skull]	N	_	_	ETCSLLine=c6127.B.27.b5.6|ePSD2=ugu[skull]N
+a.6.4	de2-a	de[pour]	V	_	_	ETCSLLine=c6127.B.27.b5.6|ePSD2=de[pour]V/t
+a.6.5	erim3-bi	erim[enemy]	N	_	_	ETCSLLine=c6127.B.27.b5.6|ePSD2=erim[enemy]N
+a.6.6	an-gur-ru-usz	gur[turn]	V	_	_	ETCSLLine=c6127.B.27.b5.6|ETCSLForm=an-gur-ru-uc|ePSD2=gur[turn]V/i
+# sent_id=t6127.p10
+# sent_lines=7
+a.7.1	gu7-u3-de3	gu[eat]	V	_	_	ETCSLLine=c6127.B.27.b6.7|ePSD2=gu[eat]V/t
+a.7.2	al-du10	dug[good]	V	_	_	ETCSLLine=c6127.B.27.b6.7|ETCSLForm=al-dug3|ePSD2=dug[good]V/i
+a.7.3	gur-ru-da-bi	gur[turn]	V	_	_	ETCSLLine=c6127.B.27.b6.7|ePSD2=gur[turn]V/i
+a.7.4	al-gig	gig[sick]	V	_	_	ETCSLLine=c6127.B.27.b6.7|ePSD2=gig[sick]V/i
+# sent_id=t6127.p11
+# sent_lines=8
+a.8.1	sza3	szag[heart]	N	_	_	ETCSLLine=c6127.B.27.b7.8|ETCSLForm=cag4|ePSD2=šag[heart]N
+a.8.2	dirig-ga	dirig[exceed]	V	_	_	ETCSLLine=c6127.B.27.b7.8|ePSD2=dirig[exceed]V/i
+a.8.3	sza3	szag[heart]	N	_	_	ETCSLLine=c6127.B.27.b7.8|ETCSLForm=cag4|ePSD2=šag[heart]N
+a.8.4	a-ab-gig	gig[sick]	V	_	_	ETCSLLine=c6127.B.27.b7.8|ePSD2=gig[sick]V/i
+# sent_id=t6127.p12
+# sent_lines=9
+a.9.1	ki-gesz-gesz-la2-a	kigeszgeszla[battlefield]	N	_	_	ETCSLLine=c6127.B.27.b8.9|ETCSLForm=ki-jic-jic-la2-a|ePSD2=kiŋešŋešla[battlefield]N
+a.9.2	u2	u[grass]	N	_	_	ETCSLLine=c6127.B.27.b8.9|ePSD2=u[grass]N
+a.9.3	bur12-bur12-re	bur[tear]	V	_	_	ETCSLLine=c6127.B.27.b8.9|ePSD2=bur[tear]V/t|FormType=RR
+# sent_id=t6127.p13
+# sent_lines=10
+a.10.1	iri{ki}	iri[city]	N	_	_	ETCSLLine=c6127.B.27.b9.10|Det={ki}|ePSD2=iri[city]N
+a.10.2	iri{ki}	iri[city]	N	_	_	ETCSLLine=c6127.B.27.b9.10|Det={ki}|ePSD2=iri[city]N
+a.10.3	silim	silim[healthy]	V	_	_	ETCSLLine=c6127.B.27.b9.10|ePSD2=silim[healthy]V/i
+a.10.4	nu-ub-du11	dug[speak]	V	_	_	ETCSLLine=c6127.B.27.b9.10|ETCSLForm=nu-ub-dug4|ePSD2=dug[speak]V/t
+a.10.5	lu2	lu[person]	N	_	_	ETCSLLine=c6127.B.27.b9.10|ePSD2=lu[person]N
+a.10.6	lu2-a	lu[person]	N	_	_	ETCSLLine=c6127.B.27.b9.10|ePSD2=lu[person]N
+a.10.7	silim	silim[healthy]	V	_	_	ETCSLLine=c6127.B.27.b9.10|ePSD2=silim[healthy]V/i
+a.10.8	ab-be2	dug[speak]	V	_	_	ETCSLLine=c6127.B.27.b9.10|ePSD2=dug[speak]V/t|FormType=ppli
+a.10.9	nu-tag-ga	tag[touch]	V	_	_	ETCSLLine=c6127.B.27.b9.10|ePSD2=tag[touch]V/t
+a.10.10	lu2-ulu3	lulu[man]	N	_	_	ETCSLLine=c6127.B.27.b9.10|ePSD2=lulu[man]N
+a.10.11	lu2-ulu3	lulu[man]	N	_	_	ETCSLLine=c6127.B.27.b9.10|ePSD2=lulu[man]N
+a.10.12	silim	silim[healthy]	V	_	_	ETCSLLine=c6127.B.27.b9.10|ePSD2=silim[healthy]V/i
+a.10.13	bi2-tag-ga	tag[touch]	V	_	_	ETCSLLine=c6127.B.27.b9.10|ePSD2=tag[touch]V/t
+# sent_id=t6127.p14
+# sent_lines=11
+a.11.1	x	_[_]	_	_	_	ETCSLLine=c6127.B.27.b10.11
+a.11.2	danna-sze3	danna[length_measure]	N	_	_	ETCSLLine=c6127.B.27.b10.11|ETCSLForm=danna-ce3
+a.11.3	he2-en-szub	szub[fall]	V	_	_	ETCSLLine=c6127.B.27.b10.11|ETCSLForm=he2-en-cub|ePSD2=šub[fall]V/i
+a.11.4	ba-an-sah6	sah6[to_withdraw]	V	_	_	ETCSLLine=c6127.B.27.b10.11
+a.11.5	MASZ	1/2[1/2]	NU	_	_	ETCSLLine=c6127.B.27.b10.11|ETCSLForm=MAC|ETCSLType=fraction
+a.11.6	danna-sze3	danna[length_measure]	N	_	_	ETCSLLine=c6127.B.27.b10.11|ETCSLForm=danna-ce3
+a.11.7	he2-em-gi	gi[turn]	V	_	_	ETCSLLine=c6127.B.27.b10.11|ePSD2=gi[turn]V/i
+# sent_id=t6127.p15
+# sent_lines=12
+a.12.1	x	_[_]	_	_	_	ETCSLLine=c6127.B.27.b11.12
+a.12.2	x-mi-pa3-da-bi	pad[find]	V	_	_	ETCSLLine=c6127.B.27.b11.12|ETCSLForm=x-mi-pad3-da-bi|ePSD2=pad[find]V/t
+a.12.3	lu2	lu[person]	N	_	_	ETCSLLine=c6127.B.27.b11.12|ePSD2=lu[person]N
+a.12.4	bur2-ru-bi	bur[spread]	V	_	_	ETCSLLine=c6127.B.27.b11.12|ePSD2=bur[spread]V/t
+# sent_id=t6127.p16
+# sent_lines=13
+a.13.1	x	_[_]	_	_	_	ETCSLLine=c6127.B.27.b12.13
+a.13.2	x-mi-e3-de3	e[leave]	V	_	_	ETCSLLine=c6127.B.27.b12.13|ETCSLForm=x-mi-ed2-de3|ePSD2=e[leave]V/i|Damaged=mi
+a.13.3	x	_[_]	_	_	_	ETCSLLine=c6127.B.27.b12.13
+a.13.4	x	_[_]	_	_	_	ETCSLLine=c6127.B.27.b12.13
+a.13.5	BUR2	BUR2[BUR2]	_	_	_	ETCSLLine=c6127.B.27.b12.13
+a.13.6	x	_[_]	_	_	_	ETCSLLine=c6127.B.27.b12.13
+a.13.7	ni2	ni[fear]	N	_	_	ETCSLLine=c6127.B.27.b12.13|ePSD2=ni[fear]N
+a.13.8	ba-te	teg[near]	V	_	_	ETCSLLine=c6127.B.27.b12.13|ePSD2=teŋ[near]V/i
+a.13.9	ba-sah6	sah6[to_withdraw]	V	_	_	ETCSLLine=c6127.B.27.b12.13
+a.13.10	x	_[_]	_	_	_	ETCSLLine=c6127.B.27.b12.13
+a.13.11	x	_[_]	_	_	_	ETCSLLine=c6127.B.27.b12.13
+a.13.12	li-bi2-x-de2	de[pour]	V	_	_	ETCSLLine=c6127.B.27.b12.13|ePSD2=de[pour]V/t
+a.13.13	x	_[_]	_	_	_	ETCSLLine=c6127.B.27.b12.13
+a.13.14	ba-sah6	sah6[to_withdraw]	V	_	_	ETCSLLine=c6127.B.27.b12.13
+# sent_id=t6127.p17
+# sent_lines=14
+a.14.1	x	_[_]	_	_	_	ETCSLLine=c6127.B.27.b13.14
+a.14.2	MU	MU[MU]	_	_	_	ETCSLLine=c6127.B.27.b13.14
+a.14.3	nu-BUR2	BUR2[BUR2]	V	_	_	ETCSLLine=c6127.B.27.b13.14
+a.14.4	x	_[_]	_	_	_	ETCSLLine=c6127.B.27.b13.14
+a.14.5	nig2-bi	nig[thing]	N	_	_	ETCSLLine=c6127.B.27.b13.14|ETCSLForm=nij2-bi|ePSD2=niŋ[thing]N
+a.14.6	x	_[_]	_	_	_	ETCSLLine=c6127.B.27.b13.14
+a.14.7	x	_[_]	_	_	_	ETCSLLine=c6127.B.27.b13.14
+a.14.8	x	_[_]	_	_	_	ETCSLLine=c6127.B.27.b13.14
+a.14.9	x	_[_]	_	_	_	ETCSLLine=c6127.B.27.b13.14
+# sent_id=t6127.p18
+# sent_lines=17
+a.17.1	x	_[_]	_	_	_	ETCSLLine=c6127.B.27.b14.17
+a.17.2	x	_[_]	_	_	_	ETCSLLine=c6127.B.27.b14.17
+a.17.3	x	_[_]	_	_	_	ETCSLLine=c6127.B.27.b14.17
+a.17.4	x	_[_]	_	_	_	ETCSLLine=c6127.B.27.b14.17
+a.17.5	x	_[_]	_	_	_	ETCSLLine=c6127.B.27.b14.17
+a.17.6	x	_[_]	_	_	_	ETCSLLine=c6127.B.27.b14.17
+# sent_id=t6127.p19
+# sent_lines=18
+a.18.1	x	_[_]	_	_	_	ETCSLLine=c6127.B.27.b15.18
+a.18.2	x	_[_]	_	_	_	ETCSLLine=c6127.B.27.b15.18
+a.18.3	MU	MU[MU]	_	_	_	ETCSLLine=c6127.B.27.b15.18
+a.18.4	lu2-ra	lu[person]	N	_	_	ETCSLLine=c6127.B.27.b15.18|ePSD2=lu[person]N
+a.18.5	x	_[_]	_	_	_	ETCSLLine=c6127.B.27.b15.18|Damaged=x
+a.18.6	x	_[_]	_	_	_	ETCSLLine=c6127.B.27.b15.18|Damaged=x
+a.18.7	um-ur4-ur4	ur[pluck]	V	_	_	ETCSLLine=c6127.B.27.b15.18|ePSD2=ur[pluck]V/t|Damaged=um|FormType=RR
+# sent_id=t6127.p20
+# sent_lines=19
+a.19.1	x	_[_]	_	_	_	ETCSLLine=c6127.B.27.b16.19
+a.19.2	x-am3	_[_]	_	_	_	ETCSLLine=c6127.B.27.b16.19
+a.19.3	nam-tag-gu10-e-sze	namtaga[sin]	N	_	_	ETCSLLine=c6127.B.27.b16.19|ETCSLForm=nam-tag-ju10-e-ce|ePSD2=namtaga[sin]N
+# sent_id=t6127.p21
+# sent_lines=1-2
+a.1.1	x	_[_]	_	_	_	ETCSLLine=c6127.C.27.c1.1
+a.1.2	x	_[_]	_	_	_	ETCSLLine=c6127.C.27.c1.1
+a.1.3	x-gu7-da-ke4-esz	gu[eat]	V	_	_	ETCSLLine=c6127.C.27.c1.1|ETCSLForm=x-gu7-da-ke4-ec|ePSD2=gu[eat]V/t
+a.2.1	x-mi-dab5-be2-esz	dab[seize]	V	_	_	ETCSLLine=c6127.C.27.c1.2|ETCSLForm=x-mi-dab5-be2-ec|ePSD2=dab[seize]V/t
+# sent_id=t6127.p22
+# sent_lines=3-4
+a.3.1	x	_[_]	_	_	_	ETCSLLine=c6127.C.27.c2.3
+a.3.2	x	_[_]	_	_	_	ETCSLLine=c6127.C.27.c2.3
+a.3.3	x	_[_]	_	_	_	ETCSLLine=c6127.C.27.c2.3
+a.3.4	x	_[_]	_	_	_	ETCSLLine=c6127.C.27.c2.3
+a.3.5	KIG2	KIG2[KIG2]	_	_	_	ETCSLLine=c6127.C.27.c2.3|ETCSLForm=KIJ2
+# sent_id=t6127.p7
+# sent_lines=4
+a.4.1	x	_[_]	_	_	_	ETCSLLine=c6127.C.27.c2.4
+a.4.2	x	_[_]	_	_	_	ETCSLLine=c6127.C.27.c2.4

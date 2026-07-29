@@ -1,0 +1,40 @@
+#new_text=c.5.7.3
+# etcsl_id=c.5.7.3
+# title=An axe for Nergal -- a composite transliteration
+# ID	FORM	SEGM	XPOSTAG	HEAD	DEPREL	MISC
+1.1	nibru{ki}-ta-lu2	nibru-ta-lu2[Nibruta-lu]	PN	_	_	ETCSLLine=c573.1|Det={ki}
+2.1	dumu	dumu[child]	N	_	_	ETCSLLine=c573.2
+2.2	lugal-szuba	lugal-szuba[Lugal-szuba]	PN	_	_	ETCSLLine=c573.2|ETCSLForm=lugal-cuba
+2.3	dam-gar3-ra-ke4	dam-gara3[merchant]	N	_	_	ETCSLLine=c573.2
+3.1	{d}nergal-ra	nergal[Nergal]	DN	_	_	ETCSLLine=c573.3|Det={d}
+4.1	ha-zi-in	ha-zi-in[type_of_axe]	N	_	_	ETCSLLine=c573.4
+4.2	nagga	nagga[tin]	N	_	_	ETCSLLine=c573.4
+4.3	mu-na-ni-in-dim2	dim2[to_create]	V	_	_	ETCSLLine=c573.4
+5.1	gisz-bi	gisz[tree]	N	_	_	ETCSLLine=c573.5|ETCSLForm=jic-bi
+5.2	{gesz}ar-ga-nu-um	ar-ga-nu-um[type_of_conifer]	N	_	_	ETCSLLine=c573.5|Det={gesz}
+5.3	hur-sag-ga2	hur-sag[mountain_(range)]	N	_	_	ETCSLLine=c573.5|ETCSLForm=hur-saj-ja2
+6.1	a-lal3-e	e-le-el[type_of_stone]	N	_	_	ETCSLLine=c573.6
+6.2	dirig-ga-am3	dirig[to_be_superior]	V	_	_	ETCSLLine=c573.6
+7.1	na4-bi	na4[stone]	N	_	_	ETCSLLine=c573.7
+7.2	an-ta-sur-ra-am3	an-ta-sur-ra[type_of_stone]	N	_	_	ETCSLLine=c573.7
+8.1	gaba-ri	gaba-ri[equal]	N	_	_	ETCSLLine=c573.8
+8.2	nu-tuku-am3	tuku[to_have]	V	_	_	ETCSLLine=c573.8
+9.1	he2-sag3-ge	sag3[to_beat]	V	_	_	ETCSLLine=c573.9
+9.2	a2-ni	a2[arm]	N	_	_	ETCSLLine=c573.9
+9.3	na-an-kusz2-u3	kusz2[to_be_tired]	V	_	_	ETCSLLine=c573.9|ETCSLForm=na-an-kuc2-u3
+10.1	he2-eb2-ta-TAR-e	TAR[TAR]	V	_	_	ETCSLLine=c573.10
+11.1	ga-mu-na-ab-silim	silim[to_be_healthy]	V	_	_	ETCSLLine=c573.11
+12.1	u2-gu	u2-gu[noun_part_of_multiword_verb]	N	_	_	ETCSLLine=c573.12
+12.2	he2-ni-ib-de2-e	de2[to_pour]	V	_	_	ETCSLLine=c573.12
+13.1	ki-bi	ki[place]	N	_	_	ETCSLLine=c573.13
+13.2	ga-mu-na-ab-gi4	gi4[to_return]	V	_	_	ETCSLLine=c573.13
+14.1	ud	ud[day(light)]	N	_	_	ETCSLLine=c573.14
+14.2	til3-la-ga2	til3[to_live]	V	_	_	ETCSLLine=c573.14|ETCSLForm=til3-la-ja2
+14.3	igi	igi[eye]	N	_	_	ETCSLLine=c573.14
+14.4	hu-mu-un-du8	du8[to_spread]	V	_	_	ETCSLLine=c573.14
+15.1	ud	ud[day(light)]	N	_	_	ETCSLLine=c573.15
+15.2	ba-ug7-en	usz2[to_die]	V	_	_	ETCSLLine=c573.15|FormType=plisg
+15.3	kur-ra	kur[(mountain)_land]	N	_	_	ETCSLLine=c573.15
+16.1	a	a[water]	N	_	_	ETCSLLine=c573.16
+16.2	sig9-ga	si-ig[to_be_clear]	V	_	_	ETCSLLine=c573.16
+16.3	hu-mu-un-na8-na8	nag[to_drink]	V	_	_	ETCSLLine=c573.16|FormType=rr

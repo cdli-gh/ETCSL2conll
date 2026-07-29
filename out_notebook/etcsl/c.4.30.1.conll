@@ -1,0 +1,116 @@
+#new_text=c.4.30.1
+# etcsl_id=c.4.30.1
+# title=A balbale to SZara (SZara A) -- a composite transliteration
+# ID	FORM	SEGM	XPOSTAG	HEAD	DEPREL	MISC
+# sent_id=t4301.p1.s1
+# sent_lines=30
+a.30.1	x	_[_]	_	_	_	ETCSLLine=c4301.30
+a.30.2	x	_[_]	_	_	_	ETCSLLine=c4301.30
+a.30.3	x	_[_]	_	_	_	ETCSLLine=c4301.30
+a.30.4	x	_[_]	_	_	_	ETCSLLine=c4301.30
+a.30.5	si	si[horn]	N	_	_	ETCSLLine=c4301.30|ePSD2=si[horn]N
+a.30.6	hu-mu-x	_[_]	_	_	_	ETCSLLine=c4301.30|Damaged=mu
+# sent_id=t4301.p1.s2
+# sent_lines=31-32
+a.31.1	si	si[horn]	N	_	_	ETCSLLine=c4301.31|ePSD2=si[horn]N
+a.31.2	mah-e	mah[great]	V	_	_	ETCSLLine=c4301.31|ePSD2=mah[great]V/i
+a.31.3	KA	KA[KA]	_	_	_	ETCSLLine=c4301.31
+a.31.4	nun	nun[prince]	N	_	_	ETCSLLine=c4301.31|ePSD2=nun[prince]N
+a.31.5	x	_[_]	_	_	_	ETCSLLine=c4301.31
+a.32.1	{d}szara2	Szara[1]	DN	_	_	ETCSLLine=c4301.32|ETCSLForm={d}cara2|Det={d}|ePSD2=Šara[1]DN
+a.32.2	szir3-zu	szir[song]	N	_	_	ETCSLLine=c4301.32|ETCSLForm=cir3-zu|ePSD2=šir[song]N
+a.32.3	me-te-asz	mete[appropriate_thing]	N	_	_	ETCSLLine=c4301.32|ETCSLForm=me-te-ac|ePSD2=mete[appropriate thing]N
+a.32.4	szi-im-mi-ib-gal2	gal[be]	V	_	_	ETCSLLine=c4301.32|ETCSLForm=ci-im-mi-ib-jal2|ePSD2=ŋal[be]V/i
+# sent_id=t4301.p1.s3
+# sent_lines=33
+a.33.1	{d}szara2	Szara[1]	DN	_	_	ETCSLLine=c4301.33|ETCSLForm={d}cara2|Det={d}|ePSD2=Šara[1]DN
+a.33.2	me-zu	me[Being]	N	_	_	ETCSLLine=c4301.33|ePSD2=me[Being]N
+a.33.3	kal-kal	kal[rare]	V	_	_	ETCSLLine=c4301.33|ePSD2=kal[rare]V/i|FormType=RR
+a.33.4	a-a	aya[father]	N	_	_	ETCSLLine=c4301.33|ePSD2=aya[father]N
+a.33.5	an	An[1]	DN	_	_	ETCSLLine=c4301.33|ePSD2=An[1]DN
+a.33.6	u3-tu-zu	utud[bear]	V	_	_	ETCSLLine=c4301.33|ETCSLForm=u3-tud-zu|ePSD2=utud[bear]V/t
+a.33.7	x	_[_]	_	_	_	ETCSLLine=c4301.33
+# sent_id=t4301.p2.s1
+# sent_lines=34-35
+a.34.1	ama	ama[mother]	N	_	_	ETCSLLine=c4301.34|ePSD2=ama[mother]N
+a.34.2	ugu-zu	ugu[bear]	V	_	_	ETCSLLine=c4301.34|ePSD2=ugu[bear]V/t
+a.34.3	ku3	kug[pure]	AJ	_	_	ETCSLLine=c4301.34|ETCSLForm=kug|ePSD2=kug[pure]V/i
+a.34.4	{d}inana-ke4	Inanak[1]	DN	_	_	ETCSLLine=c4301.34|Det={d}|ePSD2=Inanak[1]DN
+a.35.1	x	_[_]	_	_	_	ETCSLLine=c4301.35
+a.35.2	x	_[_]	_	_	_	ETCSLLine=c4301.35
+a.35.3	x	_[_]	_	_	_	ETCSLLine=c4301.35
+a.35.4	ku3-ga	kug[pure]	AJ	_	_	ETCSLLine=c4301.35|ETCSLForm=kug-ga|ePSD2=kug[pure]V/i
+a.35.5	dur2	dur[buttocks]	N	_	_	ETCSLLine=c4301.35|ePSD2=dur[buttocks]N
+a.35.6	sza-mu-u8-de3-gar	gar[place]	V	_	_	ETCSLLine=c4301.35|ETCSLForm=ca-mu-u8-de3-jar|ePSD2=ŋar[place]V/t
+# sent_id=t4301.p2.s2
+# sent_lines=36-37
+a.36.1	x-da	_[_]	_	_	_	ETCSLLine=c4301.36
+a.36.2	nu-u8-gig-ga-am3	nugig[priestess]	N	_	_	ETCSLLine=c4301.36|ePSD2=nugig[priestess]N
+a.37.1	x	_[_]	_	_	_	ETCSLLine=c4301.37
+a.37.2	x	_[_]	_	_	_	ETCSLLine=c4301.37
+a.37.3	am3-mi-ni-in-DU-en	DU[DU]	V	_	_	ETCSLLine=c4301.37
+# sent_id=t4301.p2.s3
+# sent_lines=38
+a.38.1	x	_[_]	_	_	_	ETCSLLine=c4301.38
+a.38.2	mu	mu[name]	N	_	_	ETCSLLine=c4301.38|ePSD2=mu[name]N
+a.38.3	du10-ga	dug[good]	V	_	_	ETCSLLine=c4301.38|ETCSLForm=dug3-ga|ePSD2=dug[good]V/i
+a.38.4	mi-ri-in-sa4	sze[call]	V	_	_	ETCSLLine=c4301.38|ePSD2=še[call by name]V/t
+# sent_id=t4301.p2.s4
+# sent_lines=39
+a.39.1	x	_[_]	_	_	_	ETCSLLine=c4301.39
+a.39.2	x-za	_[_]	_	_	_	ETCSLLine=c4301.39
+a.39.3	hul2-bi	hul[rejoice]	V	_	_	ETCSLLine=c4301.39|ePSD2=hul[rejoice]V/i
+# sent_id=t4301.p2.s5
+# sent_lines=40
+a.40.1	x	_[_]	_	_	_	ETCSLLine=c4301.40
+a.40.2	sza-mu-un-ti	til[live]	V	_	_	ETCSLLine=c4301.40|ETCSLForm=ca-mu-un-til3|ePSD2=til[live]V/i
+a.40.3	en	en[lord]	N	_	_	ETCSLLine=c4301.40|ePSD2=en[lord]N
+a.40.4	sza3-ba	szag[heart]	N	_	_	ETCSLLine=c4301.40|ETCSLForm=cag4-ba|ePSD2=šag[heart]N
+a.40.5	dalla	dalla[bright]	V	_	_	ETCSLLine=c4301.40|ePSD2=dalla[bright]V/i
+a.40.6	i3-e3	e[leave]	V	_	_	ETCSLLine=c4301.40|ePSD2=e[leave]V/i
+# sent_id=t4301.p2.s6
+# sent_lines=41
+a.41.1	x	_[_]	_	_	_	ETCSLLine=c4301.41
+a.41.2	x	_[_]	_	_	_	ETCSLLine=c4301.41
+a.41.3	an-na-ke4	an[sky]	N	_	_	ETCSLLine=c4301.41|ePSD2=an[sky]N
+a.41.4	x	_[_]	_	_	_	ETCSLLine=c4301.41
+a.41.5	x	_[_]	_	_	_	ETCSLLine=c4301.41
+a.41.6	MU	MU[MU]	_	_	_	ETCSLLine=c4301.41
+a.41.7	x	_[_]	_	_	_	ETCSLLine=c4301.41
+a.41.8	x	_[_]	_	_	_	ETCSLLine=c4301.41
+a.41.9	x	_[_]	_	_	_	ETCSLLine=c4301.41
+a.41.10	x	_[_]	_	_	_	ETCSLLine=c4301.41
+# sent_id=t4301.p2.s7
+# sent_lines=42
+a.42.1	{d}szara2	Szara[1]	DN	_	_	ETCSLLine=c4301.42|ETCSLForm={d}cara2|Det={d}|ePSD2=Šara[1]DN|Damaged={d}szara2
+a.42.2	HAR-re	HAR[HAR]	_	_	_	ETCSLLine=c4301.42
+a.42.3	x	_[_]	_	_	_	ETCSLLine=c4301.42
+a.42.4	x	_[_]	_	_	_	ETCSLLine=c4301.42
+a.42.5	x-en	_[_]	_	_	_	ETCSLLine=c4301.42
+# sent_id=t4301.p2.s8
+# sent_lines=43-45
+a.43.1	x	_[_]	_	_	_	ETCSLLine=c4301.43
+a.43.2	du10	dug[good]	V	_	_	ETCSLLine=c4301.43|ETCSLForm=dug3|ePSD2=dug[good]V/i
+a.43.3	ku3-ga	kug[pure]	AJ	_	_	ETCSLLine=c4301.43|ETCSLForm=kug-ga|ePSD2=kug[pure]V/i
+a.43.4	u3-gul	ugul[_]	N	_	_	ETCSLLine=c4301.43|ePSD2=ugul[cvne]N
+a.43.5	gar	gar[place]	V	_	_	ETCSLLine=c4301.43|ETCSLForm=jar|ePSD2=ŋar[place]V/t
+a.43.6	x	_[_]	_	_	_	ETCSLLine=c4301.43
+a.43.7	x	_[_]	_	_	_	ETCSLLine=c4301.43
+a.43.8	x	_[_]	_	_	_	ETCSLLine=c4301.43
+a.43.9	x	_[_]	_	_	_	ETCSLLine=c4301.43
+a.43.10	x-ga	_[_]	_	_	_	ETCSLLine=c4301.43
+a.44.1	x	_[_]	_	_	_	ETCSLLine=c4301.44
+a.44.2	dumu-gi7	dumugir[citizen]	N	_	_	ETCSLLine=c4301.44|ETCSLForm=dumu-gir15|ePSD2=dumugir[citizen]N
+a.44.3	gal-di	galdi[exalted]	AJ	_	_	ETCSLLine=c4301.44|ePSD2=galdi[exalted]AJ
+a.44.4	x	_[_]	_	_	_	ETCSLLine=c4301.44
+a.44.5	ku3	kug[pure]	AJ	_	_	ETCSLLine=c4301.44|ETCSLForm=kug|ePSD2=kug[pure]V/i
+a.44.6	x	_[_]	_	_	_	ETCSLLine=c4301.44
+a.44.7	x	_[_]	_	_	_	ETCSLLine=c4301.44
+a.45.1	esz3	esz[shrine]	N	_	_	ETCSLLine=c4301.45|ETCSLForm=ec3|ePSD2=eš[shrine]N
+a.45.2	e2-mah-ta	Emah[1]	TN	_	_	ETCSLLine=c4301.45|ePSD2=Emah[1]TN
+a.45.3	u4-de3-esz	ud[sun]	N	_	_	ETCSLLine=c4301.45|ETCSLForm=ud-de3-ec|ePSD2=ud[sun]N
+a.45.4	i-im-e3	e[leave]	V	_	_	ETCSLLine=c4301.45|ePSD2=e[leave]V/i
+# sent_id=t4301.p3
+# sent_lines=46
+a.46.1	bala-bala-e	balbale[subscript]	N	_	_	ETCSLLine=c4301.46|ETCSLForm=bal-bal-e|ePSD2=balbale[subscript]N|FormType=RR
+a.46.2	{d}szara2-kam	Szara[1]	DN	_	_	ETCSLLine=c4301.46|ETCSLForm={d}cara2-kam|Det={d}|ePSD2=Šara[1]DN

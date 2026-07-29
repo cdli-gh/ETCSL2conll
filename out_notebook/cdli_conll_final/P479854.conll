@@ -1,0 +1,113 @@
+#new_text=P479854
+# ID	FORM	SEGM	XPOSTAG	HEAD	DEPREL	MISC
+# sent_id=t3202.p1
+# sent_lines=1-2
+a.1.1	{disz}{d}suen-illat	suen-illat[Sîn-illat]	PN	_	_	ETCSLLine=c3202.1|Det={disz} {d}
+a.1.2	ra-bi-si2-ka3-tum-ma	ra-bi-si2-ka3-tum-ma[general]	N	_	_	ETCSLLine=c3202.1
+a.1.3	u3-na-a-du11	dug[speak]	V	_	_	ETCSLLine=c3202.1|ETCSLForm=u3-na-a-dug4|ePSD2=dug[speak]V/t
+a.2.1	{d}i-din-{d}da-gan	i-din-da-gan[Iddin-Dagan]	RN	_	_	ETCSLLine=c3202.2|Det={d}
+a.2.2	lugal-zu	lugal[king]	N	_	_	ETCSLLine=c3202.2|ePSD2=lugal[king]N
+a.2.3	na-ab-be2-a	dug[speak]	V	_	_	ETCSLLine=c3202.2|ePSD2=dug[speak]V/t|FormType=ppli
+# sent_id=t3202.p2.s1
+# sent_lines=3-4
+a.3.1	kaskal-gu10	kaskal[way]	N	_	_	ETCSLLine=c3202.3|ETCSLForm=kaskal-ju10|ePSD2=kaskal[way]N
+a.3.2	ni2-tuku	nituku[pious]	AJ	_	_	ETCSLLine=c3202.3|ePSD2=nituku[pious]AJ
+a.3.3	sag	sag[head]	N	_	_	ETCSLLine=c3202.3|ETCSLForm=saj|ePSD2=saŋ[head]N
+a.3.4	gi4-a	gi[turn]	V	_	_	ETCSLLine=c3202.3|ePSD2=gi[turn]V/i
+a.3.5	gu2	gu[neck]	N	_	_	ETCSLLine=c3202.3|ePSD2=gu[neck]N
+a.3.6	i7-da	id[river]	N	_	_	ETCSLLine=c3202.3|ETCSLForm=id2-da|ePSD2=id[river]N
+a.3.7	2(disz)-a-bi	2[2]	NU	_	_	ETCSLLine=c3202.3|ETCSLForm=2-a-bi|ETCSLType=cardinal
+a.3.8	mu-da-ab-bala-e	bala[turn]	V	_	_	ETCSLLine=c3202.3|ETCSLForm=mu-da-ab-bal-e|ePSD2=bala[turn]V/t
+a.4.1	ka-ku-la-tum{ki}	ka-ku-la-tum[Kakkulatum]	SN	_	_	ETCSLLine=c3202.4|Det={ki}
+a.4.2	gaba-ri	gabari[copy]	N	_	_	ETCSLLine=c3202.4|ePSD2=gabari[copy]N
+a.4.3	gid2-da-zu-u3-ne	gid[long]	V	_	_	ETCSLLine=c3202.4|ePSD2=gid[long]V/i
+# sent_id=t3202.p2.s2
+# sent_lines=5-6
+a.5.1	{d}lamma	lammar[1]	DN	_	_	ETCSLLine=c3202.5|Det={d}|ePSD2=lammar[deity]N
+a.5.2	{d}da-gan	Dagan[1]	DN	_	_	ETCSLLine=c3202.5|Det={d}|ePSD2=Dagan[1]DN
+a.5.3	{d}x	_[_]	_	_	_	ETCSLLine=c3202.5|Det={d}|ETCSLType=DN
+a.5.4	x	_[_]	_	_	_	ETCSLLine=c3202.5
+a.5.5	u3	u[and]	C	_	_	ETCSLLine=c3202.5|ePSD2=u[and]CNJ
+a.5.6	{d}en-lil2	Enlil[1]	DN	_	_	ETCSLLine=c3202.5|Det={d}|ePSD2=Enlil[1]DN
+a.5.7	lugal	lugal[king]	N	_	_	ETCSLLine=c3202.5|ePSD2=lugal[king]N
+a.5.8	kalam	kalam[land]	N	_	_	ETCSLLine=c3202.5|ePSD2=kalam[land]N
+a.5.9	...	_[_]	_	_	_	ETCSLLine=c3202.5
+a.5.10	erin2-na	erin[people]	N	_	_	ETCSLLine=c3202.5|ePSD2=erin[people]N
+a.5.11	gu2	gu[neck]	N	_	_	ETCSLLine=c3202.5|ePSD2=gu[neck]N
+a.5.12	bi-in-ri	ri[impose]	V	_	_	ETCSLLine=c3202.5|ePSD2=ri[impose]V/t
+a.6.1	me-lam2-gu10	me-lem4[(awesome)_radiance]	N	_	_	ETCSLLine=c3202.6|ETCSLForm=me-lem4-ju10
+a.6.2	kalam-ma	kalam[land]	N	_	_	ETCSLLine=c3202.6|ePSD2=kalam[land]N
+a.6.3	ba-e-dul	dul[cover]	V	_	_	ETCSLLine=c3202.6|ePSD2=dul[cover]V/t
+# sent_id=t3202.p2.s3
+# sent_lines=7
+a.7.1	u3	u[and]	C	_	_	ETCSLLine=c3202.7|ePSD2=u[and]CNJ
+a.7.2	za-e	zae[you]	PD	_	_	ETCSLLine=c3202.7|ePSD2=zaʾe[you]IP|ETCSLType=personal
+a.7.3	nam-ur-sag	namursag[heroism]	N	_	_	ETCSLLine=c3202.7|ETCSLForm=nam-ur-saj|ePSD2=namursaŋ[heroism]N
+a.7.4	nam-kal-ga-zu	nam-kalag-ga[strength]	N	_	_	ETCSLLine=c3202.7|ETCSLForm=nam-kalag-ga-zu
+a.7.5	x	_[_]	_	_	_	ETCSLLine=c3202.7
+a.7.6	x-bi-sze3	_[_]	_	_	_	ETCSLLine=c3202.7|ETCSLForm=x-bi-ce3
+a.7.7	ba-e-x	_[_]	_	_	_	ETCSLLine=c3202.7
+# sent_id=t3202.p2.s4
+# sent_lines=8
+a.8.1	x	_[_]	_	_	_	ETCSLLine=c3202.8
+a.8.2	TAR	TAR[TAR]	_	_	_	ETCSLLine=c3202.8
+a.8.3	...	_[_]	_	_	_	ETCSLLine=c3202.8
+a.8.4	ba-an-da-x	_[_]	_	_	_	ETCSLLine=c3202.8
+# sent_id=t3202.p2.s5
+# sent_lines=9
+a.9.1	nam-lugal	namlugal[kingship]	N	_	_	ETCSLLine=c3202.9|ePSD2=namlugal[kingship]N
+a.9.2	...	_[_]	_	_	_	ETCSLLine=c3202.9
+a.9.3	|DU.DU|-a	DU[DU]	V	_	_	ETCSLLine=c3202.9|ETCSLForm=DU.DU-a
+a.9.4	ba-x-x	_[_]	_	_	_	ETCSLLine=c3202.9
+# sent_id=t3202.p3.s1
+# sent_lines=10
+a.10.1	ugnim	ugnim[army]	N	_	_	ETCSLLine=c3202.10|ePSD2=ugnim[army]N
+a.10.2	x	_[_]	_	_	_	ETCSLLine=c3202.10
+a.10.3	x{ki}	_[_]	_	_	_	ETCSLLine=c3202.10|Det={ki}|ETCSLType=SN
+a.10.4	bi2-...	_[_]	_	_	_	ETCSLLine=c3202.10
+# sent_id=t3202.p3.s2
+# sent_lines=11-12
+a.11.1	kin	kig[work]	N	_	_	ETCSLLine=c3202.11|ETCSLForm=kij2|ePSD2=kiŋ[work]N
+a.11.2	gal-la	gal[big]	V	_	_	ETCSLLine=c3202.11|ePSD2=gal[big]V/i
+a.11.3	...	_[_]	_	_	_	ETCSLLine=c3202.11
+a.12.1	lu2	lu[person]	N	_	_	ETCSLLine=c3202.12|ePSD2=lu[person]N
+a.12.2	x	_[_]	_	_	_	ETCSLLine=c3202.12
+a.12.3	x-ne	_[_]	_	_	_	ETCSLLine=c3202.12
+a.12.4	en-nu-ug3	ennug[imprisonment]	N	_	_	ETCSLLine=c3202.12|ETCSLForm=en-nu-uj3|ePSD2=ennuŋ[imprisonment]N
+a.12.5	ga2-ga2-da	gar[place]	V	_	_	ETCSLLine=c3202.12|ETCSLForm=ja2-ja2-da|ePSD2=ŋar[place]V/t|FormType=rr
+# sent_id=t3202.p3.s3
+# sent_lines=13
+a.13.1	a-ga-asz	aga[rear]	N	_	_	ETCSLLine=c3202.13|ETCSLForm=a-ga-ac|ePSD2=aga[rear]N
+a.13.2	gi4-bi	gi[turn]	V	_	_	ETCSLLine=c3202.13|ePSD2=gi[turn]V/i
+a.13.3	he2-mi-in-du8	du[spread]	V	_	_	ETCSLLine=c3202.13|ePSD2=du[spread]V/t
+# sent_id=t3202.p3.s4
+# sent_lines=14
+a.14.1	ku4-ku4	kur[enter]	V	_	_	ETCSLLine=c3202.14|ePSD2=kur[enter]V/i|FormType=rr
+a.14.2	e3-de3	e[leave]	V	_	_	ETCSLLine=c3202.14|ETCSLForm=ed2-de3|ePSD2=e[leave]V/i
+a.14.3	kin	kig[seek]	V	_	_	ETCSLLine=c3202.14|ETCSLForm=kij2|ePSD2=kiŋ[seek]V/t
+a.14.4	bar	bar[outside]	N	_	_	ETCSLLine=c3202.14|ePSD2=bar[outside]N
+a.14.5	ha-ra-ak-ne	ak[do]	V	_	_	ETCSLLine=c3202.14|ePSD2=ak[do]V/t
+# sent_id=t3202.p3.s5
+# sent_lines=15
+a.15.1	lugal-gu10	lugal[king]	N	_	_	ETCSLLine=c3202.15|ETCSLForm=lugal-ju10|ePSD2=lugal[king]N
+a.15.2	TUK	TUKU[TUKU]	_	_	_	ETCSLLine=c3202.15
+a.15.3	ga	GA[GA]	_	_	_	ETCSLLine=c3202.15
+a.15.4	NE	NE[NE]	_	_	_	ETCSLLine=c3202.15
+a.15.5	GA2	GA2[GA2]	_	_	_	ETCSLLine=c3202.15|ETCSLForm=JA2
+a.15.6	x	_[_]	_	_	_	ETCSLLine=c3202.15
+a.15.7	na	NA[NA]	_	_	_	ETCSLLine=c3202.15
+# sent_id=t3202.p3.s6
+# sent_lines=16
+a.16.1	ka	kag[mouth]	N	_	_	ETCSLLine=c3202.16|ePSD2=kag[mouth]N
+a.16.2	lul-za	lul[false]	V	_	_	ETCSLLine=c3202.16|ePSD2=lul[false]V/i
+a.16.3	u3-mu-e-x	_[_]	_	_	_	ETCSLLine=c3202.16
+a.16.4	x	_[_]	_	_	_	ETCSLLine=c3202.16
+# sent_id=t3202.p3.s7
+# sent_lines=17-18
+a.17.1	ugnim-zu	ugnim[army]	N	_	_	ETCSLLine=c3202.17|ePSD2=ugnim[army]N
+a.17.2	nam-ba-e-la2	la[hang]	V	_	_	ETCSLLine=c3202.17|ePSD2=la[hang]V/t
+a.18.1	ul4-la-bi	ul[hasten]	V	_	_	ETCSLLine=c3202.18|ePSD2=ul[hasten]V/i
+a.18.2	ga2-nam-ma	gen[go]	V	_	_	ETCSLLine=c3202.18|ETCSLForm=ja2-nam-ma|ePSD2=ŋen[go]V/i
+# sent_id=t3202.p3.s8
+# sent_lines=19
+a.19.1	a-ma-ru-kam	amaru[flood]	N	_	_	ETCSLLine=c3202.19|ePSD2=amaru[flood]N

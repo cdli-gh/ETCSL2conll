@@ -1,0 +1,640 @@
+#new_text=c.1.3.5
+# etcsl_id=c.1.3.5
+# title=Inana and An -- a composite transliteration
+# ID	FORM	SEGM	XPOSTAG	HEAD	DEPREL	MISC
+a.1.1	AN	AN[AN]	_	_	_	ETCSLLine=c135.A.1
+a.1.2	x	_[_]	_	_	_	ETCSLLine=c135.A.1
+a.2.1	ku3	kug[pure]	AJ	_	_	ETCSLLine=c135.A.2|ETCSLForm=kug|ePSD2=kug[pure]V/i
+a.2.2	{d}inana	Inanak[1]	DN	_	_	ETCSLLine=c135.A.2|Det={d}|ePSD2=Inanak[1]DN|Damaged={d}inana
+a.2.3	x	_[_]	_	_	_	ETCSLLine=c135.A.2
+a.3.1	ur-sag	ursag[hero]	N	_	_	ETCSLLine=c135.A.3|ETCSLForm=ur-saj|ePSD2=ursaŋ[hero]N|Damaged=sag
+a.3.2	szul	szul[youth]	N	_	_	ETCSLLine=c135.A.3|ETCSLForm=cul|ePSD2=šul[youth]N|Damaged=szul
+a.3.3	{d}utu	Utu[1]	DN	_	_	ETCSLLine=c135.A.3|Det={d}|ePSD2=Utu[1]DN|Damaged={d}utu
+a.3.4	x	_[_]	_	_	_	ETCSLLine=c135.A.3|Damaged=x
+a.4.1	ge6	gi[night]	N	_	_	ETCSLLine=c135.A.4|ETCSLForm=ji6|ePSD2=ŋi[night]N|Damaged=ge6
+a.4.2	u3-na	giunak[night]	N	_	_	ETCSLLine=c135.A.4|ePSD2=ŋiʾunak[night]N|Damaged=u3,na
+a.4.3	x	_[_]	_	_	_	ETCSLLine=c135.A.4|Damaged=x
+a.4.4	x	_[_]	_	_	_	ETCSLLine=c135.A.4|Damaged=x
+a.5.1	e2-an-na	e2-an-na[E-ana]	TN	_	_	ETCSLLine=c135.A.5|Damaged=e2,an,na
+a.5.2	AN	AN[AN]	_	_	_	ETCSLLine=c135.A.5|Damaged=AN
+a.5.3	x	_[_]	_	_	_	ETCSLLine=c135.A.5|Damaged=x
+a.6.1	{d}inana-ke4	Inanak[1]	DN	_	_	ETCSLLine=c135.A.6|Det={d}|ePSD2=Inanak[1]DN|Damaged={d}inana,ke4
+a.6.2	x	_[_]	_	_	_	ETCSLLine=c135.A.6|Damaged=x
+a.6.3	x	_[_]	_	_	_	ETCSLLine=c135.A.6|Damaged=x
+a.7.1	an	an[sky]	N	_	_	ETCSLLine=c135.A.7|ePSD2=an[sky]N|Damaged=an
+a.7.2	gal	gal[big]	V	_	_	ETCSLLine=c135.A.7|ePSD2=gal[big]V/i|Damaged=gal
+a.7.3	x	_[_]	_	_	_	ETCSLLine=c135.A.7|Damaged=x
+a.1.1	x	_[_]	_	_	_	ETCSLLine=c135.B.1|Damaged=x
+a.1.2	x	_[_]	_	_	_	ETCSLLine=c135.B.1|Damaged=x
+a.1.3	mu-da-an-x-x-e	_[_]	_	_	_	ETCSLLine=c135.B.1|Damaged=mu,da,an,x,x,e
+a.2.1	x	_[_]	_	_	_	ETCSLLine=c135.B.2|Damaged=x
+a.2.2	e2-an-na	e2-an-na[E-ana]	TN	_	_	ETCSLLine=c135.B.2|Damaged=e2,an
+a.2.3	an-da	an[sky]	N	_	_	ETCSLLine=c135.B.2|ePSD2=an[sky]N
+a.2.4	ba-ta-e3-de3	e[leave]	V	_	_	ETCSLLine=c135.B.2|ETCSLForm=ba-ta-ed2-de3|ePSD2=e[leave]V/i
+a.3.1	x	_[_]	_	_	_	ETCSLLine=c135.B.3
+a.3.2	nin	nin[lady]	N	_	_	ETCSLLine=c135.B.3|ePSD2=nin[lady]N
+a.3.3	an-na-ke4	an[sky]	N	_	_	ETCSLLine=c135.B.3|ePSD2=an[sky]N
+a.3.4	an	an[sky]	N	_	_	ETCSLLine=c135.B.3|ePSD2=an[sky]N
+a.3.5	gal	gal[big]	V	_	_	ETCSLLine=c135.B.3|ePSD2=gal[big]V/i
+a.3.6	kar-re-de3	kar[flee]	V	_	_	ETCSLLine=c135.B.3|ePSD2=kar[flee]V/i
+a.3.7	gesztu2-ga-ni	gesztug[ear]	N	_	_	ETCSLLine=c135.B.3|ETCSLForm=jectug2-ga-ni|ePSD2=ŋeštug[ear]N
+a.3.8	ba-an-gub	gub[stand]	V	_	_	ETCSLLine=c135.B.3|ePSD2=gub[stand]V/i
+a.4.1	x	_[_]	_	_	_	ETCSLLine=c135.B.4
+a.4.2	x	_[_]	_	_	_	ETCSLLine=c135.B.4
+a.4.3	{d}inana-ke4	Inanak[1]	DN	_	_	ETCSLLine=c135.B.4|Det={d}|ePSD2=Inanak[1]DN
+a.4.4	an	an[sky]	N	_	_	ETCSLLine=c135.B.4|ePSD2=an[sky]N
+a.4.5	gal	gal[big]	V	_	_	ETCSLLine=c135.B.4|ePSD2=gal[big]V/i
+a.4.6	kar-re-de3	kar[flee]	V	_	_	ETCSLLine=c135.B.4|ePSD2=kar[flee]V/i
+a.4.7	gesztu2-ga-ni	gesztug[ear]	N	_	_	ETCSLLine=c135.B.4|ETCSLForm=jectug2-ga-ni|ePSD2=ŋeštug[ear]N
+a.4.8	ba-an-gub	gub[stand]	V	_	_	ETCSLLine=c135.B.4|ePSD2=gub[stand]V/i
+a.5.1	x	_[_]	_	_	_	ETCSLLine=c135.B.5
+a.5.2	an-na-ta	an[sky]	N	_	_	ETCSLLine=c135.B.5|ePSD2=an[sky]N
+a.5.3	an	an[sky]	N	_	_	ETCSLLine=c135.B.5|ePSD2=an[sky]N
+a.5.4	gal	gal[big]	V	_	_	ETCSLLine=c135.B.5|ePSD2=gal[big]V/i
+a.5.5	kar-re-de3	kar[flee]	V	_	_	ETCSLLine=c135.B.5|ePSD2=kar[flee]V/i
+a.5.6	gesztu2-ga-ni	gesztug[ear]	N	_	_	ETCSLLine=c135.B.5|ETCSLForm=jectug2-ga-ni|ePSD2=ŋeštug[ear]N
+a.5.7	ba-an-gub	gub[stand]	V	_	_	ETCSLLine=c135.B.5|ePSD2=gub[stand]V/i
+a.6.1	x	_[_]	_	_	_	ETCSLLine=c135.B.6
+a.6.2	szul	szul[youth]	N	_	_	ETCSLLine=c135.B.6|ETCSLForm=cul|ePSD2=šul[youth]N
+a.6.3	{d}utu	Utu[1]	DN	_	_	ETCSLLine=c135.B.6|Det={d}|ePSD2=Utu[1]DN
+a.6.4	an	an[sky]	N	_	_	ETCSLLine=c135.B.6|ePSD2=an[sky]N
+a.6.5	gal	gal[big]	V	_	_	ETCSLLine=c135.B.6|ePSD2=gal[big]V/i
+a.6.6	kar-re-de3	kar[flee]	V	_	_	ETCSLLine=c135.B.6|ePSD2=kar[flee]V/i
+a.6.7	gesztu2-ga-ni	gesztug[ear]	N	_	_	ETCSLLine=c135.B.6|ETCSLForm=jectug2-ga-ni|ePSD2=ŋeštug[ear]N
+a.6.8	ba-an-gub	gub[stand]	V	_	_	ETCSLLine=c135.B.6|ePSD2=gub[stand]V/i
+a.7.1	szesz-a-ni	szesz[brother]	N	_	_	ETCSLLine=c135.B.7|ETCSLForm=cec-a-ni|ePSD2=šeš[brother]N|Damaged=ni
+a.7.2	ur-sag	ursag[hero]	N	_	_	ETCSLLine=c135.B.7|ETCSLForm=ur-saj|ePSD2=ursaŋ[hero]N|Damaged=ur,sag
+a.7.3	szul	szul[youth]	N	_	_	ETCSLLine=c135.B.7|ETCSLForm=cul|ePSD2=šul[youth]N|Damaged=szul
+a.7.4	{d}utu	Utu[1]	DN	_	_	ETCSLLine=c135.B.7|Det={d}|ePSD2=Utu[1]DN|Damaged={d}utu
+a.7.5	ku3	kug[pure]	AJ	_	_	ETCSLLine=c135.B.7|ETCSLForm=kug|ePSD2=kug[pure]V/i|Damaged=ku3
+a.7.6	{d}inana-ke4	Inanak[1]	DN	_	_	ETCSLLine=c135.B.7|Det={d}|ePSD2=Inanak[1]DN|Damaged={d}inana,ke4
+a.7.7	gu3	gu[voice]	N	_	_	ETCSLLine=c135.B.7|ePSD2=gu[voice]N|Damaged=gu3
+a.7.8	mu-un-na-de2-e	de[pour]	V	_	_	ETCSLLine=c135.B.7|ePSD2=de[pour]V/t|Damaged=mu,un,na,de2,e
+a.8.1	x	_[_]	_	_	_	ETCSLLine=c135.B.8|Damaged=x
+a.8.2	x	_[_]	_	_	_	ETCSLLine=c135.B.8|Damaged=x
+a.8.3	inim	inim[word]	N	_	_	ETCSLLine=c135.B.8|ePSD2=inim[word]N|Damaged=inim
+a.8.4	ga-ra-ab-du11	dug[speak]	V	_	_	ETCSLLine=c135.B.8|ETCSLForm=ga-ra-ab-dug4|ePSD2=dug[speak]V/t|Damaged=ga,ra,ab,du11
+a.8.5	inim-gu10-sze3	inim[word]	N	_	_	ETCSLLine=c135.B.8|ETCSLForm=inim-ju10-ce3|ePSD2=inim[word]N|Damaged=inim,gu10,sze3
+a.8.6	gesztu2-zu	gesztug[ear]	N	_	_	ETCSLLine=c135.B.8|ETCSLForm=jectug2-zu|ePSD2=ŋeštug[ear]N|Damaged=gesztu2,zu
+a.9.1	x	_[_]	_	_	_	ETCSLLine=c135.B.9|Damaged=x
+a.9.2	x	_[_]	_	_	_	ETCSLLine=c135.B.9|Damaged=x
+a.9.3	x	_[_]	_	_	_	ETCSLLine=c135.B.9|Damaged=x
+a.9.4	x-la	_[_]	_	_	_	ETCSLLine=c135.B.9|Damaged=x,la
+a.9.5	masz-gu10	masz[twin]	N	_	_	ETCSLLine=c135.B.9|ETCSLForm=mac-ju10|ePSD2=maš[twin]N|Damaged=masz,gu10
+a.9.6	inim	inim[word]	N	_	_	ETCSLLine=c135.B.9|ePSD2=inim[word]N|Damaged=inim
+a.9.7	ga-ra-ab-du11	dug[speak]	V	_	_	ETCSLLine=c135.B.9|ETCSLForm=ga-ra-ab-dug4|ePSD2=dug[speak]V/t|Damaged=ga,ra,ab,du11
+a.9.8	inim-gu10-sze3	inim[word]	N	_	_	ETCSLLine=c135.B.9|ETCSLForm=inim-ju10-ce3|ePSD2=inim[word]N|Damaged=inim,gu10,sze3
+a.9.9	gesztu2-zu	gesztug[ear]	N	_	_	ETCSLLine=c135.B.9|ETCSLForm=jectug2-zu|ePSD2=ŋeštug[ear]N|Damaged=gesztu2,zu
+a.10.1	szesz-a-ni	szesz[brother]	N	_	_	ETCSLLine=c135.B.10|ETCSLForm=cec-a-ni|ePSD2=šeš[brother]N|Damaged=szesz
+a.10.2	ur-sag	ursag[hero]	N	_	_	ETCSLLine=c135.B.10|ETCSLForm=ur-saj|ePSD2=ursaŋ[hero]N
+a.10.3	szul	szul[youth]	N	_	_	ETCSLLine=c135.B.10|ETCSLForm=cul|ePSD2=šul[youth]N
+a.10.4	{d}utu	Utu[1]	DN	_	_	ETCSLLine=c135.B.10|Det={d}|ePSD2=Utu[1]DN
+a.10.5	ku3	kug[pure]	AJ	_	_	ETCSLLine=c135.B.10|ETCSLForm=kug|ePSD2=kug[pure]V/i
+a.10.6	{d}inana-ke4	Inanak[1]	DN	_	_	ETCSLLine=c135.B.10|Det={d}|ePSD2=Inanak[1]DN
+a.10.7	mu-un-na-ni-ib2-gi-gi	gi[turn]	V	_	_	ETCSLLine=c135.B.10|ePSD2=gi[turn]V/i|FormType=RR
+a.11.1	nin9-gu10	nin[sister]	N	_	_	ETCSLLine=c135.B.11|ETCSLForm=nin9-ju10|ePSD2=nin[sister]N
+a.11.2	zi	zi[life]	N	_	_	ETCSLLine=c135.B.11|ePSD2=zi[life]N
+a.11.3	an-na	an[sky]	N	_	_	ETCSLLine=c135.B.11|ePSD2=an[sky]N
+a.11.4	nam-erim2	namerim[oath]	N	_	_	ETCSLLine=c135.B.11|ePSD2=namerim[oath]N
+a.11.5	mu-un-pa3	pad[find]	V	_	_	ETCSLLine=c135.B.11|ETCSLForm=mu-un-pad3|ePSD2=pad[find]V/t|Damaged=mu,un
+a.12.1	zi	zi[life]	N	_	_	ETCSLLine=c135.B.12|ePSD2=zi[life]N|Damaged=zi
+a.12.2	IM.SZESZ	IM.SZESZ[_]	N	_	_	ETCSLLine=c135.B.12|ETCSLForm=IM.CEC|Damaged=IM.SZESZ
+a.12.3	an	an[sky]	N	_	_	ETCSLLine=c135.B.12|ePSD2=an[sky]N|Damaged=an
+a.12.4	du-ru-un	tusz[sit]	V	_	_	ETCSLLine=c135.B.12|ePSD2=tuš[sit]V/i|Damaged=du,ru,un|FormType=pl
+a.12.5	A	A[A]	_	_	_	ETCSLLine=c135.B.12|Damaged=A
+a.12.6	x	_[_]	_	_	_	ETCSLLine=c135.B.12|Damaged=x
+a.12.7	x-gu10	_[_]	_	_	_	ETCSLLine=c135.B.12|ETCSLForm=x-ju10|Damaged=x,gu10
+a.12.8	mu-un-pa3	pad[find]	V	_	_	ETCSLLine=c135.B.12|ETCSLForm=mu-un-pad3|ePSD2=pad[find]V/t|Damaged=mu,un,pa3
+a.13.1	x	_[_]	_	_	_	ETCSLLine=c135.B.13|Damaged=x
+a.13.2	x	_[_]	_	_	_	ETCSLLine=c135.B.13|Damaged=x
+a.13.3	zi	zi[life]	N	_	_	ETCSLLine=c135.B.13|ePSD2=zi[life]N|Damaged=zi
+a.13.4	{gesz}gu-za-ga2	guza[chair]	N	_	_	ETCSLLine=c135.B.13|ETCSLForm={gesz}gu-za-ja2|Det={gesz}|ePSD2=guza[chair]N|Damaged={gesz}gu,za,ga2|Bound=L,ju.a|Morph=1-SG-POSS.L1
+a.13.5	nam-mah-ga2	nammah[greatness]	N	_	_	ETCSLLine=c135.B.13|ETCSLForm=nam-mah-ja2|ePSD2=nammah[greatness]N|Damaged=nam,mah,ga2
+a.13.6	mu-un-pa3	pad[find]	V	_	_	ETCSLLine=c135.B.13|ETCSLForm=mu-un-pad3|ePSD2=pad[find]V/t|Damaged=mu,un,pa3
+a.14.1	inim	inim[word]	N	_	_	ETCSLLine=c135.B.14|ePSD2=inim[word]N|Damaged=inim
+a.14.2	nin9-gu10	nin[sister]	N	_	_	ETCSLLine=c135.B.14|ETCSLForm=nin9-ju10|ePSD2=nin[sister]N|Damaged=nin9,gu10
+a.14.3	ma-ab-be2-a	dug[speak]	V	_	_	ETCSLLine=c135.B.14|ePSD2=dug[speak]V/t|Damaged=ma,ab,be2,a|FormType=ppli
+a.14.4	ge26-e	ge26[I]	PD	_	_	ETCSLLine=c135.B.14|ETCSLForm=je26-e|Damaged=ge26,e|ETCSLType=personal
+a.14.5	ha-ba-da-ab-sze-ge	szeg[agree]	V	_	_	ETCSLLine=c135.B.14|ETCSLForm=ha-ba-da-ab-ce-ge|ePSD2=šeg[agree]V/i|Damaged=ha,ba,da,ab,sze,ge
+a.15.1	inim	inim[word]	N	_	_	ETCSLLine=c135.B.15|ePSD2=inim[word]N|Damaged=inim
+a.15.2	ku3	kug[pure]	AJ	_	_	ETCSLLine=c135.B.15|ETCSLForm=kug|ePSD2=kug[pure]V/i|Damaged=ku3
+a.15.3	{d}inana-ke4	Inanak[1]	DN	_	_	ETCSLLine=c135.B.15|Det={d}|ePSD2=Inanak[1]DN|Damaged={d}inana,ke4
+a.15.4	ma-ab-be2-a	dug[speak]	V	_	_	ETCSLLine=c135.B.15|ePSD2=dug[speak]V/t|Damaged=ma,ab,be2,a|FormType=ppli
+a.15.5	ge26-e	ge26[I]	PD	_	_	ETCSLLine=c135.B.15|ETCSLForm=je26-e|Damaged=ge26,e|ETCSLType=personal
+a.15.6	ha-ba-da-ab-sze-ge	szeg[agree]	V	_	_	ETCSLLine=c135.B.15|ETCSLForm=ha-ba-da-ab-ce-ge|ePSD2=šeg[agree]V/i|Damaged=ha,ba,da,ab,sze,ge
+a.16.1	ki-sikil	kisikil[woman]	N	_	_	ETCSLLine=c135.B.16|ePSD2=kisikil[woman]N|Damaged=ki,sikil
+a.16.2	{d}inana-ke4	Inanak[1]	DN	_	_	ETCSLLine=c135.B.16|Det={d}|ePSD2=Inanak[1]DN|Damaged={d}inana,ke4
+a.16.3	szesz-a-ni	szesz[brother]	N	_	_	ETCSLLine=c135.B.16|ETCSLForm=cec-a-ni|ePSD2=šeš[brother]N|Damaged=szesz,a,ni
+a.16.4	ur-sag	ursag[hero]	N	_	_	ETCSLLine=c135.B.16|ETCSLForm=ur-saj|ePSD2=ursaŋ[hero]N|Damaged=ur,sag
+a.16.5	szul	szul[youth]	N	_	_	ETCSLLine=c135.B.16|ETCSLForm=cul|ePSD2=šul[youth]N|Damaged=szul
+a.16.6	{d}utu	Utu[1]	DN	_	_	ETCSLLine=c135.B.16|Det={d}|ePSD2=Utu[1]DN|Damaged={d}utu
+a.16.7	mu-un-na-ni-ib2-gi-gi	gi[turn]	V	_	_	ETCSLLine=c135.B.16|ePSD2=gi[turn]V/i|Damaged=mu,un,na,ni,ib2|FormType=RR
+a.17.1	x	_[_]	_	_	_	ETCSLLine=c135.B.17|Damaged=x
+a.17.2	nitalam-gu10	nitalam[spouse]	N	_	_	ETCSLLine=c135.B.17|ETCSLForm=nitalam-ju10
+a.17.3	ma-a-ra	ge26[I]	PD	_	_	ETCSLLine=c135.B.17|Emesal=me|ETCSLType=personal
+a.17.4	gesz	gesz[penis]	N	_	_	ETCSLLine=c135.B.17|ETCSLForm=jic|ePSD2=ŋeš[penis]N
+a.17.5	ma-an-du11	dug[speak]	V	_	_	ETCSLLine=c135.B.17|ETCSLForm=ma-an-dug4|ePSD2=dug[speak]V/t
+a.17.6	ne	ne[_]	N	_	_	ETCSLLine=c135.B.17|ePSD2=ne[cvne]N
+a.17.7	mu-un-su-ub	sub[rub]	V	_	_	ETCSLLine=c135.B.17|ePSD2=sub[rub]V/t
+a.18.1	x	_[_]	_	_	_	ETCSLLine=c135.B.18
+a.18.2	al	al[hoe]	N	_	_	ETCSLLine=c135.B.18|ePSD2=al[hoe]N
+a.18.3	mu-na-an-du11	dug[speak]	V	_	_	ETCSLLine=c135.B.18|ETCSLForm=mu-na-an-dug4|ePSD2=dug[speak]V/t
+a.18.4	x-a-ra	_[_]	_	_	_	ETCSLLine=c135.B.18
+a.18.5	nu-mu-na-ze2-eg3	szum[give]	V	_	_	ETCSLLine=c135.B.18|ETCSLForm=nu-mu-na-ze2-ej3|Emesal=ze2-eg3|ePSD2=šum[give]V/t
+a.19.1	x	_[_]	_	_	_	ETCSLLine=c135.B.19
+a.19.2	in-da-ze2-eg3	szum[give]	V	_	_	ETCSLLine=c135.B.19|ETCSLForm=in-da-ze2-ej3|Emesal=ze2-eg3|ePSD2=šum[give]V/t
+a.19.3	x	_[_]	_	_	_	ETCSLLine=c135.B.19
+a.19.4	x	_[_]	_	_	_	ETCSLLine=c135.B.19
+a.19.5	an	An[1]	DN	_	_	ETCSLLine=c135.B.19|ePSD2=An[1]DN
+a.19.6	mah-e	mah[great]	V	_	_	ETCSLLine=c135.B.19|ePSD2=mah[great]V/i|Damaged=e
+a.19.7	e2-an-na	e2-an-na[E-ana]	TN	_	_	ETCSLLine=c135.B.19|Damaged=e2,an,na
+a.19.8	nu-mu-na-ze2-eg3	szum[give]	V	_	_	ETCSLLine=c135.B.19|ETCSLForm=nu-mu-na-ze2-ej3|Emesal=ze2-eg3|ePSD2=šum[give]V/t|Damaged=nu,mu,na,ze2,eg3
+a.20.1	an	an[sky]	N	_	_	ETCSLLine=c135.B.20|ePSD2=an[sky]N|Damaged=an
+a.20.2	me-en-de3-na	menden[we]	PD	_	_	ETCSLLine=c135.B.20|ePSD2=menden[we]IP|Damaged=me,en,de3,na|ETCSLType=personal
+a.20.3	ki	ki[place]	N	_	_	ETCSLLine=c135.B.20|ePSD2=ki[place]N|Damaged=ki
+a.20.4	me-en-de3-na	menden[we]	PD	_	_	ETCSLLine=c135.B.20|ePSD2=menden[we]IP|Damaged=me,en,de3,na|ETCSLType=personal
+a.20.5	an-da	An[1]	DN	_	_	ETCSLLine=c135.B.20|ePSD2=An[1]DN|Damaged=an,da
+a.20.6	e2-an-na	e2-an-na[E-ana]	TN	_	_	ETCSLLine=c135.B.20|Damaged=e2,an,na
+a.20.7	ha-ba-da-kar-x	kar[flee]	V	_	_	ETCSLLine=c135.B.20|ePSD2=kar[flee]V/i|Damaged=ha,ba,da,kar
+a.21.1	u4	ud[sun]	N	_	_	ETCSLLine=c135.B.21|ETCSLForm=ud|ePSD2=ud[sun]N
+a.21.2	x	_[_]	_	_	_	ETCSLLine=c135.B.21
+a.21.3	x	_[_]	_	_	_	ETCSLLine=c135.B.21
+a.21.4	x	_[_]	_	_	_	ETCSLLine=c135.B.21
+a.21.5	mu-un-dab5-ba-ta	dab[seize]	V	_	_	ETCSLLine=c135.B.21|ePSD2=dab[seize]V/t
+a.21.6	gu3	gu[voice]	N	_	_	ETCSLLine=c135.B.21|ePSD2=gu[voice]N
+a.21.7	i-ra-de2-e	de[pour]	V	_	_	ETCSLLine=c135.B.21|ePSD2=de[pour]V/t
+a.21.8	gesz	gesz[tree]	N	_	_	ETCSLLine=c135.B.21|ETCSLForm=jic|ePSD2=ŋeš[tree]N
+a.21.9	tuku-ma-ab	tuku[acquire]	V	_	_	ETCSLLine=c135.B.21|ePSD2=tuku[acquire]V/t
+a.22.1	x	_[_]	_	_	_	ETCSLLine=c135.B.22
+a.22.2	x	_[_]	_	_	_	ETCSLLine=c135.B.22
+a.22.3	bar	bar[outside]	N	_	_	ETCSLLine=c135.B.22|ePSD2=bar[outside]N
+a.22.4	tam-ma-ab	tam[clean]	V	_	_	ETCSLLine=c135.B.22|ePSD2=tam[clean]V/i
+a.22.5	a2	a[arm]	N	_	_	ETCSLLine=c135.B.22|ePSD2=a[arm]N
+a.22.6	ag2	ag[measure]	V	_	_	ETCSLLine=c135.B.22|ETCSLForm=aj2|ePSD2=aŋ[measure]V/t
+a.22.7	za-e	zae[you]	PD	_	_	ETCSLLine=c135.B.22|ePSD2=zaʾe[you]IP|ETCSLType=personal
+a.22.8	igi	igi[eye]	N	_	_	ETCSLLine=c135.B.22|ePSD2=igi[eye]N
+a.22.9	du8-ma-ab	du[spread]	V	_	_	ETCSLLine=c135.B.22|ePSD2=du[spread]V/t
+a.23.1	x-du11	dug[speak]	V	_	_	ETCSLLine=c135.B.23|ETCSLForm=x-dug4|ePSD2=dug[speak]V/t
+a.23.2	u4	ud[storm]	N	_	_	ETCSLLine=c135.B.23|ETCSLForm=ud|ePSD2=ud[storm]N
+a.23.3	im-hul	imhul[wind]	N	_	_	ETCSLLine=c135.B.23|ePSD2=imhul[wind]N
+a.23.4	{tum9}u18-lu	ulu[wind]	N	_	_	ETCSLLine=c135.B.23|Det={tum9}|ePSD2=ulu[wind]N
+a.23.5	mu-da-x	_[_]	_	_	_	ETCSLLine=c135.B.23
+a.1.1	x	_[_]	_	_	_	ETCSLLine=c135.C.1
+a.1.2	x	_[_]	_	_	_	ETCSLLine=c135.C.1
+a.1.3	x	_[_]	_	_	_	ETCSLLine=c135.C.1
+a.2.1	{sa}szu2-usz-gal	szu2-usz-gal[type_of_net]	N	_	_	ETCSLLine=c135.C.2|ETCSLForm={sa}cu2-uc-gal|Det={sa}
+a.2.2	x	_[_]	_	_	_	ETCSLLine=c135.C.2
+a.3.1	ku-kur	kurku[wish]	N	_	_	ETCSLLine=c135.C.3|ePSD2=kurku[wish]N
+a.3.2	x	_[_]	_	_	_	ETCSLLine=c135.C.3
+a.4.1	szu-ku6	szukud[fisherman]	N	_	_	ETCSLLine=c135.C.4|ETCSLForm=cu-KU6|ePSD2=šukud[fisherman]N
+a.4.2	x	_[_]	_	_	_	ETCSLLine=c135.C.4
+a.5.1	ku3	kug[pure]	AJ	_	_	ETCSLLine=c135.C.5|ETCSLForm=kug|ePSD2=kug[pure]V/i
+a.5.2	{d}inana	Inanak[1]	DN	_	_	ETCSLLine=c135.C.5|Det={d}|ePSD2=Inanak[1]DN|Damaged={d}inana
+a.5.3	x	_[_]	_	_	_	ETCSLLine=c135.C.5
+a.5.4	ku4	kur[enter]	V	_	_	ETCSLLine=c135.C.5|ETCSLForm=kur9|ePSD2=kur[enter]V/i
+a.6.1	{gesz}ma2-gur8	magur[barge]	N	_	_	ETCSLLine=c135.C.6|Det={gesz}|ePSD2=magur[barge]N|Damaged=gur8
+a.6.2	x	_[_]	_	_	_	ETCSLLine=c135.C.6|Damaged=x
+a.7.1	esz2	esz[rope]	N	_	_	ETCSLLine=c135.C.7|ETCSLForm=ec2|ePSD2=eš[rope]N|Damaged=esz2
+a.7.2	mu-un-x	_[_]	_	_	_	ETCSLLine=c135.C.7|Damaged=mu,un,x
+a.8.1	{tum9}u18-lu	ulu[wind]	N	_	_	ETCSLLine=c135.C.8|Det={tum9}|ePSD2=ulu[wind]N|Damaged={tum9}u18,lu
+a.8.2	{tum9}u18-lu-bi	ulu[wind]	N	_	_	ETCSLLine=c135.C.8|Det={tum9}|ePSD2=ulu[wind]N|Damaged={tum9}u18|Bound=L,bi|Morph=3-SG-NH-POSS
+a.8.3	im-ma-ta-an-zi	zig[rise]	V	_	_	ETCSLLine=c135.C.8|ETCSLForm=im-ma-ta-an-zig3|ePSD2=zig[rise]V/i
+a.9.1	im-hul	imhul[wind]	N	_	_	ETCSLLine=c135.C.9|ePSD2=imhul[wind]N
+a.9.2	im-hul-bi	imhul[wind]	N	_	_	ETCSLLine=c135.C.9|ePSD2=imhul[wind]N
+a.9.3	im-ma-ta-an-zi	zig[rise]	V	_	_	ETCSLLine=c135.C.9|ETCSLForm=im-ma-ta-an-zig3|ePSD2=zig[rise]V/i
+a.10.1	an	an[sky]	N	_	_	ETCSLLine=c135.C.10|ePSD2=an[sky]N
+a.10.2	su3-ra2	sud[distant]	V	_	_	ETCSLLine=c135.C.10|ePSD2=sud[distant]V/i
+a.10.3	x	_[_]	_	_	_	ETCSLLine=c135.C.10
+a.11.1	{d}HI-en-HI-sa6	HI-en-HI-sag9[HI-en-HI-sag]	DN	_	_	ETCSLLine=c135.C.11|ETCSLForm={d}HI-en-HI-sag9|Det={d}|Damaged=sa6
+a.11.2	x	_[_]	_	_	_	ETCSLLine=c135.C.11
+a.12.1	szu-ku6-de3	szukud[fisherman]	N	_	_	ETCSLLine=c135.C.12|ETCSLForm=cu-KU6-de3|ePSD2=šukud[fisherman]N
+a.12.2	AN	AN[AN]	_	_	_	ETCSLLine=c135.C.12
+a.12.3	x	_[_]	_	_	_	ETCSLLine=c135.C.12
+a.13.1	gi	gi[reed]	N	_	_	ETCSLLine=c135.C.13|ePSD2=gi[reed]N
+a.13.2	szu2-szu2	szusz[cover]	V	_	_	ETCSLLine=c135.C.13|ETCSLForm=cu2-cu2|ePSD2=šuš[cover]V/t|FormType=RR
+a.13.3	gi-zi	gizi[reed]	N	_	_	ETCSLLine=c135.C.13|ePSD2=gizi[reed]N
+a.13.4	gal	gal[big]	V	_	_	ETCSLLine=c135.C.13|ePSD2=gal[big]V/i
+a.13.5	x	_[_]	_	_	_	ETCSLLine=c135.C.13
+a.14.1	{d}inana	Inanak[1]	DN	_	_	ETCSLLine=c135.C.14|Det={d}|ePSD2=Inanak[1]DN
+a.14.2	x	_[_]	_	_	_	ETCSLLine=c135.C.14
+a.15.1	szul	szul[youth]	N	_	_	ETCSLLine=c135.C.15|ETCSLForm=cul|ePSD2=šul[youth]N
+a.15.2	{d}utu	Utu[1]	DN	_	_	ETCSLLine=c135.C.15|Det={d}|ePSD2=Utu[1]DN
+a.15.3	x	_[_]	_	_	_	ETCSLLine=c135.C.15
+a.16.1	{gesz}ma2-gur8	magur[barge]	N	_	_	ETCSLLine=c135.C.16|Det={gesz}|ePSD2=magur[barge]N
+a.16.2	x	_[_]	_	_	_	ETCSLLine=c135.C.16
+a.17.1	AN	AN[AN]	_	_	_	ETCSLLine=c135.C.17
+a.17.2	x	_[_]	_	_	_	ETCSLLine=c135.C.17
+a.18.1	x	_[_]	_	_	_	ETCSLLine=c135.C.18
+a.18.2	x	_[_]	_	_	_	ETCSLLine=c135.C.18
+# sent_id=t135.p9.s1
+# sent_lines=1
+a.1.1	ge26-e	ge26[I]	PD	_	_	ETCSLLine=c135.D.1|ETCSLForm=je26-e|ETCSLType=personal
+a.1.2	x	_[_]	_	_	_	ETCSLLine=c135.D.1
+# sent_id=t135.p9.s2
+# sent_lines=2-3
+a.2.1	giri3	giri[foot]	N	_	_	ETCSLLine=c135.D.2|ETCSLForm=jiri3|ePSD2=ŋiri[foot]N
+a.2.2	x	_[_]	_	_	_	ETCSLLine=c135.D.2
+# sent_id=t135.p6.s2
+# sent_lines=3
+a.3.1	AN	AN[AN]	_	_	_	ETCSLLine=c135.D.3
+a.3.2	x	_[_]	_	_	_	ETCSLLine=c135.D.3
+# sent_id=t135.p9.s3
+# sent_lines=4
+a.4.1	KU	KU[KU]	_	_	_	ETCSLLine=c135.D.4
+a.4.2	lu2	lu[person]	N	_	_	ETCSLLine=c135.D.4|ePSD2=lu[person]N
+a.4.3	x	_[_]	_	_	_	ETCSLLine=c135.D.4
+# sent_id=t135.p10.s1
+# sent_lines=5
+a.5.1	{d}a-dag-bi-ir-e	Adagbir[1]	DN	_	_	ETCSLLine=c135.D.5|Det={d}|ePSD2=Adagbir[1]DN|Damaged=bi
+a.5.2	ku3	kug[pure]	AJ	_	_	ETCSLLine=c135.D.5|ETCSLForm=kug|ePSD2=kug[pure]V/i
+a.5.3	{d}inana-ke4	Inanak[1]	DN	_	_	ETCSLLine=c135.D.5|Det={d}|ePSD2=Inanak[1]DN
+a.5.4	mu-un-na-ni-ib2-gi-gi	gi[turn]	V	_	_	ETCSLLine=c135.D.5|ePSD2=gi[turn]V/i|FormType=RR
+# sent_id=t135.p10.s2
+# sent_lines=6
+a.6.1	nin-gu10	nin[lady]	N	_	_	ETCSLLine=c135.D.6|ETCSLForm=nin-ju10|ePSD2=nin[lady]N
+a.6.2	nu-da-x	_[_]	_	_	_	ETCSLLine=c135.D.6|Damaged=da
+# sent_id=t135.p10.s3
+# sent_lines=7
+a.7.1	nam-dingir-zu	namdigir[divinity]	N	_	_	ETCSLLine=c135.D.7|ETCSLForm=nam-dijir-zu|ePSD2=namdiŋir[divinity]N
+a.7.2	ba-ab-x	_[_]	_	_	_	ETCSLLine=c135.D.7|Damaged=ab
+# sent_id=t135.p10.s4
+# sent_lines=8-12
+a.8.1	szu-ku6-de3	szukud[fisherman]	N	_	_	ETCSLLine=c135.D.8|ETCSLForm=cu-KU6-de3|ePSD2=šukud[fisherman]N
+a.8.2	{tum9}u18-lu	ulu[wind]	N	_	_	ETCSLLine=c135.D.8|Det={tum9}|ePSD2=ulu[wind]N
+a.8.3	x	_[_]	_	_	_	ETCSLLine=c135.D.8
+# sent_id=t135.p3.s2
+# sent_lines=9
+a.9.1	nin-gu10	nin[lady]	N	_	_	ETCSLLine=c135.D.9|ETCSLForm=nin-ju10|ePSD2=nin[lady]N
+a.9.2	{gesz}ma2-gur8-x	magur[barge]	N	_	_	ETCSLLine=c135.D.9|Det={gesz}|ePSD2=magur[barge]N
+a.9.3	ha-ba-u5-u5	u[ride]	V	_	_	ETCSLLine=c135.D.9|ePSD2=u[ride]V/t|Damaged=u5|FormType=RR
+# sent_id=t135.p7.s5
+# sent_lines=10
+a.10.1	{tum9}u18-lu	ulu[wind]	N	_	_	ETCSLLine=c135.D.10|Det={tum9}|ePSD2=ulu[wind]N|Damaged={tum9}u18,lu
+a.10.2	{tum9}u18-lu-bi	ulu[wind]	N	_	_	ETCSLLine=c135.D.10|Det={tum9}|ePSD2=ulu[wind]N|Damaged={tum9}u18,lu,bi|Bound=L,bi|Morph=3-SG-NH-POSS
+a.10.3	ha-ma-ta-an-zi	zig[rise]	V	_	_	ETCSLLine=c135.D.10|ETCSLForm=ha-ma-ta-an-zig3|ePSD2=zig[rise]V/i|Damaged=ha,ma,ta,an,zi
+# sent_id=t135.p7.s6
+# sent_lines=11
+a.11.1	im-hul	imhul[wind]	N	_	_	ETCSLLine=c135.D.11|ePSD2=imhul[wind]N|Damaged=im,hul
+a.11.2	im-hul-bi	imhul[wind]	N	_	_	ETCSLLine=c135.D.11|ePSD2=imhul[wind]N|Damaged=im,hul,bi
+a.11.3	ha-ma-ta-an-zi	zig[rise]	V	_	_	ETCSLLine=c135.D.11|ETCSLForm=ha-ma-ta-an-zig3|ePSD2=zig[rise]V/i|Damaged=ha,ma,ta,an,zi
+# sent_id=t135.p7.s7
+# sent_lines=12
+a.12.1	{gesz}ma2-gur8	magur[barge]	N	_	_	ETCSLLine=c135.D.12|Det={gesz}|ePSD2=magur[barge]N|Damaged={gesz}ma2,gur8
+a.12.2	{gesz}ma2	ma[ship]	N	_	_	ETCSLLine=c135.D.12|Det={gesz}|ePSD2=ma[ship]N|Damaged={gesz}ma2
+a.12.3	tur	tur[small]	V	_	_	ETCSLLine=c135.D.12|ePSD2=tur[small]V/i|Damaged=tur
+a.12.4	x	_[_]	_	_	_	ETCSLLine=c135.D.12|Damaged=x
+a.12.5	x	_[_]	_	_	_	ETCSLLine=c135.D.12|Damaged=x
+a.12.6	gi	gi[reed]	N	_	_	ETCSLLine=c135.D.12|ePSD2=gi[reed]N|Damaged=gi
+a.12.7	ambar-a	ambar[reed-bed]	N	_	_	ETCSLLine=c135.D.12|ePSD2=ambar[reed-bed]N|Damaged=ambar
+a.12.8	ba-an-su	su[sink]	V	_	_	ETCSLLine=c135.D.12|ePSD2=su[sink]V/t
+# sent_id=t135.p11
+# sent_lines=13-15
+a.13.1	{sa}szu2-usz-gal-la-ta	szu2-usz-gal[type_of_net]	N	_	_	ETCSLLine=c135.D.13|ETCSLForm={sa}cu2-uc-gal-la-ta|Det={sa}|Damaged={sa}szu2|Bound=L,ak.ta|Morph=GEN.ABL
+a.13.2	x	_[_]	_	_	_	ETCSLLine=c135.D.13
+a.13.3	x	_[_]	_	_	_	ETCSLLine=c135.D.13
+a.13.4	x	_[_]	_	_	_	ETCSLLine=c135.D.13
+a.13.5	he2-en-da-an-te	teg[near]	V	_	_	ETCSLLine=c135.D.13|ePSD2=teŋ[near]V/i
+# sent_id=t135.p8.s1
+# sent_lines=14-15
+a.14.1	ku-kur-ta	kurku[wish]	N	_	_	ETCSLLine=c135.D.14|ePSD2=kurku[wish]N
+a.14.2	a-ab	abba[father]	N	_	_	ETCSLLine=c135.D.14|ePSD2=abba[father]N
+a.14.3	zi-x	zig[rise]	V	_	_	ETCSLLine=c135.D.14|ETCSLForm=zig3-x|ePSD2=zig[rise]V/i
+a.14.4	e3-ta	e[leave]	V	_	_	ETCSLLine=c135.D.14|ePSD2=e[leave]V/i
+a.15.1	a	a[water]	N	_	_	ETCSLLine=c135.D.15|ePSD2=a[water]N
+a.15.2	nam-mi-ib2-ra	rah[beat]	V	_	_	ETCSLLine=c135.D.15|ePSD2=rah[beat]V/t
+a.15.3	x	_[_]	_	_	_	ETCSLLine=c135.D.15
+a.15.4	hul	hulu[bad]	V	_	_	ETCSLLine=c135.D.15|ePSD2=hulu[bad]V/i
+a.15.5	ba-ak-e	ak[do]	V	_	_	ETCSLLine=c135.D.15|ePSD2=ak[do]V/t
+# sent_id=t135.p12
+# sent_lines=16-19
+a.16.1	ku3	kug[pure]	AJ	_	_	ETCSLLine=c135.D.16|ETCSLForm=kug|ePSD2=kug[pure]V/i
+a.16.2	{d}inana-ke4	Inanak[1]	DN	_	_	ETCSLLine=c135.D.16|Det={d}|ePSD2=Inanak[1]DN
+a.16.3	szu-ku6-de3	szukud[fisherman]	N	_	_	ETCSLLine=c135.D.16|ETCSLForm=cu-KU6-de3|ePSD2=šukud[fisherman]N|Damaged=ku6
+a.16.4	inim	inim[word]	N	_	_	ETCSLLine=c135.D.16|ePSD2=inim[word]N
+a.16.5	mu-na-ni-ib-gi4-gi4	gi[turn]	V	_	_	ETCSLLine=c135.D.16|ePSD2=gi[turn]V/i|Damaged=ib|FormType=RR
+# sent_id=t135.p8.s3
+# sent_lines=17
+a.17.1	u4-da	ud[sun]	N	_	_	ETCSLLine=c135.D.17|ETCSLForm=ud-da|ePSD2=ud[sun]N
+a.17.2	e2-an-na	e2-an-na[E-ana]	TN	_	_	ETCSLLine=c135.D.17
+a.17.3	x	_[_]	_	_	_	ETCSLLine=c135.D.17
+a.17.4	x	_[_]	_	_	_	ETCSLLine=c135.D.17
+a.17.5	za-e	zae[you]	PD	_	_	ETCSLLine=c135.D.17|ePSD2=zaʾe[you]IP|ETCSLType=personal
+a.17.6	mu-ni-in-pa3	pad[find]	V	_	_	ETCSLLine=c135.D.17|ETCSLForm=mu-ni-in-pad3|ePSD2=pad[find]V/t
+# sent_id=t135.p8.s4
+# sent_lines=18
+a.18.1	ki-bi	ki[place]	N	_	_	ETCSLLine=c135.D.18|ePSD2=ki[place]N
+a.18.2	ge26-e	ge26[I]	PD	_	_	ETCSLLine=c135.D.18|ETCSLForm=je26-e|Damaged=e|ETCSLType=personal
+a.18.3	x	_[_]	_	_	_	ETCSLLine=c135.D.18|Damaged=x
+a.18.4	u6	u[grass]	N	_	_	ETCSLLine=c135.D.18|ePSD2=u[grass]N|Damaged=u6
+a.18.5	ba-ni-in-e-a	dug[speak]	V	_	_	ETCSLLine=c135.D.18|ePSD2=dug[speak]V/t|Damaged=ba,ni,in|FormType=ppli
+# sent_id=t135.p5.s3
+# sent_lines=19
+a.19.1	a-ra2	ara[times]	N	_	_	ETCSLLine=c135.D.19|ePSD2=ara[times]N
+a.19.2	sig-ge	sig[weak]	V	_	_	ETCSLLine=c135.D.19|ePSD2=sig[weak]V/i|Damaged=ge
+a.19.3	x	_[_]	_	_	_	ETCSLLine=c135.D.19|Damaged=x
+a.19.4	RU	RU[RU]	_	_	_	ETCSLLine=c135.D.19|Damaged=RU
+a.19.5	mu-e-ni-du11	dug[speak]	V	_	_	ETCSLLine=c135.D.19|ETCSLForm=mu-e-ni-dug4|ePSD2=dug[speak]V/t|Damaged=mu,e,ni,du11
+# sent_id=t135.p13.s1
+# sent_lines=20-21
+a.20.1	{d}a-dag-bi-ir-e	Adagbir[1]	DN	_	_	ETCSLLine=c135.D.20|Det={d}|ePSD2=Adagbir[1]DN|Damaged={d}a,dag,bi,ir,e
+a.20.2	ku3	kug[pure]	AJ	_	_	ETCSLLine=c135.D.20|ETCSLForm=kug|ePSD2=kug[pure]V/i|Damaged=ku3
+a.20.3	{d}inana-ke4	Inanak[1]	DN	_	_	ETCSLLine=c135.D.20|Det={d}|ePSD2=Inanak[1]DN|Damaged={d}inana,ke4
+a.20.4	inim	inim[word]	N	_	_	ETCSLLine=c135.D.20|ePSD2=inim[word]N|Damaged=inim
+a.20.5	mu-na-ni-ib-gi4-gi4	gi[turn]	V	_	_	ETCSLLine=c135.D.20|ePSD2=gi[turn]V/i|Damaged=mu,na,ni,ib,gi4,gi4|FormType=RR
+# sent_id=t135.p5.s5
+# sent_lines=21
+a.21.1	gi	gi[reed]	N	_	_	ETCSLLine=c135.D.21|ePSD2=gi[reed]N|Damaged=gi
+a.21.2	szu2-szu2	szusz[cover]	V	_	_	ETCSLLine=c135.D.21|ETCSLForm=cu2-cu2|ePSD2=šuš[cover]V/t|Damaged=szu2|FormType=RR
+a.21.3	gi-zi	gizi[reed]	N	_	_	ETCSLLine=c135.D.21|ePSD2=gizi[reed]N|Damaged=gi
+a.21.4	gal	gal[big]	V	_	_	ETCSLLine=c135.D.21|ePSD2=gal[big]V/i
+a.21.5	x	_[_]	_	_	_	ETCSLLine=c135.D.21
+a.21.6	he2-en-da-an-RU	RU[RU]	V	_	_	ETCSLLine=c135.D.21
+# sent_id=t135.p13.s2
+# sent_lines=22
+a.22.1	e2-an-na	e2-an-na[E-ana]	TN	_	_	ETCSLLine=c135.D.22
+a.22.2	an-ta	an[sky]	N	_	_	ETCSLLine=c135.D.22|ePSD2=an[sky]N
+a.22.3	e3-da	e[leave]	V	_	_	ETCSLLine=c135.D.22|ETCSLForm=ed2-da|ePSD2=e[leave]V/i
+a.22.4	x-ra-pa3-de3	pad[find]	V	_	_	ETCSLLine=c135.D.22|ETCSLForm=x-ra-pad3-de3|ePSD2=pad[find]V/t
+# sent_id=t135.p14.s1
+# sent_lines=23-24
+a.23.1	{d}a-dag-bi-ir	Adagbir[1]	DN	_	_	ETCSLLine=c135.D.23|Det={d}|ePSD2=Adagbir[1]DN
+a.23.2	x	_[_]	_	_	_	ETCSLLine=c135.D.23
+a.23.3	x	_[_]	_	_	_	ETCSLLine=c135.D.23
+a.23.4	x	_[_]	_	_	_	ETCSLLine=c135.D.23
+a.23.5	x	_[_]	_	_	_	ETCSLLine=c135.D.23
+a.23.6	{d}en-lil2-la2	Enlil[1]	DN	_	_	ETCSLLine=c135.D.23|Det={d}|ePSD2=Enlil[1]DN
+a.24.1	gi	gi[reed]	N	_	_	ETCSLLine=c135.D.24|ePSD2=gi[reed]N
+a.24.2	szu2-szu2	szusz[cover]	V	_	_	ETCSLLine=c135.D.24|ETCSLForm=cu2-cu2|ePSD2=šuš[cover]V/t|FormType=RR
+a.24.3	gi-zi	gizi[reed]	N	_	_	ETCSLLine=c135.D.24|ePSD2=gizi[reed]N
+a.24.4	gal	gal[big]	V	_	_	ETCSLLine=c135.D.24|ePSD2=gal[big]V/i
+a.24.5	x	_[_]	_	_	_	ETCSLLine=c135.D.24
+a.24.6	x	_[_]	_	_	_	ETCSLLine=c135.D.24
+a.24.7	x	_[_]	_	_	_	ETCSLLine=c135.D.24
+a.24.8	mu-un-da-an-RU	RU[RU]	V	_	_	ETCSLLine=c135.D.24
+# sent_id=t135.p14.s2
+# sent_lines=25
+a.25.1	e2-an-na	e2-an-na[E-ana]	TN	_	_	ETCSLLine=c135.D.25|Damaged=an
+a.25.2	an-ta	an[sky]	N	_	_	ETCSLLine=c135.D.25|ePSD2=an[sky]N
+a.25.3	e3-da-bi	e[leave]	V	_	_	ETCSLLine=c135.D.25|ETCSLForm=ed2-da-bi|ePSD2=e[leave]V/i
+a.25.4	u6	u[grass]	N	_	_	ETCSLLine=c135.D.25|ePSD2=u[grass]N
+a.25.5	mu-ni-in-du11	dug[speak]	V	_	_	ETCSLLine=c135.D.25|ETCSLForm=mu-ni-in-dug4|ePSD2=dug[speak]V/t
+# sent_id=t135.p15.s1
+# sent_lines=26
+a.26.1	{d}szul-a2-zi-da	Szulazida[1]	DN	_	_	ETCSLLine=c135.D.26|ETCSLForm={d}cul-a2-zid-da|Det={d}|ePSD2=Šulazida[1]DN
+a.26.2	unu3	unud[cowherd]	N	_	_	ETCSLLine=c135.D.26|ETCSLForm=unud|ePSD2=unud[cowherd]N
+a.26.3	an-na-ke4	An[1]	DN	_	_	ETCSLLine=c135.D.26|ePSD2=An[1]DN
+a.26.4	samanx	saman[rope]	N	_	_	ETCSLLine=c135.D.26|ePSD2=saman[rope]N
+a.26.5	szu	szu[hand]	N	_	_	ETCSLLine=c135.D.26|ETCSLForm=cu|ePSD2=šu[hand]N
+a.26.6	ba-ni-in-dab5	dab[seize]	V	_	_	ETCSLLine=c135.D.26|ePSD2=dab[seize]V/t
+# sent_id=t135.p15.s2
+# sent_lines=27
+a.27.1	x	_[_]	_	_	_	ETCSLLine=c135.D.27
+a.27.2	x	_[_]	_	_	_	ETCSLLine=c135.D.27
+a.27.3	x	_[_]	_	_	_	ETCSLLine=c135.D.27
+a.27.4	utah-he-ta	utah[heaven]	N	_	_	ETCSLLine=c135.D.27|ePSD2=utah[heaven]N
+a.27.5	a-ba-da-an-e3	e[leave]	V	_	_	ETCSLLine=c135.D.27|ePSD2=e[leave]V/i
+a.27.6	u2-du11-ba	udug[demon]	N	_	_	ETCSLLine=c135.D.27|ETCSLForm=u2-dug4-ba|ePSD2=udug[demon]N
+a.27.7	sa2	sa[equal]	V	_	_	ETCSLLine=c135.D.27|ePSD2=sa[equal]V/t
+a.27.8	nam-me	dug[speak]	V	_	_	ETCSLLine=c135.D.27|ePSD2=dug[speak]V/t|FormType=ppli
+# sent_id=t135.p15.s3
+# sent_lines=28
+a.28.1	SA	SA[SA]	_	_	_	ETCSLLine=c135.D.28
+a.28.2	x	_[_]	_	_	_	ETCSLLine=c135.D.28
+a.28.3	x	_[_]	_	_	_	ETCSLLine=c135.D.28
+a.28.4	AN	AN[AN]	_	_	_	ETCSLLine=c135.D.28
+a.28.5	nam-me	dug[speak]	V	_	_	ETCSLLine=c135.D.28|ePSD2=dug[speak]V/t|FormType=ppli
+a.28.6	ki-szar2-ra	kiszar[earth]	N	_	_	ETCSLLine=c135.D.28|ETCSLForm=ki-car2-ra|ePSD2=kišar[earth]N
+a.28.7	ba-an-su3-e	sud[distant]	V	_	_	ETCSLLine=c135.D.28|ETCSLForm=ba-an-sud-e|ePSD2=sud[distant]V/i
+# sent_id=t135.p16.s1
+# sent_lines=29-30
+a.29.1	{id2}u2-la-a	Ulaya[1]	WN	_	_	ETCSLLine=c135.D.29|Det={id2}|ePSD2=Ulaya[1]WN
+a.29.2	a	a[water]	N	_	_	ETCSLLine=c135.D.29|ePSD2=a[water]N
+a.29.3	nir	nir[lord]	N	_	_	ETCSLLine=c135.D.29|ePSD2=nir[lord]N
+a.29.4	a-ba-nag-a-ta	nag[drink]	V	_	_	ETCSLLine=c135.D.29|ETCSLForm=a-ba-naj-a-ta|ePSD2=naŋ[drink]V/t
+a.30.1	{d}inana-ke4	Inanak[1]	DN	_	_	ETCSLLine=c135.D.30|Det={d}|ePSD2=Inanak[1]DN
+a.30.2	giri2	giri[foot]	N	_	_	ETCSLLine=c135.D.30|ETCSLForm=jiri2|ePSD2=ŋiri[foot]N
+a.30.3	im-ma-da-an-gu4-u4	gud[jump]	V	_	_	ETCSLLine=c135.D.30|ETCSLForm=im-ma-da-an-gu4-ud|ePSD2=gud[jump]V/t
+a.30.4	kun-bi	kun[tail]	N	_	_	ETCSLLine=c135.D.30|ePSD2=kun[tail]N
+a.30.5	im-ma-da-ku5	kud[cut]	V	_	_	ETCSLLine=c135.D.30|ETCSLForm=im-ma-da-kud|ePSD2=kud[cut]V/t|Damaged=ku5
+# sent_id=t135.p16.s2
+# sent_lines=31
+a.31.1	ur-mah-gin7	urmah[lion]	N	_	_	ETCSLLine=c135.D.31|ePSD2=urmah[lion]N|Damaged=ur,mah
+a.31.2	gu3	gu[voice]	N	_	_	ETCSLLine=c135.D.31|ePSD2=gu[voice]N
+a.31.3	mir-a	mir[angry]	V	_	_	ETCSLLine=c135.D.31|ePSD2=mir[angry]V/i
+a.31.4	ba-ni-in-ra	rah[beat]	V	_	_	ETCSLLine=c135.D.31|ePSD2=rah[beat]V/t
+a.31.5	za-pa-ag2	za-pa-ag2[noise]	N	_	_	ETCSLLine=c135.D.31|ETCSLForm=za-pa-aj2
+a.31.6	mu-da-an-sed4-e	sed[cold]	V	_	_	ETCSLLine=c135.D.31|ePSD2=sed[cold]V/i
+# sent_id=t135.p16.s3
+# sent_lines=32
+a.32.1	x	_[_]	_	_	_	ETCSLLine=c135.D.32
+a.32.2	KA	KA[KA]	_	_	_	ETCSLLine=c135.D.32
+a.32.3	BA	BA[BA]	_	_	_	ETCSLLine=c135.D.32
+a.32.4	im-da-an-szub	szub[fall]	V	_	_	ETCSLLine=c135.D.32|ETCSLForm=im-da-an-cub|ePSD2=šub[fall]V/i
+a.32.5	x	_[_]	_	_	_	ETCSLLine=c135.D.32
+a.32.6	x	_[_]	_	_	_	ETCSLLine=c135.D.32
+a.32.7	im-mi-in-ge-en	gin[firm]	V	_	_	ETCSLLine=c135.D.32|ePSD2=gin[firm]V/i
+# sent_id=t135.p17.s1
+# sent_lines=33
+a.33.1	x	_[_]	_	_	_	ETCSLLine=c135.D.33
+a.33.2	za-pa-ag2	za-pa-ag2[noise]	N	_	_	ETCSLLine=c135.D.33|ETCSLForm=za-pa-aj2
+a.33.3	x	_[_]	_	_	_	ETCSLLine=c135.D.33
+a.33.4	x-a-ni	_[_]	_	_	_	ETCSLLine=c135.D.33
+a.33.5	gesz	gesz[tree]	N	_	_	ETCSLLine=c135.D.33|ETCSLForm=jic|ePSD2=ŋeš[tree]N
+a.33.6	bi2-in-tuku-a-ta	tuku[acquire]	V	_	_	ETCSLLine=c135.D.33|ePSD2=tuku[acquire]V/t
+# sent_id=t135.p17.s2
+# sent_lines=34-38
+a.34.1	x	_[_]	_	_	_	ETCSLLine=c135.D.34
+a.34.2	x	_[_]	_	_	_	ETCSLLine=c135.D.34
+a.34.3	x-ta	_[_]	_	_	_	ETCSLLine=c135.D.34
+a.34.4	ba-ni-de2	de[pour]	V	_	_	ETCSLLine=c135.D.34|ePSD2=de[pour]V/t
+a.34.5	im	im[clay]	N	_	_	ETCSLLine=c135.D.34|ePSD2=im[clay]N
+a.34.6	agarin3	agarin[matrix]	N	_	_	ETCSLLine=c135.D.34|ePSD2=aŋarin[matrix]N
+a.35.1	x	_[_]	_	_	_	ETCSLLine=c135.D.35
+a.35.2	szub-be2	szub[fall]	V	_	_	ETCSLLine=c135.D.35|ETCSLForm=cub-be2|ePSD2=šub[fall]V/i
+a.35.3	ba-da-an-nu2	nud[lie]	V	_	_	ETCSLLine=c135.D.35|ePSD2=nud[lie]V/i
+a.38.1	x	_[_]	_	_	_	ETCSLLine=c135.D.38
+a.38.2	nin	nin[lady]	N	_	_	ETCSLLine=c135.D.38|ePSD2=nin[lady]N
+a.38.3	gal	gal[big]	V	_	_	ETCSLLine=c135.D.38|ePSD2=gal[big]V/i
+a.38.4	an-na-ke4	an[sky]	N	_	_	ETCSLLine=c135.D.38|ePSD2=an[sky]N
+a.38.5	inim-bi	inim[word]	N	_	_	ETCSLLine=c135.D.38|ePSD2=inim[word]N
+a.38.6	an-ra	An[1]	DN	_	_	ETCSLLine=c135.D.38|ePSD2=An[1]DN
+a.38.7	szu-a	szu[hand]	N	_	_	ETCSLLine=c135.D.38|ETCSLForm=cu-a|ePSD2=šu[hand]N
+a.38.8	ba-an-gi	gi[turn]	V	_	_	ETCSLLine=c135.D.38|ePSD2=gi[turn]V/i|Damaged=gi
+# sent_id=t135.p18.s1
+# sent_lines=39-40
+a.39.1	an-ne2	An[1]	DN	_	_	ETCSLLine=c135.D.39|ePSD2=An[1]DN|Damaged=an,ne2
+a.39.2	inim-bi	inim[word]	N	_	_	ETCSLLine=c135.D.39|ePSD2=inim[word]N|Damaged=inim,bi
+a.39.3	gesz	gesz[tree]	N	_	_	ETCSLLine=c135.D.39|ETCSLForm=jic|ePSD2=ŋeš[tree]N|Damaged=gesz
+a.39.4	ba-an-tuku-a-ta	tuku[acquire]	V	_	_	ETCSLLine=c135.D.39|ePSD2=tuku[acquire]V/t|Damaged=ba,an,tuku,a,ta
+a.40.1	x	_[_]	_	_	_	ETCSLLine=c135.D.40|Damaged=x
+a.40.2	x-a	_[_]	_	_	_	ETCSLLine=c135.D.40|Damaged=x,a
+a.40.3	hasz2-ni	hasz[thigh]	N	_	_	ETCSLLine=c135.D.40|ETCSLForm=hac2-ni|ePSD2=haš[thigh]N|Damaged=hasz2,ni
+a.40.4	bi2-in-ra	rah[beat]	V	_	_	ETCSLLine=c135.D.40|ePSD2=rah[beat]V/t|Damaged=bi2,in,ra
+a.40.5	u3-u8	u5-a[soothing_expression]	I	_	_	ETCSLLine=c135.D.40
+a.40.6	du11-ge	dug[speak]	V	_	_	ETCSLLine=c135.D.40|ETCSLForm=dug4-ge|ePSD2=dug[speak]V/t|Damaged=du11,ge
+a.40.7	bi2-in-si	si[fill]	V	_	_	ETCSLLine=c135.D.40|ePSD2=si[fill]V/t|Damaged=bi2,in,si
+# sent_id=t135.p18.s2
+# sent_lines=41
+a.41.1	dumu-gu10	dumu[child]	N	_	_	ETCSLLine=c135.D.41|ETCSLForm=dumu-ju10|ePSD2=dumu[child]N|Damaged=dumu
+a.41.2	a-na-am3	ana[what]	PD	_	_	ETCSLLine=c135.D.41|ePSD2=ana[what?]QP|ETCSLType=interrogative
+a.41.3	bi2-in-ak	ak[do]	V	_	_	ETCSLLine=c135.D.41|ePSD2=ak[do]V/t
+a.41.4	ge26-e	ge26[I]	PD	_	_	ETCSLLine=c135.D.41|ETCSLForm=je26-e|ETCSLType=personal
+a.41.5	bi2-in-dirig-ga	dirig[exceed]	V	_	_	ETCSLLine=c135.D.41|ePSD2=dirig[exceed]V/i
+# sent_id=t135.p18.s3
+# sent_lines=42
+a.42.1	{d}inana	Inanak[1]	DN	_	_	ETCSLLine=c135.D.42|Det={d}|ePSD2=Inanak[1]DN|Damaged={d}inana
+a.42.2	a-na-am3	ana[what]	PD	_	_	ETCSLLine=c135.D.42|ePSD2=ana[what?]QP|ETCSLType=interrogative
+a.42.3	bi2-in-ak	ak[do]	V	_	_	ETCSLLine=c135.D.42|ePSD2=ak[do]V/t
+a.42.4	ge26-e	ge26[I]	PD	_	_	ETCSLLine=c135.D.42|ETCSLForm=je26-e|ETCSLType=personal
+a.42.5	bi2-in-dirig-ga	dirig[exceed]	V	_	_	ETCSLLine=c135.D.42|ePSD2=dirig[exceed]V/i
+# sent_id=t135.p18.s4
+# sent_lines=43
+a.43.1	i3-ne-esz2-ta	ineszta[henceforth]	AV	_	_	ETCSLLine=c135.D.43|ETCSLForm=i3-ne-ec2-ta|ePSD2=inešta[henceforth]MA
+a.43.2	u4-da	ud[sun]	N	_	_	ETCSLLine=c135.D.43|ETCSLForm=ud-da|ePSD2=ud[sun]N
+a.43.3	szid-bi	szid[count]	V	_	_	ETCSLLine=c135.D.43|ETCSLForm=cid-bi|ePSD2=šid[count]V/t
+a.43.4	ba-da-tur	tur[small]	V	_	_	ETCSLLine=c135.D.43|ePSD2=tur[small]V/i
+a.43.5	u4	ud[sun]	N	_	_	ETCSLLine=c135.D.43|ETCSLForm=ud|ePSD2=ud[sun]N
+a.43.6	ge6-bi-a	gi[night]	N	_	_	ETCSLLine=c135.D.43|ETCSLForm=ji6-bi-a|ePSD2=ŋi[night]N
+a.43.7	ba-da-bur2	bur[spread]	V	_	_	ETCSLLine=c135.D.43|ePSD2=bur[spread]V/t
+# sent_id=t135.p18.s5
+# sent_lines=44
+a.44.1	u4-da-ta	udata[hereafter]	AV	_	_	ETCSLLine=c135.D.44|ETCSLForm=ud-da-ta|ePSD2=udata[hereafter]MA
+a.44.2	en-nu-ug3-bi	ennug[imprisonment]	N	_	_	ETCSLLine=c135.D.44|ETCSLForm=en-nu-uj3-bi|ePSD2=ennuŋ[imprisonment]N
+a.44.3	3(disz)-am3	3[3]	NU	_	_	ETCSLLine=c135.D.44|ETCSLForm=3-am3|ETCSLType=cardinal
+a.44.4	u4	ud[sun]	N	_	_	ETCSLLine=c135.D.44|ETCSLForm=ud|ePSD2=ud[sun]N
+a.44.5	ge6-bi-a	gi[night]	N	_	_	ETCSLLine=c135.D.44|ETCSLForm=ji6-bi-a|ePSD2=ŋi[night]N
+a.44.6	ba-an-da-sa2	sa[equal]	V	_	_	ETCSLLine=c135.D.44|ePSD2=sa[equal]V/t
+# sent_id=t135.p18.s6
+# sent_lines=45
+a.45.1	i3-ne-esz2	inesz[now]	AV	_	_	ETCSLLine=c135.D.45|ETCSLForm=i3-ne-ec2|ePSD2=ineš[now]MA
+a.45.2	{d}utu	Utu[1]	DN	_	_	ETCSLLine=c135.D.45|Det={d}|ePSD2=Utu[1]DN
+a.45.3	e3-a	e[leave]	V	_	_	ETCSLLine=c135.D.45|ePSD2=e[leave]V/i
+a.45.4	ne3	ne[strength]	N	_	_	ETCSLLine=c135.D.45|ePSD2=ne[strength]N
+a.45.5	he2-en-na-nam	me[be]	V	_	_	ETCSLLine=c135.D.45|ePSD2=me[be]V/i
+# sent_id=t135.p19.s1
+# sent_lines=46-49
+a.46.1	dingir	digir[deity]	N	_	_	ETCSLLine=c135.D.46|ETCSLForm=dijir|ePSD2=diŋir[deity]N
+a.46.2	nam-lu2-ulu3	namlulu[humanity]	N	_	_	ETCSLLine=c135.D.46|ePSD2=namlulu[humanity]N
+a.46.3	mu-un-dim2-ma	dim[create]	V	_	_	ETCSLLine=c135.D.46|ePSD2=dim[create]V/t
+a.46.4	dam	dam[spouse]	N	_	_	ETCSLLine=c135.D.46|ePSD2=dam[spouse]N
+a.46.5	dam	tam[clean]	AJ	_	_	ETCSLLine=c135.D.46|ePSD2=tam[clean]V/i
+a.46.6	bar	bar[outside]	N	_	_	ETCSLLine=c135.D.46|ePSD2=bar[outside]N
+a.46.7	gid2-de3	gid[long]	V	_	_	ETCSLLine=c135.D.46|ePSD2=gid[long]V/i
+a.46.8	nam-mu-da-ab-be2	dug[speak]	V	_	_	ETCSLLine=c135.D.46|ePSD2=dug[speak]V/t|FormType=ppli
+a.47.1	an-ne2	An[1]	DN	_	_	ETCSLLine=c135.D.47|ePSD2=An[1]DN
+a.47.2	ku3	kug[pure]	AJ	_	_	ETCSLLine=c135.D.47|ETCSLForm=kug|ePSD2=kug[pure]V/i
+a.47.3	{d}inana-ke4	Inanak[1]	DN	_	_	ETCSLLine=c135.D.47|Det={d}|ePSD2=Inanak[1]DN
+a.47.4	igi	igi[eye]	N	_	_	ETCSLLine=c135.D.47|ePSD2=igi[eye]N
+a.47.5	bi2-in-du8-am3	du[spread]	V	_	_	ETCSLLine=c135.D.47|ePSD2=du[spread]V/t
+a.48.1	ni2	ni[self]	N	_	_	ETCSLLine=c135.D.48|ePSD2=ni[self]RP
+a.48.2	bur2	bur[spread]	V	_	_	ETCSLLine=c135.D.48|ePSD2=bur[spread]V/t
+a.48.3	ne-en-nam	nen[this]	PD	_	_	ETCSLLine=c135.D.48|ePSD2=nen[this]DP|ETCSLType=demonstrative
+a.48.4	ni2	ni[self]	N	_	_	ETCSLLine=c135.D.48|ePSD2=ni[self]RP
+a.48.5	bur2	bur[spread]	V	_	_	ETCSLLine=c135.D.48|ePSD2=bur[spread]V/t
+a.48.6	ne-en-nam	nen[this]	PD	_	_	ETCSLLine=c135.D.48|ePSD2=nen[this]DP|ETCSLType=demonstrative
+a.48.7	KA-bi	KA[KA]	_	_	_	ETCSLLine=c135.D.48
+a.48.8	nu-du3-a-ba	du[build]	V	_	_	ETCSLLine=c135.D.48|ePSD2=du[build]V/t
+a.49.1	an-ne2	An[1]	DN	_	_	ETCSLLine=c135.D.49|ePSD2=An[1]DN
+a.49.2	{d}inana-ke4	Inanak[1]	DN	_	_	ETCSLLine=c135.D.49|Det={d}|ePSD2=Inanak[1]DN
+a.49.3	ni2	ni[self]	N	_	_	ETCSLLine=c135.D.49|ePSD2=ni[self]RP
+a.49.4	bur2	bur[spread]	V	_	_	ETCSLLine=c135.D.49|ePSD2=bur[spread]V/t
+a.49.5	ne-en-nam	nen[this]	PD	_	_	ETCSLLine=c135.D.49|ePSD2=nen[this]DP|Damaged=nam|ETCSLType=demonstrative
+a.49.6	ni2	ni[self]	N	_	_	ETCSLLine=c135.D.49|ePSD2=ni[self]RP|Damaged=ni2
+a.49.7	bur2	bur[spread]	V	_	_	ETCSLLine=c135.D.49|ePSD2=bur[spread]V/t|Damaged=bur2
+a.49.8	ne-en-nam	nen[this]	PD	_	_	ETCSLLine=c135.D.49|ePSD2=nen[this]DP|Damaged=ne,en,nam|ETCSLType=demonstrative
+a.49.9	KA-bi	KA[KA]	_	_	_	ETCSLLine=c135.D.49|Damaged=KA,bi
+a.49.10	nu-du3-a-ba	du[build]	V	_	_	ETCSLLine=c135.D.49|ePSD2=du[build]V/t|Damaged=nu,du3,a,ba
+# sent_id=t135.p19.s2
+# sent_lines=50
+a.50.1	lu2	lu[person]	N	_	_	ETCSLLine=c135.D.50|ePSD2=lu[person]N|Damaged=lu2
+a.50.2	dumu-gu10	dumu[child]	N	_	_	ETCSLLine=c135.D.50|ETCSLForm=dumu-ju10|ePSD2=dumu[child]N|Damaged=dumu,gu10
+a.50.3	ba-su	su[sink]	V	_	_	ETCSLLine=c135.D.50|ePSD2=su[sink]V/t|Damaged=ba,su
+a.50.4	nu-mu-e-du11-ga	dug[speak]	V	_	_	ETCSLLine=c135.D.50|ETCSLForm=nu-mu-e-dug4-ga|ePSD2=dug[speak]V/t|Damaged=nu,mu,e,du11,ga
+a.50.5	e2-an-na-kam	e2-an-na[E-ana]	TN	_	_	ETCSLLine=c135.D.50|Damaged=e2,an,na,kam
+a.50.6	im-da-an-kar-re-en	kar[flee]	V	_	_	ETCSLLine=c135.D.50|ePSD2=kar[flee]V/i|Damaged=im,da,an,kar,re,en
+# sent_id=t135.p19.s3
+# sent_lines=51-52
+a.51.1	{d}inana-ke4	Inanak[1]	DN	_	_	ETCSLLine=c135.D.51|Det={d}|ePSD2=Inanak[1]DN|Damaged={d}inana,ke4
+a.51.2	ba-su	su[sink]	V	_	_	ETCSLLine=c135.D.51|ePSD2=su[sink]V/t|Damaged=ba,su
+a.51.3	nu-mu-e-du11-ga	dug[speak]	V	_	_	ETCSLLine=c135.D.51|ETCSLForm=nu-mu-e-dug4-ga|ePSD2=dug[speak]V/t|Damaged=nu,mu,e,du11,ga
+a.51.4	e2-an-na-kam	e2-an-na[E-ana]	TN	_	_	ETCSLLine=c135.D.51|Damaged=e2,an,na,kam
+a.51.5	im-da-an-kar-re-en	kar[flee]	V	_	_	ETCSLLine=c135.D.51|ePSD2=kar[flee]V/i|Damaged=im,da,an,kar,re,en
+a.52.1	e2-an-na	e2-an-na[E-ana]	TN	_	_	ETCSLLine=c135.D.52|Damaged=e2,an,na
+a.52.2	an-gin7	an[sky]	N	_	_	ETCSLLine=c135.D.52|ePSD2=an[sky]N|Damaged=an,gin7
+a.52.3	he2-ge-en	gin[firm]	V	_	_	ETCSLLine=c135.D.52|ePSD2=gin[firm]V/i|Damaged=he2,ge,en
+a.52.4	za3	zag[side]	N	_	_	ETCSLLine=c135.D.52|ETCSLForm=zag|ePSD2=zag[side]N|Damaged=za3
+a.52.5	saga11	saga[press]	V	_	_	ETCSLLine=c135.D.52|ePSD2=saga[press?]V/t|Damaged=saga11
+a.52.6	nam-ba-an-tuku	tuku[acquire]	V	_	_	ETCSLLine=c135.D.52|ePSD2=tuku[acquire]V/t|Damaged=nam,ba,an,tuku
+a.52.7	la-la-bi	lala[plenty]	N	_	_	ETCSLLine=c135.D.52|ePSD2=lala[plenty]N|Damaged=la,la,bi|FormType=RR
+a.52.8	nam-mi-ni-gi4	gi[turn]	V	_	_	ETCSLLine=c135.D.52|ePSD2=gi[turn]V/i|Damaged=nam,mi,ni,gi4
+# sent_id=t135.p19.s4
+# sent_lines=53
+a.53.1	gu2-kin	gukin[totality]	N	_	_	ETCSLLine=c135.D.53|ETCSLForm=gu2-kij2|ePSD2=gukin[totality]N|Damaged=gu2,kin
+a.53.2	kalam-ma	kalam[land]	N	_	_	ETCSLLine=c135.D.53|ePSD2=kalam[land]N|Damaged=kalam,ma
+a.53.3	mu-bi	mu[name]	N	_	_	ETCSLLine=c135.D.53|ePSD2=mu[name]N|Damaged=mu,bi
+a.53.4	he2-pa3-de3	pad[find]	V	_	_	ETCSLLine=c135.D.53|ETCSLForm=he2-pad3-de3|ePSD2=pad[find]V/t|Damaged=he2,pa3,de3
+a.53.5	gaba-ri	gabari[copy]	N	_	_	ETCSLLine=c135.D.53|ePSD2=gabari[copy]N|Damaged=gaba,ri
+a.53.6	na-an-tuku-tuku	tuku[acquire]	V	_	_	ETCSLLine=c135.D.53|ePSD2=tuku[acquire]V/t|Damaged=na,an,tuku|FormType=RR
+# sent_id=t135.p19.s5
+# sent_lines=54
+a.54.1	nam-lu2-ulu3	namlulu[humanity]	N	_	_	ETCSLLine=c135.D.54|ePSD2=namlulu[humanity]N|Damaged=nam,lu2,ulu3
+a.54.2	ug3	ug[people]	N	_	_	ETCSLLine=c135.D.54|ETCSLForm=uj3|ePSD2=uŋ[people]N|Damaged=ug3
+a.54.3	szar2-ra-ba	szar[numerous]	V	_	_	ETCSLLine=c135.D.54|ETCSLForm=car2-ra-ba|ePSD2=šar[numerous]V/i|Damaged=szar2,ra,ba
+a.54.4	giri3-ni-sze3	giri[foot]	N	_	_	ETCSLLine=c135.D.54|ETCSLForm=jiri3-ni-ce3|ePSD2=ŋiri[foot]N|Damaged=giri3,ni,sze3
+a.54.5	he2-en-na-ab-se3-ge	sig[put]	V	_	_	ETCSLLine=c135.D.54|ETCSLForm=he2-en-na-ab-sig10-ge|ePSD2=sig[put]V/t|Damaged=he2,en,na,ab,se3,ge
+# sent_id=t135.p19.s6
+# sent_lines=55
+a.55.1	e-ne-esz2	inesz[now]	AV	_	_	ETCSLLine=c135.D.55|ETCSLForm=e-ne-ec2|ePSD2=ineš[now]MA|Damaged=e,ne,esz2
+a.55.2	{d}utu	Utu[1]	DN	_	_	ETCSLLine=c135.D.55|Det={d}|ePSD2=Utu[1]DN|Damaged={d}utu
+a.55.3	u4	ud[sun]	N	_	_	ETCSLLine=c135.D.55|ETCSLForm=ud|ePSD2=ud[sun]N|Damaged=u4
+a.55.4	ne-en-a	nen[this]	PD	_	_	ETCSLLine=c135.D.55|ePSD2=nen[this]DP|Damaged=ne,en|ETCSLType=demonstrative
+a.55.5	ur5	ur5[that]	PD	_	_	ETCSLLine=c135.D.55|ETCSLType=demonstrative
+a.55.6	he2-en-na-nam-ma-am3	me[be]	V	_	_	ETCSLLine=c135.D.55|ePSD2=me[be]V/i
+# sent_id=t135.p20.s1
+# sent_lines=56
+a.56.1	e2-an-na	e2-an-na[E-ana]	TN	_	_	ETCSLLine=c135.D.56
+a.56.2	an-da	An[1]	DN	_	_	ETCSLLine=c135.D.56|ePSD2=An[1]DN
+a.56.3	im-da-an-kar	kar[flee]	V	_	_	ETCSLLine=c135.D.56|ePSD2=kar[flee]V/i
+a.56.4	x-ta	_[_]	_	_	_	ETCSLLine=c135.D.56
+a.56.5	im-mi-in-ge-en	gin[firm]	V	_	_	ETCSLLine=c135.D.56|ePSD2=gin[firm]V/i
+# sent_id=t135.p20.s2
+# sent_lines=57
+a.57.1	u4-da	ud[sun]	N	_	_	ETCSLLine=c135.D.57|ETCSLForm=ud-da|ePSD2=ud[sun]N
+a.57.2	{d}inana-ke4	Inanak[1]	DN	_	_	ETCSLLine=c135.D.57|Det={d}|ePSD2=Inanak[1]DN
+a.57.3	e2-an-na	e2-an-na[E-ana]	TN	_	_	ETCSLLine=c135.D.57
+a.57.4	e2	e[house]	N	_	_	ETCSLLine=c135.D.57|ePSD2=e[house]N
+a.57.5	ki	ki[place]	N	_	_	ETCSLLine=c135.D.57|ePSD2=ki[place]N
+a.57.6	nin-am3	nin[lady]	N	_	_	ETCSLLine=c135.D.57|ePSD2=nin[lady]N
+a.57.7	im-me	dug[speak]	V	_	_	ETCSLLine=c135.D.57|ePSD2=dug[speak]V/t|FormType=ppli
+# sent_id=t135.p20.s3
+# sent_lines=58
+a.58.1	in-nin-e	innin[lady]	N	_	_	ETCSLLine=c135.D.58|ePSD2=innin[lady]N
+a.58.2	ki	ki[place]	N	_	_	ETCSLLine=c135.D.58|ePSD2=ki[place]N
+a.58.3	u3-ma	uma[triumph]	N	_	_	ETCSLLine=c135.D.58|ePSD2=uma[triumph]N
+a.58.4	gub-bu-ba	gub[stand]	V	_	_	ETCSLLine=c135.D.58|ePSD2=gub[stand]V/i
+a.58.5	szu	szu[hand]	N	_	_	ETCSLLine=c135.D.58|ETCSLForm=cu|ePSD2=šu[hand]N
+a.58.6	sa2	sa[equal]	V	_	_	ETCSLLine=c135.D.58|ePSD2=sa[equal]V/t
+a.58.7	du11-ga-am3	dug[speak]	V	_	_	ETCSLLine=c135.D.58|ETCSLForm=dug4-ga-am3|ePSD2=dug[speak]V/t
+# sent_id=t135.p20.s4
+# sent_lines=59-60
+a.59.1	{d}inana-ke4	Inanak[1]	DN	_	_	ETCSLLine=c135.D.59|Det={d}|ePSD2=Inanak[1]DN
+a.59.2	ki	ki[place]	N	_	_	ETCSLLine=c135.D.59|ePSD2=ki[place]N
+a.59.3	u3-ma	uma[triumph]	N	_	_	ETCSLLine=c135.D.59|ePSD2=uma[triumph]N
+a.59.4	gub-bu-ba	gub[stand]	V	_	_	ETCSLLine=c135.D.59|ePSD2=gub[stand]V/i
+a.59.5	szu	szu[hand]	N	_	_	ETCSLLine=c135.D.59|ETCSLForm=cu|ePSD2=šu[hand]N
+a.59.6	sa2	sa[equal]	V	_	_	ETCSLLine=c135.D.59|ePSD2=sa[equal]V/t
+a.59.7	du11-ga-am3	dug[speak]	V	_	_	ETCSLLine=c135.D.59|ETCSLForm=dug4-ga-am3|ePSD2=dug[speak]V/t
+a.60.1	e2-an-na	e2-an-na[E-ana]	TN	_	_	ETCSLLine=c135.D.60
+a.60.2	an-da	An[1]	DN	_	_	ETCSLLine=c135.D.60|ePSD2=An[1]DN
+a.60.3	im-da-kar-re-en	kar[flee]	V	_	_	ETCSLLine=c135.D.60|ePSD2=kar[flee]V/i
+a.60.4	ki	ki[place]	N	_	_	ETCSLLine=c135.D.60|ePSD2=ki[place]N
+a.60.5	du10-ga	dug[good]	V	_	_	ETCSLLine=c135.D.60|ETCSLForm=dug3-ga|ePSD2=dug[good]V/i
+a.60.6	im-me	dug[speak]	V	_	_	ETCSLLine=c135.D.60|ePSD2=dug[speak]V/t|FormType=ppli
+# sent_id=t135.p21
+# sent_lines=61-62
+a.61.1	{d}nun-gal-e-ne	Nungalene[1]	DN	_	_	ETCSLLine=c135.D.61|Det={d}|ePSD2=Nungalene[1]DN
+a.61.2	dirig-ba	dirig[exceed]	V	_	_	ETCSLLine=c135.D.61|ePSD2=dirig[exceed]V/i
+a.62.1	ki-sikil	kisikil[woman]	N	_	_	ETCSLLine=c135.D.62|ePSD2=kisikil[woman]N
+a.62.2	{d}inana	Inanak[1]	DN	_	_	ETCSLLine=c135.D.62|Det={d}|ePSD2=Inanak[1]DN
+a.62.3	za3-mi2-zu	zamin[lyre]	N	_	_	ETCSLLine=c135.D.62|ePSD2=zamin[lyre]N
+a.62.4	mah-am3	mah[great]	V	_	_	ETCSLLine=c135.D.62|ePSD2=mah[great]V/i

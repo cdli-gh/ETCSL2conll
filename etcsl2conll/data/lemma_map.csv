@@ -1,0 +1,2975 @@
+# ETCSL lemma -> ePSD2 headword; derived by derive_lemma_map.py
+# from the CC0 ePSD2/literary glossaries. segm is the CDLI-ASCII
+# SEGM to emit (names take gw 1); epsd2 is the exact headword.
+# Edit freely, or put durable hand fixes in lemma_map_overrides.csv
+# (survives re-derivation); cf-only rows deserve review first.
+etcsl_lemma,etcsl_gloss,pos,count,segm,epsd2,confidence
+dug4,to say,V,2649,dug[speak],dug[speak]V/t,gw
+ki,place,N,2353,ki[place],ki[place]N,gw+pos
+szu,hand,N,1898,szu[hand],šu[hand]N,gw+pos
+gal,to be big,V,1727,gal[big],gal[big]V/i,gw
+lu2,person,N,1626,lu[person],lu[person]N,gw+pos
+e2,house(hold),N,1572,e[house],e[house]N,gw+pos
+gar,to place,V,1550,gar[place],ŋar[place]V/t,gw
+szag4,heart,N,1454,szag[heart],šag[heart]N,gw+pos
+kur,(mountain) land,N,1433,kur[mountain],kur[mountain]N,gw+pos
+lugal,king,N,1362,lugal[king],lugal[king]N,gw+pos
+ud,day(light),N,1349,ud[sun],ud[sun]N,pos
+en-lil2,Enlil,DN,1283,Enlil[1],Enlil[1]DN,pos
+kug,shining,AJ,1227,kug[pure],kug[pure]V/i,gw
+igi,eye,N,1224,igi[eye],igi[eye]N,gw+pos
+an,heaven,N,1204,an[sky],an[sky]N,pos
+sag,head,N,1121,sag[head],saŋ[head]N,gw+pos
+e3,to go out or in,V,1101,e[leave],e[leave]V/i,gw
+en,lord,N,1095,en[lord],en[lord]N,gw+pos
+ak,to do,V,1074,ak[do],ak[do]V/t,gw
+gub,to stand,V,1010,gub[stand],gub[stand]V/i,gw
+gen,to go,V,963,gen[go],ŋen[go]V/i,gw
+gal2,to be (located),V,936,gal[be],ŋal[be]V/i,override
+nig2,thing,N,935,nig[thing],niŋ[thing]N,gw+pos
+zid,right,AJ,919,zid[right],zid[right]V/i,gw
+iri,town,N,903,iri[city],iri[city]N,pos
+de6,to carry,V,902,de[carry],de[carry]V/t,gw
+mah,to be majestic,V,884,mah[great],mah[great]V/i,gw
+gi4,to return,V,878,gi[turn],gi[turn]V/i,gw
+inim,word,N,836,inim[word],inim[word]N,gw+pos
+me,to be,V,819,me[be],me[be]V/i,cf-only
+dumu,child,N,807,dumu[child],dumu[child]N,gw+pos
+a,water,N,804,a[water],a[water]N,gw+pos
+digir,deity,N,798,digir[deity],diŋir[deity]N,gw+pos
+dug3,to be good,V,796,dug[good],dug[good]V/i,gw
+inana,Inana,DN,754,Inanak[1],Inanak[1]DN,pos
+zu,to know,V,735,zu[know],zu[know]V/t,gw
+a2,arm,N,722,a[arm],a[arm]N,gw+pos
+me,essence,N,709,me[Being],me[Being]N,pos
+szum2,to give,V,647,szum[give],šum[give]V/t,gw
+nam,destiny,N,644,nam[fate],nam[fate]N,pos
+la2,to hang,V,637,la[hang],la[hang]V/t,gw
+sa2,to equal,V,622,sa[equal],sa[equal]V/t,gw
+il2,to raise,V,609,il[raise],il[raise]V/t,gw
+nin,lady,N,605,nin[lady],nin[lady]N,gw+pos
+tar,to cut,V,589,tar[cut],tar[cut]V/t,gw
+du3,to erect,V,582,du[build],du[build]V/t,gw
+sag9,to be good,V,561,sag[good],sag[good]V/i,gw
+gu2,neck,N,555,gu[neck],gu[neck]N,gw+pos
+an,An,DN,551,An[1],An[1]DN,pos
+gu3,voice,N,543,gu[voice],gu[voice]N,gw+pos
+kalam,the Land,N,543,kalam[land],kalam[land]N,gw+pos
+mu,name,N,500,mu[name],mu[name]N,gw+pos
+de2,to pour,V,498,de[pour],de[pour]V/t,gw
+gu7,to eat,V,492,gu[eat],gu[eat]V/t,gw
+pad3,to find,V,486,pad[find],pad[find]V/t,gw
+ama,mother,N,484,ama[mother],ama[mother]N,gw+pos
+zig3,to rise,V,479,zig[rise],zig[rise]V/i,gw
+tuku,to have,V,478,tuku[acquire],tuku[acquire]V/t,gw
+te,to approach,V,477,teg[near],teŋ[near]V/i,gw
+ur-sag,hero,N,463,ursag[hero],ursaŋ[hero]N,gw+pos
+dab5,to seize,V,462,dab[seize],dab[seize]V/t,gw
+du8,to spread,V,448,du[spread],du[spread]V/t,gw
+sud,to be distant,V,447,sud[distant],sud[distant]V/i,gw
+ag2,to measure,V,445,ag[measure],aŋ[measure]V/t,gw
+kur9,to enter,V,444,kur[enter],kur[enter]V/i,gw
+en-ki,Enki,DN,441,Enki[1],Enki[1]DN,pos
+za,you (sg.),PD,441,zae[you],zaʾe[you]IP,gw
+tud,to give birth,V,439,utud[bear],utud[bear]V/t,gw
+a-a,father,N,436,aya[father],aya[father]N,gw+pos
+si,horn,N,421,si[horn],si[horn]N,gw+pos
+ka,mouth,N,416,kag[mouth],kag[mouth]N,gw+pos
+giri3,foot,N,412,giri[foot],ŋiri[foot]N,gw+pos
+utu,Utu,DN,412,Utu[1],Utu[1]DN,pos
+hul2,to be happy,V,410,hul[rejoice],hul[rejoice]V/i,gw
+ug3,people,N,401,ug[people],uŋ[people]N,gw+pos
+ni2,fear(someness),N,386,ni[fear],ni[fear]N,gw+pos
+nun,prince,N,377,nun[prince],nun[prince]N,gw+pos
+us2,to be adjacent,V,377,us[follow],us[follow]V/t,gw
+ri,to direct,V,350,ri[impose],ri[impose]V/t,gw
+zag,side,N,349,zag[side],zag[side]N,gw+pos
+mu,year,N,340,mu[year],mu[year]N,gw+pos
+gul,to destroy,V,336,gul[destroy],gul[destroy]V/t,gw
+gisz,tree,N,334,gesz[tree],ŋeš[tree]N,gw+pos
+gud,bull,N,330,gud[ox],gud[ox]N,gw+pos
+sipad,shepherd,N,326,sipad[shepherd],sipad[shepherd]N,gw+pos
+szub,to fall,V,324,szub[fall],šub[fall]V/i,gw
+bar,to set aside,V,320,bar[outside],bar[place outside]V/t,override
+tusz,to sit,V,317,tusz[sit],tuš[sit]V/i,gw
+si,to fill,V,316,si[fill],si[fill]V/t,gw
+sze,barley,N,315,sze[barley],še[barley]N,gw+pos
+mu2,to grow,V,298,mu[grow],mu[grow]V/i,gw
+sig10,to place,V,293,sig[put],sig[put]V/t,gw
+a-na,what,PD,290,ana[what],ana[what?]QP,gw
+nin-urta,Ninurta,DN,289,Ninurtak[1],Ninurtak[1]DN,pos
+nu2,to lie down,V,285,nud[lie],nud[lie]V/i,gw
+dirig,to be superior,V,283,dirig[exceed],dirig[exceed]V/i,gw
+gig,to be ill,V,281,gig[sick],gig[sick]V/i,gw
+du7,to be perfect,V,280,du[perfect],du[perfect]V/i,gw
+til3,to live,V,273,til[live],til[live]V/i,gw
+kur2,to be different,V,269,kur[different],kur[different]V/i,gw
+esz3,shrine,N,268,esz[shrine],eš[shrine]N,gw+pos
+hur-sag,mountain (range),N,266,hursag[mountain],hursaŋ[mountain]N,gw+pos
+ud,storm,N,264,ud[storm],ud[storm]N,gw+pos
+bal,to turn over,V,263,bala[turn],bala[turn]V/t,gw
+hul,to be bad,V,262,hulu[bad],hulu[bad]V/i,gw
+za-gin3,lapis lazuli,N,259,zagin[lapis],zagin[lapis]N,gw+pos
+tag,to touch,V,257,tag[touch],tag[touch]V/t,gw
+ra,to beat,V,253,rah[beat],rah[beat]V/t,gw
+ed3,to go down or up,V,251,ed[ascend],ed[ascend]V/i,gw
+pa,branch,N,250,pa[branch],pa[branch]N,gw+pos
+u2,plant,N,247,u[grass],u[grass]N,pos
+dagal,to be wide,V,244,dagal[wide],daŋal[wide]V/i,gw
+barag,dais,N,244,barag[sanctum],barag[sanctum]N,pos
+nanna,Nanna,DN,243,Nanna[1],Nanna[1]DN,pos
+tur,to be small,V,241,tur[small],tur[small]V/i,gw
+kud,to cut,V,237,kud[cut],kud[cut]V/t,gw
+dib,to pass,V,236,dib[pass],dib[pass]V/t,gw
+bar,outside,N,235,bar[outside],bar[outside]N,gw+pos
+id2,watercourse,N,235,id[river],id[river]N,pos
+gesztug2,ear,N,234,gesztug[ear],ŋeštug[ear]N,gw+pos
+a-ba,who,PD,233,aba[who],aba[who?]QP,gw
+zi,life (breath),N,233,zi[life],zi[life]N,gw+pos
+urim2,Urim,SN,231,Urim[1],Urim[1]SN,pos
+gid2,to be long,V,230,gid[long],gid[long]V/i,gw
+ma2,boat,N,230,ma[ship],ma[ship]N,pos
+nam-lugal,kingship,N,226,namlugal[kingship],namlugal[kingship]N,gw+pos
+munus,woman,N,224,munus[woman],munus[woman]N,gw+pos
+er2,tear,N,222,er[tears],er[tears]N,pos
+i3,fatty substance,N,222,i[oil],i[oil]N,pos
+e2-kur,E-kur,TN,221,Ekur[1],Ekur[1]TN,pos
+gen6,to be firm,V,220,gin[firm],gin[firm]V/i,override
+kalag,to be strong,V,218,kalag[strong],kalag[strong]V/i,gw
+suen,Suen,DN,217,Suen[1],Suen[1]DN,pos
+szesz,brother,N,215,szesz[brother],šeš[brother]N,gw+pos
+he2-gal2,plenty,N,214,hegal[plenty],heŋal[plenty]N,gw+pos
+zal,to pass,V,212,zal[pass],zal[pass]V/t,gw
+me3,battle,N,209,me[battle],me[battle]N,gw+pos
+szul,young man,N,208,szul[youth],šul[youth]N,pos
+dam,spouse,N,207,dam[spouse],dam[spouse]N,gw+pos
+gaba,chest,N,207,gaba[chest],gaba[chest]N,gw+pos
+sikil,to be pure,V,205,sikil[pure],sikil[pure]V/i,gw
+hi-li,attractiveness,N,204,hili[attractiveness],hili[attractiveness]N,gw+pos
+husz,to be reddish,V,196,husz[reddish],huš[reddish]V/i,gw
+sag3,to beat,V,195,sag[beat],sag[beat]V/t,gw
+dili,single,AJ,195,dili[single],dili[single]V/i,gw
+til,to complete,V,195,til[complete],til[complete]V/i,gw
+kesze2,to bind,V,192,keszed[bind],kešed[bind]V/t,gw
+abzu,underground water,N,191,abzu[water],abzu[water]N,gw+pos
+nag,to drink,V,189,nag[drink],naŋ[drink]V/t,gw
+muszen,bird,N,188,muszen[bird],mušen[bird]N,gw+pos
+szar2,to be numerous,V,185,szar[numerous],šar[numerous]V/i,override
+nin-lil2,Ninlil,DN,185,Ninlil[1],Ninlil[1]DN,pos
+tukul,weapon,N,185,tukul[weapon],tukul[weapon]N,gw+pos
+e2-gal,palace,N,182,egal[palace],egal[palace]N,gw+pos
+mi2,(loving) care,N,180,mi[_],mi[cvne]N,pos
+amasz,sheepfold,N,179,amasz[sheepfold],amaš[sheepfold]N,gw+pos
+ur2,root,N,178,ur[root],ur[root]N,gw+pos
+ku6,fish,N,177,kud[fish],kud[fish]N,gw+pos
+nigin2,to go around,V,177,nigin[encircle],niŋin[encircle]V/t,cf-only
+nin9,sister,N,174,nin[sister],nin[sister]N,gw+pos
+unug,Unug,SN,171,Unug[1],Unug[1]SN,pos
+lu,to be abundant,V,168,lu[abundant],lu[abundant]V/i,gw
+guru3,to bear,V,167,gur[lift],gur[lift]V/t,override
+nam-til3,life,N,167,namtil[life],namtil[life]N,gw+pos
+su,flesh,N,167,su[flesh],su[flesh]N,gw+pos
+tur3,animal stall,N,166,tur[stall],tur[stall]N,gw+pos
+szu2,to cover,V,166,szusz[cover],šuš[cover]V/t,gw
+udu,sheep,N,165,udu[sheep],udu[sheep]N,gw+pos
+eridug,Eridug,SN,163,Eridug[1],Eridug[1]SN,pos
+dur2,rump,N,163,dur[buttocks],dur[buttocks]N,pos
+tug2,garment,N,161,tug[textile],tug[textile]N,pos
+silim,to be healthy,V,159,silim[healthy],silim[healthy]V/i,gw
+u5,to ride,V,159,u[ride],u[ride]V/t,gw
+gig2,to be black,V,159,giggig[black],giggig[black]V/i,override
+nibru,Nibru,SN,158,Nibru[1],Nibru[1]SN,pos
+de5,to collect,V,158,de[pour],de[pour]V/t,gw
+sig9,to put,V,156,sig[put],sig[put]V/t,gw
+zu2,tooth,N,156,zu[tooth],zu[tooth]N,gw+pos
+ba,to allot,V,155,ba[allot],ba[allot]V/t,gw
+pirig,lion,N,154,pirig[lion],piriŋ[lion]N,gw+pos
+kusz2,to be tired,V,154,kuszu[tired],kušu[tired]V/i,gw
+taka4,to leave behind,V,153,taka[abandon],taka[abandon]V/t,cf-only
+kal,to be rare,V,152,kal[rare],kal[rare]V/i,gw
+dim2,to create,V,151,dim[create],dim[create]V/t,gw
+giri17-zal,joy,N,151,girizal[scalpel],ŋirizal[scalpel]N,pos
+gi6,night,N,149,gi[night],ŋi[night]N,gw+pos
+ki-bal,rebel land,N,149,kibala[rebel_land],kibala[rebel land]N,gw+pos
+am,wild bull,N,148,am[bull],am[bull]N,gw+pos
+gur,to turn,V,148,gur[turn],gur[turn]V/i,gw
+za3-mi2,praise,N,148,zamin[lyre],zamin[lyre]N,pos
+tesz2,unity,N,147,tesz[unity],teš[unity]N,gw+pos
+szul-gi,Szulgi,RN,145,Szulgir[1],Šulgir[1]RN,pos
+ki-tusz,dwelling place,N,145,kitusz[dwelling],kituš[dwelling]N,gw+pos
+ga,milk,N,144,ga[milk],ga[milk]N,gw+pos
+ninda,bread,N,143,ninda[bread],ninda[bread]N,gw+pos
+sahar,earth,N,142,sahar[soil],sahar[soil]N,pos
+ab2,cow,N,142,ab[cow],ab[cow]N,gw+pos
+a-szag4,field,N,142,aszag[field],ašag[field]N,gw+pos
+ki-sikil,young woman,N,140,kisikil[woman],kisikil[woman]N,gw+pos
+gi,reed,N,137,gi[reed],gi[reed]N,gw+pos
+tah,to add,V,135,tah[add],tah[add]V/t,gw
+szeg12,brick(work),N,134,szeg[brick],šeg[brick]N,gw+pos
+szir3,song,N,134,szir[song],šir[song]N,gw+pos
+di,(law)suit,N,134,did[lawsuit],did[lawsuit]N,override
+kug,precious metal,N,134,kug[metal],kug[metal]N,gw+pos
+dul,to cover (together),V,131,dul[cover],dul[cover]V/t,gw
+u3,and,C,130,u[and],u[and]CNJ,gw
+sig7,to be green,V,129,sissig[green],sissig[green]V/i,override
+kar,to flee,V,129,kar[flee],kar[flee]V/i,gw
+amar,calf,N,129,amar[young],amar[young]N,pos
+dumu-zid,Dumuzid,DN,129,Dumuzid[1],Dumuzid[1]DN,pos
+a-nir,lament,N,128,anir[lament],anir[lament]N,gw+pos
+al,hoe,N,127,al[hoe],al[hoe]N,gw+pos
+sukkal,minister,N,126,sukkal[secretary],sukkal[secretary]N,pos
+aratta,Aratta,SN,126,Aratta[1],Aratta[1]GN,cf-only
+dub2,to tremble,V,125,dub[tremble],dub[tremble]V/t,gw
+sig,to be low,V,124,sig[weak],sig[weak]V/i,gw
+ni2,self,N,124,ni[self],ni[self]RP,gw
+kig2,to seek,V,123,kig[seek],kiŋ[seek]V/t,gw
+i,to bring out,V,122,e[leave],e[leave]V/i,override
+lul,to be false,V,120,lul[false],lul[false]V/i,gw
+erin,cedar,N,120,erin[people],erin[people]N,pos
+kul-aba,Kulaba,SN,119,Kulaba[1],Kulaba[1]SN,pos
+bad,to open,V,119,bad[open],bad[open]V/t,gw
+u6,wonder,N,116,u[grass],u[grass]N,pos
+gana2,field,N,116,gana[field],gana[field]N,gw+pos
+masz2,(kid) goat,N,115,masz[goat],maš[goat]N,gw+pos
+re,that,PD,114,re[that],re[that]DP,gw
+bur2,to release,V,114,bur[spread],bur[spread]V/t,gw
+ad,voice,N,114,ad[voice],ad[voice]N,gw+pos
+nin-gir2-su,Ningirsu,DN,114,Ningirsuk[1],Ninŋirsuk[1]DN,pos
+gu,(flax) thread,N,113,gu[neck],gu[neck]N,pos
+gun3,to be multicoloured,V,113,gunu[speckled],gunu[speckled]V/i,gw
+gurusz,young man,N,113,gurusz[male],ŋuruš[male]N,pos
+kug-sig17,gold,N,112,kugsig[gold],kugsig[gold]N,gw+pos
+bad3,wall,N,112,bad[wall],bad[wall]N,gw+pos
+lal3,syrup,N,112,lal[syrup],lal[syrup]N,gw+pos
+i-lu,(sad) song,N,110,ilu[lament],ilu[lament]N,pos
+usz2,to die,V,110,usz[die],uš[die]V/i,gw
+ur,dog,N,109,ur[dog],ur[dog]N,gw+pos
+gam,to bow down,V,109,gurum[bow],gurum[bow]V/i,override
+kasz,beer,N,108,kasz[beer],kaš[beer]N,gw+pos
+nir-gal2,authoritative,AJ,107,nirgal[authoritative],nirŋal[authoritative]AJ,gw+pos
+su-ub,to rub,V,105,sub[rub],sub[rub]V/t,gw
+erin2,group of people,N,105,erin[people],erin[people]N,gw+pos
+gisz-gi4-gal2,composition-division,N,105,geszgigal[notation],ŋešgiŋal[notation]N,pos
+giri17,nose,N,103,giri[foot],ŋiri[foot]N,pos
+numun,seed,N,103,numun[seed],numun[seed]N,gw+pos
+sza4,verb part of multiword verb,V,103,sza[_],ša[cvve]V/t,cf-only
+izi,fire,N,102,izi[fire],izi[fire]N,gw+pos
+ki-nu2,sleeping quarter,N,101,kinud[bedroom],kinud[bedroom]N,pos
+en3,noun part of multiword verb,N,101,en[lord],en[lord]N,pos
+nig2-nam,anything,PD,100,nignam[anything],niŋnam[anything]N,gw
+zalag,to be shining,V,100,zalag[shine],zalag[shine]V/i,cf-only
+gilgamesz2,Gilgamesz,DN,100,Gilgamesz[1],Gilgameš[1]DN,pos
+galam,to be skilful,V,98,galam[skilful],galam[skilful]V/i,gw
+tab,to be parallel,V,98,tab[double],tab[double]V/t,cf-only
+rig7,to bestow,V,98,rig[donate],rig[donate]V/t,cf-only
+nam-en,high (priestly) office,N,97,namen[priesthood],namen[priesthood]N,pos
+dugud,to be heavy,V,96,dugud[heavy],dugud[heavy]V/i,gw
+kig2,work,N,96,kig[work],kiŋ[work]N,gw+pos
+musz3,face,N,96,musz[face],muš[face]N,gw+pos
+dub,to heap up,V,95,dub[heap],dub[heap]V/t,gw
+sa4,to call,V,95,sze[call],še[call by name]V/t,override
+ur-namma,Ur-Namma,RN,95,Urnamma[1],Urnamma[1]RN,pos
+gidru,sceptre,N,93,gidru[scepter],ŋidru[scepter]N,pos
+ki-ru-gu2,composition-division,N,93,kirugu[notation],kirugu[notation]N,pos
+nam-lu2-ulu3,humanity,N,92,namlulu[humanity],namlulu[humanity]N,gw+pos
+me-te,(fitting) attribute,N,91,mete[appropriate_thing],mete[appropriate thing]N,pos
+lamma,guardian deity,DN,91,lammar[1],lammar[deity]N,gw
+gal2,to open,V,91,gal[open],ŋal[open]V/t,gw
+gu-za,chair,N,91,guza[chair],guza[chair]N,gw+pos
+ugu,to give birth,V,91,ugu[bear],ugu[bear]V/t,gw
+tum2,to be suitable,V,89,tum[suitable],tum[suitable]V/i,gw
+nam-mah,majesty,N,89,nammah[greatness],nammah[greatness]N,pos
+in-nin,mistress,N,88,innin[lady],innin[lady]N,pos
+ma2-gur8,processional boat,N,88,magur[barge],magur[barge]N,pos
+ma-da,land,N,88,mada[land],mada[land]N,gw+pos
+uru16,to be towering,V,87,urun[exalted],urun[exalted]V/i,override
+na-me,any,PD,87,name[any],name[any]AJ,gw
+eme,tongue,N,87,eme[tongue],eme[tongue]N,gw+pos
+szudu3,prayer,N,86,szudu[handcuffs],šudu[handcuffs]N,pos
+ensi2,(city) ruler,N,86,ensik[ruler],ensik[ruler]N,gw+pos
+eger,back,N,85,egir[back],egir[back]N,gw+pos
+lil2,ghost,N,85,lil[ghost],lil[ghost]N,gw+pos
+ne-en,this,PD,84,nen[this],nen[this]DP,gw
+im,clay,N,84,im[clay],im[clay]N,gw+pos
+ansze,donkey,N,84,ansze[equid],anše[equid]N,pos
+ul,distant time,N,83,ul[distant],ul[distant]V/i,gw
+sed4,to be cold,V,83,sed[cold],sed[cold]V/i,gw
+na,advice,N,83,na[_],na[cvne]N,pos
+bur12,to tear out,V,82,bur[tear],bur[tear]V/t,gw
+gisz3,penis,N,82,gesz[penis],ŋeš[penis]N,gw+pos
+nin-gal,Ningal,DN,82,Ningal[1],Ningal[1]DN,pos
+gisz-hur,design,N,82,geszhur[plan],ŋešhur[plan]N,pos
+dadag,to be bright,V,81,dadag[bright],dadag[bright]V/i,gw
+nin-tur5,Nintur,DN,81,Nintur[1],Nintur[1]DN,pos
+du6,(ruin) mound,N,81,dud[mound],dud[mound]N,gw+pos
+na4,stone,N,80,na[stone],na[stone]N,gw+pos
+dub3,knee,N,80,dub[knee],dub[knee]N,gw+pos
+a-na,what(ever),PD,80,ana[what],ana[what?]QP,gw
+geme2,female slave,N,80,geme[worker],geme[worker]N,pos
+sur,to drip,V,79,sur[press],sur[press]V/t,cf-only
+u8,ewe,N,79,u[ewe],u[ewe]N,gw+pos
+engar,farmer,N,79,engar[farmer],engar[farmer]N,gw+pos
+szesz2,to weep,V,79,szesz[weep],šeš[weep]V/t,gw
+lugal-ban3-da,Lugalbanda,DN,78,Lugalbanda[1],Lugalbanda[1]DN,pos
+nam-ur-sag,heroism,N,78,namursag[heroism],namursaŋ[heroism]N,gw+pos
+a-ra-zu,supplication,N,78,arazu[supplication],arazu[supplication]N,gw+pos
+nansze,Nansze,DN,77,Nansze[1],Nanše[1]DN,pos
+szu-luh,ritual cleansing,N,77,szuluh[cleansing],šuluh[cleansing]N,gw+pos
+hug,to hire,V,77,hug[hire],huŋ[hire]V/t,gw
+bal,term (in office),N,77,bal[stone],bal[stone]N,pos
+nam-nun,princeliness,N,77,namnun[magnificence],namnun[magnificence]N,pos
+ha-lam,to be lost,V,76,halam[forsake],halam[forsake]V/t,cf-only
+sila,street,N,76,sila[street],sila[street]N,gw+pos
+lu2-ulu3,person,N,75,lulu[man],lulu[man]N,pos
+du7,to push,V,75,du[push],du[push]V/t,gw
+nisaba,Nisaba,DN,75,Nisabak[1],Nisabak[1]DN,pos
+ulu3,south wind (storm),N,75,ulu[wind],ulu[wind]N,gw+pos
+isz-me-da-gan,Iszme-Dagan,RN,75,Iszmedagan[1],Išmedagan[1]RN,pos
+kaskal,(high)way,N,74,kaskal[way],kaskal[way]N,gw+pos
+sag-ki,forehead,N,74,sagki[forehead],saŋki[forehead]N,gw+pos
+babbar,white,AJ,74,babbar[white],babbar[white]V/i,gw
+a-ma-ru,flood,N,73,amaru[flood],amaru[flood]N,gw+pos
+me-a,where,AV,73,mea[where],mea[where?]QP,gw
+ezen,festival,N,73,ezem[festival],ezem[festival]N,override
+sar,to run,V,73,sar[run],sar[run]V/i,gw
+gu5-li,friend,N,73,guli[friend],guli[friend]N,gw+pos
+dar,to split,V,72,dar[split],dar[split]V/t,gw
+da,side,N,72,dag[side],dag[side]N,gw+pos
+gisz-gi,reedbed,N,71,geszgi[thicket],ŋešgi[thicket]N,pos
+ba-u2,Bau,DN,71,Bau[1],Bau[1]DN,pos
+kar,quay,N,71,kar[harbor],kar[harbor]N,pos
+ul,to swell (with joy),V,71,ul[swell],ul[swell]V/i,gw
+ten,to extinguish,V,71,ten[cool],ten[cool]V/i,cf-only
+garza,rite,N,71,garza[rites],ŋarza[rites]N,pos
+aga,crown,N,70,aga[tiara],aga[tiara]N,pos
+men,diadem,N,69,men[tiara],men[tiara]N,pos
+gesztin,grape (wine),N,69,gesztin[vine],ŋeštin[vine]N,pos
+si-il,to split apart,V,69,sil[split],sil[split]V/t,gw
+tir,forest,N,69,tir[forest],tir[forest]N,gw+pos
+unu2,(dining) hall,N,68,unu[dwelling],unu[dwelling]N,pos
+sag2,to scatter,V,68,sag[scatter],sag[scatter]V/t,gw
+szeg11,loud noise,N,68,szeg[brick],šeg[brick]N,pos
+ur5,liver,N,68,ur[liver],ur[liver]N,gw+pos
+nig2-gig,abomination,N,68,niggig[bad_thing],niŋgig[bad thing]N,pos
+nig2-gur11,possessions,N,67,niggur[property],niŋgur[property]N,pos
+ur-mah,lion,N,67,urmah[lion],urmah[lion]N,gw+pos
+kan4,gate,N,67,kan[gate],kan[gate]N,gw+pos
+musz3,flat space,N,67,musz[space],muš[space]N,gw+pos
+gur4,to be thick,V,66,gur[thick],gur[thick]V/i,gw
+ugu,skull,N,66,ugu[skull],ugu[skull]N,gw+pos
+gaz,to strike (dead),V,66,gaz[kill],gaz[kill]V/t,cf-only
+arad,slave,N,66,arad[slave],arad[slave]N,gw+pos
+nu-u8-gig,high-status woman,N,65,nugig[priestess],nugig[priestess]N,pos
+ad-da,father,N,65,adda[father],adda[father]N,gw+pos
+abula,(city) gate,N,65,abula[gate],abula[gate]N,gw+pos
+gal5-la2,type of demon,N,65,galla[policeman],galla[policeman]N,pos
+musz,snake,N,64,musz[snake],muš[snake]N,gw+pos
+nu-nam-nir,Nunamnir,DN,64,Nunamnir[1],Nunamnir[1]DN,pos
+kig2-gi4-a,messenger,N,64,kiggia[messenger],kiŋgia[messenger]N,gw+pos
+mul,to radiate,V,63,mul[shine],mul[shine]V/i,override
+a-na-asz,why,AV,63,anasz[why],anaš[why?]QP,gw
+szim,aromatic (fragrance),N,63,szim[aromatics],šim[aromatics]N,pos
+gi6-par4,cloister,N,63,gipar[cloister],ŋipar[cloister]N,gw+pos
+dag,to roam around,V,63,dag[roam_around],dag[roam around]V/i,gw
+gu3-de2-a,Gudea,RN,63,Gudea[1],Gudea[1]RN,pos
+siki,hair,N,62,siki[hair],siki[hair]N,gw+pos
+kisal,courtyard,N,62,kisal[courtyard],kisal[courtyard]N,gw+pos
+he2-du7,(fitting) ornament,N,61,hedu[ornament],hedu[ornament]N,gw+pos
+al,desire,N,61,al[hoe],al[hoe]N,pos
+i3-ne-esz2,now,AV,61,inesz[now],ineš[now]MA,gw
+ur4,to collect,V,61,ur[pluck],ur[pluck]V/t,cf-only
+ezina2,Ezina,DN,61,Ezina[1],Ezina[1]DN,pos
+banszur,(offering) table,N,61,banszur[table],banšur[table]N,gw+pos
+du14,discord,N,61,du[platform],du[platform]N,pos
+ig,door,N,61,ig[door],ig[door]N,gw+pos
+anzud,Anzud,DN,61,Anzud[1],Anzud[1]DN,pos
+dalla,to be bright,V,61,dalla[bright],dalla[bright]V/i,gw
+nam-he2,abundance,N,60,namhe[abundance],namhe[abundance]N,gw+pos
+nir,authority,N,60,nir[lord],nir[lord]N,pos
+ambar,marsh,N,60,ambar[reed-bed],ambar[reed-bed]N,pos
+kasz4,to run,V,60,kasz[run],kaš[run]V/i,gw
+sal,to be thin,V,60,sal[thin],sal[thin]V/i,gw
+hur,to scratch,V,60,hur[scratch],hur[scratch]V/t,gw
+e2-ninnu,E-ninnu,TN,60,Eninnu[1],Eninnu[1]TN,pos
+uszumgal,type of serpent,N,59,uszumgal[dragon],ušumgal[dragon]N,pos
+sze,to agree,V,59,szeg[agree],šeg[agree]V/i,gw
+szu-suen,Szu-Suen,RN,58,Szusuen[1],Šusuen[1]RN,pos
+nar,musician,N,58,nar[musician],nar[musician]N,gw+pos
+ne,noun part of multiword verb,N,58,ne[_],ne[cvne]N,pos
+pesz,to be thick,V,58,pesz[thick],peš[thick]V/i,gw
+kurun,type of beer,N,58,kurun[beer],kurun[beer]N,gw+pos
+en-nu-ug3,guard,N,58,ennug[imprisonment],ennuŋ[imprisonment]N,pos
+ur3,to drag,V,58,ur[drag],ur[drag]V/t,gw
+har-ra-an,route,N,58,harran[route],harran[route]N,gw+pos
+tukum-bi,if,C,58,tukumbi[if],tukumbi[if]CNJ,gw
+alan,statue,N,58,alan[image],alan[image]N,pos
+lagasz,Lagasz,SN,58,Lagasz[1],Lagaš[1]SN,pos
+sila4,lamb,N,57,sila[lamb],sila[lamb]N,gw+pos
+kiri6,orchard,N,57,kiri[orchard],kiri[orchard]N,gw+pos
+idigna,Tigris,WN,57,Idigna[1],Idigna[1]WN,pos
+ur-gir15,domestic dog,N,56,urgir[dog],urgir[dog]N,gw+pos
+nunuz,egg,N,56,nunuz[egg],nunuz[egg]N,gw+pos
+nergal,Nergal,DN,56,Nergal[1],Nergal[1]DN,pos
+erim2,enemy,N,55,erim[enemy],erim[enemy]N,gw+pos
+esz-bar,decision,N,55,eszbar[decision],ešbar[decision]N,gw+pos
+usu,strength,N,55,usu[strength],usu[strength]N,gw+pos
+gud3,nest,N,55,gud[nest],gud[nest]N,gw+pos
+kar2,to blow,V,55,kar[blow],kar[blow]V/i,gw
+mur10,to dress,V,55,mur[dress],mur[dress]V/i,gw
+tu5,to wash,V,54,tu[_],tu[cvve]V/t,cf-only
+bulug3,to flourish,V,54,bulug[grow],buluŋ[grow]V/t,cf-only
+rib,to be outstanding,V,54,rib[surpassing],rib[surpassing]V/i,cf-only
+gissu,(protective) shade,N,53,gissu[shade],ŋissu[shade]N,gw+pos
+suh3,to blur,V,53,suh[confuse],suh[confuse]V/t,cf-only
+tigi,type of instrument and composition,N,53,tigi[musician],tigi[musician]N,pos
+gaba-ri,equal,N,53,gabari[copy],gabari[copy]N,pos
+dal,to fly,V,53,dal[fly],dal[fly]V/i,gw
+sug4,to be full,V,52,sug[full],sug[full]V/i,gw
+en-te-en,winter,N,52,enten[winter],enten[winter]N,gw+pos
+e-ne,game,N,51,enedi[game],enedi[game]N,gw+pos
+a-gin7,type of manner adverbial,AV,51,agin[thus],agin[thus]N,override
+e2-kisz-nu-gal2,E-kisz-nu-gal,TN,51,Ekisznugal[1],Ekišnuŋal[1]TN,pos
+nin-sumun2,Ninsumun,DN,51,Ninsumunak[1],Ninsumunak[1]DN,pos
+en3-du,song,N,50,endu[song],endu[song]N,gw+pos
+a-gar3,meadow,N,50,agar[meadow],agar[meadow]N,gw+pos
+absin3,furrow,N,50,absin[furrow],absin[furrow]N,gw+pos
+dub-sar,scribe,N,50,dubsar[scribe],dubsar[scribe]N,gw+pos
+giszkim,sign,N,50,geszkim[sign],ŋeškim[sign]N,gw+pos
+su,to sink,V,50,su[sink],su[sink]V/t,gw
+szuba,agate?,N,49,szuba[stone],šuba[stone]N,pos
+gal4-la,female genitals,N,49,galla[policeman],galla[policeman]N,pos
+nam-tar,destiny,N,49,namtar[fate],namtar[fate]N,pos
+a-gi6,flooding,N,49,agi[wave],aŋi[wave]N,pos
+iszkur,Iszkur,DN,49,Iszkur[1],Iškur[1]DN,pos
+ban3-da,junior,AJ,48,banda[junior],banda[junior]V/i,gw
+suh10,crown,N,48,suh[crown],suh[crown]N,gw+pos
+ka5-a,fox,N,48,kaa[fox],kaʾa[fox]N,gw+pos
+szid,to count,V,48,szid[count],šid[count]V/t,gw
+ar2,praise,N,48,ar[praise],ar[praise]N,gw+pos
+sig9,to be silent,V,48,sig[put],sig[put]V/t,cf-only
+nam-nin,ladyship,N,48,namnin[ladyship],namnin[ladyship]N,gw+pos
+nig2-si-sa2,justice,N,48,nigsisa[justice],niŋsisa[justice]N,gw+pos
+di4-di4,to be small,V,47,didi[single],didi[single]V/i,cf-only
+urud,copper,N,47,urud[copper],urud[copper]N,gw+pos
+isimud,Isimud,DN,47,Isimud[1],Isimud[1]DN,pos
+ud5,(nanny) goat,N,47,ud[sun],ud[sun]N,pos
+sun4,beard,N,47,sum[beard],sum[beard]N,override
+bur,type of bowl,N,47,bur[bowl],bur[bowl]N,gw+pos
+usz2,gore,N,47,usz[blood],uš[blood]N,pos
+a-ra2,way,N,47,ara[times],ara[times]N,pos
+u3,sleep,N,46,u[sleep],u[sleep]N,gw+pos
+dub,tablet,N,45,dub[tablet],dub[tablet]N,gw+pos
+gun2,weight measure (load),N,45,gun[load],gun[load]N,gw+pos
+ku,to lay down,V,45,ku[place],ku[place]V/t,cf-only
+igi-nim,upper land,N,45,iginim[land],iginim[land]N,gw+pos
+apin,plough,N,45,apin[plow],apin[plow]N,pos
+ka-asz,decision,N,45,kasz[decision],kaš[decision]N,gw+pos
+nuska,Nuska,DN,45,Nuska[1],Nuska[1]DN,pos
+nig2-erim2,fraudulent action,N,45,nigerim[evil],niŋerim[evil]N,pos
+da-ri2,eternal,AJ,45,dari[eternal],dari[eternal]V/i,gw
+kesz3,Kesz,SN,45,Kesz[1],Keš[1]SN,pos
+e2-me-esz,summer,N,45,emesz[summer],emeš[summer]N,gw+pos
+me-tesz2,praise,N,44,metesz[praise],meteš[praise]N,gw+pos
+sa,sinew,N,44,sa[sinew],sa[sinew]N,gw+pos
+suhusz,foundation,N,44,suhusz[foundation],suhuš[foundation]N,gw+pos
+pe-el,to defile,V,44,pel[defile],pel[defile]V/t,gw
+isin2,Isin,SN,44,Isin[1],Isin[1]SN,pos
+tur5,to be ill,V,44,tur[ill],tur[ill]V/i,gw
+dim2-ma,reasoning,N,44,dimma[thought],dimma[thought]N,pos
+li-pi2-it-esz4-tar2,Lipit-Esztar,RN,44,Lipitesztar[1],Lipiteštar[1]RN,pos
+ur-nin-urta,Ur-Ninurta,RN,44,Urninurta[1],Urninurta[1]RN,pos
+an-szag4,interior of heaven,N,43,anszag[~heaven],anšag[~heaven]N,gw+pos
+buru14,harvest (time),N,43,buru[harvest],buru[harvest]N,gw+pos
+szeg3,to rain,V,43,szeg[rain],šeŋ[rain]V/i,gw
+sumur,to be angry,V,43,sumur[angry],sumur[angry]V/i,gw
+gibil,to be new,V,43,gibil[new],gibil[new]V/i,gw
+nesag,(first-fruit) offering,N,43,nesag[offering],nesaŋ[offering]N,gw+pos
+tum9,wind,N,43,tumu[wind],tumu[wind]N,gw+pos
+balag,type of instrument and composition,N,42,balag[instrument],balaŋ[instrument]N,gw+pos
+nu-dim2-mud,Nudimmud,DN,42,Nudimmud[1],Nudimmud[1]DN,pos
+szakir3,churn,N,42,szakir[churn],šakir[churn]N,gw+pos
+abzu,Abzu,TN,42,Abzu[1],Abzu[1]TN,pos
+kun,tail,N,42,kun[tail],kun[tail]N,gw+pos
+duru5,to be wet,V,42,duru[wet],duru[wet]V/i,gw
+gi-rin,blossom,N,42,girin[carnelian],girin[carnelian]N,pos
+u2-gu,noun part of multiword verb,N,42,ugu[skull],ugu[skull]N,pos
+pa5,canal,N,41,par[canal],par[canal]N,gw+pos
+e2-mi2,woman's estate,N,41,emi[household],emi[household]N,pos
+im,rain(storm),N,41,im[rain],im[rain]N,gw+pos
+ul4,to hasten,V,41,ul[hasten],ul[hasten]V/i,gw
+luh,to clean,V,41,luh[clean],luh[clean]V/t,gw
+ub,corner,N,41,ub[corner],ub[corner]N,gw+pos
+in,abuse,N,41,in[abuse],in[abuse]N,gw+pos
+elam,Elam,GN,40,Elam[1],Elam[1]GN,pos
+kug-babbar,silver,N,40,kugbabbar[silver],kugbabbar[silver]N,gw+pos
+ab,sea,N,40,ab[sea],ab[sea]N,gw+pos
+umusz,(fore)thought,N,40,umusz[planning],umuš[planning]N,pos
+umbin,horny outgrowth,N,40,umbin[nail],umbin[nail]N,pos
+nam-tag,sin,N,40,namtaga[sin],namtaga[sin]N,gw+pos
+um-ma,experienced woman,N,39,umma[old_woman],umma[old woman]N,gw+pos
+ab-ba,father,N,39,abba[father],abba[father]N,gw+pos
+gada,linen (fibre),N,39,gada[flax],gada[flax]N,pos
+huluh,to be frightened,V,39,huluh[frightened],huluh[frightened]V/i,gw
+zar,sheaf,N,39,zar[sheaf],zar[sheaf]N,gw+pos
+nam-sipad,shepherd's craft,N,39,namsipad[shepherdship],namsipad[shepherdship]N,pos
+ki-ur3,Ki-ur,TN,39,Kiur[1],Kiʾur[1]TN,pos
+kug-zu,wise,AJ,39,kugzu[wise],kugzu[wise]AJ,gw+pos
+a2-tah,helper,N,39,atah[helper],atah[helper]N,gw+pos
+asz2,curse,N,38,asz[curse],aš[curse]N,gw+pos
+ba-al,to dig,V,38,bal[dig],bal[dig]V/t,gw
+szen,combat,N,38,szen[battle],šen[battle]N,pos
+gi16-sa,(everlasting) treasure,N,38,gisal[rudder],ŋisal[rudder]N,pos
+gisz-nu2,bed,N,38,gesznu[light],ŋešnu[light]N,pos
+lu2-erim2,enemy,N,38,luerim[evildoer],luʾerim[evildoer]N,pos
+giri2,blade,N,38,giri[foot],ŋiri[foot]N,pos
+kisz,Kisz,SN,38,Kisz[1],Kiš[1]SN,pos
+a-ga-de3,Agade,SN,38,Agade[1],Agade[1]SN,pos
+sar,to write,V,38,sar[write],sar[write]V/t,gw
+an-ur2,horizon,N,37,anur[horizon],anur[horizon]N,gw+pos
+gurun,fruit,N,37,gurun[fruit],gurun[fruit]N,gw+pos
+temen,foundation,N,37,temen[foundation],temen[foundation]N,gw+pos
+dilmun,Dilmun,GN,37,Dilmun[1],Dilmun[1]GN,pos
+pu2,(water) hole,N,37,pu[well],pu[well]N,pos
+eg2,embankment,N,37,eg[levee],eg[levee]N,pos
+gizzal,hearing,N,37,gizzal[ear],ŋizzal[ear]N,pos
+a-da-min3,contest,N,37,adamin[contest],adamin[contest]N,gw+pos
+ne3,strength,N,37,ne[strength],ne[strength]N,gw+pos
+er9,to be mighty,V,37,ir[mighty],ir[mighty]AJ,override
+nin-szubur,Ninszubur,DN,37,Ninszubur[1],Ninšubur[1]DN,pos
+ugnim,troops,N,37,ugnim[army],ugnim[army]N,pos
+i3-du8,doorkeeper,N,37,idu[doorkeeper],idu[doorkeeper]N,gw+pos
+zid2,flour,N,37,zid[flour],zid[flour]N,gw+pos
+ma-mu2,dream,N,37,mamud[dream],mamud[dream]N,gw+pos
+nanna-suen,Nanna-Suen,DN,37,Nannasuen[1],Nannasuen[1]DN,pos
+a2-sag3,Asag,DN,37,Asag[1],Asag[1]DN,pos
+en,high priest(ess),N,37,en[priest],en[priest]N,gw+pos
+gabu2,left (side),N,36,gabus[shepherd],gabus[shepherd]N,pos
+hal,to divide out,V,36,hal[divide],hal[divide]V/t,gw
+ki-gub,location,N,36,kigub[station],kigub[station]N,pos
+sumun,to be old,V,36,sumun[old],sumun[old]V/i,gw
+sag-kal,foremost,AJ,36,sagkal[foremost],saŋkal[foremost]AJ,gw+pos
+ukur3,to be poor,V,36,ukur[poor],ukur[poor]V/i,gw
+lum,to thrive,V,35,lum[fruit],lum[fruit]V/i,cf-only
+mesz3,type of tree,N,35,mesz[penis],meš[penis]N,pos
+masz2-ansze,animals,N,35,maszansze[animals],mašanše[animals]N,gw+pos
+gag,peg,N,35,gag[nail],gag[nail]N,pos
+arhusz,compassion,N,35,arhusz[womb],arhuš[womb]N,pos
+szag4-gar,hunger,N,35,szagar[starvation],šaŋar[starvation]N,pos
+hi,to mix up,V,34,hi[mix],hi[mix]V/t,gw
+a-ab-ba,sea(water),N,34,abba[father],abba[father]N,pos
+nin-mah,Ninmah,DN,34,Ninmah[1],Ninmah[1]DN,pos
+suhur,type of carp,N,34,suhur[carp],suhur[carp]N,gw+pos
+nig2-gen6-na,constancy,N,34,niggina[truth],niŋgina[truth]N,pos
+rab3,shackle,N,34,raba[clamp],raba[clamp]N,pos
+kadra,greeting gift,N,34,kadra[gift],kadra[gift]N,gw+pos
+gigir,chariot,N,34,gigir[chariot],gigir[chariot]N,gw+pos
+a2-dam,habitation,N,34,adam[habitation],adam[habitation]N,gw+pos
+szah2,pig,N,33,szah[pig],šah[pig]N,gw+pos
+ur3,roof,N,33,ur[roof],ur[roof]N,gw+pos
+li,fine,AJ,33,li[press],li[press]V/t,cf-only
+lu2-tur,child,N,33,lutur[child],lutur[child]N,gw+pos
+dumu-sag,first-born (child),N,33,dumusag[first-born],dumusaŋ[first-born]N,gw+pos
+gu-nu,flax,N,33,gunu[_],gunu[~barley]AJ,override
+u2-a,provisioner,N,33,ua[provisioner],ua[provisioner]N,gw+pos
+gal-an-zu,wise,AJ,33,galanzu[wise],galanzu[wise]AJ,gw+pos
+nim,upper (land),N,33,nim[lightning],nim[lightning]N,pos
+guru5,to cut down,V,33,gurusz[cut],guruš[cut]V/t,gw
+la,plenty,N,33,lala[plenty],lala[plenty]N,override
+sug,marsh,N,33,sug[marsh],sug[marsh]N,gw+pos
+galga,reason,N,33,galga[forethought],ŋalga[forethought]N,pos
+en-ki-du10,Enkidu,PN,33,Enkidu[1],Enkidu[1]PN,pos
+ki-ur3,foundation,N,32,kiur[foundation],kiʾur[foundation]N,gw+pos
+mul-an,heavenly star,N,32,mulan[star],mulan[star]N,gw+pos
+zu2-lum,date,N,32,zulum[date],zulum[date]N,gw+pos
+nig2-ba,gift,N,32,nigba[gift],niŋba[gift]N,gw+pos
+engur,subterranean water,N,32,engur[waters],engur[waters]N,pos
+dusu,earth-carrying basket,N,32,dusu[equid],dusu[equid]N,pos
+numun2,alfalfa,N,32,numun[seed],numun[seed]N,pos
+ha-szu-ur2,type of cypress,N,32,haszur[tree],hašur[tree]N,pos
+zabar,bronze,N,32,zabar[bronze],zabar[bronze]N,gw+pos
+esz2,rope,N,32,esz[rope],eš[rope]N,gw+pos
+a-da-ab,type of drum and composition,N,32,adab[drum],adab[drum]N,gw+pos
+za,to make noise,V,32,za[_],za[cvve]V/t,cf-only
+mul,star,N,32,mul[star],mul[star]N,gw+pos
+kusz,skin,N,32,kusz[skin],kuš[skin]N,gw+pos
+a-na-gin7,how,AV,32,anagin[how],anagin[how?]QP,gw
+ga2-la,noun part of multiword verb,N,32,gala[vulva],gala[vulva]N,pos
+igi-gal2,wise,AJ,32,igigal[wise],igiŋal[wise]AJ,gw+pos
+bal-bal-e,type of composition,N,32,balbale[subscript],balbale[subscript]N,pos
+murub4,middle,N,31,murub[middle],murub[middle]N,gw+pos
+taszkarin,box tree,N,31,taszkarin[boxwood],taškarin[boxwood]N,pos
+ki-szar2,totality,N,31,kiszar[earth],kišar[earth]N,pos
+ubur,breast,N,31,ubur[breast],ubur[breast]N,gw+pos
+i-si-isz,tears (of joy),N,31,isisz[tears],isiš[tears]N,gw+pos
+szita2,type of weapon,N,31,szita[weapon],šita[weapon]N,gw+pos
+ib2,to be furious,V,31,ib[angry],ib[angry]V/i,cf-only
+pu2-kiri6,orchard,N,31,pukiri[orchard],pukiri[orchard]N,gw+pos
+u3-na,designation of night,N,31,giunak[night],ŋiʾunak[night]N,override
+dur3,young donkey,N,31,dur[donkey],dur[donkey]N,gw+pos
+e-sir2,sandal,N,31,esir[shoe],esir[shoe]N,pos
+en-me-er-kar2,Enmerkar,RN,31,Enmerkar[1],Enmerkar[1]RN,pos
+sud-ag2,brilliance,N,31,sudag[material],sudaŋ[material]N,pos
+urasz,Urasz,DN,30,Urasz[1],Uraš[1]DN,pos
+guru7,(grain) heap,N,30,guru[store],guru[store]N,pos
+usz,foundation,N,30,usz[foundation],uš[foundation]N,gw+pos
+nundum,lip,N,30,nundum[lip],nundum[lip]N,gw+pos
+erim3,storehouse,N,30,erim[enemy],erim[enemy]N,pos
+gig4,weight measure,N,30,gig[unit],giŋ[unit]N,pos
+u3-sa2,sleep,N,30,usag[sleep],usag[sleep]N,gw+pos
+sa,net,N,30,sa[net],sa[net]N,gw+pos
+sun5,to be humble,V,30,sun[humble],sun[humble]V/i,gw
+gir2,to flash,V,30,gir[flash],ŋir[flash]V/i,gw
+szuba,shining,AJ,29,szuba[multicoloured],šuba[multicoloured]V/i,cf-only
+barag2,to spread out,V,29,barag[spread],barag[spread]V/t,gw
+nin-a-zu,Ninazu,DN,29,Ninazu[1],Ninazu[1]DN,pos
+lipisz,inner body,N,29,lipisz[innards],lipiš[innards]N,pos
+a2-sze,now,AV,29,asze[now],aše[now]N,gw
+szibir,shepherd's crook,N,29,szibir[staff],šibir[staff]N,pos
+sug4,to be empty,V,29,sug[empty],sug[empty]V/i,gw
+ga2,house(hold),N,29,ga[house],ŋa[house]N,gw+pos
+i3-nun,clarified butter,N,29,inun[ghee],inun[ghee]N,pos
+sukud,to be high,V,29,sukud[height],sukud[height]N,override
+sze,groan,N,29,sze[barley],še[barley]N,pos
+dug,pot,N,29,dug[pot],dug[pot]N,gw+pos
+ru-gu2,to face,V,29,rugu[withstand],rugu[withstand]V/t,cf-only
+ud-sakar,crescent (moon),N,29,udsakar[moon],udsakar[moon]N,gw+pos
+sumun2,wild cow,N,29,sumun[cow],sumun[cow]N,gw+pos
+asila,rejoicing,N,29,asilala[joy],asilala[joy]N,pos
+uszum,type of snake,N,28,uszum[snake],ušum[snake]N,gw+pos
+me-ta,type of time and place adverbial,AV,28,meta[_],meta[whence?]QP,override
+gug,cornelian,N,28,gug[carnelian],gug[carnelian]N,pos
+murgu,back,N,28,murgu[shoulder],murgu[shoulder]N,pos
+di-kud,judge,N,28,dikud[judge],dikud[judge]N,gw+pos
+du12,to perform (music),V,28,du[build],du[build]V/t,cf-only
+pesz10,bank,N,28,pesz[fig],peš[fig]N,pos
+su3,to sprinkle,V,28,su[sprinkle],su[sprinkle]V/t,gw
+tuku4,to shake,V,27,tuku[acquire],tuku[acquire]V/t,cf-only
+sze-er-zid,radiance,N,27,szerzid[radiance],šerzid[radiance]N,gw+pos
+su-lim,(awesome) radiance,N,27,sulim[radiance],sulim[radiance]N,gw+pos
+hasz2,thigh,N,27,hasz[thigh],haš[thigh]N,gw+pos
+kig2-sig,late afternoon meal,N,27,kigsig[meal],kiŋsig[meal]N,gw+pos
+mar-tu,Martu,EN,27,Martu[1],Martu[1]EN,pos
+ga-nam,moreover,AV,27,ganam[moreover],ganam[moreover]MA,gw
+gala,lament singer,N,27,gala[singer],gala[singer]N,gw+pos
+mir,north wind,N,27,mir[wind],mir[wind]N,gw+pos
+nu,not,NEG,27,nu[not],nu[not]V/i,gw
+mitum,type of weapon,N,27,mitum[weapon],mitum[weapon]N,gw+pos
+hur,ever,AV,27,hur[ever],hur[ever]AV,gw+pos
+nam-usz2,death,N,27,namusz[death],namuš[death]N,gw+pos
+pa-bil2-sag,Pabilsag,DN,27,Pabilsag[1],Pabilsaŋ[1]DN,pos
+ha-la,share,N,27,hala[share],hala[share]N,gw+pos
+isz-bi-er3-ra,Iszbi-Erra,RN,27,Iszbierra[1],Išbierra[1]RN,pos
+sa2,advice,N,26,sa[advice],sa[advice]N,gw+pos
+me-dim2,articulation,N,26,medim[limbs],medim[limbs]N,pos
+buru3,to penetrate,V,26,burud[perforate],burud[perforate]V/t,override
+tu11,to strike down,V,26,tub[strike],tub[strike]V/t,gw
+bulug,sharp object,N,26,bulug[needle],bulug[needle]N,pos
+ad6,corpse,N,26,ad[voice],ad[voice]N,pos
+gu2-erim2-gal2,hostile,AJ,26,guerimgal[hostile],guʾerimŋal[hostile]AJ,gw+pos
+ha-za,to hold,V,26,haza[hold],haza[hold]V/t,gw
+udug,type of demon,DN,26,udug[1],udug[demon]N,gw
+e2-gar8,wall,N,26,egar[wall],egar[wall]N,gw+pos
+a2-tuku,powerful,AJ,25,atuku[powerful],atuku[powerful]N,gw
+sze-er-ka-an,adornment,N,25,szerkan[ornament],šerkan[ornament]N,pos
+si-gar,clamp,N,25,sigar[bolt],siŋar[bolt]N,pos
+silig,to cease,V,25,silig[cease],silig[cease]V/t,gw
+nig2-me-gar,silence,N,25,nigmegar[silence],niŋmeŋar[silence]N,gw+pos
+masz-da3,gazelle,N,25,maszda[gazelle],mašda[gazelle]N,gw+pos
+a-ga,rear (chamber),N,25,aga[rear],aga[rear]N,gw+pos
+nam-digir,divinity,N,25,namdigir[divinity],namdiŋir[divinity]N,gw+pos
+uzu,flesh,N,25,uzu[flesh],uzu[flesh]N,gw+pos
+ummud,waterskin,N,25,ummud[waterskin],ummud[waterskin]N,gw+pos
+szag4-ne-sza4,intercession,N,25,szanesza[supplication],šaneša[supplication]N,pos
+gu-ti-um,Gutium,GN,25,Gutium[1],Gutium[1]GN,pos
+u18-ru,composition-division,N,25,uru[city],uru[city]N,pos
+bar-sud,composition-division,N,25,barsud[notation],barsud[notation]N,pos
+u3-ma,triumph,N,24,uma[triumph],uma[triumph]N,gw+pos
+un3,to be high,V,24,un[high],un[high]V/i,gw
+sis,to be bitter,V,24,sisa[fair],sisa[fair]AJ,cf-only
+nin-ka-si,Ninkasi,DN,24,Ninkasik[1],Ninkasik[1]DN,pos
+giszbun,(cult) meal,N,24,geszbun[meal],ŋešbun[meal]N,gw+pos
+sag-du,head,N,24,sagdu[head],saŋdu[head]N,gw+pos
+buru5,sparrow?,N,24,buru[sparrow],buru[sparrow]N,gw+pos
+mur,growl,N,24,mur[noise],mur[noise]N,pos
+gur21,shield,N,24,guru[shield],guru[shield]N,gw+pos
+mir,to rage,V,24,mir[angry],mir[angry]V/i,cf-only
+an-bar7,midday,N,24,anbar[mid-day],anbar[mid-day]N,pos
+gu4-ud,to jump on,V,24,gud[jump],gud[jump]V/t,gw
+szen,to be pure,V,24,szen[pure],šen[pure]V/i,gw
+dumu-gir15,citizen,N,24,dumugir[citizen],dumugir[citizen]N,gw+pos
+szukur2,ration,N,24,szukur[ration],šukur[ration]N,gw+pos
+a2-gal2,strong,AJ,23,agal[strong],aŋal[strong]AJ,gw+pos
+an-dul3,(protective) shade,N,23,andul[shade],andul[shade]N,gw+pos
+szeg3,rain,N,23,szeg[rain],šeŋ[rain]V/i,gw
+szudul,yoke,N,23,szudul[yoke],šudul[yoke]N,gw+pos
+u3-szub,brick mould,N,23,uszub[brick-mold],ušub[brick-mold]N,gw+pos
+szu-nir,(divine) standard,N,23,szunir[emblem],šunir[emblem]N,pos
+nisig,greenery,N,23,nisig[greenery],nisig[greenery]N,gw+pos
+sa2-dug4,regular offering,N,23,sadug[offerings],sadug[offerings]N,pos
+libir,to be old,V,23,libir[old],libir[old]V/i,gw
+i-gi4-in-zu,as it were,AV,23,iginzu[as_if],iginzu[as if]MA,gw
+alim,bison,N,22,alim[bison],alim[bison]N,gw+pos
+szeg9-bar,fallow deer?,N,22,szegbar[animal],šeŋbar[animal]N,pos
+szag4-tum2,meadow,N,22,szagtum[land],šagtum[land]N,pos
+a-esztub,carp(-filled) water,N,22,aesztub[flooding],aʾeštub[flooding]N,pos
+kug,to be shining,V,22,kug[pure],kug[pure]V/i,gw
+tesz2,pride,N,22,tesz[unity],teš[unity]N,pos
+ha-zi-in,type of axe,N,22,hazin[ax],hazin[ax]N,pos
+nam-szul,manliness,N,22,namszul[manhood],namšul[manhood]N,pos
+za,stone,N,22,za[bead],za[bead]N,pos
+szu-si,finger,N,22,szusi[finger],šusi[finger]N,gw+pos
+bir,to scatter,V,22,bir[scatter],bir[scatter]V/t,gw
+su4,to be red,V,22,su[red],su[red]V/i,gw
+erim2-du,wicked,AJ,22,erimdu[hostile],erimdu[hostile]N,override
+mas-su,leader,N,22,massu[leader],massu[leader]N,gw+pos
+gir4,oven,N,22,gir[oven],gir[oven]N,gw+pos
+an-zag,border of heaven,N,21,anzag[horizon],anzag[horizon]N,pos
+szembi2-zid,kohl,N,21,szembizida[kohl],šembizida[kohl]N,gw+pos
+nam-nir-gal2,authority,N,21,namnirgal[authority],namnirŋal[authority]N,gw+pos
+u5,pelican?,N,21,u[grass],u[grass]N,pos
+mah-di,illustrious,AJ,21,mahdi[exalted],mahdi[exalted]AJ,pos
+zi-gal2,living creature,N,21,zigal[living_things],ziŋal[living things]N,gw+pos
+ug,lion,N,21,ug[lion],ug[lion]N,gw+pos
+dungu,cloud,N,21,dungu[cloud],dungu[cloud]N,gw+pos
+szem3,type of drum,N,21,szem[drum],šem[drum]N,gw+pos
+ma-la,girlfriend,N,21,mala[boat],mala[boat]N,pos
+e-sir2,street,N,21,esir[street],esir[street]N,gw+pos
+mun,salt,N,21,mun[salt],mun[salt]N,gw+pos
+ti,arrow,N,21,ti[arrow],ti[arrow]N,gw+pos
+usz11,(venomous) spittle,N,21,usz[spittle],uš[spittle]N,gw+pos
+a-ra2,times,N,21,ara[times],ara[times]N,gw+pos
+ma-na,weight measure,N,21,mana[unit],mana[unit]N,pos
+hu-ri2-in,eagle,N,21,hurin[eagle],hurin[eagle]N,gw+pos
+zil2,to be pleasing,V,21,zil[good],zil[good]V/i,cf-only
+na-na-a,Nanaya,DN,21,Nanaya[1],Nanaya[1]DN,pos
+masz-masz,sorcerer,N,20,maszmasz[sorcerer],mašmaš[sorcerer]N,gw+pos
+gaba-gal2,forceful,AJ,20,gabagal[forceful],gabaŋal[forceful]AJ,gw+pos
+i3-na-ab,Inab,SN,20,Inab[1],Inab[1]SN,pos
+e2-dub-ba-a,scribal school,N,20,edubbaa[scribal_school],edubbaʾa[scribal school]N,gw+pos
+ur,man,N,20,ur[man],ur[man]N,gw+pos
+u2-szim,greenery,N,20,uszim[greenery],ušim[greenery]N,gw+pos
+larsam,Larsam,SN,20,Larsam[1],Larsam[1]SN,pos
+szar2,to mix,V,20,szar[mix],šar[mix]V/t,gw
+kurku2,desire,N,20,kurku[wish],kurku[wish]N,pos
+a2-la2,type of drum,N,20,ala[drum],ala[drum]N,gw+pos
+niga,fattened,AJ,20,niga[fattened],niga[fattened]V/i,gw
+tul2,well,N,20,tul[fountain],tul[fountain]N,pos
+ki-in-dar,crevice,N,20,kindar[hole],kindar[hole]N,pos
+im-hul,destructive storm,N,20,imhul[wind],imhul[wind]N,pos
+tal2,to be broad,V,20,tal[broad],tal[broad]V/i,gw
+lag,lump,N,20,lag[clod],lag[clod]N,pos
+szu-KU6,fisherman,N,20,szukud[fisherman],šukud[fisherman]N,gw+pos
+szukur,lance,N,20,szukur[lance],šukur[lance]N,gw+pos
+a-u3-a,type of priest,N,20,aua[musician],aʾua[musician]N,pos
+su3-ud-gal2,long-lasting,AJ,20,sudgal[long-lasting],sudŋal[long-lasting]AJ,gw+pos
+naga,potash,N,20,naga[potash],naŋa[potash]N,gw+pos
+szer7-da,crime,N,20,szerda[crime],šerda[crime]N,gw+pos
+me-na,when,AV,20,mena[when],mena[when?]QP,gw
+tum-ma-al,Tummal,TN,20,Tummal[1],Tummal[1]TN,pos
+szag4-ba-tuku,composition-division,N,20,szagbatuku[notation],šagbatuku[notation]N,pos
+sa-am-su-i-lu-na,Samsu-iluna,RN,20,Samsuiluna[1],Samsuʾiluna[01]RN,pos
+nig2-du7,propriety,N,19,nigdu[appropriate_thing],niŋdu[appropriate thing]N,pos
+nam2,lord,N,19,nam[lord],nam[lord]N,gw+pos
+ra-gaba,rider,N,19,ragaba[rider],ragaba[rider]N,gw+pos
+nigir,herald,N,19,nigir[herald],niŋir[herald]N,gw+pos
+saman,tethering rope,N,19,saman[rope],saman[rope]N,gw+pos
+gi-zi,type of reed,N,19,gizi[reed],gizi[reed]N,gw+pos
+henbur,shoot,N,19,henbur[stalk],henbur[stalk]N,pos
+szakkan2,Szakkan,DN,19,Szakkan[1],Šakkan[1]DN,pos
+mussa,male relative-by-marriage,N,19,mussa[in-law],mussa[in-law]N,pos
+eszgiri2,staff,N,19,eszgiri[staff],ešgiri[staff]N,gw+pos
+muru9,cloud,N,19,muru[rainstorm],muru[rainstorm]N,pos
+zabalam,Zabalam,SN,19,Zabalam[1],Zabalam[1]SN,pos
+ki-sze-er,limit,N,19,kiszer[limit],kišer[limit]N,gw+pos
+en3-sze3,how long,AV,19,ensze[how_long],enše[how long]QP,gw
+e2-szu-me-sza4,E-szu-me-sza,TN,19,Eszumesza[1],Ešumeša[1]TN,pos
+nim,lightning,N,19,nim[lightning],nim[lightning]N,gw+pos
+suh,to tear out,V,19,suh[confuse],suh[confuse]V/t,cf-only
+lirum,clutching,N,19,lirum[strength],lirum[strength]N,pos
+ugula,overseer,N,19,ugula[overseer],ugula[overseer]N,gw+pos
+kilib3,entirety,N,19,kilib[total],kilib[total]N,pos
+zid-du,righteous,AJ,19,ziddu[righteous],ziddu[righteous]AJ,gw+pos
+um-mi-a,scholar,N,19,ummia[expert],ummia[expert]N,pos
+maszkim,judicial officer,N,19,maszkim[administrator],maškim[administrator]N,pos
+nig2-zi-gal2,living creature,N,19,nigzigal[living_creature],niŋziŋal[living creature]N,gw+pos
+du-ri2,eternity,N,19,duri[forever],duri[forever]AJ,override
+haszhur,apple (tree),N,18,haszhur[apple],hašhur[apple]N,gw+pos
+du-lum,toil,N,18,dulum[toil],dulum[toil]N,gw+pos
+tarah,wild goat,N,18,dara[belt],dara[belt]N,pos
+nig2-dagal,vastness,N,18,nigdagala[vastness],niŋdaŋala[vastness]N,gw+pos
+agrun,cella,N,18,agrun[cella],agrun[cella]N,gw+pos
+u3-na,aggression,N,18,una[wild],una[wild]AJ,override
+he-nun,abundance,N,18,henun[plenty],henun[plenty]N,pos
+sar,garden plot,N,18,sar[garden],sar[garden]N,gw+pos
+nagar,carpenter,N,18,nagar[carpenter],nagar[carpenter]N,gw+pos
+u3-gul,prayer,N,18,ugul[_],ugul[cvne]N,pos
+mar-tu,Martu,DN,18,Martu[1],Martu[1]DN,pos
+ellag,ball?,N,18,ellag[ball],ellag[ball]N,gw+pos
+hu-wa-wa,Huwawa,DN,18,Huwawa[1],Huwawa[1]DN,pos
+hur-ru-um,cave,N,18,hurrum[cave],hurrum[cave]N,gw+pos
+gibil6,Gibil,DN,17,Gibil[1],Gibil[1]DN,pos
+e2-gi4-a,daughter-in-law,N,17,egia[bride],egia[bride]N,pos
+uga,raven,N,17,uga[raven],uga[raven]N,gw+pos
+tum12,pigeon,N,17,tum[dove],tum[dove]N,pos
+dun,to dig,V,17,dun[dig],dun[dig]V/t,gw
+nam-erim2,oath,N,17,namerim[oath],namerim[oath]N,gw+pos
+palil,foremost,AJ,17,palil[foremost],palil[foremost]AJ,gw+pos
+gisz-nu11,light,N,17,gesznu[light],ŋešnu[light]N,gw+pos
+szeg6,to be hot,V,17,szeg[rain],šeŋ[rain]V/i,cf-only
+nam-tar,Namtar,DN,17,Namtar[1],Namtar[1]DN,pos
+kur-szag4,centre of mountain,N,17,kurszag[~mountain],kuršag[~mountain]N,gw+pos
+unud,herdsman,N,17,unud[cowherd],unud[cowherd]N,pos
+na-gada,herdsman,N,17,nagada[herdsman],nagada[herdsman]N,gw+pos
+nu-banda3,overseer,N,17,nubanda[overseer],nubanda[overseer]N,gw+pos
+gib,to lie across (obstructively),V,17,gibil[new],gibil[new]V/i,cf-only
+gaba-szu-gar,rival,N,17,gabaszugar[rival],gabašuŋar[rival]N,gw+pos
+uszbar,relative-by-marriage,N,17,uszbar[in-law],ušbar[in-law]N,pos
+nig2-ur2-limmu2,four-legged creature,N,17,nigurlimmu[creature],niŋurlimmu[creature]N,gw+pos
+ir,(fragrant) exudation,N,17,ir[scent],ir[scent]N,pos
+gug2,cake,N,17,gug[cake],gug[cake]N,gw+pos
+a-la,exuberance,N,17,ala[exuberance],ala[exuberance]N,gw+pos
+mar,waggon,N,17,mar[wagon],mar[wagon]N,pos
+adab,Adab,SN,17,Adab[1],Adab[1]SN,pos
+szara2,Szara,DN,17,Szara[1],Šara[1]DN,pos
+kiszi16,acacia,N,17,kiszig[acacia],kišig[acacia]N,gw+pos
+gakkul,fermenting vat,N,17,gakkul[mash-tub],gakkul[mash-tub]N,pos
+gudug,type of priest,N,17,gudug[priest],gudug[priest]N,gw+pos
+ur5,financial obligation,N,17,ur[root],ur[root]N,pos
+a-zu,healer,N,17,azu[doctor],azu[doctor]N,pos
+nam-gal,greatness,N,17,namgal[greatness],namgal[greatness]N,gw+pos
+suhur,plume,N,17,suhur[carp],suhur[carp]N,pos
+sag5,to choose,V,16,sag[choose],saŋ[choose]V/t,gw
+uttu,Uttu,DN,16,Uttuk[1],Uttuk[1]DN,pos
+nu-kiri6,gardener,N,16,nukirik[gardener],nukirik[gardener]N,gw+pos
+mu7-mu7,incantation,N,16,mumun[noise],mumun[noise]N,pos
+lulim,red deer?,N,16,lulim[stag],lulim[stag]N,pos
+guru7-du6,type of grain heap,N,16,gurudud[heap],gurudud[heap]N,gw+pos
+szesz-gal,elder brother,N,16,szeszgal[relation],šešgal[relation]N,pos
+esztub,type of carp,N,16,esztub[carp],eštub[carp]N,gw+pos
+kur-ku,flow,N,16,kurku[wish],kurku[wish]N,pos
+gara2,cream,N,16,gara[cream],gara[cream]N,gw+pos
+ga-rasz,leek,N,16,garasz[leek],garaš[leek]N,gw+pos
+sag-kul,(locking) bar,N,16,sagkul[bolt],saŋkul[bolt]N,pos
+eresz2,Eresz,SN,16,Eresz[1],Ereš[1]SN,pos
+itima,(sleeping) chamber,N,16,itima[shrine],itima[shrine]N,pos
+szar2-ur3,Mows-down-a-myriad,DN,16,Szarur[1],Šarur[1]DN,pos
+saga11,to press,V,16,saga[press],saga[press?]V/t,gw
+szagan,flask,N,16,szagan[flask],šaŋan[flask]N,gw+pos
+dan3,to be clean,V,16,dan[pure],dan[pure]V/i,cf-only
+bar7,to burn,V,16,bar[burn],bar[burn]V/t,gw
+nig2-gu7,food,N,16,niggu[food],niŋgu[food]N,gw+pos
+dur-an-ki,Dur-an-ki,TN,16,Durankik[1],Durankik[1]TN,pos
+tu6,incantation,N,15,tu[incantation],tu[incantation]N,gw+pos
+agrig,housekeeper,N,15,agrig[steward],agrig[steward]N,pos
+szu-nigin2,total,N,15,szunigin[total],šuniŋin[total]N,gw+pos
+ba-an,capacity measure (container),N,15,ban[unit],ban[unit]N,pos
+ti,rib,N,15,ti[rib],ti[rib]N,gw+pos
+nam-nar,musician's craft,N,15,namnar[musicianship],namnar[musicianship]N,pos
+nam-iszib,type of priestcraft,N,15,namiszib[priesthood],namišib[priesthood]N,pos
+kad4,to bind together,V,15,kad[tie],kad[tie]V/t,cf-only
+me-te-gal2,seemly,AJ,15,metegal[seemly],meteŋal[seemly]AJ,gw+pos
+i-zi,wave,N,15,izi[wave],izi[wave]N,gw+pos
+dumu-munus,daughter,N,15,dumumunus[daughter],dumumunus[daughter]N,gw+pos
+za,to bow down,V,15,za[_],za[cvve]V/t,cf-only
+ga-ar3,cheese,N,15,gaar[cheese],gaʾar[cheese]N,gw+pos
+nam-dub-sar,scribe's craft,N,15,namdubsar[the_scribal_arts],namdubsar[the scribal arts]N,pos
+hub2,foot,N,15,hub[foot],hub[foot]N,gw+pos
+ze2,bile,N,15,ze[gall_bladder],ze[gall bladder]N,pos
+su-bir4,Subir,GN,15,Subir[1],Subir[1]GN,pos
+ki-in-du,(stretch of) earth,N,15,kindu[earth],kindu[earth]N,gw+pos
+mu2-sar,garden,N,15,musar[garden],musar[garden]N,gw+pos
+me-en-de3-en,we,PD,15,menden[we],menden[we]IP,gw
+lu3,to mix,V,15,lu[mix],lu[mix]V/t,gw
+gu2-erim2,enemy,N,15,guerim[hostile],guʾerim[hostile]N,pos
+e2-ri-a,wasteland,N,15,eria[wasteland],eria[wasteland]N,gw+pos
+ni2-tuku,reverent,AJ,15,nituku[pious],nituku[pious]AJ,pos
+ib2,hip,N,15,ib[hips],ib[hips]N,pos
+ibila,heir,N,15,ibila[heir],ibila[heir]N,gw+pos
+si-musz3,brilliance,N,15,simusz[brilliance],simuš[brilliance]N,gw+pos
+bunig,type of container,N,15,bunig[trough],buniŋ[trough]N,pos
+ir,verb part of multiword verb,V,15,ir[mighty],ir[mighty]AJ,cf-only
+nig2-a2-zig3,violent action,N,15,nigazig[violence],niŋazig[violence]N,pos
+na-an-ni,Nanni,RN,15,Nanni[1],Nanni[1]RN,pos
+us2,path,N,15,us[side],us[side]N,pos
+hi-iz,lettuce,N,15,hiz[vegetable],hiz[vegetable]N,pos
+sug6,to replace,V,15,sug[replace],sug[replace]V/t,gw
+szir3-nam-szub,type of composition,N,14,szirnamszubak[subscript],širnamšubak[subscript]N,pos
+u2-lal3,type of plant,N,14,ulal[plant],ulal[plant]N,gw+pos
+sig5,to be fine,V,14,sig[put],sig[put]V/t,cf-only
+he2-am3,(so) be it,N,14,heam[so_be_it],heʾam[so be it]N,gw+pos
+sirara6,Sirara,SN,14,Sirara[1],Sirara[1]SN,pos
+a-ru-ru,Aruru,DN,14,Aruru[1],Aruru[1]DN,pos
+pala3,type of garment,N,14,pala[garment],pala[garment]N,gw+pos
+lam,to flourish,V,14,lam[flourish],lam[flourish]V/i,gw
+ebih,Ebih,GN,14,Ebih[1],Ebih[1]GN,pos
+sur2-du3,falcon,N,14,surdu[falcon],surdu[falcon]N,gw+pos
+tun3,type of axe,N,14,tun[ax],tun[ax]N,pos
+ur4,to be convulsed,V,14,ur[convulsed],ur[convulsed]V/i,gw
+mesz3,hero,N,14,mesz[penis],meš[penis]N,pos
+u4-ta-u18-lu,Uta-ulu,DN,14,Utaulu[1],Utaʾulu[1]DN,pos
+nam-gurusz,manliness,N,14,namgurusz[manliness],namŋuruš[manliness]N,gw+pos
+pa-ag2,to breathe,V,14,pag[breathe],paŋ[breathe]V/t,gw
+a2,(right) time,N,14,a[time],a[time]N,gw+pos
+barag,sack,N,14,barag[sack],barag[sack]N,gw+pos
+suh,to choose,V,14,suh[confuse],suh[confuse]V/t,cf-only
+utul2,tureen,N,14,utul[tureen],utul[tureen]N,gw+pos
+pad,to break (into bits),V,14,pad[break],pad[break]V/t,gw
+u3-mun,blood,N,14,umun[blood],umun[blood]N,gw+pos
+szum,to slaughter,V,14,szum[slaughter],šum[slaughter]V/t,gw
+gig,wheat,N,14,gig[unit],giŋ[unit]N,pos
+ninda2,breeding bull,N,14,ninda[bull],ninda[bull]N,gw+pos
+igira2,heron,N,14,igira[heron],igira[heron]N,gw+pos
+gud-dam,Gudam,PN,13,Gudam[1],Gudam[1]PN,pos
+zag-sze,shoulder,N,13,zagsze[shoulder],zagše[shoulder]N,gw+pos
+szeg9,wild sheep?,N,13,szeg[brick],šeg[brick]N,pos
+guru7-masz,type of grain heap,N,13,gurumasz[heap],gurumaš[heap]N,gw+pos
+szilam,cow,N,13,szilam[cow],šilam[cow]N,gw+pos
+unu2,jewellery,N,13,unu[dwelling],unu[dwelling]N,pos
+ne-mur,(glowing) charcoal,N,13,nemur[ashes],nemur[ashes]N,pos
+asal2,poplar,N,13,asal[poplar],asal[poplar]N,gw+pos
+bad3-tibira,Bad-tibira,SN,13,Badtibira[1],Badtibira[1]SN,pos
+gir2-su,Girsu,SN,13,Girsu[1],Ŋirsu[1]SN,pos
+gu2-en,assembly chamber,N,13,guen[throne_room],guʾen[throne room]N,pos
+nim,flying insect,N,13,nim[lightning],nim[lightning]N,pos
+a-ra-li,Arali,GN,13,Arali[1],Arali[1]GN,pos
+kusz7,devastation,N,13,kusz[devastation],kuš[devastation]N,gw+pos
+dul2,to lower,V,13,dul[lower],dul[lower]V/t,gw
+en-na,extent,N,13,enna[until],enna[until]CNJ,override
+nu-musz-da,Numuszda,DN,13,Numuszda[1],Numušda[1]DN,pos
+szurum,(animal) dung,N,13,szurum[litter],šurum[litter]N,pos
+gisz-bur2,snare,N,13,geszbur[ornament],ŋešbur[ornament]N,pos
+kum2,to be hot,V,13,kum[hot],kum[hot]V/i,gw
+ziz2,emmer,N,13,ziz[emmer],ziz[emmer]N,gw+pos
+u2-sal,meadow,N,13,usal[meadow],usal[meadow]N,gw+pos
+kur-gi4,goose,N,13,kurgi[goose],kurgi[goose]N,gw+pos
+iszib,type of priest,N,13,iszib[priest],išib[priest]N,gw+pos
+e2-babbar2,E-babbar,TN,13,Ebabbar[1],Ebabbar[1]TN,pos
+nig2-kud,revenue,N,13,nigkud[due],niŋkud[due]N,pos
+nig2-hul,evil action,N,13,nighulu[evil],niŋhulu[evil]N,gw+pos
+nig2-tuku,rich,AJ,13,nigtuku[rich],niŋtuku[rich]AJ,gw+pos
+e2-gal-mah,Egal-mah,TN,13,Egalmah[1],Egalmah[1]TN,pos
+szita,supplication,N,13,szita[weapon],šita[weapon]N,pos
+sza-an-sza-sza,verb part of multiword verb,V,13,szanszasza[_],šanšaša[cvve]V/t,cf-only
+kiszib,cylinder seal,N,13,kiszib[seal],kišib[seal]N,gw+pos
+nig2-silag,dough,N,13,nigsilag[dough],niŋsilaŋ[dough]N,gw+pos
+asz7-gi4,Aszgi,DN,13,Aszgi[1],Ašgi[1]DN,pos
+szuruppag,Szuruppag,RN,13,Szuruppag[1],Šuruppag[1]SN,cf-only
+gal-di,important,AJ,12,galdi[exalted],galdi[exalted]AJ,pos
+en3-bar,marsh reed,N,12,enbar[reed],enbar[reed]N,gw+pos
+irigal,underworld,N,12,irigal[underworld],irigal[underworld]N,gw+pos
+am-si,elephant,N,12,amsi[elephant],amsi[elephant]N,gw+pos
+munu4,malt,N,12,munu[malt],munu[malt]N,gw+pos
+ma2-gan,Magan,GN,12,Magan[1],Magan[1]GN,pos
+dun5,to rock,V,12,dun[dig],dun[dig]V/t,cf-only
+umun2,knowledge source,N,12,umun[knowledge],umun[knowledge]N,gw+pos
+kab2,gauge,N,12,kab[nose-rope],kab[nose-rope]N,pos
+gu2-nida,hulled barley,N,12,gunida[~grain],gunida[~grain]N,pos
+ma-nu,ash?,N,12,manu[wood],manu[wood]N,pos
+ha-ia3,Haia,DN,12,Haia[1],Haia[1]DN,pos
+e2-mah,E-mah,TN,12,Emah[1],Emah[1]TN,pos
+surungal,Surungal,WN,12,Surungal[1],Surungal[1]WN,pos
+szika,(pot)sherd,N,12,szika[sherd],šika[sherd]N,gw+pos
+i-bi2,smoke,N,12,ibi[smoke],ibi[smoke]N,gw+pos
+tam,to be clean,V,12,tam[clean],tam[clean]V/i,gw
+umma,Umma,SN,12,Umma[1],Umma[1]SN,pos
+ganzer,Ganzer,GN,12,Ganzer[1],Ganzer[1]GN,pos
+emeda,nursemaid,N,12,emeda[nursemaid],emeda[nursemaid]N,gw+pos
+dur7-tur,Durtur,DN,12,Durtur[1],Durtur[1]DN,pos
+szinig,tamarisk,N,12,szinig[tamarisk],šinig[tamarisk]N,gw+pos
+esz2-gar3,work assignment,N,12,eszgar[assignment],ešgar[assignment]N,gw+pos
+pu-uh2-ru-um,assembly,N,12,puhrum[assembly],puhrum[assembly]N,gw+pos
+guru7,to heap up,V,12,guru[grind],guru[grind]V/t,cf-only
+lu-ub2,type of bag,N,12,lub[bag],lub[bag]N,gw+pos
+isztaran,Isztaran,DN,12,Isztaran[1],Ištaran[1]DN,pos
+sila3,capacity measure (container),N,12,sila[street],sila[street]N,pos
+szu-kar2,implement,N,12,szukara[tool],šukara[tool]N,pos
+ir-sim,fragrance,N,12,irsim[fragrance],irsim[fragrance]N,gw+pos
+szag4-gal,sustenance,N,12,szaggal[food],šaggal[food]N,pos
+ab2-szilam,mother cow,N,12,abszilam[cow],abšilam[cow]N,gw+pos
+sim,swallow,N,12,sim[swallow],sim[swallow]N,gw+pos
+ur-za-ba4-ba4,Ur-Zababa,RN,12,Urzababa[1],Urzababa[1]RN,pos
+szu-i3-li2-szu,Szu-ilīszu,RN,12,Szuiliszu[1],Šuilišu[1]RN,pos
+musz-husz,type of serpent,N,12,muszhusz[monster],mušhuš[monster]N,pos
+iri-kug,Iri-kug,SN,12,Irikug[1],Irikug[1]SN,pos
+asar-lu2-hi,Asarluhi,DN,12,Asarluhi[1],Asarluhi[1]DN,pos
+ga2-nun,storehouse,N,12,ganun[storehouse],ŋanun[storehouse]N,gw+pos
+szag4-la2,mercy,N,12,szala[pity],šala[pity]N,pos
+nig2-dara2,cloth strip,N,12,nigdara[rag],niŋdara[rag]N,pos
+marduk,Marduk,DN,12,Marduk[1],Marduk[1]DN,pos
+lu2-zuh-a,thief,N,12,luzuha[thief],luzuha[thief]N,gw+pos
+uru2,flood,N,11,uru[flood],uru[flood]N,gw+pos
+nig2-ul,distant time,N,11,nigul[everlasting],niŋul[everlasting]N,pos
+me-sze3,where,AV,11,mesze[where_to],meše[where to?]QP,gw
+nam-nir,authority,N,11,namnir[supremacy],namnir[supremacy]N,pos
+ki-gal,pedestal,N,11,kigalum[pedestal],kigalum[pedestal]N,gw+pos
+dim,(cosmic) post,N,11,dim[post],dim[post]N,gw+pos
+tab2,to burn,V,11,tab[burn],tab[burn]V/t,gw
+dag,residence,N,11,dag[side],dag[side]N,pos
+uz-ga,type of shrine,N,11,uzga[priest],uzga[priest]N,pos
+agargara,fish spawn,N,11,agargara[fish],agargara[fish]N,gw+pos
+sur12,threshing floor,N,11,sur[locus],sur[locus]N,pos
+e5,princely,AJ,11,e[princely],e[princely?]AJ,gw+pos
+kun4,stair(way),N,11,kun[tail],kun[tail]N,pos
+dagan,(sleeping) chamber,N,11,dagan[totality],dagan[totality]N,pos
+ma2-addir,ferryboat,N,11,maaddir[ferryboat],maʾaddir[ferryboat]N,gw+pos
+e2-za-gin3,E-zagin,TN,11,Ezagin[1],Ezagin[1]TN,pos
+dum-dam,rumbling noise,N,11,dumdam[sound],dumdam[sound]N,pos
+nanibgal,Nanibgal,DN,11,Nanibgal[1],Nanibgal[1]DN,pos
+pesz3,fig (tree),N,11,pesz[fig],peš[fig]N,gw+pos
+ha-lu-ub2,oak?,N,11,halub[tree],halub[tree]N,pos
+musz3-me,countenance,N,11,muszme[face],mušme[face]N,pos
+zag-mu,new year,N,11,zagmuk[new_year],zagmuk[new year]N,gw+pos
+im-ri-a,clan,N,11,imria[clan],imria[clan]N,gw+pos
+esz2-dam,tavern,N,11,eszdam[tavern],ešdam[tavern]N,gw+pos
+mud,blood,N,11,mud[blood],mud[blood]N,gw+pos
+eszemen,skip-rope (game),N,11,eszemen[rope],ešemen[rope]N,gw+pos
+musz-sag-kal,type of snake,N,11,muszsagkal[snake],mušsaŋkal[snake]N,gw+pos
+musz-szag4-tur3,horned viper,N,11,muszszagtur[snake],muššagtur[snake]N,pos
+esir2,bitumen,N,11,esir[bitumen],esir[bitumen]N,gw+pos
+ka-zal-lu,Kazallu,SN,11,Kazallu[1],Kazallu[1]SN,pos
+har,ring,N,11,har[ring],har[ring]N,gw+pos
+zadim,stone cutter,N,11,zadim[stone-cutter],zadim[stone-cutter]N,gw+pos
+sun7,to be haughty,V,11,sun[humble],sun[humble]V/i,cf-only
+sukkal-mah,chief minister,N,11,sukkalmah[official],sukkalmah[official]N,pos
+pan,bow,N,11,pana[bow],pana[bow]N,gw+pos
+be4,to diminish,V,11,be[diminish],be[diminish]V/t,gw
+sur3,ditch,N,11,sur[ditch],sur[ditch]N,gw+pos
+gurud,to throw down,V,11,gurud[throw],gurud[throw]V/t,gw
+nam-dumu,filial status,N,11,namdumu[status],namdumu[status]N,gw+pos
+gig4,type of axe,N,11,gig[unit],giŋ[unit]N,pos
+u2-gu7,food,N,11,ugu[food],ugu[food]N,gw+pos
+u3-luh,sceptre,N,11,uluh[sapling],uluh[sapling]N,pos
+a-ga2-la2,sack,N,11,agala[sack],aŋala[sack]N,gw+pos
+lagab,slab,N,11,lagab[block],lagab[block]N,pos
+biz,to drip,V,11,biz[trickle],biz[trickle]V/t,cf-only
+dub3-tuku,runner,N,11,dubtuku[runner],dubtuku[runner]N,gw+pos
+nu-siki,orphan,N,11,nusiki[orphan],nusiki[orphan]N,gw+pos
+ki-erim2,enemy territory,N,11,kierim[enemy_territory],kiʾerim[enemy territory]N,gw+pos
+nig2-zid,righteousness,N,11,nigzid[righteousness],niŋzid[righteousness]N,gw+pos
+lugal-er9-ra,Lugal-era,DN,11,Lugalerra[1],Lugalerra[1]DN,pos
+da-gan,Dagan,DN,11,Dagan[1],Dagan[1]DN,pos
+ha-am-mu-ra-bi,Hammu-rābi,RN,11,Hammurabi[1],Hammurabi[1]RN,pos
+sze10,(animal) dung,N,11,szeg[animal],šeg[animal]N,gw+pos
+nin-kilim,mongoose,DN,11,ninkilim[1],ninkilim[mongoose]N,gw
+dub-sag,front (person),N,10,dubsag[first],dubsaŋ[first]AJ,override
+sag-men,type of crown,N,10,sagmen[crown],saŋmen[crown]N,gw+pos
+egir2,princess,N,10,egir[princess],egir[princess]N,gw+pos
+dar,francolin?,N,10,dar[bird],dar[bird]N,pos
+me-luh-ha,Meluha,GN,10,Meluhha[1],Meluhha[1]GN,pos
+esi,diorite?,N,10,esi[diorite],esi[diorite]N,gw+pos
+gir5,to slip in or through,V,10,gir[slip],gir[slip]V/i,gw
+nam-munus,femininity,N,10,nammunus[femininity],nammunus[femininity]N,gw+pos
+nin-imma3,Ninimma,DN,10,Ninimma[1],Ninimma[1]DN,pos
+gisz-gana2,birch?,N,10,geszgana[tree],ŋešgana[tree]N,pos
+a-u3,high water,N,10,au[water],aʾu[water]N,gw+pos
+urin,standard,N,10,urin[standard],urin[standard]N,gw+pos
+idim,to be heavy,V,10,idim[heavy],idim[heavy]V/i,gw
+dun,to warp (wool),V,10,dun[warp],dun[warp]V/t,gw
+al-gar,type of instrument,N,10,algar[instrument],alŋar[instrument]N,gw+pos
+kingal,leader,N,10,kingal[official],kingal[official]N,pos
+kuszum4,noun part of multiword verb,N,10,kuszum[_],kušum[cvne]N,pos
+immal2,wild cow,N,10,immal[cow],immal[cow]N,gw+pos
+ta-hab2,to thicken?,V,10,tahab[soak],tahab[soak?]V/t,cf-only
+nun-gal-e-ne,Nun-galene,DN,10,Nungalene[1],Nungalene[1]DN,pos
+a-nigin2,water reservoir,N,10,anigin[reservoir],aniŋin[reservoir]N,gw+pos
+da-da-ra,to put on,V,10,dadara[tied],dadara[tied]V/i,cf-only
+akszak,Akszak,SN,10,Akszak[1],Akšak[1]SN,pos
+kusz3,length measure,N,10,kusz[skin],kuš[skin]N,pos
+ki-ulutim2,place of creation,N,10,kiulutim[locus],kiʾulutim[locus]N,pos
+szu-ur2-men2,type of cypress,N,10,szurmen[cypress],šurmen[cypress]N,gw+pos
+za-ba-lum,juniper,N,10,zabalum[juniper],zabalum[juniper]N,gw+pos
+usu-tuku,strong,AJ,10,usutuku[strong],usutuku[strong]AJ,gw+pos
+nir2,type of stone,N,10,nir[stone],nir[stone]N,gw+pos
+lipisz-tuku,furious,AJ,10,lipisztuku[furious],lipištuku[furious]AJ,gw+pos
+u2-sa11-an,evening,N,10,usan[evening],usan[evening]N,gw+pos
+i-utu,(cry of) complaint,DN,10,iutu[1],iʾutu[complaint]N,gw
+mar,to flourish,V,10,mar[place],mar[place]V/t,cf-only
+ensi,dream interpreter,N,10,ensi[interpreter],ensi[interpreter]N,gw+pos
+gur,capacity measure,N,10,gur[unit],gur[unit]N,pos
+an-sza4-an,Anszan,GN,10,Anszan[1],Anšan[1]GN,pos
+ha-ma-zi2,Hamazi,SN,10,Hamazi[1],Hamazi[1]SN,pos
+ha-mun,harmony,N,10,hamun[harmony],hamun[harmony]N,gw+pos
+ildag2,poplar,N,10,ildag[poplar],ildag[poplar]N,gw+pos
+gurusz3,noun part of multiword verb,N,10,gurusz[male],ŋuruš[male]N,pos
+nam-gur4,magnitude,N,10,namgur[thickness],namgur[thickness]N,pos
+nigin6,Nigin,SN,10,Nigin[1],Niŋin[1]SN,pos
+za-am-za-am,type of instrument and composition,N,10,zamzam[instrument],zamzam[instrument]N,gw+pos
+sagga,temple administrator,N,10,sagga[official],saŋŋa[official]N,pos
+dub-la2,(doorpost) platform,N,10,dubla[tower],dubla[tower]N,pos
+sir2,to be dense,V,10,sir[dense],sir[dense]V/i,gw
+ga2-tum3-dug3,Gatumdug,DN,10,Gatumdug[1],Ŋatumdug[1]DN,pos
+urasz,earth,N,10,urasz[earth],uraš[earth]N,gw+pos
+dim4,to check,V,10,dim[check],dim[check]V/t,gw
+in-nu,straw,N,10,innusz[plant],innuš[plant]N,pos
+arad-gu10,Aradgu,PN,10,Aradgu[1],Aradŋu[1]PN,pos
+um,diving water bird,N,10,um[bird],um[bird]N,gw+pos
+al-tar,construction work,N,10,altar[work],altar[work]N,gw+pos
+nam-kug-zu,wisdom,N,9,namkugzu[wisdom],namkugzu[wisdom]N,gw+pos
+gan,(child)bearing,AJ,9,gan[bear],gan[bear]V/t,cf-only
+zulumhi,long fleece,N,9,zulumhi[sheep],zulumhi[sheep]N,pos
+nam-szub,incantation,N,9,namszub[incantation],namšub[incantation]N,gw+pos
+li,juniper,N,9,li[juniper],li[juniper]N,gw+pos
+gi-musz,punting pole,N,9,gimusz[pole],gimuš[pole]N,gw+pos
+szar2,to slaughter,V,9,szar[slaughter],šar[slaughter]V/t,gw
+ub3,type of drum,N,9,ub[drum],ub[drum]N,gw+pos
+uluszin,sweet emmer beer,N,9,uluszin[beer],ulušin[beer]N,gw+pos
+esz2-gana2,measuring line,N,9,eszgana[line],ešgana[line]N,gw+pos
+had2,to be dry,V,9,had[bright],had[bright]V/i,cf-only
+ud-da-ta,hereafter,AV,9,udata[hereafter],udata[hereafter]MA,gw
+szudum,reckoning,N,9,szudum[reckoning],šudum[reckoning]N,gw+pos
+ba-da-ra,stilleto blade?,N,9,badara[dagger],badara[dagger]N,pos
+sag-ur-sag,type of cult performer,N,9,sagursag[performer],saŋursaŋ[performer]N,gw+pos
+dur,bond,N,9,dur[bond],dur[bond]N,gw+pos
+es2-ad,trap,N,9,esad[trap],esad[trap]N,gw+pos
+hab2,to stink,V,9,hab[malodorous],hab[malodorous]V/i,cf-only
+mu-dur7,dirt,N,9,mudur[dirt],mudur[dirt]N,gw+pos
+szarag,to dry out,V,9,szarag[dry],šarag[dry]V/t,gw
+nam-szita,entreaty,N,9,namszita[prayer],namšita[prayer]N,pos
+kuszu2,type of sea creature,N,9,kuszu[creature],kušu[creature]N,gw+pos
+enegir,Enegir,SN,9,Enegir[1],Enegir[1]SN,pos
+usan3,whip,N,9,usan[whip],usan[whip]N,gw+pos
+pesz2,mouse,N,9,pesz[mouse],peš[mouse]N,gw+pos
+zukum,to tread (down),V,9,zukum[tread],zukum[tread]V/t,gw
+ah6,spittle,N,9,ah[spittle],ah[spittle]N,gw+pos
+gidim,ghost,N,9,gidim[ghost],gidim[ghost]N,gw+pos
+tuku5,to weave,V,9,tuku[acquire],tuku[acquire]V/t,cf-only
+muszen-du3,fowler,N,9,muszendu[bird-catcher],mušendu[bird-catcher]N,pos
+en-me-barag-ge4-e-si,En-me-barage-si,RN,9,Enmebaragesi[1],Enmebaragesi[2]RN,pos
+gir5,foreigner,N,9,gir[oven],gir[oven]N,pos
+szesz2,to anoint,V,9,szesz[anoint],šeš[anoint]V/t,gw
+te,to pierce,V,9,te[pierce],te[pierce]V/t,gw
+nindan,length measure,N,9,nindan[pole],nindan[pole]N,pos
+sze29,to be oppressed,V,9,sze[call],še[call]V/t,cf-only
+gu2-tuku,perfect,AJ,9,gutuku[perfect],gutuku[perfect]AJ,gw+pos
+sim,to sniff,V,9,sim[smell],sim[smell]V/t,cf-only
+zuh,to steal,V,9,zuh[steal],zuh[steal]V/t,gw
+a-da,contest,N,9,ada[contest],ada[contest?]N,gw+pos
+a2-nun-gal2,strong,AJ,9,anungal[strong],anunŋal[strong]AJ,gw+pos
+lib4,to agitate,V,9,lib[rich],lib[rich]V/i,cf-only
+szen,type of vessel,N,9,szen[battle],šen[battle]N,pos
+masz-gana2,settlement,N,9,maszgana[settlement],mašgana[settlement]N,gw+pos
+la-ga,criminal,N,9,laga[thief],laga[thief]N,pos
+garadin3,sheaf,N,9,garadin[bundle],garadin[bundle]N,pos
+bad3-si,parapet,N,9,badsi[parapet],badsi[parapet]N,gw+pos
+szimaszki,Szimaszki,GN,9,Szimaszki[1],Šimaški[1]GN,pos
+kinkin,grindstone,N,9,kinkin[millstone],kinkin[millstone]N,pos
+igi-gal2-tuku,wise,AJ,9,igigaltuku[wise],igiŋaltuku[wise]AJ,gw+pos
+idim,underground water,N,9,idim[spring],idim[spring]N,pos
+kam3,to alter,V,9,kam[alter],kam[alter]V/t,gw
+szu-kin,obeisance,N,9,szukin[prostration],šukin[prostration]N,pos
+hu-nu,to be helpless,V,9,hunu[weak],hunu[weak]V/i,cf-only
+aga-us2,type of soldier,N,9,agaus[soldier],agaʾus[soldier]N,gw+pos
+hu-ru-um,social inferior,N,9,hurum[child],hurum[child]N,pos
+gi-gur,capacity measure (container),N,9,gigur[container],gigur[container]N,gw+pos
+gu-du,buttocks,N,9,gudu[buttocks],gudu[buttocks]N,gw+pos
+nig,female dog,N,9,nig[dog],nig[dog]N,gw+pos
+eme-gir15,Sumerian language,N,8,emegir[Sumerian],emegir[Sumerian]N,gw+pos
+szuruppag,Szuruppag,SN,8,Szuruppag[1],Šuruppag[1]SN,pos
+du8-szi-a,quartz?,N,8,duszia[stone],dušia[stone]N,pos
+esi,ebony?,N,8,esi[diorite],esi[diorite]N,pos
+ukusz2,cucumber,N,8,ukusz[cucumber],ukuš[cucumber]N,gw+pos
+mud,to create,V,8,mud[create],mud[create]V/t,gw
+tu-lu,to be loose,V,8,tulu[slacken],tulu[slacken]V/t,cf-only
+na,smoke?,N,8,na[_],na[cvne]N,pos
+usz-bar,weaver,N,8,uszbar[weaver],ušbar[weaver]N,gw+pos
+lib,(deathly) silence,N,8,lib[daze],lib[daze]N,pos
+enkum,type of temple official,N,8,enkum[treasurer],enkum[treasurer]N,pos
+kur-ku,to set in motion?,V,8,kurku[observe],kurku[observe?]V/t,cf-only
+nam-galam,skilfulness,N,8,namgalam[skillfullness],namgalam[skillfullness]N,pos
+la-ha-ma,beneficent sea creature,N,8,lahama[being],lahama[being]N,pos
+nig2-mussa,betrothal gift,N,8,nigmussa[gift],niŋmussa[gift]N,gw+pos
+zi-pa-ag2,throat,N,8,zipag[breath],zipaŋ[breath]N,pos
+en-ki-im-du,Enkimdu,DN,8,Enkimdu[1],Enkimdu[1]DN,pos
+agarin4,matrix,N,8,agarin[matrix],aŋarin[matrix]N,gw+pos
+in,zone,N,8,in[abuse],in[abuse]N,pos
+bal,spindle,N,8,balak[spindle],balak[spindle]N,gw+pos
+dub-ba-an,fence,N,8,dubban[fence],dubban[fence]N,gw+pos
+zag-du8,doorjamb,N,8,zadu[jamb],zadu[jamb]N,pos
+akkil,cry,N,8,akkil[noise],akkil[noise]N,pos
+al-gar-sur9,drumstick,N,8,algarsur[drumstick],alŋarsur[drumstick]N,gw+pos
+suhub4,door bolt,N,8,suhub[bolt],suhub[bolt]N,gw+pos
+nig2-lul,lie,N,8,niglul[falsehood],niŋlul[falsehood]N,pos
+ugu4-bi,monkey,N,8,ugubi[monkey],ugubi[monkey]N,gw+pos
+gu2-bar,neck (hair),N,8,gubar[nape],gubar[nape]N,pos
+kiszib-la2,grip,N,8,kiszibla[wrist],kišibla[wrist]N,pos
+kur-ur2,foot(hill) of mountain,N,8,kurur[~mountain],kurur[~mountain]N,gw+pos
+gisz-an-dul3,shady tree,N,8,geszandul[shade],ŋešandul[shade]N,pos
+sipad-tur,junior shepherd,N,8,sipadtur[shepherd],sipadtur[shepherd]N,gw+pos
+szutum,storehouse,N,8,szutum[storehouse],šutum[storehouse]N,gw+pos
+udug,type of demon,N,8,udug[demon],udug[demon]N,gw+pos
+zil,to strip,V,8,zil[good],zil[good]V/i,cf-only
+za-ra,(door) pivot,N,8,zara[pivot],zara[pivot]N,gw+pos
+kuara,Kuara,SN,8,Kuara[1],Kuʾara[1]SN,pos
+gi-sig,type of fence,N,8,gisig[fence],gisig[fence]N,gw+pos
+nin-nibru,Ninnibru,DN,8,Ninnibruk[1],Ninnibruk[1]DN,pos
+gur10,to harvest,V,8,gur[lift],gur[lift]V/t,cf-only
+gu-ru-um,pile,N,8,gurum[pile],gurum[pile]N,gw+pos
+nig2-dug4-ga,speech,N,8,nigduga[speech],niŋduga[speech]N,gw+pos
+geszpu2,grappling,N,8,geszpu[rim],ŋešpu[rim]N,pos
+igi-tum3,coveting,N,8,igitumla[spy],igitumla[spy?]N,pos
+la-ra-ag,Larag,SN,8,Larag[1],Larag[1]SN,pos
+bahar2,potter,N,8,bahar[potter],bahar[potter]N,gw+pos
+gisz-la2,battle,N,8,geszla[battle],ŋešla[battle]N,gw+pos
+li9,verb part of multiword verb,V,8,li[press],li[press]V/t,cf-only
+e-ke4-ma,mallet?,N,8,ekema[mallet],ekema[mallet]N,gw+pos
+kur-erin-kud,Mountain-of-cedar-felling,GN,8,Kurerinkud[1],Kurerinkud[1]GN,pos
+nun-gal,Nungal,DN,8,Nungal[1],Nungal[1]DN,pos
+kug-me-a,bright metal,N,8,kugmea[metal],kugmea[metal]N,gw+pos
+zubi,Zubi,GN,8,Zubi[1],Zubi[1]GN,pos
+izi-gar,torch,N,8,izigar[torch],iziŋar[torch]N,gw+pos
+gu2,pulse,N,8,gu[pulse],gu[pulse]N,gw+pos
+lu2-mah,type of priest,N,8,lumah[priest],lumah[priest]N,gw+pos
+lugal-zag-ge4-si,Lugal-zage-si,RN,8,Lugalzagesi[1],Lugalzagesi[1]RN,pos
+na-ra-am-suen,Naram-Suen,RN,8,Naramsuen[1],Naramsuen[1]RN,pos
+bur-suen,Būr-Suen,RN,8,Bursuenak[1],Bursuenak[1]RN,pos
+masz2-gi6,nocturnal vision,N,8,maszgik[vision],mašŋik[vision]N,gw+pos
+aga3-kar2,conquering,N,8,agakar[conquest],agakar[conquest]N,pos
+agrun-kug,Agrun-kug,TN,8,Agrunkug[1],Agrunkug[1]TN,pos
+musz3-am3,(expression of) compassion,N,8,muszam[compassion],mušam[compassion]J,gw
+ti-id-nu-um,Tidnum,EN,8,Tidnum[1],Tidnum[1]EN,pos
+isimu2,(off)shoot,N,8,isimu[sprout],isimu[sprout]N,pos
+gug,tooth,N,8,gug[tooth],gug[tooth]N,gw+pos
+i-lim,(awesome) radiance,N,8,ilim[radiance],ilim[radiance]N,gw+pos
+gisz-he2,firmament,N,8,geszhe[firmament],ŋešhe[firmament]N,gw+pos
+szul-a-lum,punishment,N,8,szulalum[punishment],šulalum[punishment]N,gw+pos
+ku3-su3,Kusu,DN,8,Kusu[1],Kusu[1]DN,pos
+zi-mu-dar,Zimudar,GN,8,Zimudar[1],Zimudar[1]GN,pos
+dim3-ma,figurine,N,8,dimma[thought],dimma[thought]N,pos
+bappir,beer bread,N,8,bappir[~beer],bappir[~beer]N,gw+pos
+szul-pa-e3,Szul-pa-e,DN,8,Szulpae[1],Šulpae[1]DN,pos
+lu-ub2,turnip,N,8,lub[turnip],lub[turnip]N,gw+pos
+e2-u6-nir,E-unir,TN,7,Eunir[1],Eunir[1]TN,pos
+mar-ha-szi,Marhaszi,GN,7,Marhaszi[1],Marhaši[1]GN,pos
+ga-ra-an,bunch (of fruit),N,7,garan[bunch],garan[bunch]N,gw+pos
+kislah,uncultivated land,N,7,kislah[land],kislah[land]N,gw+pos
+an-ta,companion,N,7,anta[companion],anta[companion]N,gw+pos
+pesz10-gal2,mighty?,AJ,7,peszgal[mighty],pešŋal[mighty?]AJ,gw+pos
+gu2-gal,foremost,AJ,7,gugal[foremost],gugal[foremost]AJ,gw+pos
+kiszib-gal2,seal bearer,N,7,kiszibgal[seal_bearer],kišibŋal[seal bearer]N,gw+pos
+abgal,sage,N,7,abgal[sage],abgal[sage]N,gw+pos
+gisal,oar,N,7,gisal[rudder],ŋisal[rudder]N,pos
+enkud,fisheries inspector,N,7,enkud[tax-collector],enkud[tax-collector]N,pos
+a12-ra2-bu,type of bird,N,7,arabu[bird],arabu[bird]N,gw+pos
+kurum7,inspection,N,7,kurum[ration],kurum[ration]N,pos
+aszkud2,wedge,N,7,aszkud[~door],aškud[~door]N,pos
+ni2-gal2,awe-inspiring,AJ,7,nigal[awe-inspiring],niŋal[awe-inspiring]AJ,gw+pos
+za3-mi2,lyre,N,7,zamin[lyre],zamin[lyre]N,gw+pos
+duh,bran mash,N,7,duh[bran],duh[bran]N,gw+pos
+ga2-gisz-szu2-a,Ga-gisz-szua,TN,7,Gagiszszua[1],Ŋaŋiššua[1]TN,pos
+gu2-re,other side,N,7,gure[that_side],gure[that side]N,gw+pos
+gu2-e,near side,N,7,gue[this_side],guʾe[this side]O,gw
+su-a,cat,N,7,sua[cat],sua[cat]N,gw+pos
+nigin3-gar,shrine associated with Inana,N,7,nigingar[stillbirth],niŋinŋar[stillbirth]N,pos
+bir5,locust,N,7,bir[locust],bir[locust]N,gw+pos
+numun2-bur,rush,N,7,numunbur[rushes],numunbur[rushes]N,pos
+dal-ha-mun,dust storm,N,7,dalhamun[storm],dalhamun[storm]N,gw+pos
+tibir,fist,N,7,tibir[hand],tibir[hand]N,pos
+szubtum6,dwelling,N,7,szubtum[dwelling],šubtum[dwelling]N,gw+pos
+im2,to run,V,7,im[run],im[run]V/i,gw
+bi-lu-lu,Bilulu,DN,7,Bilulu[1],Bilulu[1]DN,pos
+ab-lal3,nook,N,7,ablal[nest],ablal[nest]N,pos
+gir3-lam,basket,N,7,girlam[basket],ŋirlam[basket]N,gw+pos
+masz-gurum,type of tree,N,7,maszgurum[plant],mašgurum[plant]N,pos
+szu-u,hammerstone,N,7,szu[hand],šu[hand]N,pos
+te-esz,noise,N,7,tesz[unity],teš[unity]N,pos
+usz2,to block,V,7,usz[block],uš[block]V/t,gw
+bul,to shake,V,7,bul[shake],bul[shake]V/t,gw
+dida,beer (ingredient),N,7,dida[wort],dida[wort]N,pos
+da-mu,Damu,DN,7,Damu[1],Damu[1]DN,pos
+si-sa2,to make straight,V,7,sisa[fair],sisa[fair]AJ,cf-only
+zimbir,Zimbir,SN,7,Zimbir[1],Zimbir[1]SN,pos
+a2-ur2,limbs,N,7,aur[limbs],aʾur[limbs]N,gw+pos
+gar3,pommel,N,7,gar[knob],gar[knob]N,pos
+ab,(window) opening,N,7,ab[window],ab[window]N,gw+pos
+arah4,storehouse,N,7,arah[storehouse],arah[storehouse]N,gw+pos
+ki-buru14,harvest area,N,7,kiburu[locus],kiburu[locus]N,pos
+mar,to smear,V,7,mar[smear],mar[smear]V/t,gw
+dub3-us2,path,N,7,dus[path],dus[path]N,gw+pos
+szag4-tam,type of administrator,N,7,szatam[official],šatam[official]N,pos
+szag4-ka-tab,fasting,N,7,szakatab[fasting],šakatab[fasting]N,gw+pos
+ma-ri2,Mari,SN,7,Mari[1],Mari[1]SN,pos
+utu-he2-gal2,Utu-hegal,RN,7,Utuhegal[1],Utuheŋal[1]RN,pos
+en-lil2-ba-ni,Enlil-bāni,RN,7,Enlilbani[1],Enlilbani[1]RN,pos
+nin-ki,Ninki,DN,7,Ninki[1],Ninki[1]DN,pos
+szesz-ban3-da,younger brother,N,7,szeszbanda[relation],šešbanda[relation]N,pos
+kusz3,runnel,N,7,kusz[skin],kuš[skin]N,pos
+ni-is-ku,choice steed,N,7,nisku[~equid],nisku[~equid]N,pos
+musz-giri2,fanged snake,N,7,muszgiri[snake],mušŋiri[snake]N,gw+pos
+ne-ha,to be calm,V,7,neha[calm],neha[calm]N,gw
+e2-tar-sir2-sir2,E-tar-sirsir,TN,7,Etarsirsir[1],Etarsirsir[1]TN,pos
+ki-nir-sza,Kinirsza,SN,7,Kinirsza[1],Kinirša[1]SN,pos
+su-mu-ug,distress,N,7,sumug[darkness],sumug[darkness]N,pos
+gu2-giri3,breach,N,7,gugiri[breach],guŋiri[breach]N,gw+pos
+en3-tukum-sze3,how long,AV,7,entukumsze[as_long_as],entukumše[as long as]MA,gw
+nin-gublaga,Ningublaga,DN,7,Ningublagak[1],Ningublagak[1]DN,pos
+ur5,to smell,V,7,ur[smell],ur[smell]V/t,gw
+garasz2,destruction,N,7,garasz[leek],garaš[leek]N,pos
+e2-temen-ni2-guru3,E-temen-ni-guru,TN,7,Etemenniguru[1],Etemenniguru[1]TN,pos
+u6-nir,ziggurat,N,7,unir[ziggurat],unir[ziggurat]N,gw+pos
+ki-e-ne-di,play area,N,7,kienedi[locus],kiʾenedi[locus]N,pos
+ni2-zuh,thief,N,7,nizuh[thief],nizuh[thief]N,gw+pos
+ur3-bad3,rooftop,N,7,urbad[rooftop],urbad[rooftop]N,gw+pos
+kusz7,(horse) groom,N,7,kusz[skin],kuš[skin]N,pos
+kur-zag,mountain border,N,7,kurzag[~mountain],kurzag[~mountain]N,gw+pos
+gi-ru,term of endearment,N,7,giru[dear],giru[dear]N,pos
+nam-en-lil2,status as principal deity,DN,7,namenlil[1],namenlil[sovereignty]N,cf-only
+du8,platform,N,7,du[platform],du[platform]N,gw+pos
+si-mu-ur-ru-um,Simurrum,SN,7,Simurrum[1],Simurrum[1]SN,pos
+te8,bird of prey,N,7,te[cheek],te[cheek]N,pos
+e2-ama-lamma,E-ama-lamma,TN,7,Eamalamma[1],Eamalamma[1]TN,pos
+udun,oven,N,7,udun[kiln],udun[kiln]N,pos
+szag4-tur3,womb,N,6,szagtur[womb],šagtur[womb]N,gw+pos
+nig2-u2-rum,property,N,6,nigurum[property],niŋurum[property]N,gw+pos
+u3-na-a-dug4,letter,N,6,unadug[letter],unadug[letter]N,gw+pos
+si,brilliance,N,6,si[horn],si[horn]N,pos
+namma,Namma,DN,6,Namma[1],Namma[1]DN,pos
+i-lu-lam-ma,type of song,N,6,ilulamma[song],ilulamma[song]N,gw+pos
+szag4-gada-la2,type of priest,N,6,szaggadala[priest],šaggadala[priest]N,gw+pos
+suhur-masz2,type of carp,N,6,suhurmasz[fish],suhurmaš[fish]N,pos
+mu7,to make noise,V,6,mu[noise],mu[noise]N,gw
+nir,to winnow,V,6,nir[winnow],nir[winnow]V/t,gw
+nig2-kesze2,band,N,6,nigkeszed[band],niŋkešed[band]N,gw+pos
+erin2,yoke (team),N,6,erin[yoke],erin[yoke]V/t,gw
+suh10-gir11,diadem,N,6,suhgir[diadem],suhgir[diadem]N,gw+pos
+szidim,builder,N,6,szidim[builder],šidim[builder]N,gw+pos
+tibira,coppersmith,N,6,tibira[sculptor],tibira[sculptor]N,pos
+ab-szag4,centre of sea,N,6,abszag[~sea],abšag[~sea]N,gw+pos
+sud3,Sud,DN,6,Sud[1],Sud[1]DN,pos
+nig2-de2-a,marriage gift,N,6,nigdea[gift],niŋdea[gift]N,gw+pos
+esz3-mah,Esz-mah,TN,6,Eszmah[1],Ešmah[1]TN,pos
+lu-lu-bu-na,offspring,N,6,lulubuna[offspring],lulubuna[offspring]N,gw+pos
+li-li-is3,type of drum,N,6,lilis[instrument],lilis[instrument]N,pos
+a2-sag3,slingstone,N,6,asag[demon],asag[demon]N,pos
+pi-li-pi-li,type of cult performer,N,6,pilipili[performer],pilipili[performer]N,gw+pos
+te,cheek,N,6,te[cheek],te[cheek]N,gw+pos
+kisiga,Kisiga,SN,6,Kisiga[1],Kisiga[1]SN,pos
+hasz2-gal,upper thigh,N,6,haszgal[thigh],hašgal[thigh]N,gw+pos
+murum5,brother-in-law,N,6,murum[in-law],murum[in-law]N,gw+pos
+nin-ninna2-ta,type of harrier,DN,6,ninninnata[1],ninninnata[bird]N,cf-only
+tum-ma-al,Tummal,SN,6,Tummal[1],Tummal[1]TN,cf-only
+u3-suh5,type of conifer,N,6,usuh[tree],usuh[tree]N,pos
+kal-kal,Kalkal,DN,6,Kalkal[1],Kalkal[1]DN,pos
+gisz-nu11-gal,alabaster,N,6,gesznugal[alabaster],ŋešnugal[alabaster]N,gw+pos
+sag-kal,type of stone,N,6,sagkal[stone],saŋkal[stone]N,gw+pos
+im-du3-a,mud wall,N,6,imdua[wall],imdua[wall]N,gw+pos
+gaszam,(expert) craftsman,N,6,gaszam[expert],gašam[expert]N,gw+pos
+bir7,to shred,V,6,bir[shred],bir[shred]V/t,gw
+nig2-la2,binding,N,6,nigla[clothing],niŋla[clothing]N,pos
+u5,(boat) cabin,N,6,u[grass],u[grass]N,pos
+nig2-gilim,small animal,N,6,niggilim[rodent],niŋgilim[rodent]N,pos
+azlag2,fuller,N,6,azlag[fuller],azlag[fuller]N,gw+pos
+kir11-sig,Kir-sig,WN,6,Kirsig[1],Kirsig[1]WN,pos
+szaga,to be oppressed,V,6,szagar[oppressed],šaŋar[oppressed]V/i,gw
+ud-bi-ta,former days,N,6,udbita[former],udbita[former]AJ,gw
+simug,smith,N,6,simug[smith],simug[smith]N,gw+pos
+tilla2,town square,N,6,tilla[street],tilla[street]N,pos
+nig2-barag2,quilt,N,6,nigbarag[quilt],niŋbarag[quilt]N,gw+pos
+szim-gig,aromatic tree,N,6,szimgig[tree],šimgig[tree]N,gw+pos
+tu7,broth,N,6,tu[incantation],tu[incantation]N,pos
+szag4-sig,wasteland,N,6,szagsiga[wasteland],šagsiga[wasteland?]N,gw+pos
+ma5,to grind,V,6,ma[burn],ma[burn]V/t,cf-only
+szab,to slash,V,6,szab[cut],šab[cut]V/t,cf-only
+ad,log,N,6,ad[log],ad[log]N,gw+pos
+guz,to be crushed,V,6,guz[crush],guz[crush]V/i,cf-only
+zag-e3,buttress,N,6,zage[foremost],zage[foremost]AJ,override
+kid7,to cut,V,6,kid[cut],kid[cut]V/t,gw
+esz2-da,(sacred) goblet,N,6,eszda[vessel],ešda[vessel]N,pos
+nam-ra,booty,N,6,namra[booty],namra[booty]N,gw+pos
+ti-ri2-ga-a-an,Tirigan,RN,6,Tirigan[1],Tirigan[1]RN,pos
+mar,spade,N,6,mar[wagon],mar[wagon]N,pos
+ig-alim,Ig-alim,DN,6,Igalimak[1],Igalimak[1]DN,pos
+lugud,pus,N,6,lugud[pus],lugud[pus]N,gw+pos
+e2-sikil,E-sikil,TN,6,Esikil[1],Esikil[1]TN,pos
+ul-masz,Ulmasz,SN,6,Ulmasz[1],Ulmaš[1]SN,pos
+le-um,(writing) board,N,6,leum[board],leʾum[board]N,gw+pos
+dub-szen,treasure chest,N,6,dubszen[chest],dubšen[chest]N,gw+pos
+bur3,area measure,N,6,bur[bowl],bur[bowl]N,pos
+iku,area measure,N,6,iku[unit],iku[unit]N,pos
+lukur,type of priestess,N,6,lukur[priestess],lukur[priestess]N,gw+pos
+ezina2-ku3-su3,Ezina-Kusu,DN,6,Ezinakusu[1],Ezinakusu[1]DN,pos
+lal,to be small,V,6,lal[small],lal[small]V/i,gw
+dumu-zid-abzu,Dumuzid-abzu,DN,6,Dumuzidabzuk[1],Dumuzidabzuk[1]DN,pos
+zarah,grief,N,6,zarah[wailing],zarah[wailing]N,pos
+gisz-la2-bi,silence,N,6,geszlabi[silence],ŋešlabi[silence]N,gw+pos
+bil2,to be hot,V,6,bil[burn],bil[burn]V/t,cf-only
+i3-ne-esz2-gin7,how,AV,6,ineszgin[how],inešgin[how]QP,gw
+nig2-kas7,account,N,6,nigkas[account],niŋkas[account]N,gw+pos
+sa,to roast,V,6,sa[roast],sa[roast]V/t,gw
+ildum2,(social) group,N,6,ildum[band],ildum[band]N,pos
+naga3,pestle,N,6,naga[potash],naŋa[potash]N,pos
+uzug,type of shrine,N,6,uzuga[omen],uzuga[omen]N,pos
+sug-zag,marsh edge,N,6,sugzag[~marsh],sugzag[~marsh]N,gw+pos
+ga-rig2,comb,N,6,garig[comb],garig[comb]N,gw+pos
+an-za-gar3,(fortified) tower,N,6,anzagar[tower],anzagar[tower]N,gw+pos
+ul,bud,N,6,ul[fruit],ul[fruit]N,pos
+nig2-lam2,type of garment,N,6,niglam[garment],niŋlam[garment]N,gw+pos
+ama-a-tud,house-born slave,N,6,amaatud[slave],amaʾatud[slave]N,gw+pos
+nig2-na,censer,N,6,nigna[incense],niŋna[incense]N,pos
+si-ig,to be clear,V,6,sig[clear],sig[clear]V/i,gw
+ga-til3,(offering) supplication,N,6,gatil[vow],gatil[vow]N,pos
+gu-un-gu-nu-um,Gungunum,RN,6,Gungunum[1],Gungunum[1]RN,pos
+ki-gar,area,N,6,kigar[area],kiŋar[area]N,gw+pos
+an-na,approval,N,6,anna[approval],anna[approval]N,gw+pos
+dag-gi4,city quarter,N,6,daggi[quarter],daggi[quarter]N,gw+pos
+sze-zar,sheaf,N,6,szezar[heap],šezar[heap]N,pos
+a-pap,(libation) pipe,N,6,apap[pipe],apap[pipe]N,gw+pos
+nigir-si,bride(groom)'s friend,N,6,nigirsi[friend],niŋirsi[friend]N,gw+pos
+nam-a-zu,healer's craft,N,6,namazu[craft],namazu[craft]N,gw+pos
+u18-lu,to forget,V,6,ulu[_],ulu[cvve]V/t,cf-only
+hasz,to break,V,6,hasz[break],haš[break]V/t,gw
+is-hab2,rogue,N,6,ishab[rogue],ishab[rogue]N,gw+pos
+nam-ukur3,poverty,N,6,namukur[poverty],namukur[poverty]N,gw+pos
+er2-szem3,type of song,N,5,erszemak[song],eršemak[song]N,gw+pos
+ka-gen6-na,type of stone,N,5,kagina[stone],kagina[stone]N,gw+pos
+sze-er,to be bright,V,5,szer[bright],šer[bright]V/i,gw
+ha-ra-li,Harali,GN,5,Harali[1],Harali[1]GN,pos
+nin-dar-a,Nindara,DN,5,Nindara[1],Nindara[1]DN,pos
+u4-mu-ul,sickly creature,N,5,umul[creature],umul[creature]N,gw+pos
+si-dug4,hollow,N,5,sidug[cavity],sidug[cavity]N,pos
+pap,older brother,N,5,pap[relation],pap[relation]N,pos
+ma2-lah5,boatman,N,5,malah[sailor],malah[sailor]N,pos
+nirah,Nirah,DN,5,Nirah[1],Nirah[1]DN,pos
+aga,type of vessel,N,5,aga[vessel],aga[vessel]N,gw+pos
+nun-bar-sze-gu-nu,Nun-bar-sze-gunu,DN,5,Nunbarszegunu[1],Nunbaršegunu[1]DN,pos
+u2-zug4,polluter,N,5,uzuga[omen],uzuga[omen]N,pos
+nam-dam,matrimony,N,5,namdam[marriage],namdam[marriage]N,pos
+gazi,mustard?,N,5,gazi[condiment],gazi[condiment]N,pos
+i3-ti-ir-da,curd?,N,5,itirda[~dairy],itirda[~dairy]N,pos
+al-la-nu-um,acorn (tree),N,5,allanum[oak],allanum[oak]N,pos
+nam-gi4-me-esz3,status as colleague,N,5,namgimesz[colleague],namgimeš[colleague]N,gw+pos
+nam-ab-ba,old age,N,5,namabba[age],namabba[age]N,gw+pos
+bi2-za-za,frog,N,5,bizaza[frog],bizaza[frog]N,gw+pos
+a2-an-kar2,type of weapon,N,5,ankar[weapon],ankar[weapon]N,gw+pos
+nig2-su-ub,polishing,N,5,nigsub[polishing],niŋsub[polishing]N,gw+pos
+kur-bad3,mountain peak,N,5,kurbad[mountain_top],kurbad[mountain top]N,gw+pos
+umah,waterlogged ground,N,5,umah[marshes],umah[marshes]N,pos
+gilim,to be intertwined,V,5,gilim[cross],gilim[cross]V/t,cf-only
+lugal-gaba-gal2,Lugal-gabagal,PN,5,Lugalgabagal[1],Lugalgabaŋal[1]PN,pos
+e2-duru5,village,N,5,eduru[village],eduru[village]N,gw+pos
+giri2,scorpion,N,5,giri[foot],ŋiri[foot]N,pos
+gi-gid2,type of wind instrument and composition,N,5,gigid[reed],gigid[reed]N,pos
+be-li-li,Belili,DN,5,Belili[1],Belili[1]DN,pos
+u5-bi2,swan?,N,5,ubi[bird],ubi[bird]N,pos
+urud,Copper,DN,5,Urud[1],Urud[1]DN,pos
+bar-us2,goad,N,5,barus[goad],barus[goad]N,gw+pos
+dim3,to be helpless,V,5,dim[helpless],dim[helpless]V/i,gw
+nig2-sa-ha,fruit,N,5,nigsaha[fruit],niŋsaha[fruit]N,gw+pos
+u2,emery,N,5,u[emery],u[emery]N,gw+pos
+a-gar5,lead,N,5,agar[lead],agar[lead]N,gw+pos
+kug-dim2,metalsmith,N,5,kugdim[smith],kugdim[smith]N,pos
+u-gun3,decorative inlay,N,5,ugun[bird],ugun[bird]N,pos
+sa2-gar,counsellor,N,5,sagar[counselor],saŋar[counselor]N,pos
+ad-gar-ki-dug3,Adgar-kidug,DN,5,Adgarkidug[1],Adŋarkidug[1]DN,pos
+za-lam-gar,tent,N,5,zalamgar[tent],zalamŋar[tent]N,gw+pos
+gisz-szu,shackle,N,5,geszszu[manacles],ŋeššu[manacles]N,pos
+si-si-ig,breeze,N,5,sisig[breeze],sisig[breeze]N,gw+pos
+uru3,to be vigilant,V,5,uru[sow],uru[sow]V/t,cf-only
+sze,that,PD,5,sze[that],še[that]N,gw
+urin,to be pure,V,5,urin[pure],urin[pure]V/i,gw
+su-lum,contempt,N,5,sulum[contempt],sulum[contempt]N,gw+pos
+sze21,to lie down,V,5,szed[lie],šed[lie]V/i,gw
+tukur2,to crush,V,5,tukur[chew],tukur[chew]V/t,cf-only
+an-pa,zenith,N,5,anpa[zenith],anpa[zenith]N,gw+pos
+sagi,cupbearer,N,5,sagida[notation],sagida[notation]N,pos
+susz2,fat,N,5,susz[grease],suš[grease]N,pos
+ir7-sag,wood pigeon?,N,5,irsag[pigeon],irsaŋ[pigeon]N,gw+pos
+ansze-bal,replacement donkey,N,5,anszebala[donkey],anšebala[donkey]N,gw+pos
+li2,pressed,AJ,5,li[press],li[press]V/t,cf-only
+eme3,female donkey,N,5,eme[donkey],eme[donkey]N,gw+pos
+uz,duck,N,5,uz[duck],uz[duck]N,gw+pos
+kig2-nim,morning meal,N,5,kignim[meal],kiŋnim[meal]N,gw+pos
+aszgab,leatherworker,N,5,aszgab[leatherworker],ašgab[leatherworker]N,gw+pos
+simug-gal,chief smith,N,5,simuggal[smith],simuggal[smith]N,gw+pos
+dab6,to surround,V,5,dab[seize],dab[seize]V/t,cf-only
+im-babbar,gypsum,N,5,imbabbar[gypsum],imbabbar[gypsum]N,gw+pos
+e2-lunga3,brewery,N,5,elungak[brewery],elungak[brewery]N,gw+pos
+e2-dug3-ga,E-duga,TN,5,Eduga[1],Eduga[1]TN,pos
+nin-mar-ki,Ninmarki,DN,5,Ninmarkik[1],Ninmarkik[1]DN,pos
+za-ba4-ba4,Zababa,DN,5,Zababa[1],Zababa[1]DN,pos
+bu,to roam,V,5,bu[howl],bu[howl]V/i,cf-only
+gisz-ban3-da,Giszbanda,SN,5,Geszbanda[1],Ŋešbanda[1]SN,pos
+gisz-bur2,architectural feature,N,5,geszbur[ornament],ŋešbur[ornament]N,pos
+a2-si,strap,N,5,asi[strap],asi[strap]N,gw+pos
+szim-mu2,type of priest,N,5,szimmu[priest],šimmu[priest]N,gw+pos
+kindagal,type of official,N,5,kindagal[official],kindagal[official]N,gw+pos
+ka-mud-gal2,advocate,N,5,kamudgal[advocate],kamudŋal[advocate]N,gw+pos
+ki-sa2,plinth,N,5,kisa[platform],kisa[platform]N,pos
+e2-hur-sag,E-hursag,TN,5,Ehursag[1],Ehursaŋ[1]TN,pos
+su-din,bat,N,5,sudin[bat],sudin[bat]N,gw+pos
+kun-gar,type of composition,N,5,kungar[subscript],kunŋar[subscript]N,pos
+ki-szu,cult place,N,5,kiszuk[locus],kišuk[locus]N,pos
+mur,to growl,V,5,mur[dress],mur[dress]V/i,cf-only
+alad,guardian deity,DN,5,alad[1],alad[spirit]N,cf-only
+id2-lu2-ru-gu2,Id-lu-rugu,DN,5,Idlurugu[1],Idlurugu[1]DN,pos
+ki-szu-pesz,cult place,N,5,kiszupesz[locus],kišupeš[locus]N,pos
+nam-men,sovereignty,N,5,nammen[lordship],nammen[lordship]N,pos
+du6-barag-gal-mah,Du-barag-gal-mah,TN,5,Dubaraggalmah[1],Dubaraggalmah[1]TN,pos
+bal-a-re,opposing side,N,5,balare[other_side],balare[other side]N,gw+pos
+lu2-garza2,type of official,N,5,lugarza[cultic_official],luŋarza[cultic official]N,gw+pos
+puzur4-szul-gi,Puzur-Szulgi,PN,5,Puzurszulgir[1],Puzuršulgir[1]PN,pos
+id2-lu2-ru-gu2,ordeal river,N,5,idlurugu[ordeal_river],idlurugu[ordeal river]N,gw+pos
+an-ba,litter,N,5,anba[litter],anba[litter]N,gw+pos
+igi-te-en,mesh,N,5,igiten[mesh],igiten[mesh]N,gw+pos
+kug-dun,profit,N,5,kugdun[profit],kugdun[profit]N,gw+pos
+im-ba,deficit,N,5,imba[deficit],imba[deficit]N,gw+pos
+susbu,type of priest,N,5,susbu[priest],susbu[priest]N,gw+pos
+in-bul-bul,chaff,N,5,inbulbul[chaff],inbulbul[chaff?]N,gw+pos
+akkil,Akkil,SN,5,Akkil[1],Akkil[1]SN,pos
+musz5,type of cereal,N,5,musz[face],muš[face]N,pos
+szum2-sikil,white onion,N,5,szumsikil[vegetable],šumsikil[vegetable]N,pos
+mussa-tur,son-in-law,N,5,mussatur[in-law],mussatur[in-law]N,gw+pos
+e2-gun2,storeroom,N,4,egun[storeroom],egun[storeroom]N,gw+pos
+sze-gisz-i3,sesame,N,4,szegeszi[sesame],šeŋeši[sesame]N,gw+pos
+nin-ti,Ninti,DN,4,Ninti[1],Ninti[1]DN,pos
+kurum6,food ration,N,4,kurum[ration],kurum[ration]N,gw+pos
+nin-ma-da,Ninmada,DN,4,Ninmadak[1],Ninmadak[1]DN,pos
+hum,to snap off,V,4,hum[snap],hum[snap]V/t,gw
+lil,fool,N,4,lil[fool],lil[fool]N,gw+pos
+ma2-gi4-lum,type of boat,N,4,magilum[boat],magilum[boat]N,gw+pos
+szar2,to be perfect?,V,4,szar[perfect],šar[perfect?]V/i,gw
+ha-ia3,peacock,DN,4,Haia[1],Haia[1]DN,pos
+a2-szita4,equipment,N,4,aszita[equipment],ašita[equipment]N,gw+pos
+kirid,hair clasp,N,4,kirid[clasp],kirid[clasp]N,gw+pos
+babbar,to be white,V,4,babbar[white],babbar[white]V/i,gw
+ma-az,to swell,V,4,maz[swell],maz[swell]V/i,gw
+e-ri-ib,sister-in-law,N,4,erib[in-law],erib[in-law]N,gw+pos
+az,bear,N,4,az[bear],az[bear]N,gw+pos
+nunuz-te,qualification of dairy product,AJ,4,nunuzte[~dairy],nunuzte[~dairy]N,gw
+nu-ur2-ma,pomegranate,N,4,nurma[pomegranate],nurma[pomegranate]N,gw+pos
+a2-an,spadix,N,4,aan[spadix],aʾan[spadix]N,gw+pos
+pu2,orchard,N,4,pu[orchard],pu[orchard]N,gw+pos
+aktum,type of garment,N,4,aktum[garment],aktum[garment]N,gw+pos
+tam,favourite,AJ,4,tam[clean],tam[clean]V/i,cf-only
+nam-dug3,goodness,N,4,namdug[goodness],namdug[goodness]N,gw+pos
+nam-nagar,carpenter's craft,N,4,namnagar[carpentry],namnagar[carpentry]N,pos
+silig,type of axe,N,4,silig[ax],silig[ax]N,pos
+an-ti-bal,sign,N,4,antibal[sign],antibal[sign]N,gw+pos
+gidim,ghost,DN,4,gidim[1],gidim[ghost]N,gw
+su-ug,meaning unknown,V,4,sug[stand],sug[stand]V/i,cf-only
+utah,heaven,N,4,utah[heaven],utah[heaven]N,gw+pos
+gisz-gu2,neck stock,N,4,geszgu[stock],ŋešgu[stock]N,gw+pos
+ib-gal,Ibgal,TN,4,Ibgal[1],Ibgal[1]TN,pos
+bu-luh,to shudder,V,4,buluh[vomit],buluh[vomit]V/i,cf-only
+szu-du3,handcuff,N,4,szudu[handcuffs],šudu[handcuffs]N,pos
+a2-la2,fetter,N,4,ala[drum],ala[drum]N,pos
+gir15,noble,AJ,4,gir[noble],gir[noble]AJ,gw+pos
+du6-szuba,Du-szuba,GN,4,Duszuba[1],Dušuba[1]GN,pos
+szir3-ru,Szirru,PN,4,Szirru[1],Širru[1]PN,pos
+uszum,Dragon,DN,4,Uszum[1],Ušum[1]DN,pos
+ma2-gi4-lum,Magilum Boat,DN,4,Magilum[1],Magilum[1]DN,pos
+gud-alim,Bison Bull,DN,4,Gudalim[1],Gudalim[1]DN,pos
+lugal-kur-dub2,Lugal-kur-dub,DN,4,Lugalkurdub[1],Lugalkurdub[1]DN,pos
+a2-ur2,recess,N,4,aur[limbs],aʾur[limbs]N,pos
+musz-mah,type of serpent,N,4,muszmah[creature],mušmah[creature]N,pos
+u3-dub2,charcoal,N,4,udub[coal],udub[coal]N,pos
+gul-gul,type of stone,N,4,gulgul[stone],gulgul[stone]N,gw+pos
+mar-hu-sza,type of stone,N,4,marhusza[stone],marhuša[stone]N,gw+pos
+hasz2-tum,type of stone,N,4,hasztum[stone],haštum[stone]N,gw+pos
+biluda,type of ritual,N,4,biluda[rituals],biluda[rituals]N,pos
+bar-sig9,sash,N,4,barsig[garment],barsig[garment]N,pos
+nam-dun,digging,N,4,namdun[digging],namdun[digging]N,gw+pos
+e2-la2,canopy,N,4,ela[canopy],ela[canopy]N,gw+pos
+dag-si,saddle hook,N,4,dagsi[hook],dagsi[hook]N,gw+pos
+nam-gu2-ka,submission,N,4,namgukak[submission],namgukak[submission]N,gw+pos
+ma2-ur3,portage-place,N,4,maur[shallows],maʾur[shallows]N,pos
+dur10-gag,pointed axe,N,4,durgag[ax],durgag[ax]N,pos
+sa9,to halve,V,4,sa[halve],sa[halve]V/t,gw
+iszi,peak,N,4,iszib[priest],išib[priest]N,pos
+kasz3,urine,N,4,kasz[urine],kaš[urine]N,gw+pos
+szukur2-ud,daily ration,N,4,szukurud[ration],šukurud[ration]N,gw+pos
+bu-lu-uh3,to belch,V,4,buluh[vomit],buluh[vomit]V/i,cf-only
+kiszi6,ant,N,4,kiszi[ant],kiši[ant]N,gw+pos
+sagszu,type of cap,N,4,sagszu[cap],saŋšu[cap]N,gw+pos
+im-dug,sling pellet,N,4,imdug[shot],imdug[shot]N,pos
+e2-nun,type of shrine,N,4,enun[room],enun[room]N,pos
+im-du8,dew,N,4,imdu[dew],imdu[dew]N,gw+pos
+zi-gan,rudder,N,4,zigan[rudder],zigan[rudder]N,gw+pos
+ur-nim,lion,N,4,urnim[lion],urnim[lion]N,gw+pos
+mesz3-ki-ag2-ga-sze-er,Mesz-ki-ag-gaszer,RN,4,Meszkiaggaszer[1],Meškiaŋgašer[1]RN,pos
+mesz3-ki-ag2-nanna,Mesz-ki-ag-Nanna,RN,4,Meszkiagnanna[1],Meškiaŋnanna[1]RN,pos
+a-wa-an,Awan,SN,4,Awan[1],Awan[1]SN,pos
+zabar-szu,hand mirror,N,4,zabarszu[mirror],zabaršu[mirror]N,gw+pos
+a-lum,long-fleeced sheep,N,4,ayalum[stag],ayalum[stag]N,pos
+nu-bar,type of priestess,N,4,nubar[profession],nubar[profession]N,pos
+u2-szim,hunger,N,4,uszim[greenery],ušim[greenery]N,pos
+ur5,verb part of multiword verb,V,4,ur[pluck],ur[pluck]V/t,cf-only
+i3-li2-tap-pe2,Ili-tappe,SN,4,Ilitappe[1],Ilitappe[1]SN,pos
+esz3-esz3,type of festival,N,4,eszesz[festival],ešeš[festival]N,gw+pos
+gur8,to bend,V,4,gurum[bend],gurum[bend]V/t,gw
+szu-ga-lam,Szu-galam,ON,4,Szugalam[1],Šugalam[1]ON,pos
+udu-i3,fat sheep,N,4,udui[sheep],uduʾi[sheep]N,gw+pos
+asz-me,sun (disc),N,4,aszme[radiance],ašme[radiance]N,pos
+gi-dirig,type of raft,N,4,gidirig[basket],gidirig[basket]N,pos
+lagar,type of priest,N,4,lagar[priest],lagar[priest]N,gw+pos
+masz2,interest,N,4,masz[interest],maš[interest]N,gw+pos
+e2-kinkin,mill,N,4,ekinkin[mill],ekinkin[mill]N,gw+pos
+bar-szeg3,mist,N,4,barszeg[fog],baršeŋ[fog]N,pos
+igi-te-en,fraction,N,4,igiten[fraction],igiten[fraction]N,gw+pos
+u3-ri2-in,blood,N,4,urin[blood],urin[blood]N,gw+pos
+in-dal,chaff,N,4,indal[chaff],indal[chaff]N,gw+pos
+nam-geme2,female slavery,N,4,namgeme[~worker],namgeme[~worker]N,pos
+munzer,licorice,N,4,munzer[licorice],munzer[licorice]N,gw+pos
+sahar2,type of vessel,N,4,sahar[vessel],sahar[vessel]N,gw+pos
+dub-la2-mah,Dubla-mah,TN,4,Dublamah[1],Dublamah[1]TN,pos
+siki-pa,head hair,N,4,sikipa[head-hair],sikipa[head-hair]N,gw+pos
+szita,type of priest,N,4,szita[priest],šita[priest]N,gw+pos
+en-ul,Enul,DN,4,Enul[1],Enul[1]DN,pos
+nin-ul,Ninul,DN,4,Ninul[1],Ninul[1]DN,pos
+iri-tusz,city dwelling,N,4,iritusz[dwelling],irituš[dwelling]N,gw+pos
+mul-ma-al,type of noise,N,4,mulmal[sound],mulmal[sound]N,pos
+pu2-sag,pit,N,4,pusag[pit],pusaŋ[pit]N,gw+pos
+nam-he2-gal2,abundance,N,4,namhegal[abundance],namheŋal[abundance]N,gw+pos
+nam-gu2,oppression,N,4,namgu[oppression],namgu[oppression]N,gw+pos
+kun2,to shine,V,4,kun[shine],kun[shine]V/i,gw
+la-la-gal2,charming,AJ,4,lalagal[charming],lalaŋal[charming]AJ,gw+pos
+da-lu-usz2,sling,N,4,dalusz[sling],daluš[sling]N,gw+pos
+ne3-gal2,mighty,AJ,4,negal[mighty],neŋal[mighty]AJ,gw+pos
+sa-du3,type of net,N,4,sadu[net],sadu[net]N,gw+pos
+sze-er-tab,type of enclosure,N,4,szertab[fence],šertab[fence]N,pos
+masz2-szu-gid2-gid2,diviner,N,4,maszszugidgid[diviner],maššugidgid[diviner]N,gw+pos
+na-ga2-ah,fool,N,4,nagah[fool],naŋah[fool]N,gw+pos
+szumun-sza4,type of composition,N,4,szumunsza[song],šumunša[song]N,pos
+ma-al-ga-tum,type of composition,N,4,malgatum[instrument],malgatum[instrument]N,pos
+sag-tab,helper,N,4,sagtab[protection],saŋtab[protection]N,pos
+mu,line of text,N,4,mu[name],mu[name]N,pos
+lu2-lal3,sweet man,N,4,lulal[dear],lulal[dear]N,pos
+gakkul,(plant) heart,N,4,gakkul[heart],gakkul[heart]N,gw+pos
+pa-pah,type of shrine,N,4,papah[cella],papah[cella]N,pos
+szita3,water channel,N,4,szitan[water-channel],šitan[water-channel]N,gw+pos
+nin-irigal,Ninirigal,DN,4,Ninirigalak[1],Ninirigalak[1]DN,pos
+kaszbir,diluted beer,N,4,kaszbir[beer],kašbir[beer]N,gw+pos
+iri-bad3,high city,N,4,iribad[~city],iribad[~city]N,gw+pos
+zi-gal2,living,AJ,4,zigal[living_things],ziŋal[living things]N,gw
+nig2-gul,maul,N,4,niggul[hatchet],niŋgul[hatchet]N,pos
+giri3-gub,footrest,N,4,girigub[footstool],ŋirigub[footstool]N,pos
+ba-an-gi4,response,N,4,bangi[response],bangi[response]N,gw+pos
+a-pi-il-la-sza,Apillasza,PN,4,Apillasza[1],Apillaša[1]PN,pos
+szutur,type of garment,N,4,szutur[garment],šutur[garment]N,gw+pos
+a-ba-in-da-sa2,Aba-indasa,PN,4,Abaindasa[1],Abaindasa[1]PN,pos
+har-ra-an-kalag,fortress,N,4,harrankalag[stronghold],harrankalag[stronghold]N,pos
+puzur4-nu-musz-da,Puzur-Numuszda,PN,4,Puzurnumuszda[1],Puzurnumušda[1]PN,pos
+ab2-gal,Ab-gal,WN,4,Abgal[1],Abgal[1]WN,pos
+lugal-nesag-e,Lugal-nesage,PN,4,Lugalnesage[1],Lugalnesaŋe[1]PN,pos
+mur,fodder,N,4,mur[fodder],mur[fodder]N,gw+pos
+di-ir-ga,(cosmic) bond,N,4,dirga[bond],dirga[bond]N,gw+pos
+gi-izi-la2,torch,N,4,giizila[torch],giʾizila[torch]N,gw+pos
+szub6,to lick,V,4,szub[lick],šub[lick]V/t,gw
+a2-szu-giri3,limbs,N,4,aszugiri[limbs],ašuŋiri[limbs]N,gw+pos
+en3-dur,navel,N,4,endur[navel],endur[navel?]N,gw+pos
+kun-sig3,mane,N,4,kunsig[bristle],kunsig[bristle]N,pos
+ub-zal,type of reed,N,4,ubzal[reeds],ubzal[reeds]N,pos
+bar-dul5,type of garment,N,4,bardul[garment],bardul[garment]N,gw+pos
+kar-zid-da,Kar-zida,TN,4,Karzida[1],Karzida[1]TN,pos
+tu-tu-ub,Tutub,SN,4,Tutub[1],Tutub[1]SN,pos
+lahtan,vat,N,4,lahtan[vat],lahtan[vat]N,gw+pos
+mud,stump (handle),N,4,mud[stump],mud[stump]N,gw+pos
+eh3,cripple,N,4,eh[insect],eh[insect]N,pos
+na-kam-tum,storehouse,N,4,nakamtum[storehouse],nakamtum[storehouse]N,gw+pos
+lunga,brewer,N,4,lungak[brewer],lungak[brewer]N,gw+pos
+ki-tum2,grave,N,4,kitum[burial],kitum[burial]N,pos
+ki-ma-an-ze2-er,slippery place,N,4,kimanzer[locus],kimanzer[locus]N,pos
+nanna-a,Nannaya,PN,4,Nannaya[1],Nannaya[1]PN,pos
+ku-nu,to be close,V,4,kunu[approach],kunu[approach]V/i,cf-only
+szir,testicle,N,4,szir[testicle],šir[testicle]N,gw+pos
+ba-za,cripple,N,4,baza[dwarf],baza[dwarf]N,pos
+zur,to roil,V,4,zur[roil],zur[roil]V/t,gw
+sa12-ti-um,east wind,N,4,satium[wind],satium[wind]N,gw+pos
+ur-tur,puppy,N,4,urtur[puppy],urtur[puppy]N,gw+pos
+za-na,meaning unknown,N,3,zana[doll],zana[doll]N,pos
+digir-mah,Digir-mah,DN,3,Digirmah[1],Diŋirmah[1]DN,pos
+szu-min3,hammerstone?,N,3,szumin[stone],šumin[stone]N,pos
+asz-tal2-tal2,type of plant,N,3,asztaltal[plant],aštaltal[plant]N,gw+pos
+ama-inana,goddess,DN,3,amainanak[1],amaʾinanak[goddess]N,gw
+hal-an-kug,Hal-an-kug,TN,3,Halankug[1],Halankug[1]TN,pos
+nin-mug,Ninmug,DN,3,Ninmug[1],Ninmug[1]DN,pos
+u6,to overview,V,3,u[ride],u[ride]V/t,cf-only
+abrig,type of priest,N,3,abrig[functionary],abrig[functionary]N,pos
+kun-sag,monumental stairway,N,3,kunsag[~architecture],kunsaŋ[~architecture]N,pos
+silig,to be forceful,V,3,silig[cease],silig[cease]V/t,cf-only
+kid,mat,N,3,kid[mat],kid[mat]N,gw+pos
+har-har,type of instrument,N,3,harhar[instrument],harhar[instrument]N,gw+pos
+sa-bi2-tum,type of instrument,N,3,sabitum[instrument],sabitum[instrument]N,gw+pos
+mi-ri2-tum,type of instrument,N,3,miritum[instrument],miritum[instrument]N,gw+pos
+ti-lim-da,type of vessel,N,3,tilimda[vessel],tilimda[vessel]N,gw+pos
+id2-nun-bi-ir-tum2,Id-nunbir-tum,WN,3,Idnunbirtum[1],Idnunbirtum[1]WN,pos
+ur-szub5,tiger,N,3,urszub[tiger],uršub[tiger]N,gw+pos
+ab2-za-za,water buffalo?,N,3,abzaza[zebu],abzaza[zebu]N,pos
+nam-nig2-si-sa2,righteousness,N,3,namnigsisa[righteousness],namniŋsisa[righteousness]N,gw+pos
+nam-tibira,coppersmith's craft,N,3,namtibira[sculpture],namtibira[sculpture]N,pos
+nam-simug,smith's craft,N,3,namsimug[smith],namsimug[smith]N,gw+pos
+nam-aszgab,leatherworker's craft,N,3,namaszgab[leatherworking],namašgab[leatherworking]N,pos
+nam-azlag2,fuller's craft,N,3,namazlag[~fuller],namazlag[~fuller]N,gw+pos
+nam-szidim,builder's craft,N,3,namszidim[building],namšidim[building]N,pos
+nam-lagar,type of priestcraft,N,3,namlagar[priesthood],namlagar[priesthood]N,pos
+amalu,cult prostitute,N,3,amalug[priestess],amalug[priestess]N,pos
+nig2-ul,joy,N,3,nigul[joy],niŋul[joy]N,gw+pos
+szagan-la2,trader,N,3,szaganla[trader],šaŋanla[trader]N,gw+pos
+ebih2,heavy rope,N,3,ebih[rope],ebih[rope]N,gw+pos
+nam-szita4,weaponry,N,3,namszita[weaponry],namšita[weaponry]N,gw+pos
+dub-dab5,rumbling noise,N,3,dubdab[noise],dubdab[noise]N,gw+pos
+nu-erim2,enemy,N,3,nuerimla[bird],nuʾerimla[bird]N,pos
+pesz-tur-ZI,(off)shoot,N,3,peszturzi[offshoot],pešturzi[offshoot]N,pos
+dubur,horizon,N,3,dubur[foundation],dubur[foundation]N,pos
+he-en-du,path,N,3,hendu[path],hendu[path]N,gw+pos
+he2-am3,(so) be it,I,3,heam[so_be_it],heʾam[so be it]N,gw
+zid2-gu,pulse flour,N,3,zidgu[flour],zidgu[flour]N,gw+pos
+a-dag-bi-ir,Adagbir,DN,3,Adagbir[1],Adagbir[1]DN,pos
+kibir2,type of sharp implement,N,3,kibir[implement],kibir[implement]N,gw+pos
+gi-szukur,type of enclosure,N,3,giszukur[enclosure],gišukur[enclosure]N,gw+pos
+umbin-si,finger nail,N,3,umbinsi[nail],umbinsi[nail]N,gw+pos
+lu2-lal3,Lulal,DN,3,Lulal[1],Lulal[1]DN,pos
+gi-di,type of wind instrument,N,3,gidid[instrument],gidid[instrument]N,gw+pos
+al-lub,crab,N,3,allub[crab],allub[crab]N,gw+pos
+sa-gaz,brigand,N,3,sagaz[robber],sagaz[robber]N,pos
+dala2,type of pointed object,N,3,dala[thorn],dala[thorn]N,pos
+buru5-habrud,partridge?,N,3,buruhabrudak[bird],buruhabrudak[bird]N,pos
+mi-ri2-za,boat pole,N,3,miriza[plank],miriza[plank]N,pos
+eme-sig,(ship's) floor plank,N,3,emesig[plank],emesig[plank]N,gw+pos
+u3,planking,N,3,u[planking],u[planking]N,gw+pos
+a-zag-gun3,type of bird,N,3,azagun[bird],azagun[bird]N,gw+pos
+an-szar2,entirety of heaven,N,3,anszar[~heaven],anšar[~heaven]N,gw+pos
+sahar-gi4,dust guard,N,3,sahargi[dust-guard],sahargi[dust-guard]N,gw+pos
+ad-us2,longside beam,N,3,adus[plank],adus[plank]N,pos
+kiszib-la2,seal bearer,N,3,kiszibla[seal_bearer],kišibla[seal bearer]N,gw+pos
+aga-silig,type of axe,N,3,agasilig[ax],agasilig[ax]N,pos
+gira2,Gira,DN,3,Gira[1],Gira[1]DN,pos
+gub2,to bathe,V,3,gub[bathe],gub[bathe]V/i,gw
+ma2-kar-nun-ta-e3-a,Ma-kar-nunta-ea,ON,3,Makarnuntaea[1],Makarnuntaʾea[1]ON,pos
+hu-uz,to burn,V,3,huz[_],huz[cvve]V/t,cf-only
+ib2-la2,belt,N,3,ibla[belt],ibla[belt]N,gw+pos
+li-li-a,offspring,N,3,lilia[offspring],lilia[offspring]N,gw+pos
+sag-gar,type of stone,N,3,saggar[millstone],saŋŋar[millstone]N,pos
+ki-a-nag,libation place,N,3,kianag[locus],kiʾanaŋ[locus]N,pos
+algamesz,type of stone,N,3,algamesz[stone],algameš[stone]N,gw+pos
+masz-da,type of stone,N,3,maszda[stone],mašda[stone]N,gw+pos
+dub-ba-an,type of stone,N,3,dubban[stone],dubban[stone]N,gw+pos
+ga-an-ze-er,flame,N,3,ganzer[flame],ganzer[flame]N,gw+pos
+a2-asz2,requirement,N,3,aasz[supplies],aʾaš[supplies]N,pos
+sim,to filter,V,3,sim[smell],sim[smell]V/t,cf-only
+ki-la2,weight,N,3,kila[weight],kila[weight]N,gw+pos
+en-ki,Enki deities,DN,3,Enki[1],Enki[1]DN,pos
+u3-en3,explanation,N,3,uen[explanation],uʾen[explanation]N,gw+pos
+al-la,Alla,DN,3,Alla[1],Alla[1]DN,pos
+mir,type of snake,N,3,mir[snake],mir[snake]N,gw+pos
+a2-gu2-zig3-ga,dawn,N,3,aguziga[dawn],aguziga[dawn]N,gw+pos
+dub-us2,second-in-rank,N,3,dubus[second],dubus[second]AJ,gw
+aszkud2,type of physical extremity,N,3,aszkud[~door],aškud[~door]N,pos
+ma2-da-la2,grappling hook?,N,3,madala[bundle],madala[bundle]N,pos
+buru4-dugud,flock of crows,N,3,burudugud[flock],burudugud[flock]N,gw+pos
+e-ne,noun part of multiword verb,N,3,ene[pleasure],ene[pleasure?]N,pos
+gu2-me-ze2,type of beer,N,3,gumeze[beer],gumeze[beer]N,gw+pos
+an-bar-sug4,iron,N,3,anbarsug[iron],anbarsug[iron]N,gw+pos
+za-bu,Zabu,GN,3,Zabu[1],Zabu[1]GN,pos
+gi-izi-esz-ta,designation of bread,N,3,giizieszta[~bread],giʾiziʾešta[~bread]N,gw+pos
+gu2-en,entirety,N,3,guen[entirety],guʾen[entirety]N,gw+pos
+nam-a-a,brooding?,N,3,namaa[unmng],namaʾa[unmng]N,pos
+na-an-ga-ma,be that as it may,AV,3,nangama[be_that_as_it_may],nangama[be that as it may]MA,gw
+dur10,type of axe,N,3,dur[buttocks],dur[buttocks]N,pos
+ki-ib,type of bird,N,3,kib[bird],kib[bird]N,gw+pos
+gum2-ga-am3,animal noise,N,3,gumgam[sound],gumgam[sound]N,pos
+a-da-al-la-bi,now,AV,3,adallabi[now],adallabi[now]MA,gw
+kig2-tur,toad,N,3,kigtur[toad],kiŋtur[toad]N,gw+pos
+kir4,hyena,N,3,kir[hyena],kir[hyena]N,gw+pos
+sumur3,canopy,N,3,sumur[roof],sumur[roof]N,pos
+ub4,pit,N,3,ub[corner],ub[corner]N,pos
+e-ta-na,Etana,RN,3,Etana[1],Etana[1]RN,pos
+kug-ba-u2,Kug-Bau,RN,3,Kugbau[1],Kugbau[1]RN,pos
+puzur4-suen,Puzur-Suen,RN,3,Puzursuen[1],Puzursuen[1]RN,pos
+zi-mu-dar,Zimudar,RN,3,Zimudar[1],Zimudar[1]RN,pos
+ur-gigir,Ur-gigir,RN,3,Urgigir[1],Urgigir[1]RN,pos
+sze-numun,grain seed,N,3,szenumun[seed],šenumun[seed]N,gw+pos
+ur-ba-u2,Ur-Bau,RN,3,Urbau[1],Urbau[1]RN,pos
+ur-nansze,Ur-Nansze,RN,3,Urnansze[1],Urnanše[1]RN,pos
+be-li2-isz-ti-kal2,Belisz-tikal,PN,3,Belisztikal[1],Belištikal[1]PN,pos
+nig2-szu,goods,N,3,nigszu[goods],niŋšu[goods]N,gw+pos
+u3-ku-ku,type of bird,N,3,ukuku[bird],ukuku[bird]N,gw+pos
+dab4-ru-um,Dabrum,SN,3,Dabrum[1],Dabrum[1]SN,pos
+ti-gid2-lu2,type of bird,N,3,tigidlu[bird],tigidlu[bird]N,gw+pos
+esze3,area measure,N,3,esze[unit],eše[unit]N,pos
+gu2-sag,entirety,N,3,gusag[unmng],gusaŋ[unmng]N,pos
+nu-kusz2-u3,type of door-fitting,N,3,nukuszu[~door],nukušu[~door]N,gw+pos
+udun-mah,type of oven,N,3,udunmah[oven],udunmah[oven]N,gw+pos
+musz-gu7,type of bird,N,3,muszgu[bird],mušgu[bird]N,gw+pos
+du-bu-ul,to stir?,V,3,dubul[paralyze],dubul[paralyze?]V/t,cf-only
+u3-bu-bu-ul,flame,N,3,ububul[lightning],ububul[lightning]N,pos
+e2-danna,E-danna,SN,3,Edanna[1],Edanna[1]SN,pos
+ki-abrig,Ki-abrig,SN,3,Kiabrig[1],Kiʾabrig[1]SN,pos
+en-na-me-sze3,how long,AV,3,ennamesze[how_long],ennameše[how long?]QP,gw
+lu2-al-ed2-de3,type of ecstatic,N,3,lualede[ecstatic],luʾalede[ecstatic]N,gw+pos
+esza,type of flour,N,3,esza[flour],eša[flour]N,gw+pos
+szum-me,saw,N,3,szumme[saw],šumme[saw]N,gw+pos
+za-ha-da,type of axe,N,3,zahada[ax],zahada[ax]N,pos
+zag-bar,meaning unknown,N,3,zabar[bronze],zabar[bronze]N,pos
+udug2,type of weapon,N,3,udug[weapon],udug[weapon]N,gw+pos
+sa-esz,type of instrument,N,3,saesz[instrument],saʾeš[instrument]N,gw+pos
+za-na-ru,type of instrument,N,3,zanaru[instrument],zanaru[instrument]N,gw+pos
+nig2-umun2-a,example,N,3,nigumuna[example],niŋumuna[example]N,gw+pos
+sa-dur2,bottom,N,3,sadur[bottom],sadur[bottom]N,gw+pos
+gisz-hum,bench,N,3,geszhum[bench],ŋešhum[bench]N,gw+pos
+addir,ferry,N,3,addir[ford],addir[ford]N,pos
+dehi3,type of plant,N,3,dehi[support],dehi[support]N,pos
+gu3-kiri6,war cry,N,3,gukiri[cry],gukiri[cry]N,gw+pos
+u3-ru-ru,soothing,N,3,ururu[lament],ururu[lament]N,pos
+musz-da-gur4,gecko,N,3,muszdagura[gecko],mušdagura[gecko]N,gw+pos
+pa-pa-al,shoot,N,3,papal[bud],papal[bud]N,pos
+iri12-gal,Iri-gal,TN,3,Irigal[1],Irigal[1]TN,pos
+szir3-nam-gala,type of composition,N,3,szirnamgalak[subscript],širnamgalak[subscript]N,pos
+u2-lu-lu-ma-ma,type of composition,N,3,ululumama[lament],ululumama[lament]N,pos
+masz3,to be pure,V,3,masz[pure],maš[pure]V/i,gw
+tud2,to hit,V,3,tud[beat],tud[beat]V/t,cf-only
+dub-sar-tur,junior scribe,N,3,dubsartur[scribe],dubsartur[scribe]N,gw+pos
+nigin3-gar,Nigin-gar,TN,3,Nigingar[1],Niŋinŋar[1]TN,pos
+nam-zu,wisdom,N,3,namzu[wisdom],namzu[wisdom]N,gw+pos
+nam-barag,authority,N,3,nambarag[royalty],nambarag[royalty]N,pos
+nir7-igi,type of stone,N,3,nirigi[stone],nirigi[stone]N,gw+pos
+e2-ga2-gisz-szu2-a,E-ga-gisz-szua,TN,3,Egageszszua[1],Eŋaŋeššua[1]TN,pos
+su-bar,body,N,3,subar[body],subar[body]N,gw+pos
+er3-ra,Erra,DN,3,Erra[1],Erra[1]DN,pos
+barag,to press,V,3,barag[spread],barag[spread]V/t,cf-only
+nun,Nun,WN,3,Nun[1],Nun[1]WN,pos
+a-sa-lim,Asalim,DN,3,Asalim[1],Asalim[1]DN,pos
+szabra,type of administrator,N,3,szabra[administrator],šabra[administrator]N,gw+pos
+lu2-nanna,Lu-Nanna,PN,3,Lunanna[1],Lunanna[1]PN,pos
+lugal-szu2,Lugal-szu,PN,3,Lugalszu[1],Lugalšu[1]PN,pos
+mas-su,designation of hire charge,N,3,massu[~hire],massu[~hire]N,gw+pos
+da-gal-tum,purple (wool),N,3,dagaltuma[~wool],dagaltuma[~wool]AJ,gw
+nu-esz3,type of priest,N,3,nueszak[priest],nuʾešak[priest]N,gw+pos
+zu-zu,Zuzu,PN,3,Zuzu[1],Zuzu[1]PN,pos
+kisal-luh,courtyard sweeper,N,3,kisalluh[sweeper],kisalluh[sweeper]N,gw+pos
+szu-i,barber,N,3,szui[barber],šuʾi[barber]N,gw+pos
+ma-sa2-ab,(cult) basket,N,3,masab[basket],masab[basket]N,gw+pos
+ka-giri3,path,N,3,kagirid[road],kaŋirid[road]N,pos
+i-bi2-za,financial loss,N,3,ibiza[loss],ibiza[loss]N,gw+pos
+bi-ri-ig,to wrinkle,V,3,birig[sneer],birig[sneer]V/t,cf-only
+zirru,type of priestess,N,3,zirru[priestess],zirru[priestess]N,gw+pos
+zid2-kukkusz,type of cheap flour,N,3,zidkukkusz[flour],zidkukkuš[flour]N,gw+pos
+lu-bi,term of endearment,N,3,lubi[ax],lubi[ax]N,pos
+nin-gi-kug-ga,Ningikuga,DN,3,Ningikuga[1],Ningikuga[1]DN,pos
+ama-uszum,Ama-uszum,DN,3,Amauszum[1],Amaušum[1]DN,pos
+kim3,willow,N,3,kim[willow],kim[willow]N,gw+pos
+suhub2,boot,N,3,suhub[bolt],suhub[bolt]N,pos
+sumun2,beer mash,N,3,sumun[cow],sumun[cow]N,pos
+titab,beer mash,N,3,titab[~beer],titab[~beer]N,gw+pos
+ma2-su,deep-draught boat,N,3,masu[boat],masu[boat]N,gw+pos
+gu2-du8-a,Gudua,SN,3,Gudua[1],Gudua[1]SN,pos
+u2-ru-um,Urum,SN,3,Urum[1],Urum[1]SN,pos
+nig2-zu,knowledge,N,3,nigzu[knowledge],niŋzu[knowledge]N,gw+pos
+ninda2,seed-funnel,N,3,ninda[seed-funnel],ninda[seed-funnel]N,gw+pos
+addir,wage,N,3,addir[ford],addir[ford]N,pos
+dim3-gi4,type of plant,N,3,dimgi[plant],dimgi[plant]N,gw+pos
+muhaldim,cook,N,3,muhaldim[cook],muhaldim[cook]N,gw+pos
+e2-sag,grain store,N,3,esag[store],esaŋ[store]N,gw+pos
+musz-lah4,snake charmer,N,3,muszlah[charmer],mušlah[charmer]N,gw+pos
+uzu-mu2-a,Uzu-mua,ON,3,Uzumua[1],Uzumua[1]ON,pos
+al-ti-ri2-gu7,wren?,N,3,altirigu[wren],altirigu[wren]N,gw+pos
+nam-silig,force,N,3,namsilig[force],namsilig[force]N,gw+pos
+dabin,type of flour,N,3,dabin[semolina],dabin[semolina]N,pos
+se2-ek-rum,cloistered woman,N,3,sekrum[woman],sekrum[woman]N,gw+pos
+tu6-ni-lu2-sag9,Tuni-lu-sag,ON,3,Tunilusag[1],Tunilusag[1]ON,pos
+bar-bar,type of reed,N,3,barbar[reed],barbar[reed]N,gw+pos
+ze2-da,stench,N,3,zeda[stench],zeda[stench]N,gw+pos
+ga-zi-in-bu,stake,N,3,gazinbu[pole],gazinbu[pole]N,pos
+ti-ri2-da,runaway,N,3,tirida[runaway],tirida[runaway]N,gw+pos
+umun3,insect,N,3,umun[insect],umun[insect]N,gw+pos
+a-la-la,soothing expression,I,3,alala[expression],alala[expression]J,gw
+SIG7-a,type of profession?,N,3,sigar[bolt],siŋar[bolt]N,pos
+kasz-de2-a,party,N,3,kaszdea[banquet],kašdea[banquet]N,pos
+nam-lul,treachery,N,3,namlul[treachery],namlul[treachery]N,gw+pos
+li-li-a,Lilia,DN,2,Lilia[1],Lilia[1]DN,pos
+iri-bal,rebel town,N,2,iribala[city],iribala[city]N,pos
+il-la-lum,soothing expression,I,2,illalum[expression],illalum[expression]J,gw
+a-a,type of scribal exercise,N,2,aya[father],aya[father]N,pos
+gaszam,type of reed,N,2,gaszam[reed],gašam[reed]N,gw+pos
+ur-gu-la,lion,N,2,urgula[lion],urgula[lion]N,gw+pos
+igi-gig,eye disease,N,2,igigig[disease],igigig[disease]N,gw+pos
+sag-gig,headache,N,2,saggig[headache],saŋgig[headache]N,gw+pos
+gir16,type of container,N,2,gir[oven],gir[oven]N,pos
+giri3-ma-an,basin,N,2,giriman[basin],ŋiriman[basin]N,gw+pos
+u2-gisz,type of plant,N,2,ugesz[plant],uŋeš[plant]N,gw+pos
+u2-sar-ra,type of plant,N,2,usarra[plant],usarra[plant]N,gw+pos
+a-tu-tu,type of plant,N,2,atutu[plant],atutu[plant]N,gw+pos
+am-ha-ru,type of plant,N,2,amharu[plant],amharu[plant]N,gw+pos
+ab-u2,Ab-u,DN,2,abula[1],abula[gate]N,cf-only
+nin-giri17-u3-tud,Ningiriutud,DN,2,Ningiriutud[1],Ningiriutud[1]DN,pos
+en-sa6-ag,Ensag,DN,2,Ensag[1],Ensag[1]DN,pos
+gu2,entirety,N,2,gu[entirety],gu[entirety]N,gw+pos
+tiru,courtier,N,2,tiru[courtier],tiru[courtier]N,gw+pos
+a-za-ad,head,N,2,azad[head],azad[head]N,gw+pos
+nam-dub,writing,N,2,namdub[writing],namdub[writing]N,gw+pos
+ha-ad,to shine,V,2,had[bright],had[bright]V/i,cf-only
+sirsir,Sirsir,DN,2,Sirsire[1],Sirsire[1]DN,pos
+gam3-gam3,diving water bird,N,2,gamgam[bird],gamgam[bird]N,gw+pos
+u2-numun,type of grass,N,2,unumun[pasture],unumun[pasture]N,pos
+en-bi2-lu-lu,Enbilulu,DN,2,Enbilulu[1],Enbilulu[1]DN,pos
+gigir,Chariot constellation,ON,2,Gigir[1],Gigir[Chariot]CN,gw
+nig2-gir2,lightning bolt,N,2,niggir[lightning],niŋŋir[lightning]N,gw+pos
+si-par4,type of implement,N,2,sipar[implement],sipar[implement]N,gw+pos
+sze-esztub,spring barley,N,2,szeesztub[barley],šeʾeštub[barley]N,gw+pos
+mug,low quality wool,N,2,mug[wool],mug[wool]N,gw+pos
+guz,to be tufted,V,2,guz[tufted],guz[tufted]V/i,gw
+gu-du,type of cord,N,2,gudu[cord],gudu[cord]N,gw+pos
+sur9,type of priest,N,2,surru[priest],surru[priest]N,gw+pos
+ki-us2,cult dais?,N,2,kius[path],kiʾus[path]N,pos
+sar,area measure,N,2,sar[garden],sar[garden]N,pos
+nam-tur,smallness,N,2,namtur[smallness],namtur[smallness]N,gw+pos
+a-sza-an-gar3,deception,N,2,aszangar[deception],ašangar[deception]N,gw+pos
+urgu2,rage,N,2,urgula[lion],urgula[lion]N,pos
+an-szar2,Anszar,DN,2,Anszar[1],Anšar[1]DN,pos
+ki-ta,lower (side),N,2,kita[lower],kita[lower]AJ,gw
+za-ha-am,to be shining?,V,2,zaham[shine],zaham[shine?]V/i,cf-only
+nig2-silim,salutation,N,2,nigsilim[prosperity],niŋsilim[prosperity]N,pos
+nam-nig2-erim2,dishonesty,N,2,namnigerim[wickedness],namniŋerim[wickedness]N,pos
+nam-egir3-zid,type of priestcraft,N,2,namegirzid[priesthood],namegirzid[priesthood]N,pos
+nam-lu2-mah,type of priestcraft,N,2,namlumah[priesthood],namlumah[priesthood]N,pos
+nam-gudug,type of priestcraft,N,2,namgudug[priesthood],namgudug[priesthood]N,pos
+nam-hub2-dar,running,N,2,namhubdar[running],namhubdar[running]N,gw+pos
+nam-eme-di,bluntness,N,2,namemedi[bluntness],namemedi[bluntness]N,gw+pos
+nam-eme-sig,falseness,N,2,namemesig[false_speech],namemesig[false speech]N,pos
+nam-sze-er-ka-an,embellishment,N,2,namszerkan[embellishment],namšerkan[embellishment]N,gw+pos
+me-ze2,type of drum,N,2,meze[drum],meze[drum]N,gw+pos
+an-bar,limit of heaven,N,2,anbar[mid-day],anbar[mid-day]N,pos
+ma-an-si-um,emblem,N,2,mansium[emblem],mansium[emblem]N,gw+pos
+mu-bu-um,type of tree,N,2,mubum[tree],mubum[tree]N,gw+pos
+gisz-kesze2-da,dam,N,2,geszkeszda[dam],ŋeškešda[dam]N,gw+pos
+dara4,loincloth?,N,2,dara[belt],dara[belt]N,pos
+ab-ba-szu2-szu2,Abba-szuszu,DN,2,Abbaszuszu[1],Abbašušu[1]DN,pos
+inim-kur2-dug4-dug4,Inim-kur-dugdug,DN,2,Inimkurdugdug[1],Inimkurdugdug[1]DN,pos
+masz,twin,N,2,masz[twin],maš[twin]N,gw+pos
+i3-ne-esz2-ta,henceforth,AV,2,ineszta[henceforth],inešta[henceforth]MA,gw
+gu2-kig2,inhabited world,N,2,gukin[totality],gukin[totality]N,pos
+tug2-gun4,type of garment,N,2,tuggun[garment],tuggun[garment]N,gw+pos
+mu-tin,Gesztin,DN,2,mutin[1],mutin[male]N,cf-only
+e2-esz2-dam-kug,E-eszdam-kug,TN,2,Eeszdamkug[1],Eʾešdamkug[1]TN,pos
+an-za-gar3,Anzagar,TN,2,Anzagar[1],Anzagar[1]TN,pos
+szum2,garlic,N,2,szum[garlic],šum[garlic]N,gw+pos
+bu7,to shine,V,2,bu[howl],bu[howl]V/i,cf-only
+du6-a-szag4-ga,Du-aszaga,SN,2,Duaszaga[1],Duašaga[1]SN,pos
+a-da-ma2,wooden object,N,2,adama[object],adama[object]N,gw+pos
+eb2-la,Ebla,SN,2,Ebla[1],Ebla[1]SN,pos
+la-an-gi4,Langi,SN,2,Langi[1],Langi[1]SN,pos
+ninda-ba,bread allotment,N,2,nindaba[offering],nindaba[offering]N,pos
+ku6-da,type of carp,N,2,kuda[animal],kuda[animal]N,pos
+gaba-gal2,part of chariot,N,2,gabagal[guard],gabaŋal[guard]N,pos
+giszgal,location,N,2,giszgal[station],ŋišgal[station]N,pos
+gab2-gaz,murderer,N,2,gabgaz[murderer],gabgaz[murderer]N,gw+pos
+girisz,butterfly,N,2,girisz[butterfly],giriš[butterfly]N,gw+pos
+ur-idim,rabid dog,N,2,uridim[dog],uridim[dog]N,gw+pos
+uh3,spittle?,N,2,uh[turtle],uh[turtle]N,pos
+gisz-bar,fire?,N,2,geszbar[fire],ŋešbar[fire?]N,gw+pos
+u3-bu-bu-ul,pustule,N,2,ububul[pustule],ububul[pustule]N,gw+pos
+szu-gal-an-zu,potter,N,2,szugalanzu[potter],šugalanzu[potter]N,gw+pos
+nam-gu-la,greatness,N,2,namgula[greatness],namgula[greatness]N,gw+pos
+e2-gar8,stature,N,2,egar[wall],egar[wall]N,pos
+kul,to peck,V,2,kul[collect],kul[collect]V/t,cf-only
+u2-sag,early crop,N,2,usag[crop],usaŋ[crop]N,gw+pos
+nir2-musz-gir2,type of stone,N,2,nirmuszgir[stone],nirmušŋir[stone]N,gw+pos
+al-li2-ga,type of stone,N,2,alliga[stone],alliga[stone]N,gw+pos
+sza-ga-ra,type of stone,N,2,szagara[stone],šagara[stone]N,gw+pos
+dur-ul3,type of stone,N,2,durul[stone],durul[stone]N,gw+pos
+nin-ki,Ninki deities,DN,2,Ninki[1],Ninki[1]DN,pos
+igi-du8,audience gift,N,2,igidu[gift],igidu[gift]N,gw+pos
+umbin-giri3,claw,N,2,umbingiri[claw],umbinŋiri[claw]N,gw+pos
+habrud,hole,N,2,habruda[hole],habruda[hole]N,gw+pos
+ad-da-ab-ba,grandfather,N,2,addaabba[grandfather],addaʾabba[grandfather]N,gw+pos
+nam-ra-at,Namrat,DN,2,Namrat[1],Namrat[1]DN,pos
+an-zil,taboo,N,2,anzil[abomination],anzil[abomination]N,pos
+u2-lum,type of exclamation,I,2,ulum[exclamation],ulum[exclamation]N,gw
+szu-du7,to complete,V,2,szudu[complete],šudu[complete]V/t,gw
+masz2-sag,leader,N,2,maszsag[leader],mašsaŋ[leader]N,gw+pos
+iz-zi-da,side wall,N,2,izzida[side-wall],izzida[side-wall]N,gw+pos
+gala-mah,chief lament singer,N,2,galamah[singer],galamah[singer]N,gw+pos
+u2-du3,bundle,N,2,ududu[reed-bundle],ududu[reed-bundle]N,gw+pos
+zib2,rein,N,2,zib[donkey-bridle],zib[donkey-bridle]N,pos
+zabar-dab5,type of official,N,2,zabardab[official],zabardab[official]N,gw+pos
+lib,meaning unknown,N,2,lib[daze],lib[daze]N,pos
+ig-szu-ur2,door bolt,N,2,igszur[bolt],igšur[bolt]N,gw+pos
+sa-hir,type of net,N,2,sahir[net],sahir[net]N,gw+pos
+uh,insect,N,2,uh[turtle],uh[turtle]N,pos
+esz2-szu-ak,type of rope,N,2,eszszuak[rope],eššuak[rope]N,gw+pos
+gi-szu-ak,type of mat,N,2,giszuak[mat],gišuak[mat]N,gw+pos
+ma2-du3,ship's plank,N,2,madu[~boat],madu[~boat]N,pos
+sag-du,(warp) beam,N,2,sagdu[beam],saŋdu[beam]N,gw+pos
+giri3-bal,flood-storm,N,2,giribal[flooding],ŋiribal[flooding]N,pos
+zid2-esza,type of flour,N,2,zidesza[flour],zideša[flour]N,gw+pos
+ligidba,spurge?,N,2,ligidba[plant],ligidba[plant]N,pos
+hul3,neck ring,N,2,hul[leash],hul[leash]N,pos
+igi-tab,blinkers?,N,2,igitab[blinkers],igitab[blinkers]N,gw+pos
+zu2,flint,N,2,zu[tooth],zu[tooth]N,pos
+sze-nu,type of tree,N,2,szenu[tree],šenu[tree]N,gw+pos
+sze-du10,type of tree,N,2,szedug[tree],šedug[tree]N,gw+pos
+gisz-hasz,type of mace,N,2,geszhasz[battle-mace],ŋešhaš[battle-mace]N,gw+pos
+lugud2,to be short,V,2,lugud[short],lugud[short]V/i,gw
+nam-me-te,appropriateness,N,2,nammete[appropriateness],nammete[appropriateness]N,gw+pos
+mud5-me-gar,joy,N,2,mudmegar[joy],mudmeŋar[joy]N,gw+pos
+szu-ur2,eyebrow,N,2,szur[eyebrow],šur[eyebrow]N,gw+pos
+nigin5,district,N,2,nigin[district],niŋin[district]N,gw+pos
+gisz-dim2,woodcarver,N,2,geszdim[carver],ŋešdim[carver]N,pos
+tum12-gur4,type of pigeon,N,2,tumgur[bird],tumgur[bird]N,pos
+szilam-za,type of animal,N,2,szilamza[bull],šilamza[bull?]N,pos
+i-gi8,meaning unknown,N,2,igi[eye],igi[eye]N,pos
+hirin,type of grass,N,2,hirin[grass],hirin[grass]N,gw+pos
+suh3-sah4,rumbling noise,N,2,suhsah[sound],suhsah[sound]N,pos
+gug,famine,N,2,gug[carnelian],gug[carnelian]N,pos
+dara4,to be red,V,2,dara[red],dara[red]V/i,gw
+e2-nun,E-nun,TN,2,Enun[1],Enun[1]TN,pos
+uszub,part of reed,N,2,uszub[~reed],ušub[~reed]N,gw+pos
+mur-ma-ra,animal noise,N,2,murmara[noise],murmara[noise]N,gw+pos
+e2-gi6-par4,E-gipar,TN,2,Egipar[1],Eŋipar[1]TN,pos
+dumu-zid,Dumuzid,RN,2,Dumuzid[1],Dumuzid[2]RN,pos
+a2-tab,Atab,RN,2,Atab[1],Atab[1]RN,pos
+masz-da3,Maszda,RN,2,Maszda[1],Mašda[1]RN,pos
+zamug,Zamug,RN,2,Zamug[1],Zamug[1]RN,pos
+ur-nun-gal,Ur-Nungal,RN,2,Urnungal[1],Urnungal[1]RN,pos
+ur-lugal,Ur-lugal,RN,2,Urlugal[1],Urlugal[1]RN,pos
+ma2-ma2-gal,Mamagal,RN,2,Mamagal[1],Mamagal[1]RN,pos
+i-szu-il,Iszu-Il,RN,2,Iszuil[1],Išuil[1]RN,pos
+zi-gu10-i3-ak-e,Zigu-iake,RN,2,Ziguiake[1],Ziŋuiake[1]RN,pos
+ri2-mu-usz,Rimusz,RN,2,Rimusz[1],Rimuš[1]RN,pos
+ma-ni-isz-ti-isz-szu,Man-isztiszszu,RN,2,Manisztiszszu[1],Maništiššu[1]RN,pos
+du-du,Dudu,RN,2,Dudu[1],Dudu[1]RN,pos
+ur-nigin3,Ur-nigin,RN,2,Urnigin[1],Urniŋin[1]RN,pos
+ur-utu,Ur-Utu,RN,2,Urutu[1],Urutu[1]RN,pos
+ha-ab-lum,Hablum,RN,2,Hablum[1],Hablum[1]RN,pos
+nam-ensi2,rulership,N,2,namensik[office_of_ruler],namensik[office of ruler]N,pos
+nam-bulug3,nurture,N,2,nambulug[upbringing],nambuluŋ[upbringing]N,pos
+en-nin-gir2-su-ki-ag2,En-Ningirsu-ki-ag,RN,2,Enningirsukiag[1],Enninŋirsukiaŋ[1]RN,pos
+a2-gal,A-gal,RN,2,Agal[1],Agal[1]RN,pos
+KU-e,KU-e,RN,2,KUe[1],KUe[1]RN,pos
+en-en3-tar-zid,En-entar-zid,RN,2,Enentarzid[1],Enentarzid[1]RN,pos
+puzur4-nin-lil2,Puzur-Ninlil,RN,2,Puzurninlil[1],Puzurninlil[1]RN,pos
+en-mesz3-an-DU,En-Mesz-an-DU,RN,2,EnmeszanDU[1],EnmešanDU[1]RN,pos
+da-du,Dadu,RN,2,Dadu[1],Dadu[1]RN,pos
+puzur4-ma-ma,Puzur-Mama,RN,2,Puzurmama[1],Puzurmama[1]RN,pos
+za-za-ru,Zazaru,DN,2,Zazaru[1],Zazaru[1]DN,pos
+ti-ra-asz2,Tirasz,TN,2,Tirasz[1],Tiraš[1]TN,pos
+he2-en-gal2,Hengal,RN,2,Hengal[1],Henŋal[1]RN,pos
+ur-nin-mar-ki,Ur-Ninmarki,RN,2,Urninmarki[1],Urninmarki[1]RN,pos
+ur-nin-gir2-su,Ur-Ningirsu,RN,2,Urningirsu[1],Urninŋirsu[1]RN,pos
+gi2-dim,hay fork,N,2,gidim[fork],gidim[fork]N,gw+pos
+alal,conduit (for water),N,2,alal[tube],alal[tube]N,pos
+a-la2,silt,N,2,ala[silt],ala[silt]N,gw+pos
+na-bi-en-lil2,Nabi-Enlil,PN,2,Nabienlil[1],Nabienlil[1]PN,pos
+kiszib,hand,N,2,kiszib[seal],kišib[seal]N,pos
+u5,area,N,2,u[grass],u[grass]N,pos
+erin2,to yoke,V,2,erin[yoke],erin[yoke]V/t,gw
+sig7-igi,eyebrow-shaped arch,N,2,sigigi[eyebrow],sigigi[eyebrow]N,gw+pos
+tar-sir2-sir2,Tar-sirsir,TN,2,Etarsirsir[1],Etarsirsir[1]TN,pos
+a-lal3,part of temple,N,2,alal[~temple],alal[~temple]N,gw+pos
+asari,Asari,DN,2,Asari[1],Asari[1]DN,pos
+gud-i3,fat bull,N,2,gudi[bull],gudʾi[bull]N,gw+pos
+rin2,meaning unknown,V,2,erin[yoke],erin[yoke]V/t,cf-only
+gur,turban?,N,2,gur[unit],gur[unit]N,pos
+gud-ra,ox driver,N,2,gudrah[drover],gudrah[drover]N,pos
+nig2-tug2,garment container,N,2,nigtug[container],niŋtug[container]N,gw+pos
+ab-ba-u2,Ab-Bau,DN,2,Abbau[1],Abbau[1]DN,pos
+ar2-mur,ruin (mound),N,2,armura[ruins],armura[ruins]N,pos
+er2-szag4-ne-sza4,type of composition,N,2,erszanesza[song],eršaneša[song]N,pos
+teme,type of plant,N,2,teme[plant],teme[plant]N,gw+pos
+ga-ba-ra-hum,despair,N,2,gabarahum[despair],gabarahum[despair]N,gw+pos
+ud-mud,darkness,N,2,udmud[darkness],udmud[darkness]N,gw+pos
+e2-iri-kug,E-Iri-kug,TN,2,Eirikug[1],Eirikug[1]TN,pos
+nin-mul,Ninmul,DN,2,Ninmul[1],Ninmul[1]DN,pos
+nam-dumu-gir15,citizenship,N,2,namdumugir[status],namdumugir[status]N,pos
+ga-esz,Gaesz,SN,2,Gaesz[1],Gaeš[1]SN,pos
+nin-i3-gara2,Ninigara,DN,2,Ninigarak[1],Ninigarak[1]DN,pos
+bur-sag,type of shrine,N,2,bursag[building],bursaŋ[building]N,pos
+szu-ni-dug3,Szuni-dug,DN,2,Szunidug[1],Šunidug[1]DN,pos
+du6-ur2,Du-ur,TN,2,Duur[1],Duʾur[1]TN,pos
+engiz,temple cook,N,2,engiz[cook],engiz[cook]N,gw+pos
+gu2-zal-a,social inferior,N,2,guzala[official],guzala[official]N,pos
+a2-e3,foster child,N,2,aea[child],aʾea[child]N,gw+pos
+ib2-si,it is enough,I,2,ibsi[enough!],ibsi[enough!]J,gw
+he2-szi,to become dark,V,2,heszi[darken],heši[darken]V/i,cf-only
+ki-szu-tag,cult place,N,2,kiszutag[locus],kišutag[locus]N,pos
+li,to be joyful,V,2,li[press],li[press]V/t,cf-only
+dim3-pi-kug,Dimpikug,DN,2,Dimpikug[1],Dimpikug[1]DN,pos
+nig2-szu,chariot,N,2,nigszuk[chariot],niŋšuk[chariot]N,gw+pos
+inim-gal2,eloquent,AJ,2,inimgal[eloquent],inimŋal[eloquent]AJ,gw+pos
+pa-mul,spreading branch,N,2,pamul[branch],pamul[branch]N,gw+pos
+nam-si-sa2,justness,N,2,namsisa[justness],namsisa[justness]N,gw+pos
+ma-sa2-tum,lance?,N,2,masatum[lance],masatum[lance?]N,gw+pos
+til-lu-ug,elephant,N,2,tillug[elephant],tillug[elephant]N,gw+pos
+nam-te,fear,N,2,namte[fear],namte[fear]N,gw+pos
+uzu-ga,entrail omen,N,2,uzuga[omen],uzuga[omen]N,gw+pos
+an-ta-gal2,exalted,AJ,2,antagal[exalted],antaŋal[exalted]AJ,gw+pos
+sag-izi,torch,N,2,sagizi[torch],saŋizi[torch]N,gw+pos
+ki-umun2,place of learning,N,2,kiumun[place_of_learning],kiʾumun[place of learning]N,gw+pos
+ga-rig2-ak,carding comb,N,2,garigak[comb],garigak[comb]N,gw+pos
+kurun3,gore,N,2,kurun[beer],kurun[beer]N,pos
+a-ri2-na,weed,N,2,arina[madder],arina[madder]N,pos
+gug-kal,famine,N,2,gugkal[famine],gugkal[famine]N,gw+pos
+dun,hole,N,2,dun[profit],dun[profit]N,pos
+umbin-sze-ba,claw,N,2,umbinszeba[nail],umbinšeba[nail]N,pos
+a-u3-a,soothing expression,I,2,aua[expression],aʾuʾa[expression]J,gw
+kul,to hasten,V,2,kul[collect],kul[collect]V/t,cf-only
+ma-al-li-li,murmuring,N,2,mallili[murmuring],mallili[murmuring]N,gw+pos
+imgaga,emmer,N,2,imgaga[emmer],imŋaŋa[emmer]N,gw+pos
+nam-hi-li,charm,N,2,namhili[charm],namhili[charm]N,gw+pos
+gu2-dirig,totality,N,2,gudirig[total],gudirig[total]N,pos
+kig2,type of fish,N,2,kig[fish],kiŋ[fish]N,gw+pos
+a2-sumur2,canopy,N,2,asumur[canopy],asumur[canopy]N,gw+pos
+musz-gal,type of serpent,N,2,muszgal[serpent],mušgal[serpent]N,gw+pos
+siki-ur2,pubic hair,N,2,sikiur[hair],sikiʾur[hair]N,gw+pos
+nim,early,AJ,2,nim[high],nim[high]V/i,cf-only
+a-bi-si2-im-ti,Abī-simtī,PN,2,Abisimti[1],Abisimti[1]PN,pos
+a-a-lum,stag,N,2,ayalum[stag],ayalum[stag]N,gw+pos
+igi-szu-galam,Igi-szu-galam,TN,2,Igiszugalam[1],Igišugalam[1]TN,pos
+ki-szu2,composition-division,N,2,kiszuk[locus],kišuk[locus]N,pos
+zi-in-nu-um,Zinnum,PN,2,Zinnum[1],Zinnum[1]PN,pos
+gu-la,Gula,DN,2,Gula[1],Gula[1]DN,pos
+dili-bad,Venus star,ON,2,Dilibad[1],Dilibad[1]CN,cf-only
+zag-si,meaning unknown,N,2,zagsi[limb],zagsi[limb]N,pos
+szag4-gub,type of container,N,2,szaggub[container],šaggub[container]N,gw+pos
+sumun2-zid,Sumun-zid,DN,2,Sumunzid[1],Sumunzid[1]DN,pos
+giri2-zal,scalpel,N,2,girizal[scalpel],ŋirizal[scalpel]N,gw+pos
+sa-al-hub2,type of net,N,2,salhub[net],salhub[net]N,gw+pos
+a2-an-sur,spadix,N,2,aansur[spadix],aʾansur[spadix]N,gw+pos
+mar-szum,sedan chair,N,2,marszum[bed],maršum[bed]N,pos
+e2-galga-sud,E-galga-sud,TN,2,Egalgasud[1],Eŋalgasud[1]TN,pos
+nam-ki-sikil,status as young woman,N,2,namkisikil[~woman],namkisikil[~woman]N,gw+pos
+nam-u18-ru,power,N,2,namurun[exaltedness],namurun[exaltedness]N,pos
+kun4-sa-tu,Kun-satu,TN,2,Kunsatu[1],Kunsatu[1]TN,pos
+indagara,Indagara,DN,2,Indagara[1],Indagara[1]DN,pos
+e2-me-ur4-ur4,E-me-urur,TN,2,Emeurur[1],Emeʾurur[1]TN,pos
+gi,verdict,N,2,gi[reed],gi[reed]N,pos
+mu-usz,meaning unknown,N,2,musz[face],muš[face]N,pos
+me-en-ze2-en,you (pl.),PD,2,menzen[you],menzen[you]IP,gw
+kilib3-gal2,assembly,N,2,kilibgal[assembly],kilibŋal[assembly]N,gw+pos
+kig2,beloved?,AJ,2,kig[seek],kiŋ[seek]V/t,cf-only
+mu-u2-a,young man,N,2,muua[youth],muʾuʾa[youth]N,pos
+a-bi-e-szu-uh,Abī-Eszuh,RN,2,Abieszuh[1],Abiešuh[1]RN,pos
+nig2-si,sustenance,N,2,nigsi[provisions],niŋsi[provisions]N,pos
+mud,to be nervous,V,2,mud[create],mud[create]V/t,cf-only
+nig2-zu2-gub,meal,N,2,nigzugub[meal],niŋzugub[meal]N,gw+pos
+puzur4-marduk,Puzur-Marduk,PN,2,Puzurmarduk[1],Puzurmarduk[1]PN,pos
+lugal-me-lem4,Lugal-melem,PN,2,Lugalmelem[1],Lugalmelem[1]RN,cf-only
+ur-DUN,Ur-DUN,PN,2,UrDUN[1],UrDUN[1]PN,pos
+ba4-ba4-ti,Babati,PN,2,Babati[1],Babati[1]PN,pos
+gud-apin,plough ox,N,2,gudapin[ox],gudapin[ox]N,gw+pos
+szar-ru-um-ba-ni,Szarrum-bāni,PN,2,Szarrumbani[1],Šarrumbani[1]PN,pos
+dal-ba-na,intermediate area,N,2,dalbana[space],dalbana[space]N,pos
+lu2-en-ki,Lu-Enki,PN,2,Luenki[1],Luenki[1]PN,pos
+nam-ra-ak,booty,N,2,namraak[looting],namraʾak[looting]N,pos
+i-di-il-pa-szu-nu,Īdil-pāszunu,ON,2,Idilpaszunu[1],Idilpašunu[1]ON,pos
+gir-bu-bu,Girbubu,PN,2,Girbubu[1],Girbubu[1]PN,pos
+nanna-ki-ag2,Nanna-ki-ag,PN,2,Nannakiag[1],Nannakiaŋ[1]PN,pos
+at-ta-ma-an-nu-um,Atta-mannum,PN,2,Attamannum[1],Attamannum[1]PN,pos
+iri-gibil,Iri-gibil,SN,2,Irigibil[1],Irigibil[1]SN,pos
+id2-amar-suen,Id-Amar-Suena,WN,2,Idamarsuena[1],Idamarsuena[1]WN,pos
+tah-hu-um,addition,N,2,tahhum[replacement],tahhum[replacement]N,pos
+szag4-ga-du3,type of garment,N,2,szagadu[belt],šagadu[belt]N,pos
+ugu4-bi,Ugubi,ON,2,Ugubi[1],Ugubi[1]ON,pos
+pesz,to triple,V,2,pesz[thick],peš[thick]V/i,cf-only
+en-lil2-al-sag9,Enlil-alsag,PN,2,Enlilalsag[1],Enlilalsag[1]PN,pos
+lu2-kud,cripple,N,2,lukud[disabled],lukud[disabled]N,pos
+inim-inana,Inim-Inana,PN,2,Iniminana[1],Iniminana[1]PN,pos
+gu-za-la2,throne bearer,N,2,guzala[official],guzala[official]N,pos
+lagar3,minister,N,2,lagar[minister],lagar[minister]N,gw+pos
+me-ze2,jaw,N,2,meze[jaw],meze[jaw]N,gw+pos
+szag4-gan,(physically) perfect,AJ,2,szaggan[perfect],šaggan[perfect]N,gw
+ninim,envy,N,2,ninim[envy],ninim[envy]N,gw+pos
+eresz,lady,N,2,eresz[lady],ereš[lady]N,gw+pos
+mul-sig7,darkness,N,2,mulsig[darkness],mulsig[darkness]N,gw+pos
+inbir,conflict,N,2,inbir[conflict],inbir[conflict]N,gw+pos
+im-ba-sur,type of illness,N,2,imbasur[shivering],imbasur[shivering]N,pos
+e2-du6-kug,E-du-kug,TN,2,Edukug[1],Edukug[1]TN,pos
+gi-ri2-in,cornelian,N,2,girin[carnelian],girin[carnelian]N,pos
+la-bi,term of endearment,N,2,labi[dear],labi[dear]N,pos
+am-si-har-ra-an,camel,N,2,amsiharran[camel],amsiharran[camel]N,gw+pos
+harub,carob (tree),N,2,harub[carob],harub[carob]N,gw+pos
+sas,type of grass,N,2,sas[grass],sas[grass]N,gw+pos
+gi-du3,type of enclosure,N,2,gidu[fence],gidu[fence]N,pos
+tarah,Tarah,DN,2,dara[1],dara[red]V/i,cf-only
+u3,meaning unknown,V,2,u[ride],u[ride]V/t,cf-only
+sahar-gar,silt,N,2,sahargar[silt],saharŋar[silt]N,gw+pos
+ga-nu11,ostrich,N,2,ganu[bird],ganu[bird]N,pos
+kiszi6-bar,egret?,N,2,kiszibar[bird],kišibar[bird]N,pos
+a-zag-gur11,type of fish,N,2,azaggur[fish],azaggur[fish]N,gw+pos
+giri16-i-lu,type of gull?,N,2,giriilu[lament],giriʾilu[lament]N,pos
+he2-usz2,type of bird,N,2,heusz[bird],heʾuš[bird]N,gw+pos
+sipad,hoopoe?,N,2,sipad[shepherd],sipad[shepherd]N,pos
+ulu3-di-ig,bird-cry,I,2,uludig[bird-cry],uludig[bird-cry]N,gw
+e2-ha-mun,E-hamun,TN,2,Ehamun[1],Ehamun[1]TN,pos
+gir2-si,Girsi,SN,2,Girsi[1],Ŋirsi[1]SN,pos
+nam-nu-u8-gig,office of high-status woman,N,2,namnugig[priesthood],namnugig[priesthood]N,pos
+szim-lal3,sweet aromatic,N,2,szimlal[aromatics],šimlal[aromatics]N,pos
+kid-mah,type of mat,N,2,kidmah[mat],kidmah[mat]N,gw+pos
+nig2-dur2-buru3,fermenting vat,N,2,nigdurburu[vat],niŋdurburu[vat]N,gw+pos
+e2-me-lem4-husz,E-melem-husz,TN,2,Emelemhusz[1],Emelemhuš[1]TN,pos
+du6-sag-dili,Du-sag-dili,TN,2,Dusagdili[1],Dusaŋdili[1]TN,pos
+e2-musz3,E-musz,TN,2,Emusz[1],Emuš[1]TN,pos
+nin-girim3,Ningirim,DN,2,Ningirima[1],Ningirima[1]DN,pos
+mu-ru-um,Murum,SN,2,Murum[1],Murum[1]SN,pos
+mesz3-lam,Meszlam,TN,2,Meszlam[1],Mešlam[1]TN,pos
+a2-kar2,implement,N,2,akar[implement],akar[implement]N,gw+pos
+a-ba4,Aba,DN,2,Aba[1],Aba[1]DN,pos
+pa4-szesz,type of priest,N,2,paszesz[priest],pašeš[priest]N,gw+pos
+e2-itid-da-buru14,E-itida-buru,TN,2,Eitidaburu[1],Eitidaburu[1]TN,pos
+su-gu7,need,N,2,sugu[need],sugu[need]N,gw+pos
+ma2-la2,freight boat,N,2,mala[boat],mala[boat]N,gw+pos
+szag4-sur,sieve,N,2,szagsur[sieve],šagsur[sieve]N,gw+pos
+u8,U,DN,2,u[1],u[grass]N,cf-only
+ki-du6,threshing floor,N,2,kidudu[locus],kidudu[locus]N,pos
+ze2-da,porcupine?,N,2,zeda[piglet],zeda[piglet]N,pos
+e-sig,type of bird,N,2,esig[bird],esig[bird]N,gw+pos
+nam-ku3-gal2,canal inspector's office,N,2,namkugal[irrigation_control],namkuŋal[irrigation control]N,pos
+babbar-hi,purslane?,N,2,babbarhi[plant],babbarhi[plant]N,pos
+ad5,thorn bush,N,2,ad[bush],ad[bush]N,gw+pos
+a-tur3,hollow (of furrow),N,2,atur[~furrow],atur[~furrow]N,gw+pos
+szar2-ra-ab-DU,type of administrator,N,2,szarrabdu[administrator],šarrabdu[administrator]N,gw+pos
+ur3,harness,N,2,ur[harness],ur[harness]N,gw+pos
+ma-an-zi-la2,club foot,N,2,manzila[foot],manzila[foot]N,gw+pos
+ga-ba-al,fight,N,2,gabal[fight],gabal[fight]N,gw+pos
+ze2-za,croaker?,N,2,zeza[croaker],zeza[croaker]N,gw+pos
+su-bur2,quicksand,N,2,subur[quicksand],subur[quicksand]N,gw+pos
+nig2-tu-hu-um,fruit,N,2,nigtuhum[fruit],niŋtuhum[fruit]N,gw+pos
+u2,noun part of multiword verb,N,2,u[grass],u[grass]N,pos
+hub2,verb part of multiword verb,V,2,hub[_],hub[cvve]V/t,cf-only
+he2-dab5,type of worker,N,2,hedab[worker],hedab[worker]N,gw+pos
+gar3,meaning unknown,V,2,gar[place],ŋar[place]V/t,cf-only
+sub6,to coat,V,2,sub[rub],sub[rub]V/t,cf-only
+gur10,sickle,N,2,gur[unit],gur[unit]N,pos
+kir11,female lamb,N,2,kir[lamb],kir[lamb]N,gw+pos
+ur2,meaning unknown,V,2,ur[pluck],ur[pluck]V/t,cf-only
+nam-ugula,overseer's office,N,2,namugula[~overseer],namugula[~overseer]N,gw+pos
+lu-hu-um,mud,N,2,luhum[mud],luhum[mud]N,gw+pos
+pa-ag2,nostril?,N,2,paagar[channel],paʾagar[channel]N,pos
+bibra,type of vessel,N,2,bibra[vessel],bibra[vessel]N,gw+pos
+nam-sag,eminence,N,2,namsag[eminence],namsaŋ[eminence]N,gw+pos
+gisz-dim3,type of weapon,N,2,geszdim[carver],ŋešdim[carver]N,pos
+uzu-e3-a,Uzu-ea,ON,2,Uzuea[1],Uzuea[1]ON,pos
+ar-ga-nu-um,type of conifer,N,2,arganum[conifer],arganum[conifer]N,gw+pos
+bur2,type of grass,N,2,bur[grass],bur[grass]N,gw+pos
+silag,to knead,V,2,silag[knead],silaŋ[knead]V/t,gw
+gum-ga2,meaning unknown,N,2,gumgam[sound],gumgam[sound]N,pos
+da-ga,meaning unknown,N,2,dagan[totality],dagan[totality]N,pos
+bar-dili,type of plough,N,2,bardili[plow],bardili[plow]N,pos
+ki-sahar,soil deposit,N,2,kisahar[soil],kisahar[soil]N,gw+pos
+gir,type of fish,N,2,gir[fish],gir[fish]N,gw+pos
+nam-um-ma,status as experienced woman,N,2,namumma[agedness],namumma[agedness]N,pos
+li-gi4-li-gi4,type of grass,N,2,ligiligi[grass],ligiligi[grass]N,gw+pos
+tun3-pad,piece,N,2,tunpad[piece],tunpad[piece]N,gw+pos
+ad4,to be lame,V,2,ad[crippled],ad[crippled]V/i,cf-only
+da-ba-ri-ri,con artist?,N,2,dabariri[liar],dabariri[liar]N,pos
+geme2-tum-ma-al,Geme-Tummal,PN,2,Gemetummal[1],Gemetummal[1]PN,pos
+nam-hul,evil,N,2,namhulu[evil],namhulu[evil]N,gw+pos
+za-ra,(excessive) concern,N,2,zara[(excessive)_concern],zara[(excessive) concern]N,gw+pos
+pa-har,gathering,N,2,pahar[gathering],pahar[gathering]N,gw+pos
+zu-hu-ul,to pierce,V,2,zuhul[pierce],zuhul[pierce]V/t,gw
+buru4,crow,N,2,buru[harvest],buru[harvest]N,pos
+ga-szum,assassin,N,2,gaszum[assassin],gašum[assassin]N,gw+pos
+megida2,sow,N,2,megida[sow],megida[sow]N,gw+pos
+si-am,wild bull's horn,N,2,siam[horns],siʾam[horns]N,pos
+ki-bid3,backside,N,2,kibid[buttocks],kibid[buttocks]N,pos
+kid-ma2-szu2-a,type of mat,N,2,kidmaszua[mat],kidmašua[mat]N,gw+pos
+an-gi6,eclipse,N,1,angi[eclipse],anŋi[eclipse]N,gw+pos
+sa,lexical entry,N,1,sa[entry],sa[entry]N,gw+pos
+gesztin,Gesztin,DN,1,Gesztin[1],Ŋeštin[1]DN,pos
+su-mu-la-el,Sumulael,RN,1,Sumulael[1],Sumulael[1]RN,pos
+e-lu-lam,sad song,N,1,elulam[song],elulam[song]N,gw+pos
+tu-uk-ri-isz,Tukrisz,GN,1,Tukrisz[1],Tukriš[1]GN,pos
+ab-ba,Sea-land,GN,1,Abba[1],Abba[1]GN,pos
+za-lam-gar,Tent-land,GN,1,zalamgar[1],zalamŋar[tent]N,gw
+nin-barag,Ninbarag,DN,1,Ninbaragak[1],Ninbaragak[1]DN,pos
+kug-babbar-dim2,silversmith,N,1,kugbabbardim[silversmith],kugbabbardim[silversmith]N,gw+pos
+mur,lung,N,1,mur[lung],mur[lung]N,gw+pos
+gur8-u6,wooden object,N,1,guru[object],guru[object]N,gw+pos
+iku,Field constellation,ON,1,Iku[1],Iku[Field]CN,gw
+gig-zid2,type of crop,N,1,gigzid[crop],gigzid[crop]N,gw+pos
+sa-zid2,type of crop,N,1,sazid[crop],sazid[crop]N,gw+pos
+kulla,Kulla,DN,1,Kulla[1],Kulla[1]DN,pos
+sila3-gar-ra,bowl for afterbirth,N,1,silagarra[bowl],silaŋarra[bowl]N,gw+pos
+a-la2,type of vessel,N,1,ala[drum],ala[drum]N,pos
+ma-an-ga-ra,burin,N,1,mangara[chisel],mangara[chisel]N,pos
+gi-sal,eaves,N,1,gisal[rudder],ŋisal[rudder]N,pos
+sur9,plectrum?,N,1,sur[plectrum],sur[plectrum?]N,gw+pos
+im-du-du,Imdudu,DN,1,Imdudu[1],Imdudu[1]DN,pos
+kar-a-sar,Kar-asar,TN,1,Karasar[1],Karasar[1]TN,pos
+pu2-lal3,Pu-lal,ON,1,Pulal[1],Pulal[1]ON,pos
+suen-asz-im2-babbar,Suen-Aszimbabbar,DN,1,Suenaszimbabbar[1],Suenašimbabbar[1]DN,pos
+nam-zil-zil,pleasantness,N,1,namzilzil[pleasantness],namzilzil[pleasantness]N,gw+pos
+nam-erim3,storage,N,1,namerim[storage],namerim[storage]N,gw+pos
+su-a-ri,wild cat,N,1,suari[cat],suari[cat]N,gw+pos
+szennur,plum?,N,1,szennur[plum],šennur[plum]N,gw+pos
+ha-szum,ore?,N,1,haszum[ore],hašum[ore?]N,gw+pos
+en-ba-tibira,En-batibira,DN,1,Enbatibirak[1],Enbatibirak[1]DN,pos
+ga-an-ze2-er,Ganzer,ON,1,Ganzer[1],Ganzer[1]ON,pos
+igi-sig7-sig7,Igi-sigsig,DN,1,Igisigsig[1],Igisigsig[1]DN,pos
+szul-a2-zid-da,Szul-a-zida,DN,1,Szulazida[1],Šulazida[1]DN,pos
+u2-la-a,Ulaya,WN,1,Ulaya[1],Ulaya[1]WN,pos
+ki-sig9-ga,type of fence,N,1,kisiga[fence],kisiga[fence]N,gw+pos
+e2-ul-masz,E-Ulmasz,TN,1,Eulmasz[1],Eʾulmaš[1]TN,pos
+amasz-e2-kug,Amasz-e-kug,TN,1,Amaszekug[1],Amašekug[1]TN,pos
+e2-szeg12-me-sze3-du7,E-szeg-mesze-du,TN,1,Eszegmeszedu[1],Ešegmešedu[1]TN,pos
+nigin3-gar-kug,Nigin-gar-kug,TN,1,Nigingarkug[1],Niŋinŋarkug[1]TN,pos
+an-za-am,type of vessel,N,1,anzam[vessel],anzam[vessel]N,gw+pos
+iz-zi,wall,N,1,izzi[wall],izzi[wall]N,gw+pos
+gesztin-du3-du3,Gesztin-dudu,DN,1,Gesztindudu[1],Ŋeštindudu[1]DN,pos
+szir3-kal-kal,type of composition,N,1,szirkalkal[subscript],širkalkal[subscript]N,pos
+nig2-me-gar,jubilation,N,1,nigmegar[jubilation],niŋmeŋar[jubilation]N,gw+pos
+u3-lil2-la2,type of composition,N,1,ulilla[lament],ulilla[lament]N,pos
+kid-bur2,type of mat,N,1,kidbur[mat],kidbur[mat]N,gw+pos
+nin-unug,Ninunuga,DN,1,Ninunugak[1],Ninunugak[1]DN,pos
+lu2-mud,bolt-handler,N,1,lumud[bolt-handler],lumud[bolt-handler]N,gw+pos
+si-gug2,crescent-shaped cake,N,1,sigug[cake],sigug[cake]N,gw+pos
+ha-lu-ub2-har-ra-an,type of tree,N,1,halubharran[tree],halubharran[tree]N,gw+pos
+ki-giri3,footboard,N,1,kigiri[footboard],kiŋiri[footboard]N,gw+pos
+erin2-sag,front part of yoke,N,1,erinsag[~yoke],erinsaŋ[~yoke]N,gw+pos
+kisz-gag,pole pin?,N,1,kiszgag[pole],kišgag[pole]N,gw+pos
+tum,crossbeam,N,1,tum[dove],tum[dove]N,pos
+lugal-an-ba9-ra2,Lugal-anbara,DN,1,Lugalanbara[1],Lugalanbara[1]DN,pos
+szar2-gaz,Crushes-a-myriad,ON,1,Szargaz[1],Šargaz[1]ON,pos
+erim2-a2-bi-nu-szub,The-enemy-cannot-escape,ON,1,Erimabinuszubu[1],Erimabinušubu[1]ON,pos
+u2-si-um,type of stone,N,1,usium[stone],usium[stone]N,gw+pos
+a2-kusz3,forearm,N,1,akusz[forearm],akuš[forearm]N,gw+pos
+sze,hook?,N,1,sze[hook],še[hook?]N,gw+pos
+a-ga-zig3,hollow,N,1,agazig[hollow],agazig[hollow]N,gw+pos
+u2-ku-uk,to burn,V,1,ukuk[burn],ukuk[burn]V/t,gw
+szu2-usz,type of net,N,1,szusz[pounding_stone],šuš[pounding stone]N,pos
+szutug,reed altar,N,1,szutug[reed-hut],šutug[reed-hut]N,gw+pos
+he-me-da,purple,N,1,hemeda[purple],hemeda[purple]AJ,gw
+asz,spittle,N,1,asz[curse],aš[curse]N,pos
+lil2-la2-en,type of demon,N,1,lillaen[demon],lillaen[demon]N,gw+pos
+zalag,type of stone,N,1,zalag[stone],zalag[stone]N,gw+pos
+da3-da3,to be fierce,V,1,dada[hostile],dada[hostile]V/i,cf-only
+pag-du3,expert,N,1,pagdu[expert],pagdu[expert]N,gw+pos
+nam-kug-sig17,function as gold,N,1,namkugsig[~gold],namkugsig[~gold]N,gw+pos
+gisz-nu11,alabaster,N,1,gesznu[alabaster],ŋešnu[alabaster]N,gw+pos
+za-gin3-dim2,lapis lazuli cutter,N,1,zagindim[lapis-cutter],zagindim[lapis-cutter]N,gw+pos
+amasz-pa-e3,type of stone,N,1,amaszpaed[stone],amašpaʾed[stone]N,gw+pos
+sza-ba,type of stone,N,1,szaba[stone],šaba[stone]N,gw+pos
+hu-ri2-zum,type of stone,N,1,hurizum[stone],hurizum[stone]N,gw+pos
+gug-gazi,type of stone,N,1,guggazi[stone],guggazi[stone]N,gw+pos
+mar-ha-li,type of stone,N,1,marhali[stone],marhali[stone]N,gw+pos
+e-gi-zag-ga,type of stone,N,1,egizaga[stone],egizaga[stone]N,gw+pos
+gi-rin-hi-li-ba,type of stone,N,1,girinhiliba[stone],girinhiliba[stone]N,gw+pos
+an-zu2-gul-me,type of stone,N,1,anzugulme[stone],anzugulme[stone]N,gw+pos
+gazi-mu-su3-ud,type of stone,N,1,gazimusud[stone],gazimusud[stone]N,gw+pos
+umbin,type of cutting implement,N,1,umbin[nail],umbin[nail]N,pos
+sa-ba,Saba,GN,1,Saba[1],Saba[1]GN,pos
+ezim2,type of stone,N,1,ezim[stone],ezim[stone]N,gw+pos
+he2-em,type of stone,N,1,hem[stone],hem[stone]N,gw+pos
+ma-da-nu-um,type of stone,N,1,madanum[stone],madanum[stone]N,gw+pos
+sag-gir11-mud,type of stone,N,1,saggirmud[stone],saŋgirmud[stone]N,gw+pos
+mur-suh3,type of stone,N,1,mursuh[stone],mursuh[stone]N,gw+pos
+kur-ga-ra-nu-um,type of stone,N,1,kurgaranum[stone],kurgaranum[stone]N,gw+pos
+bal,type of stone,N,1,bal[stone],bal[stone]N,gw+pos
+szir3-sud,type of composition,N,1,szirsud[subscript],širsud[subscript]N,pos
+u4-gu7-gu7-nu-de2-de2,U-gugu-nudede,ON,1,Ugugunudede[1],Ugugunudede[1]ON,pos
+bil2-ga,ancestor,N,1,bilga[fruit],bilga[fruit]N,pos
+tigi-szem5-a2-la2-a,Tigi-szem-ala,RN,1,Tigiszemala[1],Tigišemala[1]RN,pos
+zi-ig-za-ag,rumbling noise,N,1,zigzag[sound],zigzag[sound]N,pos
+ab2-ga,milk cow,N,1,abga[cow],abga[cow]N,gw+pos
+u8-ga,milk ewe,N,1,uga[ewe],uga[ewe]N,gw+pos
+uzu-dirig,mushroom,N,1,uzudirig[mushroom],uzudirig[mushroom]N,gw+pos
+nam-gu-za-la2,throne bearer's office,N,1,namguzala[~throne-bearer],namguzala[~throne-bearer]N,gw+pos
+ki-esz-bar,place of (divine) decisions,N,1,kieszbar[place],kiʾešbar[place]N,gw+pos
+im-ma-al,meaning unknown,N,1,immal[cow],immal[cow]N,pos
+ab-BUR2,opening,N,1,abbur[nook],abbur[nook]N,pos
+kur-bal,overseas country,N,1,kurbal[country],kurbal[country]N,gw+pos
+lu2-sag-lugal,royal officer,N,1,lusaglugal[officer],lusaŋlugal[officer]N,gw+pos
+szag4-mah,large intestine,N,1,szagmah[intestine],šagmah[intestine]N,gw+pos
+su-si-ig,carcass disposer,N,1,susig[flayer],susig[flayer]N,pos
+si-si-ig,Sisig,DN,1,Sisig[1],Sisig[1]DN,pos
+szu-sar,palm fibre,N,1,szusar[string],šusar[string]N,pos
+lu2-ga,meaning unknown,N,1,lugal[king],lugal[king]N,pos
+iszkila,shell,N,1,iszkila[shell],iškila[shell]N,gw+pos
+nig2-tab,oven fire,N,1,nigtab[fire-box],niŋtab[fire-box]N,gw+pos
+ib2-ba-ru,harness,N,1,ibbaru[harness],ibbaru[harness]N,gw+pos
+apin-la2,ploughman,N,1,apinla[tiller],apinla[tiller]N,pos
+a-la-la,designation of stick,N,1,alala[~stick],alala[~stick]N,gw+pos
+zal-lil2-da,type of pot,N,1,zallilda[pot],zallilda[pot]N,gw+pos
+nigin3-gar,stillborn baby,N,1,nigingar[stillbirth],niŋinŋar[stillbirth]N,pos
+a2-asz-gar,type of weapon,N,1,aaszgar[ax],aʾašŋar[ax]N,pos
+en-me-barag-ge4-e-si,En-me-barage-si,PN,1,Enmebaragesi[1],Enmebaragesi[1]PN,pos
+MA-tur,MA-tur,PN,1,MAtur[1],MAtur[1]PN,pos
+nam-lukur,type of priestcraft,N,1,namlukur[priesthood],namlukur[priesthood]N,pos
+za-asz2-da,crime?,N,1,zaszda[crime],zašda[crime]N,gw+pos
+gan,vessel stand,N,1,ganum[stand],ganum[stand]N,gw+pos
+gig2,Gig,GN,1,Gig[1],Gig[1]GN,pos
+nam-sumun,old age,N,1,namsumun[old_age],namsumun[old age]N,gw+pos
+de-hi,stanchion,N,1,dehi[support],dehi[support]N,pos
+szesz-tab,brotherly companion,N,1,szesztab[companion],šeštab[companion]N,gw+pos
+bur2-bur2-babbar,type of noise,N,1,burburbabbar[noise],burburbabbar[noise]N,gw+pos
+gi-szul-hi,type of reed,N,1,giszulhi[reed],gišulhi[reed]N,gw+pos
+da-ha-sza,wooden cask,N,1,dahasza[cask],dahaša[cask]N,gw+pos
+nam-nigir,herald's office,N,1,namnigir[~herald],namniŋir[~herald]N,gw+pos
+szar2,meaning unknown,V,1,szar[mix],šar[mix]V/t,cf-only
+gisz-gan,door bolt,N,1,geszgan[bolt],ŋešgan[bolt]N,gw+pos
+a-ru,eagle?,N,1,aruba[pitfall],aruba[pitfall]N,pos
+buru5-az,type of bird,N,1,buruaz[bird],buruʾaz[bird]N,gw+pos
+mu-ud-gi,sweetness,N,1,mudgi[sweetness],mudgi[sweetness]N,gw+pos
+amar-gud3,nestling,N,1,amargud[fledgling],amargud[fledgling]N,pos
+ninda-i3-de2-a,type of cake,N,1,nindaidea[bread],nindaʾidea[bread]N,pos
+dim-dim,(fortified) tower,N,1,dimdim[tower],dimdim[tower]N,gw+pos
+hu-un-ha,animal noise,N,1,hunha[noise],hunha[noise]N,gw+pos
+szag4-da,bolster,N,1,szagdag[bolster],šagdag[bolster]N,gw+pos
+tesz2,pride,DN,1,tesz[1],teš[unity]N,cf-only
+nig2-suh10,type of jewel,N,1,nigsuh[jewel],niŋsuh[jewel]N,gw+pos
+szubur,Szubur,SN,1,Szubur[1],Šubur[1]SN,pos
+gi-zu2-lum-ma,nettle?,N,1,gizulumma[nettle],gizulumma[nettle?]N,gw+pos
+gi-gag,pointed reed,N,1,gigag[reed],gigag[reed]N,gw+pos
+gisz-usan3,whip handle,N,1,geszusan[~whip],ŋešusan[~whip]N,gw+pos
+si-gigir,chariot harness?,N,1,sigigir[harness],sigigir[harness]N,gw+pos
+a2-lu-lim,Alulim,RN,1,Alulim[1],Alulim[1]RN,pos
+a2-lal3-gar,Alalgar,RN,1,Alalgar[1],Alalŋar[1]RN,pos
+na-an-gisz-li-isz-ma,Nangiszliszma,RN,1,Nangiszliszma[1],Nanŋišlišma[1]RN,pos
+ba-bu-um,Babum,RN,1,Babum[1],Babum[1]RN,pos
+pu-an-nu-um,Puannum,RN,1,Puannum[1],Puannum[1]RN,pos
+ka3-li2-bu-um,Kalibum,RN,1,Kalibum[1],Kalibum[1]RN,pos
+ka-lu-mu-um,Kalūmum,RN,1,Kalumum[1],Kalumum[1]RN,pos
+zu2-qa2-qi4-ip,Zuqaqip,RN,1,Zuqaqip[1],Zuqaqip[1]RN,pos
+a2-ba,A-ba,RN,1,Aba[1],Aba[1]RN,pos
+ar-wi-u2-um,Arwium,RN,1,Arwium[1],Arwium[1]RN,pos
+ba-li-ih,Balih,RN,1,Balih[1],Balih[1]RN,pos
+me-lem4-kisz,Melem-Kisz,RN,1,Melemkisz[1],Melemkiš[1]RN,pos
+ti-iz-qar,Tizqar,RN,1,Tizqar[1],Tizqar[1]RN,pos
+il-ku-u2,Ilku,RN,1,Ilku[1],Ilku[1]RN,pos
+il-ta-sa-du-um,Iltasadum,RN,1,Iltasadum[1],Iltasadum[1]RN,pos
+la-ba-a'-szum,Lā-ba'szum,RN,1,Labaszum[1],Labaʾšum[1]RN,pos
+mesz3-he2,Mesz-he,RN,1,Meszhe[1],Mešhe[1]RN,pos
+til3-kug,Til-kug,RN,1,Tilkug[1],Tilkug[1]RN,pos
+lugal-ki-tun3,Lugal-kitun,RN,1,Lugalkitun[1],Lugalkitun[1]RN,pos
+e-lu-lu,Elulu,RN,1,Elulu[1],Elulu[1]RN,pos
+ba-lu-lu,Balulu,RN,1,Balulu[1],Balulu[1]RN,pos
+da-da-sig,Dadasig,RN,1,Dadasig[1],Dadasig[1]RN,pos
+ka-al-bu-um,Kalbum,RN,1,Kalbum[1],Kalbum[1]RN,pos
+ma2-gal-gal,Magalgal,RN,1,Magalgal[1],Magalgal[1]RN,pos
+lugal-gu10,Lugalgu,RN,1,Lugalgu[1],Lugalŋu[1]RN,pos
+ha-da-ni-isz,Hadanisz,RN,1,Hadanisz[1],Hadaniš[1]RN,pos
+lugal-ur-e,Lugal-ure,RN,1,Lugalure[1],Lugalure[1]RN,pos
+lugal-ki-ni-sze3-du7-du7,Lugal-kinisze-dudu,RN,1,Lugalkiniszedudu[1],Lugalkinišedudu[1]RN,pos
+ar-ga-an-de2-a,Argandea,RN,1,Argandea[1],Argandea[1]RN,pos
+ba-zi,Bazi,RN,1,Bazi[1],Bazi[1]RN,pos
+zi-zi,Zizi,RN,1,Zizi[1],Zizi[1]RN,pos
+li-im-er,Limer,RN,1,Limer[1],Limer[1]RN,pos
+szarrum-i-ter,Szarrum-iter,RN,1,Szarrumiter[1],Šarrumiter[1]RN,pos
+un-zi,Unzi,RN,1,Unzi[1],Unzi[1]RN,pos
+un-da-lu-lu,Undalulu,RN,1,Undalulu[1],Undalulu[1]RN,pos
+ur-ur,Urur,RN,1,Urur[1],Urur[1]RN,pos
+puzur4-nirah,Puzur-Nirah,RN,1,Puzurnirah[1],Puzurnirah[1]RN,pos
+esz4-tar2-mu-ti,Esztar-muti,RN,1,Esztarmuti[1],Eštarmuti[1]RN,pos
+isz-me-szamasz,Iszme-Szamasz,RN,1,Iszmeszamasz[1],Išmešamaš[1]RN,pos
+na-an-ni-ia,Nanniya,RN,1,Nanniya[1],Nanniya[1]RN,pos
+szar-ka3-li2-szar-ri2,Szar-kali-szarri,RN,1,Szarkaliszarri[1],Šarkališarri[1]RN,pos
+ir-gi4-gi4,Irgigi,RN,1,Irgigi[1],Irgigi[1]RN,pos
+i-mi,Imi,RN,1,Imi[1],Imi[1]RN,pos
+na-nu-um,Nanum,RN,1,Nanum[1],Nanum[1]RN,pos
+i-lu-lu,Ilulu,RN,1,Ilulu[1],Ilulu[1]RN,pos
+szu-dur-ul3,Szu-Durul,RN,1,Szudurul[1],Šudurul[1]RN,pos
+kud-da,Kuda,RN,1,Kuda[1],Kuda[1]RN,pos
+puzur4-i3-li2,Puzur-ili,RN,1,Puzurili[1],Puzurili[1]RN,pos
+lugal-me-lem4,Lugal-melem,RN,1,Lugalmelem[1],Lugalmelem[1]RN,pos
+in-ki-szusz2,Inkiszusz,RN,1,Inkiszusz[1],Inkišuš[1]RN,pos
+zar2-lagab,Zarlagab,RN,1,Zarlagab[1],Zarlagab[1]RN,pos
+szul-me,Szulme,RN,1,Szulme[1],Šulme[1]RN,pos
+si-lu-lu-me-esz,Silulumesz,RN,1,Silulumesz[1],Silulumeš[1]RN,pos
+si-lu-lu,Silulu,RN,1,Silulu[1],Silulu[1]RN,pos
+i-ni-ma-ba-ke-esz,Inimabakesz,RN,1,Inimabakesz[1],Inimabakeš[1]RN,pos
+dug3-ga,Duga,RN,1,Duga[1],Duga[1]RN,pos
+i-ge4-esz-a-usz,Igeszausz,RN,1,Igeszausz[1],Igešauš[1]RN,pos
+i-lu-AN,Ilu-AN,RN,1,IluAN[1],IluAN[1]RN,pos
+i-ba-te,Ibate,RN,1,Ibate[1],Ibate[1]RN,pos
+ku-ru-um,Kurum,RN,1,Kurum[1],Kurum[1]RN,pos
+a-pil-ki-in,Apilkin,RN,1,Apilkin[1],Apilkin[1]RN,pos
+la-e2-ra-bu-um,La-erabum,RN,1,Laerabum[1],Laerabum[1]RN,pos
+i-ra-ru-um,Irarum,RN,1,Irarum[1],Irarum[1]RN,pos
+ib-ra-nu-um,Ibranum,RN,1,Ibranum[1],Ibranum[1]RN,pos
+si-UD,Si-UD,RN,1,SiUD[1],SiUD[1]RN,pos
+li-pi2-it-en-lil2,Lipit-Enlil,RN,1,Lipitenlil[1],Lipitenlil[1]RN,pos
+za-am-bi-ia,Zambiya,RN,1,Zambiya[1],Zambiya[1]RN,pos
+i-te-er-pi4-sza,Iter-pisza,RN,1,Iterpisza[1],Iterpiša[1]RN,pos
+ur-du6-kug-ga,Ur-du-kuga,RN,1,Urdukuga[1],Urdukuga[1]RN,pos
+da-mi-iq-i3-li2-szu,Damiq-iliszu,RN,1,Damiqiliszu[1],Damiqilišu[1]RN,pos
+nigin6-gisz-tuku-am3,Nigin-gisz-tukuam,WN,1,Nigingisztukuam[1],Niŋinŋištukuam[1]WN,pos
+ama-alim,Ama-alim,RN,1,Amaalim[1],Amaʾalim[1]RN,pos
+mah,Mah,WN,1,Mah[1],Mah[1]WN,pos
+pirig3-gin7-gen,Piriggin-gen,WN,1,Piriggingen[1],Piriŋginŋen[1]WN,pos
+pirig3,Pirig,WN,1,Pirig[1],Piriŋ[1]WN,pos
+lugal,Lugal,WN,1,Lugal[1],Lugal[1]WN,pos
+nansze-pad3-da,Nansze-pada,WN,1,Nanszepada[1],Nanšepada[1]WN,pos
+e2-sirara6,E-Sirara,TN,1,Esirara[1],Esirara[1]TN,pos
+szul-utul10,Szul-utul,DN,1,Szulutul[1],Šulutul[1]DN,pos
+ur-mah-ban3-da,Urmah-banda,WN,1,Urmahbanda[1],Urmahbanda[1]WN,pos
+tab-ta-ku3-gal2,Tabta-ku-gal,WN,1,Tabtakugal[1],Tabtakuŋal[1]WN,pos
+tug2-gur,Tuggur,RN,1,Tuggur[1],Tuggur[1]RN,pos
+iri-na-nam,Iri-nanam,TN,1,Irinanam[1],Irinanam[1]TN,pos
+bur-szu2-szu2-a,Bur-szuszua,TN,1,Burszuszua[1],Buršušua[1]TN,pos
+lu2-inana,Lu-Inana,PN,1,Luinana[1],Luinana[1]PN,pos
+la-i-bu-um,La'ibum,PN,1,Laibum[1],Laʾibum[1]PN,pos
+e2-kurun2,wine cellar,N,1,ekurun[liquor-room],ekurun[liquor-room]N,pos
+u,finger,N,1,u[finger],u[finger]N,gw+pos
+kuszu,livestock,N,1,kuszu[creature],kušu[creature]N,pos
+gu2-bi2,Gubin,GN,1,Gubin[1],Gubin[1]GN,pos
+nag-su,Nagsu,SN,1,Nagsu[1],Naŋsu[1]SN,pos
+ur-nin-a-zu,Ur-Ninazu,PN,1,Urninazu[1],Urninazu[1]PN,pos
+ma2-gid2,type of boat,N,1,magid[boat-tower],magid[boat-tower]N,gw+pos
+kal,to be rare,DN,1,kal[1],kal[rare]V/i,gw
+gukkal,fat-tailed sheep,N,1,gukkal[sheep],gukkal[sheep]N,gw+pos
+eszgar,female kid,N,1,eszgar[assignment],ešgar[assignment]N,pos
+nam-ra2,behaviour,N,1,namra[booty],namra[booty]N,pos
+pesz,3,NU,1,pesz[three],peš[three]NU,pos
+ba,type of vessel,N,1,ba[garment],ba[garment]N,pos
+pag,to enclose,V,1,pag[enclose],pag[enclose]V/t,gw
+u3-u3,meaning unknown,V,1,u[ride],u[ride]V/t,cf-only
+sag-ar,Sag-ar,DN,1,sagar[1],saŋar[counselor]N,cf-only
+ur-mah,Lion,DN,1,urmah[1],urmah[lion]N,gw
+idim,bison?,N,1,idim[spring],idim[spring]N,pos
+u5,door pivot?,N,1,u[grass],u[grass]N,pos
+szim,type of basin,N,1,szim[aromatics],šim[aromatics]N,pos
+ge26,meaning unknown,V,1,gen[go],ŋen[go]V/i,cf-only
+aga-us2,Aga-us,DN,1,agaus[1],agaʾus[soldier]N,cf-only
+uri,type of vessel,N,1,urin[standard],urin[standard]N,pos
+a2-dab5,driver?,N,1,adab[drum],adab[drum]N,pos
+nam-nin,ladyship,DN,1,namnin[1],namnin[ladyship]N,gw
+mul-gana2,type of plant,N,1,mulgana[plant],mulgana[plant]N,gw+pos
+ganam4,ewe,N,1,ganam[ewe],ganam[ewe]N,gw+pos
+ligima,shoot,N,1,ligima[shoot],ligima[shoot]N,gw+pos
+asz-szu,Aszszu,SN,1,Aszszu[1],Aššu[1]SN,pos
+lu2-kur,foreigner,N,1,lukur[stranger],lukur[stranger]N,pos
+bulug,to drill,V,1,bulug[grow],buluŋ[grow]V/t,cf-only
+pu-ud-pa-ad,rumbling noise,N,1,pudpad[sound],pudpad[sound]N,pos
+ze2-na,midrib,N,1,zena[midrib],zena[midrib]N,gw+pos
+en3-bi-sze3,how long,AV,1,enbisze[how_long],enbiše[how long]QP,gw
+dam-ha-ra,battle,N,1,damhara[battle],damhara[battle]N,gw+pos
+u6-nir-gal-an-ki-ni2-husz-ri-a,Unir-gal-an-ki-ni-husz-ri-a,ON,1,Unirgalankinihuszria[1],Unirgalankinihušria[1]ON,pos
+iri-sag-rig7,Iri-sag-rig,SN,1,Irisagrig[1],Irisaŋrig[1]SN,pos
+e2-sumur,lying-in-state room?,N,1,esumur[room],esumur[room]N,gw+pos
+e2-zu2-ra-ah,lying-in-state room?,N,1,ezurah[room],ezurah[room]N,gw+pos
+husz-bi-sag9,Huszbisag,DN,1,Huszbisag[1],Hušbisaŋ[1]DN,pos
+umbin,wheel,N,1,umbin[wheel],umbin[wheel]N,gw+pos
+dim3-pi-me-kug,Dimpimekug,DN,1,Dimpimekug[1],Dimpimekug[1]DN,pos
+nin-a-zi-mu2-a,Ninazimua,DN,1,Ninazimua[1],Ninazimua[1]DN,pos
+az-la2,cage,N,1,azla[cage],azla[cage]N,gw+pos
+da-ra,meaning unknown,V,1,dara[red],dara[red]V/i,cf-only
+zag-la2,meaning unknown,N,1,zala[smashed],zala[smashed]N,pos
+asila-kug,Asila-kug,WN,1,Asilakug[1],Asilakug[1]WN,pos
+pa5-bi-luh,Pabi-luh,WN,1,Pabiluh[1],Pabiluh[1]WN,pos
+ansze-gir2-nun,mule,N,1,anszegirnun[equid],anšeŋirnun[equid]N,pos
+bu-ud-ba-ad,rumbling noise,N,1,budbad[sound],budbad[sound]N,pos
+igi-bar-ra,scout,N,1,igibarra[scout],igibarra[scout]N,gw+pos
+im-lag,pellet,N,1,imlag[pellet],imlag[pellet]N,gw+pos
+tir,bow,N,1,tir[bow],tir[bow]N,gw+pos
+gag-u2-tag-ga,type of arrow,N,1,gagutagga[arrow],gagutagga[arrow]N,gw+pos
+ki-iz-ru-um,band of soldiers,N,1,kizrum[band],kizrum[band]N,gw+pos
+gu2-usz,type of instrument,N,1,gusz[instrument],guš[instrument?]N,gw+pos
+kam,to tune?,V,1,kam[tune],kam[tune?]V/t,gw
+ur-za-ba-bi2-tum,type of instrument,N,1,urzababitum[instrument],urzababitum[instrument]N,gw+pos
+ur-gu-la,type of instrument,N,1,urgula[instrument],urgula[instrument]N,gw+pos
+gi-nindan,measuring rod,N,1,ginindan[rod],ginindan[rod]N,gw+pos
+kab,nose rope,N,1,kab[nose-rope],kab[nose-rope]N,gw+pos
+kar2,implement,N,1,kar[harbor],kar[harbor]N,pos
+hi-il-zum,fortress,N,1,hilzum[fortress],hilzum[fortress]N,gw+pos
+nam-lu2,status as person,N,1,namlu[~person],namlu[~person]N,gw+pos
+masz-dara3,inscription,N,1,maszdara[inscription],mašdara[inscription]N,gw+pos
+e-re-bu-um,refugee,N,1,erebum[refugee],erebum[refugee]N,gw+pos
+i3-gid2,type of divination,N,1,igid[divination],igid[divination?]N,gw+pos
+lu2-kar,meaning unknown,N,1,lukara[fugitive],lukara[fugitive]N,pos
+sza-mu-sza4,type of instrument?,N,1,szamusza[instrument],šamuša[instrument?]N,gw+pos
+sa-tur-la2,type of net,N,1,saturla[net],saturla[net]N,gw+pos
+za-gar3,Zagar,DN,1,Zagar[1],Zagar[1]DN,pos
+im-szu,clay covering?,N,1,imszuk[covering],imšuk[covering?]N,gw+pos
+a-nag,drink,N,1,anag[drink],anaŋ[drink]N,gw+pos
+ir-pag,plot,N,1,irpag[plot],irpag[plot]N,gw+pos
+nin-kilim,mongoose,N,1,ninkilim[mongoose],ninkilim[mongoose]N,gw+pos
+gi-sa,reed bundle,N,1,gisal[rudder],ŋisal[rudder]N,pos
+id2-nun-kug,Id-nun-kug,WN,1,Idnunkug[1],Idnunkug[1]WN,pos
+ze2-na,type of weapon,N,1,zena[weapon],zena[weapon]N,gw+pos
+kid-mah-hal,type of mat,N,1,kidmahhal[mat],kidmahhal[mat]N,gw+pos
+nin-usz,type of bird,DN,1,ninusz[1],ninuš[bird]N,gw
+me-te-a-gi6,Mete-agi,ON,1,Meteagi[1],Meteaŋi[1]ON,pos
+nin-mu-tum2,Ninmutum,WN,1,Ninmutum[1],Ninmutum[1]WN,pos
+musz-u2,type of fish,N,1,muszu[fish],mušu[fish]N,gw+pos
+a2-gar3,meaning unknown,N,1,agar[meadow],agar[meadow]N,pos
+e2-muhaldim,kitchen,N,1,emuhaldim[kitchen],emuhaldim[kitchen]N,gw+pos
+e2-gir4,bakery,N,1,egir[bakery],egir[bakery]N,gw+pos
+lu-bu-usz-tum,clothing,N,1,lubusztum[clothing],lubuštum[clothing]N,gw+pos
+ku-ba-tum,Kūbatum,PN,1,Kubatum[1],Kubatum[1]PN,pos
+za-bi-tum,female innkeeper,N,1,zabitum[innkeeper],zabitum[innkeeper]N,gw+pos
+sum-ki,wood shaving?,N,1,sumki[wood],sumki[wood]N,gw+pos
+sa-bar-sud,composition-division,N,1,sabarsud[notation],sabarsud[notation]N,pos
+dug3-gal2,well-disposed?,AJ,1,duggal[well-disposed],dugŋal[well-disposed?]AJ,gw+pos
+ba-szi-mi,Baszimi,GN,1,Baszimi[1],Bašimi[1]GN,pos
+za-ab-sza-li,Zabszali,GN,1,Zabszali[1],Zabšali[1]GN,pos
+a-ra-wa,Arawa,GN,1,Arawa[1],Arawa[1]SN,cf-only
+hu-uh2-nu-ri,Huhnuri,SN,1,Huhnuri[1],Huhnuri[1]SN,pos
+kisz,Kisz,WN,1,Kisz[1],Kiš[2]WN,pos
+u8,defeat,N,1,u[defeat],u[defeat]N,gw+pos
+sag-tuku,splendid,AJ,1,sagtuku[splendid],saŋtuku[splendid]AJ,gw+pos
+du-bu-ul-da-ba-al,liquid noise,N,1,dubuldabal[sound],dubuldabal[sound]N,pos
+szu-tu-bu-ur,paste,N,1,szutubur[mixture],šutubur[mixture]N,pos
+nig2-sur,filtered beer?,N,1,nigsur[fee],niŋsur[fee]N,pos
+i-nanna,(cry of) complaint,DN,1,inanna[1],inanna[entreaty]J,cf-only
+a-ra-hi,type of composition,N,1,arahi[instrument],arahi[instrument]N,pos
+igi-gub-bu,coefficient,N,1,igigubbu[coefficient],igigubbu[coefficient]N,gw+pos
+szu-hal-bi,Szu-halbi,DN,1,Szuhalbi[1],Šuhalbi[1]DN,pos
+ma-gid2,type of pole,N,1,magid[boat-tower],magid[boat-tower]N,pos
+gab2-il2,side beam,N,1,gabil[beam],gabil[beam]N,gw+pos
+nam-erin2,field-working,N,1,namerin[field-working],namerin[field-working]N,gw+pos
+nam-sukkal-mah,chief minister's office,N,1,namsukkalmah[office],namsukkalmah[office]N,gw+pos
+a2-bad3,shelter,N,1,abad[shelter],abad[shelter]N,gw+pos
+dub3-gal2,runner,N,1,dubgal[runner],dubŋal[runner]N,gw+pos
+si2-si2,horse,N,1,sisi[horse],sisi[horse]N,gw+pos
+masz2-tarah,young wild goat?,N,1,maszdara[inscription],mašdara[inscription]N,pos
+e2-ni2-guru3,E-ni-guru,TN,1,Eniguru[1],Eniguru[1]TN,pos
+nam-en-lil2-ban3-da,status as deity second to Enlil,DN,1,namenlilbanda[1],namenlilbanda[status]N,gw
+sze-bi-da,to disdain,V,1,szebida[disdain],šebida[disdain]V/t,gw
+pesz6-pesz6-a,type of stone,N,1,peszpesza[stone],pešpeša[stone]N,gw+pos
+nig2-buru3-buru3-de3,type of plant,N,1,nigburuburude[plant],niŋburuburude[plant]N,gw+pos
+gu-szum2,cuneiform wedge,N,1,guszum[wedge],gušum[wedge]N,gw+pos
+u3-a-di,type of composition,N,1,uadi[composition],uʾadi[composition]N,gw+pos
+ka-tab,helper?,N,1,katab[helper],katab[helper?]N,gw+pos
+sa2-bar-a,Sa-bara,DN,1,Sabara[1],Sabara[1]DN,pos
+nam-gal-an-zu,wisdom,N,1,namgalanzu[wisdom],namgalanzu[wisdom]N,gw+pos
+nam-zag-dib,excellence,N,1,namzagdib[excellence],namzagdib[excellence]N,gw+pos
+nam-igi-gal2,insight,N,1,namigigal[insight],namigiŋal[insight]N,gw+pos
+da,verb part of multiword verb,V,1,da[_],da[cvve]V/t,cf-only
+sag-mud-gal2,advocate?,N,1,sagmudgal[advocate],saŋmudŋal[advocate?]N,gw+pos
+me-er-ga,first one,N,1,merga[first],merga[first]N,gw+pos
+nig2-zid,Nig-zid,DN,1,Nigzid[1],Niŋzid[1]DN,pos
+nig2-si-sa2,Nig-si-sa,DN,1,Nigsisa[1],Niŋsisa[1]DN,pos
+sze-sza4,to moan?,V,1,szesza[moan],šeša[moan]V/i,gw
+nig2-erim2-szu-tab-bi,Nig-erim-szu-tabbi,DN,1,Nigerimszutabbi[1],Niŋerimšutabbi[1]DN,pos
+nig2-erim2-szu-ur4-ur4,Nig-erim-szu-urur,DN,1,Nigerimszuurur[1],Niŋerimšuʾurur[1]DN,pos
+dug4-ga-ab-szu-gi4-gi4,Dugab-szu-gigi,DN,1,Dugabszugigi[1],Dugabšugigi[1]DN,pos
+dug4-ga-ab-szu-tab-bi,Dugab-szu-tabbi,DN,1,Dugabszutabbi[1],Dugabšutabbi[1]DN,pos
+i3-gisz,oil,N,1,igesz[oil],iŋeš[oil]N,gw+pos
+szu-min3,(door) bar,N,1,szumin[bar],šumin[bar]N,gw+pos
+szu-teg3,to accept,V,1,szuteg[accept],šuteŋ[accept]V/t,gw
+nam-gub,stability,N,1,namgub[stability],namgub[stability]N,gw+pos
+an-am3,Anam,RN,1,Anam[1],Anam[1]RN,pos
+ir-ni-na,Irnina,WN,1,Irnina[1],Irnina[1]WN,pos
+garasz2,military camp,N,1,garasz[camp],garaš[camp]N,gw+pos
+lugal-szubur,Lugal-Szubur,DN,1,Lugalszubur[1],Lugalšubur[1]DN,pos
+nam-en-nu-ug3,watchfulness,N,1,namennug[safe-keeping],namennuŋ[safe-keeping]N,pos
+lugal-gu2-du3-a,Lugal-gu-dua,DN,1,Lugalgudua[1],Lugalgudua[1]DN,pos
+digir-dumu,divine son,N,1,digirdumu[son],diŋirdumu[son]N,gw+pos
+um-ma-na,army,N,1,ummana[army],ummana[army]N,gw+pos
+kisz,totality,N,1,kisz[totality],kiš[totality]N,gw+pos
+i3-dub,storage jar,N,1,idub[granary],idub[granary]N,pos
+usz-bar,female weaver,N,1,uszbar[weaver],ušbar[weaver]N,gw+pos
+a-a,Aya,DN,1,Aya[1],Aya[1]DN,pos
+ezen-nin-a-zu,Ezen-Ninazu,MN,1,Ezenninazu[1],Ezenninazu[1]MN,pos
+u5-bi2-gu7,Ubi-gu,MN,1,Ubigu[1],Ubigu[1]MN,pos
+nam-garza2,ritual function,N,1,namgarza[office],namŋarza[office]N,pos
+ra-pi2-qum,Rapiqum,SN,1,Rapiqum[1],Rapiqum[1]SN,pos
+szu-nu-musz-da,Szu-Numuszda,PN,1,Szunumuszda[1],Šunumušda[1]PN,pos
+szu-marduk,Szu-Marduk,PN,1,Szumarduk[1],Šumarduk[1]PN,pos
+szeg5-szeg5,Szegszeg,WN,1,Szegszeg[1],Šegšeg[1]WN,pos
+KA-kug-ga-ni,KA-kugani,PN,1,KAkugani[1],KAkugani[1]PN,pos
+ta-ki-il-i3-li2-szu,Takil-iliszu,PN,1,Takililiszu[1],Takililišu[1]PN,pos
+LU2.x,LU.x,GN,1,LU.X[1],LU.X[1]GN,pos
+lu2-sag-kig2,master builder?,N,1,lusagkig[builder],lusaŋkiŋ[builder?]N,gw+pos
+ga2-rig7,animal pen,N,1,garig[pen],ŋarig[pen]N,gw+pos
+e,barley?,N,1,e[barley],e[barley?]N,gw+pos
+uz,meaning unknown,N,1,uz[duck],uz[duck]N,pos
+mu-ri-iq-tidnim,Murīq-Tidnim,GN,1,Muriqtidnim[1],Muriqtidnim[1]ON,cf-only
+nam-tab,partnership,N,1,namtab[partnership],namtab[partnership]N,gw+pos
+hi-ri-tum2,trench,N,1,hiritum[ditch],hiritum[ditch]N,pos
+pa-li-isz-tum,Palisztum,WN,1,Palisztum[1],Palištum[1]WN,pos
+nam-arad,slavery,N,1,namarad[slavery],namarad[slavery]N,gw+pos
+nam-ga2-nun,storage,N,1,namganun[storage],namŋanun[storage]N,gw+pos
+nig2-dug4-ga-ni,Nig-dugani,PN,1,Nigdugani[1],Niŋdugani[1]PN,pos
+nu-ur2-a-hi,Nūr-ahi,PN,1,Nurahi[1],Nurahi[1]PN,pos
+nu-ur2-e2-a,Nūr-Ea,PN,1,Nurea[1],Nurea[1]PN,pos
+szu-en-lil2,Szu-Enlil,PN,1,Szuenlil[1],Šuenlil[1]PN,pos
+puzur4-tu-tu,Puzur-Tutu,PN,1,Puzurtutu[1],Puzurtutu[1]PN,pos
+iri-sag-an-na,iri-sag-an-na,SN,1,Irisaganna[1],Irisaŋanna[1]SN,pos
+du-un-nu-um,Dunnum,SN,1,Dunnum[1],Dunnum[1]SN,pos
+ur-sag9-ga,Ur-saga,PN,1,Ursaga[1],Ursaga[1]PN,pos
+en-lil2-digir-gu10,Enlil-digirgu,PN,1,Enlildigirgu[1],Enlildiŋirŋu[1]PN,pos
+en-lil2-a2-gu10,Enlil-agu,PN,1,Enlilagu[1],Enlilaŋu[1]PN,pos
+ha-an-za-mu,Hanzamu,PN,1,Hanzamu[1],Hanzamu[1]PN,pos
+da-ab-ta,Dabta,ON,1,Dabta[1],Dabta[1]ON,pos
+nig2-dab5,requisitioned item,N,1,nigdab[requisitions],niŋdab[requisitions]N,pos
+iq-bi-sum2,Iqbisum,PN,1,Iqbisum[1],Iqbisum[1]PN,pos
+a-bi-qa2-ti,Abī-qātī,PN,1,Abiqati[1],Abiqati[1]PN,pos
+a-ba4-tah-lugal-ga2,Aba-tah-lugalga,PN,1,Abatahlugalgak[1],Abatahlugalŋak[1]PN,pos
+nar-gal,chief musician,N,1,nargal[musician],nargal[musician]N,gw+pos
+nir7-musz-su3-ud,type of stone,N,1,nirmuszsud[stone],nirmušsud[stone]N,gw+pos
+en-lil2-mas-su,Enlil-masssu,PN,1,Enlilmassu[1],Enlilmassu[1]PN,pos
+hu-bu-usz,to crush,V,1,hubusz[crush],hubuš[crush]V/t,gw
+inana-ka,Inanaka,PN,1,Inanaka[1],Inanaka[1]PN,pos
+en-lil2-a2-mah,Enlil-a-mah,PN,1,Enlilamah[1],Enlilamah[1]PN,pos
+en-lil2-mas-su,Enlil-massu,PN,1,Enlilmassu[1],Enlilmassu[1]PN,pos
+lugal-ibila,Lugal-ibila,PN,1,Lugalibila[1],Lugalibila[1]PN,pos
+gu3-de2-a,Gudea,PN,1,Gudea[1],Gudea[]PN,pos
+nanna-ma-an-szum2,Nanna-manszum,PN,1,Nannamanszum[1],Nannamanšum[1]PN,pos
+suen-pa-lil2,Suen-Palil,PN,1,Suenpalil[1],Suenpalil[1]PN,pos
+ad-hal,secret,N,1,adhal[secret],adhal[secret]N,gw+pos
+kug-nanna,Kug-Nanna,PN,1,Kugnanna[1],Kugnanna[1]PN,pos
+nam-szita4,type of priest,N,1,namszita[priest],namšita[priest]N,gw+pos
+e2-abzu,E-abzu,TN,1,Eabzu[1],Eʾabzu[1]TN,pos
+nig2-a2-gar,deception,N,1,nigagar[deception],niŋaŋar[deception]N,gw+pos
+ma-sar,meaning unknown,N,1,masar[heaps],masar[heaps]N,pos
+a-za-lu-lu,all living creatures,N,1,azalulu[multitude],azalulu[multitude]N,pos
+nig2-ki,teeming animals,N,1,nigki[herd],niŋki[herd]N,pos
+u2-tul2,chief shepherd,N,1,utul[tureen],utul[tureen]N,pos
+za-na,caterpillar,N,1,zana[doll],zana[doll]N,pos
+i-dib,threshold,N,1,idib[threshold],idib[threshold]N,gw+pos
+u18-lu,type of demon,N,1,ulu[wind],ulu[wind]N,pos
+nig2-husz,pitfall,N,1,nighusza[pitfall],niŋhuša[pitfall]N,gw+pos
+ba-ra-ah,fighting,N,1,barah[fighting],barah[fighting]N,gw+pos
+tug2-saga11,type of plough,N,1,tugsaga[plow],tugsaga[plow]N,pos
+a-ha-an,type of fish,N,1,ahan[fish],ahan[fish]N,gw+pos
+lu2-gisz-gi-sag-kesze2,type of cult performer,N,1,lugeszgisagkesz[performer],luŋešgisaŋkeš[performer]N,gw+pos
+munus-gisz-gi,type of cult performer,N,1,munusgeszgi[performer],munusŋešgi[performer]N,gw+pos
+dili-us2,companion?,N,1,dilius[companion],dilius[companion?]N,gw+pos
+giri3-us2,track,N,1,girius[track],ŋiriʾus[track]N,gw+pos
+dun,profit,N,1,dun[profit],dun[profit]N,gw+pos
+sa5-bu8,gain,N,1,sabu[gain],sabu[gain]N,gw+pos
+szag4-tur3,horned viper,N,1,szagtur[womb],šagtur[womb]N,pos
+gu2-bar,enemy,N,1,gubar[enemy],gubar[enemy]N,gw+pos
+la-ra-ah,dire straits,N,1,larah[straits],larah[straits]N,gw+pos
+tug2-gum-ma,type of garment,N,1,tuggumma[garment],tuggumma[garment]N,gw+pos
+igi-du8-a,type of priestess,N,1,igidua[priestess],igidua[priestess]N,gw+pos
+esz2-dam-kug,Eszdam-kug,TN,1,Eszdamkug[1],Ešdamkug[1]TN,pos
+amasz-kug-ga,Amasz-kuga,TN,1,Amaszkuga[1],Amaškuga[1]TN,pos
+kab-dug4-ga,capacity measure (container),N,1,kabduga[checked],kabduga[checked]N,pos
+in-nu-usz,type of plant,N,1,innusz[plant],innuš[plant]N,gw+pos
+rib-ba,type of plant,N,1,ribba[plant],ribba[plant]N,gw+pos
+halba2,frost,N,1,halba[frost],halba[frost]N,gw+pos
+nig2-gal4-la,jewellery shaped like female gentials,N,1,niggalla[jewellery],niŋgalla[jewellery]N,gw+pos
+tum12-szu-gur4,dove-shaped ring?,N,1,tumszugur[ring],tumšugur[ring?]N,gw+pos
+giri3-si,toe,N,1,girisi[toe],ŋirisi[toe]N,gw+pos
+da-ri,to support,V,1,dari[support],dari[support]V/t,gw
+ukusz2-ti-ki-il,colocynth?,N,1,ukusztikil[colocynth],ukuštikil[colocynth]N,gw+pos
+dilib3,hair,N,1,dilib[hair],dilib[hair]N,gw+pos
+li-la-an-gi4,type of plant,N,1,lilangi[plant],lilangi[plant]N,gw+pos
+u2-haszhur,type of plant,N,1,uhaszhurak[plant],uhašhurak[plant]N,gw+pos
+me-dim2-sza,Medim-sza,DN,1,Medimsza[1],Medimša[1]DN,pos
+ar2,to praise?,V,1,ar[praise],ar[praise]N,gw
+kisim2,animal stall,N,1,kisim[stall],kisim[stall]N,gw+pos
+ud-gal2,illuminating,AJ,1,udgal[illuminating],udŋal[illuminating]AJ,gw+pos
+sa-hi-in,yeast,N,1,sahin[yeast],sahin[yeast]N,gw+pos
+szennu,type of priest,N,1,szennu[priest],šennu[priest]N,gw+pos
+kig2-tur,type of instrument,N,1,kigtur[instrument],kiŋtur[instrument]N,gw+pos
+id2-sirara,Id-Sirara,WN,1,Idsirara[1],Idsirara[1]WN,pos
+nig2-sag3,meaning unknown,N,1,nigsaga[goodness],niŋsaga[goodness]N,pos
+dumu-tur-szu-gi4,Dumu-tur-szu-gi,DN,1,Dumuturszugi[1],Dumuturšugi[1]DN,pos
+kasz4-kasz4,type of fish,N,1,kaszkasz[fish],kaškaš[fish]N,gw+pos
+gur4-gur4,type of fish,N,1,gurgur[fish],gurgur[fish]N,gw+pos
+gir2,type of fish,N,1,gir[fish],gir[fish]N,gw+pos
+ha-ia3,bird-cry,DN,1,Haia[1],Haia[1]DN,pos
+mi-sa-az,type of bird,N,1,misaz[bird],misaz[bird]N,gw+pos
+gu2-bi2,type of bird,N,1,gubi[bird],gubi[bird]N,gw+pos
+kiszi6-bar-gu-ru-ug,type of heron?,N,1,kiszibargurug[bird],kišibargurug[bird]N,pos
+giri16-i-lu,bird-cry,N,1,giriilu[bird-cry],giriʾilu[bird-cry]N,gw+pos
+li-li-bi-sig,stork,N,1,lilibisig[stork],lilibisig[stork]N,gw+pos
+sa4,type of bird,N,1,sa[sinew],sa[sinew]N,pos
+szeg5-szeg5,type of bird,N,1,szegszeg[bird],šegšeg[bird]N,gw+pos
+gu2-bi-gu2-zag-ga,type of bird,N,1,gubiguzaga[bird],gubiguzaga[bird]N,gw+pos
+ha-mun,type of bird,N,1,hamun[bird],hamun[bird]N,gw+pos
+gir-gid2,type of bird,N,1,girgid[bird],girgid[bird]N,gw+pos
+dur,type of bird,N,1,dur[bird],dur[bird]N,gw+pos
+ti-ku-ti-ku-ma-e,bird-cry,I,1,tikutikumae[bird-cry],tikutikumae[bird-cry]N,gw
+zu2-kesze2,type of bird,N,1,zukesz[bird],zukeš[bird]N,gw+pos
+di-li-bi-pi-la,bird-cry,I,1,dilibipila[bird-cry],dilibipila[bird-cry]N,gw
+dur-dar,type of bird,N,1,durdar[bird],durdar[bird]N,gw+pos
+nu-erim2-la2,type of bird,N,1,nuerimla[bird],nuʾerimla[bird]N,gw+pos
+ti-ri2-da,type of bird,N,1,tirida[bird],tirida[bird]N,gw+pos
+ti-ri2-da,bird-cry,I,1,tirida[bird-cry],tirida[bird-cry]N,gw
+u2-zar-para3,Uzarpara,SN,1,Uzarpara[1],Uzarpara[1]SN,pos
+szag4-gig,type of illness,N,1,szaggig[illness],šaggig[illness]N,gw+pos
+lipisz-gig,type of illness,N,1,lipiszgig[illness],lipišgig[illness]N,gw+pos
+ki-usz2,waste ground,N,1,kiusz[waste],kiʾuš[waste]N,gw+pos
+dim3-me,Dim-me,DN,1,dimmer[1],dimmer[deity]N,cf-only
+ama-ugu-ku-ku,Ama-ugu-kuku,DN,1,Amaugukuku[1],Amaugukuku[1]DN,pos
+nin-til3-mud,Nintilmud,DN,1,Nintilmud[1],Nintilmud[1]DN,pos
+kug-an,meteoric iron?,N,1,kugan[metal],kugan[metal]N,pos
+e2-igi-szu-galam,E-igi-szu-galam,TN,1,Eigiszugalam[1],Eigišugalam[1]TN,pos
+nam-dumu-zid,child-delivery?,N,1,namdumuzi[child-delivering],namdumuzi[child-delivering?]N,gw+pos
+bi-ir-tum,Birtum,DN,1,Birtum[1],Birtum[1]DN,pos
+nin-dimgul,Nindimgul,DN,1,NINdimgul[1],NIN-dimgul[1]DN,pos
+igisztu,foremost,AJ,1,igisztu[foremost],igištu[foremost]AJ,gw+pos
+en-nu-gi4,Ennugi,DN,1,Ennugi[1],Ennugi[1]DN,pos
+u3-ba-zu,type of animal,N,1,ubazu[animal],ubazu[animal]N,gw+pos
+dul3,(protective) shade,N,1,dul[shade],dul[shade]N,gw+pos
+en-mul,Enmul,DN,1,Enmul[1],Enmul[1]DN,pos
+al-li-li-am3-ma,soothing expression,I,1,alliliamma[expression],alliliamma[expression]J,gw
+a-ki-ta,source,N,1,akita[source],akita[source]N,gw+pos
+pad3-da-nu-nus,Pada-nunus,TN,1,Padanunus[1],Padanunus[1]TN,pos
+e2-tum-ma-al,E-Tummal,TN,1,Etummal[1],Etummal[1]TN,pos
+e2-ga2-du6-da,E-ga-duda,TN,1,Egaduda[1],Eŋaduda[1]TN,pos
+ga2-gi-mah,Ga-gi-mah,TN,1,Gagimah[1],Ŋagimah[1]TN,pos
+e2-mu-mah,E-mu-mah,TN,1,Emumah[1],Emumah[1]TN,pos
+e2-gud-du7-szar2,E-gud-du-szar,TN,1,Egudduszar[1],Eguddušar[1]TN,pos
+ma-sila3,heel,N,1,masila[heel],masila[heel]N,gw+pos
+gana2,shackle,N,1,gana[field],gana[field]N,pos
+e2-igi-zu-u18-ru,E-igizu-uru,TN,1,Eigizuuru[1],Eigizuʾuru[1]TN,pos
+e2-akkil,E-akkil,TN,1,Eakkil[1],Eakkil[1]TN,pos
+uh2-pu2,foam,N,1,uhpu[foam],uhpu[foam]N,gw+pos
+e2-ab-szag4-ga-la2-a,E-abszaga-la,TN,1,Eabszagala[1],Eabšagala[1]TN,pos
+nin-ga2-gi4-a,Ningagia,DN,1,Ningagiak[1],Ninŋagiak[1]DN,pos
+e2-bur-sig7-sig7,E-bur-sigsig,TN,1,Ebursigsig[1],Ebursigsig[1]TN,pos
+nam-gu7,eating,N,1,namgu[eating],namgu[eating]N,gw+pos
+e2-dub,E-dub,TN,1,Eduba[1],Eduba[1]TN,pos
+ud-szu2-usz,Ud-szusz,TN,1,Udszusz[1],Udšuš[1]TN,pos
+e2-ab2-lu-a,E-ab-lua,TN,1,Eablua[1],Eablua[1]TN,pos
+nu-ka-asz,decision maker?,N,1,nukasz[decision-maker],nukaš[decision-maker?]N,gw+pos
+an-ub,corner of heaven,N,1,anubda[quarter],anubda[quarter]N,pos
+ki-ub,corner of earth,N,1,kiub[corner],kiʾub[corner]N,gw+pos
+a-tu,type of priest,N,1,atua[priest],atua[priest]N,gw+pos
+lal3,type of priest,N,1,lal[priest],lal[priest]N,gw+pos
+kan4-in-nam-ra,Kan-innamra,ON,1,Kaninnamra[1],Kaninnamra[1]ON,pos
+en-tum2-gal-zu,Entum-galzu,TN,1,Entumgalzu[1],Entumgalzu[1]TN,pos
+du6-kug,Du-kug,TN,1,Dukug[1],Dukug[1]TN,pos
+asz-te,Aszte,TN,1,Aszte[1],Ašte[1]TN,pos
+e2-tilla2-mah,E-tilla-mah,TN,1,Etillamah[1],Etillamah[1]TN,pos
+nam-lu2-tur,status as child,N,1,namlutur[~child],namlutur[~child]N,gw+pos
+u2-KU,tear?,N,1,ukusz[cucumber],ukuš[cucumber]N,pos
+zar-masz,(grain) heap,N,1,zarmasz[heap],zarmaš[heap]N,gw+pos
+mu-gu2,water lift,N,1,muguba[exercise_tablet],muguba[exercise tablet]N,pos
+nigir-si,Nigir-si,DN,1,nigirsi[1],niŋirsi[friend]N,cf-only
+a-ra2,designation of oil,N,1,ara[times],ara[times]N,pos
+bar-sal,type of sheep,N,1,barsal[sheep],barsal[sheep]N,gw+pos
+gukkal-ib2-la2,long-and-fat-tailed sheep,N,1,gukkalibla[sheep],gukkalibla[sheep]N,gw+pos
+uh,turtle,N,1,uh[turtle],uh[turtle]N,gw+pos
+za-ha-din,type of plant,N,1,zahadin[vegetable],zahadin[vegetable]N,pos
+bibra,type of bird,N,1,bibra[vessel],bibra[vessel]N,pos
+nam-engar,farmer's craft,N,1,namengar[farming],namengar[farming]N,pos
+nam-gu3-ra,shouting,N,1,namgurah[shouting],namgurah[shouting]N,gw+pos
+nam-szu-KU6,fisherman's craft,N,1,namszukud[fishing],namšukud[fishing]N,pos
+dusu2,donkey,N,1,dusu[equid],dusu[equid]N,pos
+kunga,mule,N,1,kunga[equid],kunga[equid]N,pos
+gag-sila3,harness,N,1,gagsila[harness],gagsila[harness]N,gw+pos
+lu2-gi-ze,reed cutter,N,1,lugize[reed-cutter],lugize[reed-cutter]N,gw+pos
+bar-hu-da,sickle?,N,1,barhuda[tool],barhuda[tool]N,pos
+a2-gar,part of garment,N,1,agar[~garment],aŋar[~garment]N,gw+pos
+a2-gar,part of roof,N,1,agar[~roof],aŋar[~roof]N,gw+pos
+nig2-kesze2,meaning unknown,N,1,nigkeszed[band],niŋkešed[band]N,pos
+hu-ru-um,designation of pot,N,1,hurum[~pot],hurum[~pot]N,gw+pos
+dub3-sa-dar-a,lame person,N,1,dubsadara[lame],dubsadara[lame]N,gw+pos
+en3-tukum-sze3,as long as,C,1,entukumsze[as_long_as],entukumše[as long as]MA,gw
+nam-szesz,brotherhood,N,1,namszesz[brotherhood],namšeš[brotherhood]N,gw+pos
+nam-dub3-sa,companionship,N,1,namdubsa[companionship],namdubsa[companionship]N,gw+pos
+a-sig,type of vessel,N,1,asig[slingstone],asig[slingstone]N,pos
+a-ha-an,vomit,N,1,ahan[vomit],ahan[vomit]N,gw+pos
+li-li,type of plant,N,1,lilis[instrument],lilis[instrument]N,pos
+sza-at-esz4-tar2,Szat-Esztar,PN,1,Szatesztar[1],Šateštar[1]PN,pos
+szi-ma-at-esz4-tar2,Szimat-Esztar,PN,1,Szimatesztar[1],Šimateštar[1]PN,pos
+szu-gur,ring,N,1,szugur[ring],šugur[ring]N,gw+pos
+sze,(conifer) cone,N,1,sze[cone],še[cone]N,gw+pos
+u2-kiri6,garden produce,N,1,ukiri[garden],ukiri[garden]N,gw+pos
+lu2-nam-ra,captive,N,1,lunamra[captive],lunamra[captive]N,gw+pos
+al-lib,stupour,N,1,allib[stupor],allib[stupor]N,pos
+ki-nag,libation place,N,1,kinag[place],kinaŋ[place]N,gw+pos
+na-wi-ir-tum,Nawirtum,PN,1,Nawirtum[1],Nawirtum[1]PN,pos
+muru9,cloud,DN,1,MURUB[1],MURUB[1]GN,cf-only
+zag-la,meaning unknown,N,1,zala[smashed],zala[smashed]N,pos
+me-me,Meme,DN,1,Meme[1],Meme[1]DN,pos
+ma-li-li-bi,frolicking?,N,1,malilibi[frolicking],malilibi[frolicking?]N,gw+pos
+al-tar,hoe-wielder,N,1,altar[work],altar[work]N,pos
+al-tar,mighty,AJ,1,altar[mighty],altar[mighty?]V/i,gw
+ma-al-tum,type of bowl,N,1,maltum[bowl],maltum[bowl]N,gw+pos
+ma-a-a-al-tum,type of sledge,N,1,maltum[bowl],maltum[bowl]N,pos
+ar-gibil2,wooden structure,N,1,argibil[structure],argibil[structure]N,gw+pos
+u-gur-bal,type of jar,N,1,ugurbal[jar],ugurbal[jar]N,gw+pos
+am-am,type of container,N,1,amam[jar],amam[jar]N,pos
+dag-dug,potstand,N,1,dagdug[potstands],dagdug[potstands]N,pos
+giri3,bone,N,1,giri[foot],ŋiri[foot]N,pos
+bar-szu-gal2,property,N,1,barszugal[property],baršuŋal[property]N,gw+pos
+szu-KU6,female burglar?,N,1,szukur[ration],šukur[ration]N,pos
+usz2,to die,DN,1,Uszum[1],Ušum[1]DN,pos
+suhub2,designation of ox,N,1,suhub[bolt],suhub[bolt]N,pos
+u2-saga11,plant bundle,N,1,usaga[bundle],usaga[bundle]N,gw+pos
+al-szub,type of hoe,N,1,alszub[tool],alšub[tool]N,pos
+u2-tag,maul?,N,1,utag[maul],utag[maul?]N,gw+pos
+sag-kesze2,type of strap,N,1,sagkeszed[strap],saŋkešed[strap]N,gw+pos
+ka-du3,wrapping,N,1,kadu[cover],kadu[cover]N,pos
+gag-dag2,type of tool,N,1,gagdag[tool],gagdag[tool]N,gw+pos
+ka-szu2,part of plough,N,1,kaszu[~plow],kašu[~plow]N,pos
+im-du5-mu,leather sealing,N,1,imdumu[sealing],imdumu[sealing]N,gw+pos
+dam,part of plough,N,1,dam[spouse],dam[spouse]N,pos
+suhur,to insert,V,1,suhur[insert],suhur[insert]V/t,gw
+nig2-kud,(plough) wedge,N,1,nigkud[wedge],niŋkud[wedge]N,gw+pos
+ab-ki-iz,cleaned furrow,N,1,abkiz[furrow],abkiz[furrow]N,gw+pos
+nig2-gilim,small animal,DN,1,niggilim[1],niŋgilim[rodent]N,cf-only
+lillan,ripe seed,N,1,lillan[grain],lillan[grain]N,pos
+sa-ma-na2,leaf rust,N,1,samana[disease],samana[disease]N,pos
+sze-garadin3,grain stack,N,1,szegaradin[grain-stack],šegaradin[grain-stack]N,gw+pos
+ka-gu7,type of bread,N,1,kagu[bread],kagu[bread]N,gw+pos
+akan,teat,N,1,akan[bird],akan[bird]N,pos
+dug4-ga,type of affliction,N,1,duga[affliction],duga[affliction]N,gw+pos
+nibru-ta-lu2,Nibruta-lu,PN,1,Nibrutalu[1],Nibrutalu[1]PN,pos
+lugal-szuba,Lugal-szuba,PN,1,Lugalszuba[1],Lugalšuba[1]PN,pos
+si-du3,Si-du,PN,1,Sidu[1],Sidu[1]PN,pos
+al-lub,Allub,PN,1,Allub[1],Allub[1]PN,pos
+ba-an-sag9-ge-en,Bansagen,PN,1,Bansagen[1],Bansagen[1]PN,pos
+ul-li2-a,Ullia,PN,1,Ullia[1],Ullia[1]PN,pos
+ha-za-nu-um,mayor,N,1,hazanum[mayor],hazanum[mayor]N,gw+pos
+nam-ga-kur9-ra,entrance,N,1,namgakura[entrance],namgakura[entrance]N,gw+pos
+suhur-gal,type of carp,N,1,suhurgal[carp],suhurgal[carp]N,gw+pos
+suhur-tur,type of carp,N,1,suhurtur[carp],suhurtur[carp]N,gw+pos
+gu2-bi2,eel?,N,1,gubi[eel],gubi[eel?]N,gw+pos
+gam3,dorsal fin,N,1,gam[~fish],gam[~fish]N,pos
+mur,stingray?,N,1,mur[noise],mur[noise]N,pos
+gir2-gid2,type of fish,N,1,girgid[fish],ŋirgid[fish]N,gw+pos
+szag4-nigin,entrail,N,1,szagnigin[intestines],šagniŋin[intestines]N,pos
+ab-suhur,type of carp,N,1,absuhur[carp],absuhur[carp]N,gw+pos
+musz,type of fish,N,1,musz[fish],muš[fish]N,gw+pos
+pe-en-du,spot,N,1,pendu[spot],pendu[spot]N,gw+pos
+nam-di4-di4-la2,smallness,N,1,namdidila[smallness],namdidila[smallness]N,gw+pos
+szu-gur,type of mat,N,1,szugur[ring],šugur[ring]N,pos
+si-ir,meaning unknown,V,1,sir[dense],sir[dense]V/i,cf-only
+i-di-bi,Idibi,SN,1,Idibi[1],Idibi[1]SN,pos
+di-di-bi,Didibi,RN,1,Didibi[1],Didibi[1]RN,pos
+puzur5,shelter,N,1,puzur[secret],puzur[secret]N,pos
+ub-lil2-la2,outdoor shrine,N,1,ublilla[shrine],ublilla[shrine]N,gw+pos
+du6-kug,Du-kug,MN,1,Dukug[1],Dukug[1]MN,pos
+lu2-mu7-mu7,incantation priest,N,1,lumumun[priest],lumumun[priest]N,gw+pos
+lu2-gi-di-da,type of musician,N,1,lugididak[musician],lugididak[musician]N,gw+pos
+lu2-gi-gid2-a,type of musician,N,1,lugigidak[musician],lugigidak[musician]N,gw+pos
+lu2-gur10-a,reaper,N,1,lugura[reaper],lugura[reaper]N,gw+pos
+a-numun2,rush water,N,1,anumun[water],anumun[water]N,gw+pos
+giri3-suhub2,hoof?,N,1,girisuhub[hoof],ŋirisuhub[hoof?]N,gw+pos
+az-gu2,type of neck stock,N,1,azgu[neck-stock],azgu[neck-stock]N,gw+pos
+usz,length measure,N,1,usz[blood],uš[blood]N,pos
+szu-lu2,type of bird,N,1,szulu[bird],šulu[bird]N,gw+pos
+igi-kal,scowling,AJ,1,igikal[scowling],igikal[scowling]AJ,gw+pos
+gisz-pap-hal-la,trap?,N,1,geszpaphalla[trap],ŋešpaphalla[trap?]N,gw+pos
+nam-gu5-li,friendship,N,1,namguli[friendship],namguli[friendship]N,gw+pos
+nam-szesz-gal,senior academic status,N,1,namszeszgal[status],namšešgal[status]N,gw+pos
+nam-luh,purification,N,1,namluh[purification],namluh[purification]N,gw+pos
+mu-sza-lum,mirror,N,1,muszalum[vessel],mušalum[vessel]N,pos
+kug-du8,ransom money,N,1,kugdu[ransom],kugdu[ransom]N,gw+pos
+ga-an-tusz,tenant,N,1,gantusz[tenant],gantuš[tenant]N,gw+pos
+an-ga2,however,AV,1,anga[however],anŋa[however]N,gw
+zilulu,vagrant,N,1,zilulu[peddlar],zilulu[peddlar]N,pos
+li-gi4-in,exercise tablet,N,1,ligin[tablet],ligin[tablet]N,gw+pos
+nam-u2-zug4,status as polluted person,N,1,namuzug[pollutedness],namuzug[pollutedness]N,pos
+ki-kid,place of mat,N,1,kikid[place],kikid[place]N,gw+pos
+zid2-gig,wheat flour,N,1,zidgig[flour],zidgig[flour]N,gw+pos
+si-sa2,north wind,N,1,sisa[wind],sisa[wind]N,gw+pos
+nam-sis-a,bitterness,N,1,namsisa[justness],namsisa[justness]N,pos
+gi-gur-da,capacity measure container,N,1,gigurda[basket],gigurda[basket]N,pos
+mu-im-ma,last year,N,1,muimma[last_year],muʾimma[last year]N,gw+pos
+a-da-al-ta,henceforth,AV,1,adalta[henceforth],adalta[henceforth]MA,gw
+lu2-kesze2-kesze2-da,tetherer,N,1,lukeszkeszda[tetherer],lukeškešda[tetherer]N,gw+pos
+mud5,joy,N,1,mud[joy],mud[joy]N,gw+pos
+ud-da-tusz,buffoon,N,1,uddatusz[jester],uddatuš[jester]N,pos
+kul,shaft?,N,1,kul[plant],kul[plant]N,pos
+lu2-szah2-szum,pig butcher,N,1,luszahszum[pig-butcher],lušahšum[pig-butcher]N,gw+pos
+ir-da,pigsty,N,1,eirda[pigsty],eʾirda[pigsty]N,gw+pos
+en-na-me-sze3-am3,as long as,C,1,ennameszeam[as_far_as],ennamešeam[as far as]CNJ,gw
+lu2-igi-ze2-ze2,partially-sighted person,N,1,luigizeze[person],luʾigizeze[person]N,gw+pos
+dilim2,spoon,N,1,dilim[spoon],dilim[spoon]N,gw+pos
+nam-szag4-tam,administrator's office,N,1,namszatam[administration],namšatam[administration]N,pos
+za-na,figurine?,N,1,zana[doll],zana[doll]N,pos
+sir5,meaning unknown,V,1,sir[dense],sir[dense]V/i,cf-only
+tug2-ku-ru-um,mourning garment?,N,1,tugkurum[~mourning],tugkurum[~mourning]N,gw+pos
+pirig-tur,lion cub,N,1,pirigtur[lion],piriŋtur[lion]N,gw+pos
+a2-il2,labourer,N,1,ail[laborer],aʾil[laborer]N,pos
+azag,taboo,N,1,azag[taboo],azag[taboo]N,gw+pos
+lu2-dun-a,guarantor?,N,1,luduna[ward],luduna[ward]N,pos
+me-silim,Me-silim,RN,1,Mesilim[1],Mesilim[1]RN,pos
+pe-en-ze2-er,genitals,N,1,penzer[genitals],penzer[genitals]N,gw+pos
+gi-me-a-asz,colleague,N,1,gimeaasz[colleague],gimeaʾaš[colleague]N,gw+pos
+nam-ban3-da,childhood,N,1,nambanda[youth],nambanda[youth]N,pos
+ki-mah,grave,N,1,kimah[grave],kimah[grave]N,gw+pos
+nam-gir5,status as foreigner,N,1,namgir[~stranger],namgir[~stranger]N,pos
+szu-gur10,type of sickle,N,1,szugur[ring],šugur[ring]N,pos
+ki-gisz-gisz-la2,battlefield,N,1,kigeszgeszla[battlefield],kiŋešŋešla[battlefield]N,gw+pos
+nim,to buzz,V,1,nim[buzz],nim[buzz]V/i,gw
+nig2-giri3,go-between's fee,N,1,niggiri[fee],niŋŋiri[fee]N,gw+pos
+a-ambar,marsh water,N,1,aambar[water],aʾambar[water]N,gw+pos

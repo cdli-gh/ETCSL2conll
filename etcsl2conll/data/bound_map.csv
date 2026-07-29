@@ -1,0 +1,26 @@
+# ETCSL `bound` morpheme codes -> CDLI-CoNLL morphology labels (XPOSTAG suffixes).
+# The bound attribute writes suffix chains as "L,ak.e" (L = the lexeme slot).
+# Labels follow the MTAAC gold-corpus style. Ambiguous codes are labelled with
+# the majority reading and noted; edit this table to change the mapping.
+code,label,gloss,note
+e,ERG,ergative,ambiguous: also locative-terminative; ETCSL does not disambiguate
+ak,GEN,genitive,
+a,L1,locative,MTAAC label L1; ambiguous: also nominaliser -a
+ta,ABL,ablative,
+da,COM,comitative,
+ece,TERM,terminative,
+gin,EQU,equative,
+ra,DAT,dative,
+ce,DAT,dative,variant spelling
+ju,1-SG-POSS,my,
+zu,2-SG-POSS,your,
+ani,3-SG-H-POSS,his/her,
+bi,3-SG-NH-POSS,its,also demonstrative
+me,1-PL-POSS,our,
+zunene,2-PL-POSS,your (plural),
+anene,3-PL-POSS,their,
+am,COP-3-SG,copula,
+m,VEN,ventive,verbal prefix
+ene,PL,plural,
+men,COP-1/2-SG,I am / you are,1st and 2nd sg copula share the form
+mec,COP-PL,plural copula,

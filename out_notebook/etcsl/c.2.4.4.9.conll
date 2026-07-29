@@ -1,0 +1,10 @@
+#new_text=c.2.4.4.9
+# etcsl_id=c.2.4.4.9
+# title=A praise poem of SZu-Suen (SZu-Suen I) -- a composite transliteration
+# ID	FORM	SEGM	XPOSTAG	HEAD	DEPREL	MISC
+# sent_id=t2449.p1
+# sent_lines=1
+a.1.1	{d}szu-{d}suen	Szusuen[1]	RN	_	_	ETCSLLine=c2449.1|ETCSLForm={d}cu-{d}suen|Det={d}|ePSD2=Šusuen[1]RN
+a.1.2	lugal	lugal[king]	N	_	_	ETCSLLine=c2449.1|ePSD2=lugal[king]N
+a.1.3	en	en[lord]	N	_	_	ETCSLLine=c2449.1|ePSD2=en[lord]N
+a.1.4	gaba-gal2	gabagal[forceful]	AJ	_	_	ETCSLLine=c2449.1|ETCSLForm=gaba-jal2|ePSD2=gabaŋal[forceful]AJ

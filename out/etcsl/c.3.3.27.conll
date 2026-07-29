@@ -1,0 +1,53 @@
+#new_text=c.3.3.27
+# etcsl_id=c.3.3.27
+# title=Letter from Inim-Enlila to a king -- a composite transliteration
+# ID	FORM	SEGM	XPOSTAG	HEAD	DEPREL	MISC
+1.1	lugal	lugal[king]	N	_	_	ETCSLLine=c3327.A.1
+1.2	inim	inim[word]	N	_	_	ETCSLLine=c3327.A.1
+1.3	sag9-sag9-ge	sag9[to_be_good]	V	_	_	ETCSLLine=c3327.A.1|FormType=RR
+1.4	digir-re-e-ne-er	digir[deity]	N	_	_	ETCSLLine=c3327.A.1|ETCSLForm=dijir-re-e-ne-er
+1.5	gub-ba	gub[to_stand]	V	_	_	ETCSLLine=c3327.A.1
+2.1	ninda	ninda[bread]	N	_	_	ETCSLLine=c3327.A.2
+2.2	nidba	nidba[(food)_offering]	N	_	_	ETCSLLine=c3327.A.2
+2.3	si	si[horn]	N	_	_	ETCSLLine=c3327.A.2
+2.4	bi2-sa2	sa2[to_equal]	V	_	_	ETCSLLine=c3327.A.2
+2.5	u3-na-a-dug4	dug4[to_say]	V	_	_	ETCSLLine=c3327.A.2
+3.1	alan	alan[statue]	N	_	_	ETCSLLine=c3327.A.3
+3.2	sukud-da	sukud[to_be_high]	V	_	_	ETCSLLine=c3327.A.3
+3.3	dim2-ma	dim2-ma[reasoning]	N	_	_	ETCSLLine=c3327.A.3
+3.4	ad	ad[voice]	N	_	_	ETCSLLine=c3327.A.3
+3.5	gi4-gi4	gi4[to_return]	V	_	_	ETCSLLine=c3327.A.3|FormType=RR
+3.6	in-tuku	tuku[to_have]	V	_	_	ETCSLLine=c3327.A.3
+4.1	szag4-la2	szag4-la2[mercy]	N	_	_	ETCSLLine=c3327.A.4|ETCSLForm=cag4-la2
+4.2	sug4	sug4[to_be_full]	V	_	_	ETCSLLine=c3327.A.4
+4.3	szag4	szag4[heart]	N	_	_	ETCSLLine=c3327.A.4|ETCSLForm=cag4
+4.4	kalam-ma	kalam[the_Land]	N	_	_	ETCSLLine=c3327.A.4
+4.5	dug3-ga	dug3[to_be_good]	V	_	_	ETCSLLine=c3327.A.4
+5.1	u3-ne-de3-tah	tah[to_add]	V	_	_	ETCSLLine=c3327.A.5
+6.1	{disz}inim-{d}en-lil2-la2	inim-en-lil2-la2[Inim-Enlila]	PN	_	_	ETCSLLine=c3327.A.6|Det={disz} {d}
+6.2	dub-sar	dub-sar[scribe]	N	_	_	ETCSLLine=c3327.A.6
+6.3	dumu	dumu[child]	N	_	_	ETCSLLine=c3327.A.6
+6.4	{d}suen-pa-lil2	suen-pa-lil2[Suen-Palil]	PN	_	_	ETCSLLine=c3327.A.6|Det={d}
+7.1	arad-zu	arad[slave]	N	_	_	ETCSLLine=c3327.A.7
+7.2	na-ab-be2-a	dug4[to_say]	V	_	_	ETCSLLine=c3327.A.7|FormType=ppli
+8.1	nam-tag-gu10	nam-tag[sin]	N	_	_	ETCSLLine=c3327.A.8|ETCSLForm=nam-tag-ju10
+8.2	nu-zu	zu[to_know]	V	_	_	ETCSLLine=c3327.A.8
+8.3	nam-tag-ga2	nam-tag[sin]	N	_	_	ETCSLLine=c3327.A.8|ETCSLForm=nam-tag-ja2
+8.4	gesztug2	gesztug2[ear]	N	_	_	ETCSLLine=c3327.A.8|ETCSLForm=jectug2
+8.5	la-ba-szi-gal2	gal2[to_be_(located)]	V	_	_	ETCSLLine=c3327.A.8|ETCSLForm=la-ba-ci-jal2
+9.1	nam	nam[destiny]	N	_	_	ETCSLLine=c3327.A.9
+9.2	im-ri-a	im-ri-a[clan]	N	_	_	ETCSLLine=c3327.A.9
+9.3	hi-isz6-szi	hi-isz6-szi[to_be_oppressed?]	V	_	_	ETCSLLine=c3327.A.9|ETCSLForm=hi-ic6-ci
+9.4	i-si-isz-bi	i-si-isz[tears_(of_joy)]	N	_	_	ETCSLLine=c3327.A.9|ETCSLForm=i-si-ic-bi
+9.5	ib2-gu7-en	gu7[to_eat]	V	_	_	ETCSLLine=c3327.A.9
+10.1	giri3-pax-ra2-gu10	giri3-pax-ra2[bone]	N	_	_	ETCSLLine=c3327.A.10|ETCSLForm=jiri3-pax-ra2-ju10
+10.2	szag4	szag4[heart]	N	_	_	ETCSLLine=c3327.A.10|ETCSLForm=cag4
+10.3	iri	iri[town]	N	_	_	ETCSLLine=c3327.A.10
+10.4	kur2-ra-sze3	kur2[to_be_different]	V	_	_	ETCSLLine=c3327.A.10|ETCSLForm=kur2-ra-ce3
+10.5	a	a[water]	N	_	_	ETCSLLine=c3327.A.10
+10.6	nam-ma-an-tum3	de6[to_carry]	V	_	_	ETCSLLine=c3327.A.10|FormType=isg
+1.1	x	_	X	_	_	ETCSLLine=c3327.B.1
+1.2	x	_	X	_	_	ETCSLLine=c3327.B.1
+1.3	x	_	X	_	_	ETCSLLine=c3327.B.1
+1.4	szag4	szag4[heart]	N	_	_	ETCSLLine=c3327.B.1|ETCSLForm=cag4
+1.5	x	_	X	_	_	ETCSLLine=c3327.B.1

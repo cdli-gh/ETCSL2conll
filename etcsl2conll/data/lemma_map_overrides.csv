@@ -1,0 +1,33 @@
+# Hand-verified ETCSL -> ePSD2 mappings, applied verbatim by derive_lemma_map.py
+# after automatic matching (confidence "override"). Same columns as lemma_map.csv.
+# Use this for durable fixes; edits to lemma_map.csv itself are lost on re-derivation.
+etcsl_lemma,etcsl_gloss,pos,segm,epsd2
+gal2,to be (located),V,gal[be],ŋal[be]V/i
+gen6,to be firm,V,gin[firm],gin[firm]V/i
+gig2,to be black,V,giggig[black],giggig[black]V/i
+sig7,to be green,V,sissig[green],sissig[green]V/i
+guru3,to bear,V,gur[lift],gur[lift]V/t
+szar2,to be numerous,V,szar[numerous],šar[numerous]V/i
+di,(law)suit,N,did[lawsuit],did[lawsuit]N
+ezen,festival,N,ezem[festival],ezem[festival]N
+sun4,beard,N,sum[beard],sum[beard]N
+er9,to be mighty,V,ir[mighty],ir[mighty]AJ
+buru3,to penetrate,V,burud[perforate],burud[perforate]V/t
+gam,to bow down,V,gurum[bow],gurum[bow]V/i
+i,to bring out,V,e[leave],e[leave]V/i
+mul,to radiate,V,mul[shine],mul[shine]V/i
+sa4,to call,V,sze[call],še[call by name]V/t
+uru16,to be towering,V,urun[exalted],urun[exalted]V/i
+bar,to set aside,V,bar[outside],bar[place outside]V/t
+la,plenty,N,lala[plenty],lala[plenty]N
+gu-nu,flax,N,gunu[_],gunu[~barley]AJ
+u3-na,designation of night,N,giunak[night],ŋiʾunak[night]N
+u3-na,aggression,N,una[wild],una[wild]AJ
+en-na,extent,N,enna[until],enna[until]CNJ
+a-gin7,type of manner adverbial,AV,agin[thus],agin[thus]N
+me-ta,type of time and place adverbial,AV,meta[_],meta[whence?]QP
+du-ri2,eternity,N,duri[forever],duri[forever]AJ
+erim2-du,wicked,AJ,erimdu[hostile],erimdu[hostile]N
+zag-e3,buttress,N,zage[foremost],zage[foremost]AJ
+dub-sag,front (person),N,dubsag[first],dubsaŋ[first]AJ
+sukud,to be high,V,sukud[height],sukud[height]N

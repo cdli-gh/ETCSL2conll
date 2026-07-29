@@ -1,0 +1,70 @@
+#new_text=P479850	#new_text=c.3.3.04
+# ID	FORM	SEGM	XPOSTAG	HEAD	DEPREL	MISC							# etcsl_id=c.3.3.04	
+# title=Letter from Ur-Enlila to a governor and temple administrator -- a composite transliteration	
+# ID	FORM	SEGM	XPOSTAG	HEAD	DEPREL	MISC	
+# sent_id=t3304.p1	
+# sent_lines=1-2	
+a.1.1	ensi2	_	_	_	_	_	a.1.1	ensik[ruler]	N	_	_	ETCSLLine=c3304.1|ePSD2=ensik[ruler]N
+a.1.2	sanga-ra	_	_	_	_	_	a.1.2	sagga[official]	N	_	_	ETCSLLine=c3304.1|ETCSLForm=sajja-ra|ePSD2=saŋŋa[official]N
+a.1.3	u3-na-a-du11	_	_	_	_	_	a.1.3	dug[speak]	V	_	_	ETCSLLine=c3304.1|ETCSLForm=u3-na-a-dug4|ePSD2=dug[speak]V/t
+a.2.1	mur-{d}en-lil2-la2-ke4	_	_	_	_	_	a.2.1	ur-en-lil2-la2[Ur-Enlila]	PN	_	_	ETCSLLine=c3304.2|Det={disz} {d}
+a.2.2	na-ab-be2-a	_	_	_	_	_	a.2.2	dug[speak]	V	_	_	ETCSLLine=c3304.2|ePSD2=dug[speak]V/t|FormType=ppli
+# sent_id=t3304.p2	
+# sent_lines=3-5	
+a.3.1	pa5	_	_	_	_	_	a.3.1	par[canal]	N	_	_	ETCSLLine=c3304.3|ePSD2=par[canal]N
+a.3.2	a-luh-ha	_	_	_	_	_	a.3.2	luh[clean]	V	_	_	ETCSLLine=c3304.3|ePSD2=luh[clean]V/t
+?	*RETOK*-i3-luh-ha	?	?	?	?	?	a.3.3	luh[clean]	V	_	_	ETCSLLine=c3304.3|ePSD2=luh[clean]V/t
+a.3.3	a	_	_	_	_	_	a.3.4	a[water]	N	_	_	ETCSLLine=c3304.3|ePSD2=a[water]N
+a.3.4	i-ib2-tum3	_	_	_	_	_	a.3.5	de[carry]	V	_	_	ETCSLLine=c3304.3|ePSD2=de[carry]V/t|FormType=isg
+a.4.1	{disz}{d}en-lil2-dingir-gu10	_	_	_	_	_	a.4.1	Enlildigirgu[1]	PN	_	_	ETCSLLine=c3304.4|ETCSLForm={disz}{d}en-lil2-dijir-ju10|Det={disz} {d}|ePSD2=Enlildiŋirŋu[1]PN
+?	*RETOK*-{disz}{d}en-lil2-a2-gu10	?	?	?	?	?	a.4.2	Enlilagu[1]	PN	_	_	ETCSLLine=c3304.4|ETCSLForm={disz}{d}en-lil2-a2-ju10|Det={disz} {d}|ePSD2=Enlilaŋu[1]PN
+?	*RETOK*-{disz}{d}en-lil2-la2-gu10	?	?	?	?	?	a.4.3	en-lil2-la2-gu10[Enlilagu]	PN	_	_	ETCSLLine=c3304.4|ETCSLForm={disz}{d}en-lil2-la2-ju10|Det={disz} {d}|Damaged={disz}{d}en
+a.4.2	u3	_	_	_	_	_	a.4.4	u[and]	C	_	_	ETCSLLine=c3304.4|ePSD2=u[and]CNJ
+a.4.3	ha-an-za-mu	_	_	_	_	_	a.4.5	Hanzamu[1]	PN	_	_	ETCSLLine=c3304.4|ePSD2=Hanzamu[1]PN
+a.5.1	ib2-sag3-ge-esz	_	_	_	_	_	a.5.1	sig[put]	V	_	_	ETCSLLine=c3304.5|ETCSLForm=ib2-sig3-ge-ec|ePSD2=sig[put]V/t
+?	*RETOK*-ib2-si-ge-esz	?	?	?	?	?	a.5.2	sig[put]	V	_	_	ETCSLLine=c3304.5|ETCSLForm=ib2-sig9-ge-ec|ePSD2=sig[put]V/t
+a.5.2	mu-da-an-kar-re-esz	_	_	_	_	_	a.5.3	kar[flee]	V	_	_	ETCSLLine=c3304.5|ETCSLForm=mu-da-an-kar-re-ec|ePSD2=kar[flee]V/i
+# sent_id=t3304.p3	
+# sent_lines=6	
+a.6.1	{disz}lugal-an-ne2	_	_	_	_	_	a.6.1	lugal-an-ne2[Lugal-Ane]	PN	_	_	ETCSLLine=c3304.6
+a.6.2	na-ab-be2-a	_	_	_	_	_	a.6.2	dug[speak]	V	_	_	ETCSLLine=c3304.6|ePSD2=dug[speak]V/t|FormType=ppli
+# sent_id=t3304.p4.s1	
+# sent_lines=7-9	
+a.7.1	ge26-e	_	_	_	_	_	a.7.1	ge26[I]	PD	_	_	ETCSLLine=c3304.7|ETCSLForm=je26-e|ETCSLType=personal
+a.7.2	pa5	_	_	_	_	_	a.7.2	par[canal]	N	_	_	ETCSLLine=c3304.7|ePSD2=par[canal]N
+a.7.3	1(disz)-am3	_	_	_	_	_	a.7.3	1[1]	NU	_	_	ETCSLLine=c3304.7|ETCSLForm=1-am3|ETCSLType=cardinal
+a.7.4	za-e	_	_	_	_	_	a.7.4	zae[you]	PD	_	_	ETCSLLine=c3304.7|ePSD2=zaʾe[you]IP|ETCSLType=personal
+a.7.5	pa5	_	_	_	_	_	a.7.5	par[canal]	N	_	_	ETCSLLine=c3304.7|ePSD2=par[canal]N
+a.7.6	1(disz)-am3	_	_	_	_	_	a.7.6	1[1]	NU	_	_	ETCSLLine=c3304.7|ETCSLForm=1-am3|ETCSLType=cardinal
+a.7.7	ensi2	_	_	_	_	_	a.7.7	ensik[ruler]	N	_	_	ETCSLLine=c3304.7|ePSD2=ensik[ruler]N
+a.7.8	pa5	_	_	_	_	_	a.7.8	par[canal]	N	_	_	ETCSLLine=c3304.7|ePSD2=par[canal]N
+a.7.9	1(disz)-am3	_	_	_	_	_	a.7.9	1[1]	NU	_	_	ETCSLLine=c3304.7|ETCSLForm=1-am3|ETCSLType=cardinal
+a.8.1	a	_	_	_	_	_	a.8.1	a[water]	N	_	_	ETCSLLine=c3304.8|ePSD2=a[water]N
+a.8.2	he2-mu-e-de6	_	_	_	_	_	a.8.2	de[carry]	V	_	_	ETCSLLine=c3304.8|ePSD2=de[carry]V/t
+?	*RETOK*-he2-mu-e-du11	?	?	?	?	?	a.8.3	dug[speak]	V	_	_	ETCSLLine=c3304.8|ETCSLForm=he2-mu-e-dug4|ePSD2=dug[speak]V/t
+a.8.3	bi2-du11	_	_	_	_	_	a.8.4	dug[speak]	V	_	_	ETCSLLine=c3304.8|ETCSLForm=bi2-dug4|ePSD2=dug[speak]V/t
+a.8.4	nu-mu-un-sze-ge-esz	_	_	_	_	_	a.8.5	szeg[agree]	V	_	_	ETCSLLine=c3304.8|ETCSLForm=nu-mu-un-ce-ge-ec|ePSD2=šeg[agree]V/i
+a.9.1	erin2	_	_	_	_	_	a.9.1	erin[people]	N	_	_	ETCSLLine=c3304.9|ePSD2=erin[people]N
+a.9.2	i7-zu	_	_	_	_	_	a.9.2	id[river]	N	_	_	ETCSLLine=c3304.9|ETCSLForm=id2-zu|ePSD2=id[river]N
+a.9.3	nu-ma	_	_	_	_	_	a.9.3	me[be]	V	_	_	ETCSLLine=c3304.9|ePSD2=me[be]V/i
+a.9.4	pa5-bi	_	_	_	_	_	a.9.4	par[canal]	N	_	_	ETCSLLine=c3304.9|ePSD2=par[canal]N
+a.9.5	a	_	_	_	_	_	a.9.5	a[water]	N	_	_	ETCSLLine=c3304.9|ePSD2=a[water]N
+a.9.6	i-ib2-tum3	_	_	_	_	_	a.9.6	de[carry]	V	_	_	ETCSLLine=c3304.9|ePSD2=de[carry]V/t|FormType=isg
+# sent_id=t3304.p4.s2	
+# sent_lines=10	
+a.10.1	ga2-a	_	_	_	_	_	a.10.1	ge26[I]	PD	_	_	ETCSLLine=c3304.10|ETCSLForm=ja2-a|ETCSLType=personal
+a.10.2	sah6-bi	_	_	_	_	_	a.10.2	sah6[to_withdraw]	V	_	_	ETCSLLine=c3304.10
+a.10.3	a	_	_	_	_	_	a.10.3	a[water]	N	_	_	ETCSLLine=c3304.10|ePSD2=a[water]N
+a.10.4	ma-ab-tum3	_	_	_	_	_	a.10.4	de[carry]	V	_	_	ETCSLLine=c3304.10|ePSD2=de[carry]V/t|FormType=isg
+# sent_id=t3304.p4.s3	
+# sent_lines=11	
+a.11.1	a2	_	_	_	_	_	a.11.1	a[arm]	N	_	_	ETCSLLine=c3304.11|ePSD2=a[arm]N
+a.11.2	ma-tur	_	_	_	_	_	a.11.2	tur[small]	V	_	_	ETCSLLine=c3304.11|ePSD2=tur[small]V/i
+a.11.3	5(disz)	_	_	_	_	_	a.11.3	5[5]	NU	_	_	ETCSLLine=c3304.11|ETCSLForm=5|ETCSLType=cardinal
+a.11.4	gurusz	_	_	_	_	_	a.11.4	gurusz[male]	N	_	_	ETCSLLine=c3304.11|ETCSLForm=juruc|ePSD2=ŋuruš[male]N
+a.11.5	1(u)	_	_	_	_	_	a.11.5	10[10]	NU	_	_	ETCSLLine=c3304.11|ETCSLForm=10|ETCSLType=cardinal
+?	*RETOK*-60	?	?	?	?	?	a.11.6	60[60]	NU	_	_	ETCSLLine=c3304.11|ETCSLType=cardinal
+a.11.6	hu-mu-e-szi-in-gi4-gi4-ma	_	_	_	_	_	a.11.7	gi[turn]	V	_	_	ETCSLLine=c3304.11|ETCSLForm=hu-mu-e-ci-in-gi4-gi4-ma|ePSD2=gi[turn]V/i|FormType=rr
+# sent_id=t3304.p4.s4	
+# sent_lines=12	
+a.12.1	a-ma-ru-kam	_	_	_	_	_	a.12.1	amaru[flood]	N	_	_	ETCSLLine=c3304.12|ePSD2=amaru[flood]N

@@ -1,0 +1,170 @@
+#new_text=P481155	#new_text=c.2.8.5.b
+# ID	FORM	SEGM	XPOSTAG	HEAD	DEPREL	MISC							# etcsl_id=c.2.8.5.b	
+# title=A hymn to Marduk for a king -- a composite transliteration	
+# ID	FORM	SEGM	XPOSTAG	HEAD	DEPREL	MISC	
+# sent_id=t285b.p1.s1	
+# sent_lines=1	
+a.1.1	{d}marduk	_	_	_	_	_	a.1.1	Marduk[1]	DN	_	_	ETCSLLine=c285b.1|Det={d}|ePSD2=Marduk[1]DN
+a.1.2	he2-ti-e	_	_	_	_	_	a.1.2	til[live]	V	_	_	ETCSLLine=c285b.1|ETCSLForm=he2-til3-e|ePSD2=til[live]V/i
+# sent_id=t285b.p1.s2	
+# sent_lines=2	
+a.2.1	x-la	_	_	_	_	_	a.2.1	_[_]	_	_	_	ETCSLLine=c285b.2
+a.2.2	he2-ri-ib-si-si	_	_	_	_	_	a.2.2	si[fill]	V	_	_	ETCSLLine=c285b.2|ePSD2=si[fill]V/t|FormType=RR
+# sent_id=t285b.p1.s3	
+# sent_lines=3	
+a.3.1	nam-ti-zu	_	_	_	_	_	a.3.1	namtil[life]	N	_	_	ETCSLLine=c285b.3|ETCSLForm=nam-til3-zu|ePSD2=namtil[life]N
+a.3.2	{d}marduk	_	_	_	_	_	a.3.2	Marduk[1]	DN	_	_	ETCSLLine=c285b.3|Det={d}|ePSD2=Marduk[1]DN
+a.3.3	he2-eb2-be2	_	_	_	_	_	a.3.3	dug[speak]	V	_	_	ETCSLLine=c285b.3|ePSD2=dug[speak]V/t|FormType=ppli
+# sent_id=t285b.p1.s4	
+# sent_lines=4-5	
+a.4.1	nam-ti-la-zu	_	_	_	_	_	a.4.1	namtil[life]	N	_	_	ETCSLLine=c285b.4|ETCSLForm=nam-til3-la-zu|ePSD2=namtil[life]N
+a.4.2	he2-ri-ib-su3-dam	_	_	_	_	_	a.4.2	sud[distant]	V	_	_	ETCSLLine=c285b.4|ETCSLForm=he2-ri-ib-sud-dam|ePSD2=sud[distant]V/i
+a.5.1	u4	_	_	_	_	_	a.5.1	ud[sun]	N	_	_	ETCSLLine=c285b.5|ETCSLForm=ud|ePSD2=ud[sun]N
+a.5.2	du-ru-sze3	_	_	_	_	_	a.5.2	duri[forever]	N	_	_	ETCSLLine=c285b.5|ETCSLForm=du-ru-ce3|ePSD2=duri[forever]AJ
+a.5.3	he2-ri-ib-tuku-a	_	_	_	_	_	a.5.3	tuku[acquire]	V	_	_	ETCSLLine=c285b.5|ePSD2=tuku[acquire]V/t
+# sent_id=t285b.p1.s5	
+# sent_lines=6	
+a.6.1	he2-ti-la	_	_	_	_	_	a.6.1	til[live]	V	_	_	ETCSLLine=c285b.6|ETCSLForm=he2-til3-la|ePSD2=til[live]V/i
+# sent_id=t285b.p1.s6	
+# sent_lines=7	
+a.7.1	he2-silim-ma	_	_	_	_	_	a.7.1	silim[healthy]	V	_	_	ETCSLLine=c285b.7|ePSD2=silim[healthy]V/i
+# sent_id=t285b.p1.s7	
+# sent_lines=8-9	
+a.8.1	gi16-sa-asz	_	_	_	_	_	a.8.1	gisal[rudder]	N	_	_	ETCSLLine=c285b.8|ETCSLForm=gi16-sa-ac|ePSD2=ŋisal[rudder]N
+a.8.2	he2-a	_	_	_	_	_	a.8.2	me[be]	V	_	_	ETCSLLine=c285b.8|ePSD2=me[be]V/i
+a.9.1	gesz-szub-ba-zu	_	_	_	_	_	a.9.1	gisz-szub-ba[lot]	N	_	_	ETCSLLine=c285b.9|ETCSLForm=jic-cub-ba-zu
+a.9.2	nam-ti-la	_	_	_	_	_	a.9.2	namtil[life]	N	_	_	ETCSLLine=c285b.9|ETCSLForm=nam-til3-la|ePSD2=namtil[life]N
+a.9.3	he2-a	_	_	_	_	_	a.9.3	me[be]	V	_	_	ETCSLLine=c285b.9|ePSD2=me[be]V/i
+# sent_id=t285b.p1.s8	
+# sent_lines=10-12	
+a.10.1	nam-ti	_	_	_	_	_	a.10.1	namtil[life]	N	_	_	ETCSLLine=c285b.10|ETCSLForm=nam-til3|ePSD2=namtil[life]N
+a.10.2	sza3	_	_	_	_	_	a.10.2	szag[heart]	N	_	_	ETCSLLine=c285b.10|ETCSLForm=cag4|ePSD2=šag[heart]N
+a.10.3	du10-ga	_	_	_	_	_	a.10.3	dug[good]	V	_	_	ETCSLLine=c285b.10|ETCSLForm=dug3-ga|ePSD2=dug[good]V/i
+a.10.4	ha-la-zu	_	_	_	_	_	a.10.4	hala[share]	N	_	_	ETCSLLine=c285b.10|ePSD2=hala[share]N
+a.10.5	he2-a	_	_	_	_	_	a.10.5	me[be]	V	_	_	ETCSLLine=c285b.10|ePSD2=me[be]V/i
+a.11.1	u4	_	_	_	_	_	a.11.1	ud[sun]	N	_	_	ETCSLLine=c285b.11|ETCSLForm=ud|ePSD2=ud[sun]N
+a.11.2	nu2-a	_	_	_	_	_	a.11.2	nud[lie]	V	_	_	ETCSLLine=c285b.11|ePSD2=nud[lie]V/i
+a.11.3	ma-mu2-zu	_	_	_	_	_	a.11.3	mamud[dream]	N	_	_	ETCSLLine=c285b.11|ePSD2=mamud[dream]N
+a.11.4	he2-en-sa6	_	_	_	_	_	a.11.4	sag[good]	V	_	_	ETCSLLine=c285b.11|ETCSLForm=he2-en-sag9|ePSD2=sag[good]V/i
+a.12.1	zi-ga-am3	_	_	_	_	_	a.12.1	zig[rise]	V	_	_	ETCSLLine=c285b.12|ETCSLForm=zig3-ga-am3|ePSD2=zig[rise]V/i
+a.12.2	inim-gar-zu	_	_	_	_	_	a.12.2	inim-gar[(oracular)_utterance]	N	_	_	ETCSLLine=c285b.12|ETCSLForm=inim-jar-zu
+a.12.3	he2-en-sa6	_	_	_	_	_	a.12.3	sag[good]	V	_	_	ETCSLLine=c285b.12|ETCSLForm=he2-en-sag9|ePSD2=sag[good]V/i
+# sent_id=t285b.p1.s9	
+# sent_lines=13	
+a.13.1	ki	_	_	_	_	_	a.13.1	ki[place]	N	_	_	ETCSLLine=c285b.13|ePSD2=ki[place]N
+a.13.2	giri3	_	_	_	_	_	a.13.2	giri[foot]	N	_	_	ETCSLLine=c285b.13|ETCSLForm=jiri3|ePSD2=ŋiri[foot]N
+a.13.3	gub-ba-zu	_	_	_	_	_	a.13.3	gub[stand]	V	_	_	ETCSLLine=c285b.13|ePSD2=gub[stand]V/i
+a.13.4	silim-ma	_	_	_	_	_	a.13.4	silim[healthy]	V	_	_	ETCSLLine=c285b.13|ePSD2=silim[healthy]V/i
+a.13.5	he2-ni-ib2-gi	_	_	_	_	_	a.13.5	gin[firm]	V	_	_	ETCSLLine=c285b.13|ETCSLForm=he2-ni-ib2-gen6|ePSD2=gin[firm]V/i
+# sent_id=t285b.p2.s1	
+# sent_lines=14-15	
+a.14.1	ti-la	_	_	_	_	_	a.14.1	til[live]	V	_	_	ETCSLLine=c285b.14|ETCSLForm=til3-la|ePSD2=til[live]V/i
+a.14.2	lugal-gu10	_	_	_	_	_	a.14.2	lugal[king]	N	_	_	ETCSLLine=c285b.14|ETCSLForm=lugal-ju10|ePSD2=lugal[king]N
+a.14.3	igi	_	_	_	_	_	a.14.3	igi[eye]	N	_	_	ETCSLLine=c285b.14|ePSD2=igi[eye]N
+a.14.4	an-ne2	_	_	_	_	_	a.14.4	An[1]	DN	_	_	ETCSLLine=c285b.14|ePSD2=An[1]DN
+a.14.5	a-a	_	_	_	_	_	a.14.5	aya[father]	N	_	_	ETCSLLine=c285b.14|ePSD2=aya[father]N
+a.14.6	dingir-re-e-ne-ke4	_	_	_	_	_	a.14.6	digir[deity]	N	_	_	ETCSLLine=c285b.14|ETCSLForm=dijir-re-e-ne-ke4|ePSD2=diŋir[deity]N
+a.14.7	sa6-ga	_	_	_	_	_	a.14.7	sag[good]	V	_	_	ETCSLLine=c285b.14|ETCSLForm=sag9-ga|ePSD2=sag[good]V/i
+a.15.1	x	_	_	_	_	_	a.15.1	_[_]	_	_	_	ETCSLLine=c285b.15
+a.15.2	lugal-zu	_	_	_	_	_	a.15.2	lugal[king]	N	_	_	ETCSLLine=c285b.15|ePSD2=lugal[king]N
+a.15.3	kalam-ma	_	_	_	_	_	a.15.3	kalam[land]	N	_	_	ETCSLLine=c285b.15|ePSD2=kalam[land]N
+a.15.4	he2-ri-ib-il2-e	_	_	_	_	_	a.15.4	il[raise]	V	_	_	ETCSLLine=c285b.15|ePSD2=il[raise]V/t
+# sent_id=t285b.p2.s2	
+# sent_lines=16-17	
+a.16.1	x	_	_	_	_	_	a.16.1	_[_]	_	_	_	ETCSLLine=c285b.16
+a.16.2	x	_	_	_	_	_	a.16.2	_[_]	_	_	_	ETCSLLine=c285b.16
+a.16.3	{gesz}gu-za-zu	_	_	_	_	_	a.16.3	guza[chair]	N	_	_	ETCSLLine=c285b.16|Det={gesz}|ePSD2=guza[chair]N|Bound=L,zu|Morph=2-SG-POSS
+a.16.4	su3-u4-ra2-sze3	_	_	_	_	_	a.16.4	sud[distant]	V	_	_	ETCSLLine=c285b.16|ETCSLForm=su3-u4-ra2-ce3|ePSD2=sud[distant]V/i
+a.16.5	hu-mu-un-x	_	_	_	_	_	a.16.5	_[_]	_	_	_	ETCSLLine=c285b.16
+a.16.6	x	_	_	_	_	_	a.16.6	_[_]	_	_	_	ETCSLLine=c285b.16
+a.17.1	KA	_	_	_	_	_	a.17.1	KA[KA]	_	_	_	ETCSLLine=c285b.17
+a.17.2	x	_	_	_	_	_	a.17.2	_[_]	_	_	_	ETCSLLine=c285b.17
+a.17.3	gi16-sa-asz	_	_	_	_	_	a.17.3	gisal[rudder]	N	_	_	ETCSLLine=c285b.17|ETCSLForm=gi16-sa-ac|ePSD2=ŋisal[rudder]N
+a.17.4	he2-a	_	_	_	_	_	a.17.4	me[be]	V	_	_	ETCSLLine=c285b.17|ePSD2=me[be]V/i
+# sent_id=t285b.p2.s3	
+# sent_lines=18	
+a.18.1	gesz-szub-ba-zu	_	_	_	_	_	a.18.1	gisz-szub-ba[lot]	N	_	_	ETCSLLine=c285b.18|ETCSLForm=jic-cub-ba-zu
+a.18.2	nam-ti-la	_	_	_	_	_	a.18.2	namtil[life]	N	_	_	ETCSLLine=c285b.18|ETCSLForm=nam-til3-la|ePSD2=namtil[life]N
+a.18.3	he2-a	_	_	_	_	_	a.18.3	me[be]	V	_	_	ETCSLLine=c285b.18|ePSD2=me[be]V/i
+# sent_id=t285b.p2.s4	
+# sent_lines=19	
+a.19.1	da-a	_	_	_	_	_	a.19.1	Aya[1]	DN	_	_	ETCSLLine=c285b.19|Det={d}|ePSD2=Aya[1]DN
+a.19.2	KA	_	_	_	_	_	a.19.2	KA[KA]	_	_	_	ETCSLLine=c285b.19
+a.19.3	nam-ti-la	_	_	_	_	_	a.19.3	namtil[life]	N	_	_	ETCSLLine=c285b.19|ETCSLForm=nam-til3-la|ePSD2=namtil[life]N
+a.19.4	x	_	_	_	_	_	a.19.4	_[_]	_	_	_	ETCSLLine=c285b.19
+a.19.5	...	_	_	_	_	_	a.19.5	_[_]	_	_	_	ETCSLLine=c285b.19
+a.19.6	a2-zu	_	_	_	_	_	a.19.6	a[arm]	N	_	_	ETCSLLine=c285b.19|ePSD2=a[arm]N
+a.19.7	...	_	_	_	_	_	a.19.7	_[_]	_	_	_	ETCSLLine=c285b.19
+# sent_id=t285b.p2.s5	
+# sent_lines=20-21	
+a.20.1	gesz	_	_	_	_	_	a.20.1	gesz[tree]	N	_	_	ETCSLLine=c285b.20|ETCSLForm=jic|ePSD2=ŋeš[tree]N
+a.20.2	|DUG.LAGAB|	_	_	_	_	_	a.20.2	DUG.LAGAB[_]	N	_	_	ETCSLLine=c285b.20
+a.20.3	a-ra2	_	_	_	_	_	a.20.3	ara[times]	N	_	_	ETCSLLine=c285b.20|ePSD2=ara[times]N
+a.20.4	gub-ba	_	_	_	_	_	a.20.4	gub[stand]	V	_	_	ETCSLLine=c285b.20|ePSD2=gub[stand]V/i
+a.20.5	gesz	_	_	_	_	_	a.20.5	gesz[tree]	N	_	_	ETCSLLine=c285b.20|ETCSLForm=jic|ePSD2=ŋeš[tree]N
+a.20.6	KA	_	_	_	_	_	a.20.6	KA[KA]	_	_	_	ETCSLLine=c285b.20
+a.20.7	gesz	_	_	_	_	_	a.20.7	gesz[tree]	N	_	_	ETCSLLine=c285b.20|ETCSLForm=jic|ePSD2=ŋeš[tree]N
+a.20.8	LU	_	_	_	_	_	a.20.8	LU[LU]	_	_	_	ETCSLLine=c285b.20
+a.20.9	...	_	_	_	_	_	a.20.9	_[_]	_	_	_	ETCSLLine=c285b.20
+a.21.1	dingir	_	_	_	_	_	a.21.1	digir[deity]	N	_	_	ETCSLLine=c285b.21|ETCSLForm=dijir|ePSD2=diŋir[deity]N
+a.21.2	u2	_	_	_	_	_	a.21.2	u[grass]	N	_	_	ETCSLLine=c285b.21|ePSD2=u[grass]N
+a.21.3	gu7-am3	_	_	_	_	_	a.21.3	gu[eat]	V	_	_	ETCSLLine=c285b.21|ePSD2=gu[eat]V/t
+a.21.4	a	_	_	_	_	_	a.21.4	a[water]	N	_	_	ETCSLLine=c285b.21|ePSD2=a[water]N
+a.21.5	silim	_	_	_	_	_	a.21.5	silim[healthy]	V	_	_	ETCSLLine=c285b.21|ePSD2=silim[healthy]V/i
+?	*RETOK*-a	?	?	?	?	?	a.21.6	a[water]	N	_	_	ETCSLLine=c285b.21|ePSD2=a[water]N
+?	*RETOK*-nag-nag	?	?	?	?	?	a.21.7	nag[drink]	V	_	_	ETCSLLine=c285b.21|ETCSLForm=naj-naj|ePSD2=naŋ[drink]V/t|FormType=RR
+a.21.6	x	_	_	_	_	_	a.21.8	_[_]	_	_	_	ETCSLLine=c285b.21
+a.21.7	ti-la	_	_	_	_	_	a.21.9	til[live]	V	_	_	ETCSLLine=c285b.21|ETCSLForm=til3-la|ePSD2=til[live]V/i
+a.21.8	u4	_	_	_	_	_	a.21.10	ud[sun]	N	_	_	ETCSLLine=c285b.21|ETCSLForm=ud|ePSD2=ud[sun]N
+a.21.9	su3-ra2	_	_	_	_	_	a.21.11	sud[distant]	V	_	_	ETCSLLine=c285b.21|ePSD2=sud[distant]V/i
+a.21.10	gesz-szub-ba-zu	_	_	_	_	_	a.21.12	gisz-szub-ba[lot]	N	_	_	ETCSLLine=c285b.21|ETCSLForm=jic-cub-ba-zu
+a.21.11	ga2-ga2	_	_	_	_	_	a.21.13	gar[place]	V	_	_	ETCSLLine=c285b.21|ETCSLForm=ja2-ja2|ePSD2=ŋar[place]V/t|FormType=rr
+# sent_id=t285b.p2.s6	
+# sent_lines=22	
+a.22.1	ka-ta	_	_	_	_	_	a.22.1	kag[mouth]	N	_	_	ETCSLLine=c285b.22|ePSD2=kag[mouth]N
+a.22.2	gub-ba	_	_	_	_	_	a.22.2	gub[stand]	V	_	_	ETCSLLine=c285b.22|ePSD2=gub[stand]V/i
+a.22.3	nam-ti	_	_	_	_	_	a.22.3	namtil[life]	N	_	_	ETCSLLine=c285b.22|ETCSLForm=nam-til3|ePSD2=namtil[life]N
+a.22.4	ha-ba-rig7	_	_	_	_	_	a.22.4	rig[donate]	V	_	_	ETCSLLine=c285b.22|ePSD2=rig[donate]V/t
+# sent_id=t285b.p2.s7	
+# sent_lines=23	
+a.23.1	he2-ti-la	_	_	_	_	_	a.23.1	til[live]	V	_	_	ETCSLLine=c285b.23|ETCSLForm=he2-til3-la|ePSD2=til[live]V/i
+a.23.2	he2-silim-ma	_	_	_	_	_	a.23.2	silim[healthy]	V	_	_	ETCSLLine=c285b.23|ePSD2=silim[healthy]V/i
+a.23.3	gi16-sa-asz	_	_	_	_	_	a.23.3	gisal[rudder]	N	_	_	ETCSLLine=c285b.23|ETCSLForm=gi16-sa-ac|ePSD2=ŋisal[rudder]N
+a.23.4	he2-a	_	_	_	_	_	a.23.4	me[be]	V	_	_	ETCSLLine=c285b.23|ePSD2=me[be]V/i
+# sent_id=t285b.p2.s8	
+# sent_lines=24	
+a.24.1	gesz-szub-ba-zu	_	_	_	_	_	a.24.1	gisz-szub-ba[lot]	N	_	_	ETCSLLine=c285b.24|ETCSLForm=jic-cub-ba-zu
+a.24.2	nam-ti-la	_	_	_	_	_	a.24.2	namtil[life]	N	_	_	ETCSLLine=c285b.24|ETCSLForm=nam-til3-la|ePSD2=namtil[life]N
+a.24.3	he2-a	_	_	_	_	_	a.24.3	me[be]	V	_	_	ETCSLLine=c285b.24|ePSD2=me[be]V/i
+# sent_id=t285b.p2.s9	
+# sent_lines=25	
+a.25.1	nam-ti	_	_	_	_	_	a.25.1	namtil[life]	N	_	_	ETCSLLine=c285b.25|ETCSLForm=nam-til3|ePSD2=namtil[life]N
+a.25.2	sza3	_	_	_	_	_	a.25.2	szag[heart]	N	_	_	ETCSLLine=c285b.25|ETCSLForm=cag4|ePSD2=šag[heart]N
+a.25.3	du10-ga	_	_	_	_	_	a.25.3	dug[good]	V	_	_	ETCSLLine=c285b.25|ETCSLForm=dug3-ga|ePSD2=dug[good]V/i
+a.25.4	ha-la-zu	_	_	_	_	_	a.25.4	hala[share]	N	_	_	ETCSLLine=c285b.25|ePSD2=hala[share]N
+a.25.5	he2-a	_	_	_	_	_	a.25.5	me[be]	V	_	_	ETCSLLine=c285b.25|ePSD2=me[be]V/i
+# sent_id=t285b.p2.s10	
+# sent_lines=26	
+a.26.1	u4	_	_	_	_	_	a.26.1	ud[sun]	N	_	_	ETCSLLine=c285b.26|ETCSLForm=ud|ePSD2=ud[sun]N
+a.26.2	nu2-a	_	_	_	_	_	a.26.2	nud[lie]	V	_	_	ETCSLLine=c285b.26|ePSD2=nud[lie]V/i
+a.26.3	ma-mu2-zu	_	_	_	_	_	a.26.3	mamud[dream]	N	_	_	ETCSLLine=c285b.26|ePSD2=mamud[dream]N
+a.26.4	he2-en-sa6	_	_	_	_	_	a.26.4	sag[good]	V	_	_	ETCSLLine=c285b.26|ETCSLForm=he2-en-sag9|ePSD2=sag[good]V/i
+# sent_id=t285b.p2.s11	
+# sent_lines=27	
+a.27.1	zi-ga-am3	_	_	_	_	_	a.27.1	zig[rise]	V	_	_	ETCSLLine=c285b.27|ETCSLForm=zig3-ga-am3|ePSD2=zig[rise]V/i
+a.27.2	inim-gar-zu	_	_	_	_	_	a.27.2	inim-gar[(oracular)_utterance]	N	_	_	ETCSLLine=c285b.27|ETCSLForm=inim-jar-zu
+a.27.3	he2-en-sa6	_	_	_	_	_	a.27.3	sag[good]	V	_	_	ETCSLLine=c285b.27|ETCSLForm=he2-en-sag9|ePSD2=sag[good]V/i
+# sent_id=t285b.p2.s12	
+# sent_lines=28	
+a.28.1	ki	_	_	_	_	_	a.28.1	ki[place]	N	_	_	ETCSLLine=c285b.28|ePSD2=ki[place]N
+a.28.2	giri3	_	_	_	_	_	a.28.2	giri[foot]	N	_	_	ETCSLLine=c285b.28|ETCSLForm=jiri3|ePSD2=ŋiri[foot]N
+a.28.3	gub-ba-zu	_	_	_	_	_	a.28.3	gub[stand]	V	_	_	ETCSLLine=c285b.28|ePSD2=gub[stand]V/i
+a.28.4	silim-ma	_	_	_	_	_	a.28.4	silim[healthy]	V	_	_	ETCSLLine=c285b.28|ePSD2=silim[healthy]V/i
+a.28.5	he2-ni-ib2-gi	_	_	_	_	_	a.28.5	gin[firm]	V	_	_	ETCSLLine=c285b.28|ETCSLForm=he2-ni-ib2-gen6|ePSD2=gin[firm]V/i|Damaged=gi
+# sent_id=t285b.p2.s13	
+# sent_lines=29	
+a.29.1	u4	_	_	_	_	_	a.29.1	ud[sun]	N	_	_	ETCSLLine=c285b.29|ETCSLForm=ud|ePSD2=ud[sun]N|Damaged=u4
+a.29.2	du-ru-sze3	_	_	_	_	_	a.29.2	duri[forever]	N	_	_	ETCSLLine=c285b.29|ETCSLForm=du-ru-ce3|ePSD2=duri[forever]AJ|Damaged=du,ru,sze3
+a.29.3	he2-ti	_	_	_	_	_	a.29.3	til[live]	V	_	_	ETCSLLine=c285b.29|ETCSLForm=he2-til3|ePSD2=til[live]V/i|Damaged=he2,ti
+a.29.4	x	_	_	_	_	_	a.29.4	_[_]	_	_	_	ETCSLLine=c285b.29|Damaged=x
+a.29.5	...	_	_	_	_	_	a.29.5	_[_]	_	_	_	ETCSLLine=c285b.29|Damaged=x

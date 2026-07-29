@@ -1,0 +1,26 @@
+# ETCSL ASCII transliteration -> CDLI ATF, letter level.
+#
+# ETCSL and CDLI romanise Sumerian differently. ETCSL's *entities* (&c; &g;)
+# cover only a handful of cases; the overwhelming majority of forms spell the
+# same phonemes with plain ASCII letters:
+#
+#   ETCSL  jectug2-ga-ni    CDLI  gesztug2-ga-ni
+#   ETCSL  gal-ce3          CDLI  gal-sze3
+#
+# Verified against the corpora: the string "sz" never occurs anywhere in ETCSL
+# (0 files), while CDLI's export has sze3 x5080 -- so ETCSL `c` is unambiguously
+# CDLI `sz`, and ETCSL `j` is CDLI `g`. Neither letter has any other value in
+# ETCSL, so a plain letter substitution is safe.
+#
+# Applied AFTER entity resolution. The entity replacements in entities.csv are
+# already CDLI-spelled and contain no c/j, so they are unaffected.
+#
+# This gets the two editions close enough for CoNLLAlign -lev to align them; it
+# does not aim for byte equality. Residual lexical differences (ETCSL dijir ->
+# digir vs CDLI's usual dingir) are exactly what the Levenshtein alignment is
+# there to absorb.
+etcsl,cdli,note
+c,sz,s with caron
+C,SZ,s with caron (uppercase sign name)
+j,g,j~ (velar nasal)
+J,G,j~ (uppercase sign name)

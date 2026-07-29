@@ -1,0 +1,132 @@
+#new_text=c.2.6.2.a
+# etcsl_id=c.2.6.2.a
+# title=A hymn to Nanna for Gungunum (Gungunum B) -- a composite transliteration
+# ID	FORM	SEGM	XPOSTAG	HEAD	DEPREL	MISC
+a.1.1	x-en	_[_]	_	_	_	ETCSLLine=c262a.A.1
+a.2.1	x	_[_]	_	_	_	ETCSLLine=c262a.A.2
+a.2.2	x	_[_]	_	_	_	ETCSLLine=c262a.A.2
+a.2.3	he2-a	me[be]	V	_	_	ETCSLLine=c262a.A.2|ePSD2=me[be]V/i
+a.3.1	x	_[_]	_	_	_	ETCSLLine=c262a.A.3
+a.3.2	gub-ba	gub[stand]	V	_	_	ETCSLLine=c262a.A.3|ePSD2=gub[stand]V/i
+a.4.1	x-in-e3	e[leave]	V	_	_	ETCSLLine=c262a.A.4|ePSD2=e[leave]V/i
+a.5.1	x-ra-sub2-be2-esz	gen[go]	V	_	_	ETCSLLine=c262a.A.5|ETCSLForm=x-ra-sub2-be2-ec|ePSD2=ŋen[go]V/i
+a.1.1	x	_[_]	_	_	_	ETCSLLine=c262a.B.1
+a.1.2	x	_[_]	_	_	_	ETCSLLine=c262a.B.1
+a.1.3	GAR	GAR[GAR]	_	_	_	ETCSLLine=c262a.B.1|ETCSLForm=JAR
+a.1.4	x	_[_]	_	_	_	ETCSLLine=c262a.B.1
+a.1.5	x	_[_]	_	_	_	ETCSLLine=c262a.B.1
+a.2.1	x	_[_]	_	_	_	ETCSLLine=c262a.B.2
+a.2.2	an-szar2-ra	anszar[~heaven]	N	_	_	ETCSLLine=c262a.B.2|ETCSLForm=an-car2-ra|ePSD2=anšar[~heaven]N
+a.2.3	ki-szar2-ra	kiszar[earth]	N	_	_	ETCSLLine=c262a.B.2|ETCSLForm=ki-car2-ra|ePSD2=kišar[earth]N
+a.2.4	x	_[_]	_	_	_	ETCSLLine=c262a.B.2
+a.3.1	{d}asz-im2-babbar	asz-im2-babbar2[Aszimbabbar]	DN	_	_	ETCSLLine=c262a.B.3|ETCSLForm={d}ac-im2-babbar|Det={d}
+a.3.2	mi-ni-ib-gal	gal[big]	V	_	_	ETCSLLine=c262a.B.3|ePSD2=gal[big]V/i
+a.3.3	x	_[_]	_	_	_	ETCSLLine=c262a.B.3|Damaged=x
+a.4.1	nir-gal2	nirgal[authoritative]	AJ	_	_	ETCSLLine=c262a.B.4|ETCSLForm=nir-jal2|ePSD2=nirŋal[authoritative]AJ|Damaged=nir,gal2
+a.4.2	uszum	uszum[snake]	N	_	_	ETCSLLine=c262a.B.4|ETCSLForm=ucum|ePSD2=ušum[snake]N|Damaged=uszum
+a.4.3	dili	dili[single]	AJ	_	_	ETCSLLine=c262a.B.4|ePSD2=dili[single]V/i|Damaged=dili
+a.4.4	dingir	digir[deity]	N	_	_	ETCSLLine=c262a.B.4|ETCSLForm=dijir|ePSD2=diŋir[deity]N|Damaged=dingir
+a.4.5	pa	pa[branch]	N	_	_	ETCSLLine=c262a.B.4|ePSD2=pa[branch]N|Damaged=pa
+a.4.6	e3	e[leave]	V	_	_	ETCSLLine=c262a.B.4|ePSD2=e[leave]V/i|Damaged=e3
+a.4.7	x	_[_]	_	_	_	ETCSLLine=c262a.B.4|Damaged=x
+a.5.1	gu2	gu[neck]	N	_	_	ETCSLLine=c262a.B.5|ePSD2=gu[neck]N|Damaged=gu2
+a.5.2	me-er-me-re	mar[place]	V	_	_	ETCSLLine=c262a.B.5|ePSD2=mar[place]V/t|Damaged=me,er,me,re|FormType=RR
+a.5.3	en	en[lord]	N	_	_	ETCSLLine=c262a.B.5|ePSD2=en[lord]N|Damaged=en
+a.5.4	iti6	itid[moon(light)]	N	_	_	ETCSLLine=c262a.B.5|Damaged=iti6
+a.5.5	x	_[_]	_	_	_	ETCSLLine=c262a.B.5|Damaged=x
+a.5.6	x	_[_]	_	_	_	ETCSLLine=c262a.B.5|Damaged=x
+a.6.1	{d}gu-un-gu-nu-um	Gungunum[1]	RN	_	_	ETCSLLine=c262a.B.6|Det={d}|ePSD2=Gungunum[1]RN|Damaged={d}gu,un,gu,nu,um
+a.6.2	szul	szul[youth]	N	_	_	ETCSLLine=c262a.B.6|ETCSLForm=cul|ePSD2=šul[youth]N|Damaged=szul
+a.6.3	za-sze3	zae[you]	PD	_	_	ETCSLLine=c262a.B.6|ETCSLForm=za-ce3|ePSD2=zaʾe[you]IP|Damaged=za,sze3|ETCSLType=personal
+a.6.4	gal2	gal[be]	V	_	_	ETCSLLine=c262a.B.6|ETCSLForm=jal2|ePSD2=ŋal[be]V/i|Damaged=gal2
+a.6.5	x	_[_]	_	_	_	ETCSLLine=c262a.B.6|Damaged=x
+a.7.1	en	en[lord]	N	_	_	ETCSLLine=c262a.B.7|ePSD2=en[lord]N|Damaged=en
+a.7.2	u3-sumun2	u3-sumun2[_]	N	_	_	ETCSLLine=c262a.B.7|Damaged=u3,sumun2
+a.7.3	zi	zid[right]	AJ	_	_	ETCSLLine=c262a.B.7|ETCSLForm=zid|ePSD2=zid[right]V/i|Damaged=zi
+a.7.4	dumu-sag	dumusag[first-born]	N	_	_	ETCSLLine=c262a.B.7|ETCSLForm=dumu-saj|ePSD2=dumusaŋ[first-born]N|Damaged=dumu,sag
+a.7.5	{d}en-lil2-la2	Enlil[1]	DN	_	_	ETCSLLine=c262a.B.7|Det={d}|ePSD2=Enlil[1]DN|Damaged={d}en
+a.7.6	x	_[_]	_	_	_	ETCSLLine=c262a.B.7
+a.8.1	szul	szul[youth]	N	_	_	ETCSLLine=c262a.B.8|ETCSLForm=cul|ePSD2=šul[youth]N
+a.8.2	{d}suen	Suen[1]	DN	_	_	ETCSLLine=c262a.B.8|Det={d}|ePSD2=Suen[1]DN
+a.8.3	szudu3-de3	szudu[handcuffs]	N	_	_	ETCSLLine=c262a.B.8|ETCSLForm=cudu3-de3|ePSD2=šudu[handcuffs]N
+a.8.4	gesz	gesz[tree]	N	_	_	ETCSLLine=c262a.B.8|ETCSLForm=jic|ePSD2=ŋeš[tree]N
+a.8.5	tuku	tuku[acquire]	V	_	_	ETCSLLine=c262a.B.8|ePSD2=tuku[acquire]V/t
+a.8.6	x	_[_]	_	_	_	ETCSLLine=c262a.B.8
+a.9.1	x	_[_]	_	_	_	ETCSLLine=c262a.B.9
+a.9.2	x	_[_]	_	_	_	ETCSLLine=c262a.B.9
+a.9.3	nun	nun[prince]	N	_	_	ETCSLLine=c262a.B.9|ePSD2=nun[prince]N
+a.9.4	gu-un-gu-nu-um	Gungunum[1]	RN	_	_	ETCSLLine=c262a.B.9|ePSD2=Gungunum[1]RN
+a.9.5	bala	bal[stone]	N	_	_	ETCSLLine=c262a.B.9|ETCSLForm=bal|ePSD2=bal[stone]N
+a.9.6	ba-su3	sud[distant]	V	_	_	ETCSLLine=c262a.B.9|ETCSLForm=ba-sud|ePSD2=sud[distant]V/i|Damaged=su3
+a.9.7	x	_[_]	_	_	_	ETCSLLine=c262a.B.9|Damaged=x
+a.10.1	lugal-gu10	lugal[king]	N	_	_	ETCSLLine=c262a.B.10|ETCSLForm=lugal-ju10|ePSD2=lugal[king]N|Damaged=lugal,gu10
+a.10.2	an-na	an[sky]	N	_	_	ETCSLLine=c262a.B.10|ePSD2=an[sky]N|Damaged=an,na
+a.10.3	gub-ba-ni	gub[stand]	V	_	_	ETCSLLine=c262a.B.10|ePSD2=gub[stand]V/i|Damaged=gub,ba,ni
+a.10.4	hi-li	hili[attractiveness]	N	_	_	ETCSLLine=c262a.B.10|ePSD2=hili[attractiveness]N|Damaged=hi,li
+a.10.5	x	_[_]	_	_	_	ETCSLLine=c262a.B.10|Damaged=x
+a.11.1	szul	szul[youth]	N	_	_	ETCSLLine=c262a.B.11|ETCSLForm=cul|ePSD2=šul[youth]N|Damaged=szul
+a.11.2	{d}suen	Suen[1]	DN	_	_	ETCSLLine=c262a.B.11|Det={d}|ePSD2=Suen[1]DN|Damaged={d}suen
+a.11.3	an-na	an[sky]	N	_	_	ETCSLLine=c262a.B.11|ePSD2=an[sky]N|Damaged=an,na
+a.11.4	gub-ba-ni	gub[stand]	V	_	_	ETCSLLine=c262a.B.11|ePSD2=gub[stand]V/i|Damaged=gub,ba,ni
+a.11.5	hi-li	hili[attractiveness]	N	_	_	ETCSLLine=c262a.B.11|ePSD2=hili[attractiveness]N|Damaged=hi,li
+a.11.6	x	_[_]	_	_	_	ETCSLLine=c262a.B.11|Damaged=x
+a.12.1	dumu	dumu[child]	N	_	_	ETCSLLine=c262a.B.12|ePSD2=dumu[child]N|Damaged=dumu
+a.12.2	ka	kag[mouth]	N	_	_	ETCSLLine=c262a.B.12|ePSD2=kag[mouth]N|Damaged=ka
+a.12.3	silim-ma	silim[healthy]	V	_	_	ETCSLLine=c262a.B.12|ePSD2=silim[healthy]V/i|Damaged=silim,ma
+a.12.4	{d}nu-nam-nir-ra	Nunamnir[1]	DN	_	_	ETCSLLine=c262a.B.12|Det={d}|ePSD2=Nunamnir[1]DN|Damaged={d}nu,nam,nir,ra
+a.12.5	x	_[_]	_	_	_	ETCSLLine=c262a.B.12|Damaged=x
+a.12.6	x	_[_]	_	_	_	ETCSLLine=c262a.B.12|Damaged=x
+a.1.1	szu-luh	szuluh[cleansing]	N	_	_	ETCSLLine=c262a.C.1|ETCSLForm=cu-luh|ePSD2=šuluh[cleansing]N|Damaged=szu,luh
+a.1.2	ku3-zu	kug[pure]	AJ	_	_	ETCSLLine=c262a.C.1|ETCSLForm=kug-zu|ePSD2=kug[pure]V/i|Damaged=ku3,zu
+a.1.3	x	_[_]	_	_	_	ETCSLLine=c262a.C.1|Damaged=x
+a.1.4	garza	garza[rites]	N	_	_	ETCSLLine=c262a.C.1|ETCSLForm=jarza|ePSD2=ŋarza[rites]N|Damaged=garza
+a.1.5	x	_[_]	_	_	_	ETCSLLine=c262a.C.1|Damaged=x
+a.2.1	u4-sakar	udsakar[moon]	N	_	_	ETCSLLine=c262a.C.2|ETCSLForm=ud-sakar|ePSD2=udsakar[moon]N|Damaged=u4,sakar
+a.2.2	iti	itid[moon(light)]	N	_	_	ETCSLLine=c262a.C.2|ETCSLForm=itid|Damaged=iti
+a.2.3	gi-ne2	gin[firm]	V	_	_	ETCSLLine=c262a.C.2|ETCSLForm=gen6-ne2|ePSD2=gin[firm]V/i|Damaged=gi,ne2
+a.2.4	x	_[_]	_	_	_	ETCSLLine=c262a.C.2|Damaged=x
+a.2.5	x	_[_]	_	_	_	ETCSLLine=c262a.C.2|Damaged=x
+a.3.1	x	_[_]	_	_	_	ETCSLLine=c262a.C.3|Damaged=x
+a.3.2	{d}suen	Suen[1]	DN	_	_	ETCSLLine=c262a.C.3|Det={d}|ePSD2=Suen[1]DN|Damaged={d}suen
+a.3.3	su3-ra2-ag2	sudag[material]	N	_	_	ETCSLLine=c262a.C.3|ETCSLForm=su3-ra2-aj2|ePSD2=sudaŋ[material]N|Damaged=su3,ra2,ag2
+a.3.4	x	_[_]	_	_	_	ETCSLLine=c262a.C.3|Damaged=x
+a.4.1	x	_[_]	_	_	_	ETCSLLine=c262a.C.4|Damaged=x
+a.4.2	x	_[_]	_	_	_	ETCSLLine=c262a.C.4|Damaged=x
+a.4.3	x	_[_]	_	_	_	ETCSLLine=c262a.C.4|Damaged=x
+a.4.4	x	_[_]	_	_	_	ETCSLLine=c262a.C.4|Damaged=x
+a.4.5	an	an[sky]	N	_	_	ETCSLLine=c262a.C.4|ePSD2=an[sky]N|Damaged=an
+a.4.6	sikil-la	sikil[pure]	V	_	_	ETCSLLine=c262a.C.4|ePSD2=sikil[pure]V/i|Damaged=sikil,la
+a.4.7	hi-li	hili[attractiveness]	N	_	_	ETCSLLine=c262a.C.4|ePSD2=hili[attractiveness]N|Damaged=hi,li
+a.4.8	x	_[_]	_	_	_	ETCSLLine=c262a.C.4|Damaged=x
+a.4.9	x	_[_]	_	_	_	ETCSLLine=c262a.C.4|Damaged=x
+a.5.1	kalam-ma	kalam[land]	N	_	_	ETCSLLine=c262a.C.5|ePSD2=kalam[land]N|Damaged=kalam,ma
+a.5.2	x	_[_]	_	_	_	ETCSLLine=c262a.C.5|Damaged=x
+a.5.3	x	_[_]	_	_	_	ETCSLLine=c262a.C.5|Damaged=x
+a.5.4	DU	DU[DU]	_	_	_	ETCSLLine=c262a.C.5|Damaged=DU
+a.5.5	x	_[_]	_	_	_	ETCSLLine=c262a.C.5|Damaged=x
+a.5.6	x	_[_]	_	_	_	ETCSLLine=c262a.C.5|Damaged=x
+a.5.7	ma-ra-x	_[_]	_	_	_	ETCSLLine=c262a.C.5|Damaged=ma,ra,x
+a.5.8	x	_[_]	_	_	_	ETCSLLine=c262a.C.5|Damaged=x
+a.5.9	x	_[_]	_	_	_	ETCSLLine=c262a.C.5|Damaged=x
+a.5.10	x-ra-szi-x	_[_]	_	_	_	ETCSLLine=c262a.C.5|ETCSLForm=x-ra-ci-x|Damaged=x,ra,szi,x
+a.6.1	x	_[_]	_	_	_	ETCSLLine=c262a.C.6|Damaged=x
+a.6.2	x	_[_]	_	_	_	ETCSLLine=c262a.C.6|Damaged=x
+a.6.3	x	_[_]	_	_	_	ETCSLLine=c262a.C.6|Damaged=x
+# sent_id=t262a.p4
+# sent_lines=1-7
+a.1.1	x	_[_]	_	_	_	ETCSLLine=c262a.D.1|Damaged=x
+a.1.2	x	_[_]	_	_	_	ETCSLLine=c262a.D.1|Damaged=x
+# sent_id=t262a.p3.s2
+# sent_lines=2
+a.2.1	x	_[_]	_	_	_	ETCSLLine=c262a.D.2|Damaged=x
+a.2.2	x	_[_]	_	_	_	ETCSLLine=c262a.D.2|Damaged=x
+# sent_id=t262a.p3.s3
+# sent_lines=3
+a.3.1	x	_[_]	_	_	_	ETCSLLine=c262a.D.3|Damaged=x
+a.3.2	x	_[_]	_	_	_	ETCSLLine=c262a.D.3|Damaged=x
+# sent_id=t262a.p3.s4
+# sent_lines=6
+a.6.1	x	_[_]	_	_	_	ETCSLLine=c262a.D.6|Damaged=x
+a.6.2	x	_[_]	_	_	_	ETCSLLine=c262a.D.6|Damaged=x
+a.7.1	x	_[_]	_	_	_	ETCSLLine=c262a.D.7|Damaged=x
+a.7.2	x	_[_]	_	_	_	ETCSLLine=c262a.D.7|Damaged=x

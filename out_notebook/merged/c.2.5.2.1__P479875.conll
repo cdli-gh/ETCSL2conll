@@ -1,0 +1,544 @@
+#new_text=P479875	#new_text=c.2.5.2.1
+# ID	FORM	SEGM	XPOSTAG	HEAD	DEPREL	MISC							# etcsl_id=c.2.5.2.1	
+# title=An adab to Nergal for SZu-ilīszu (SZu-ilīszu A) -- a composite transliteration	
+# ID	FORM	SEGM	XPOSTAG	HEAD	DEPREL	MISC	
+# sent_id=t2521.p1	
+# sent_lines=1-4	
+a.1.1	en	_	_	_	_	_	a.1.1	en[lord]	N	_	_	ETCSLLine=c2521.A.1|ePSD2=en[lord]N
+a.1.2	u4	_	_	_	_	_	a.1.2	ud[storm]	N	_	_	ETCSLLine=c2521.A.1|ETCSLForm=ud|ePSD2=ud[storm]N
+a.1.3	husz	_	_	_	_	_	a.1.3	husz[reddish]	V	_	_	ETCSLLine=c2521.A.1|ETCSLForm=huc|ePSD2=huš[reddish]V/i
+a.1.4	du7-ru	_	_	_	_	_	a.1.4	du[perfect]	V	_	_	ETCSLLine=c2521.A.1|ePSD2=du[perfect]V/i
+a.1.5	kur2-kur2	_	_	_	_	_	a.1.5	kur[different]	V	_	_	ETCSLLine=c2521.A.1|ePSD2=kur[different]V/i|FormType=RR
+a.1.6	suh3-e	_	_	_	_	_	a.1.6	suh[confuse]	V	_	_	ETCSLLine=c2521.A.1|ePSD2=suh[confuse]V/t
+a.1.7	kalam-ma	_	_	_	_	_	a.1.7	kalam[land]	N	_	_	ETCSLLine=c2521.A.1|ePSD2=kalam[land]N
+a.1.8	ni2	_	_	_	_	_	a.1.8	ni[fear]	N	_	_	ETCSLLine=c2521.A.1|ePSD2=ni[fear]N
+a.1.9	mah	_	_	_	_	_	a.1.9	mah[great]	V	_	_	ETCSLLine=c2521.A.1|ePSD2=mah[great]V/i
+a.1.10	x	_	_	_	_	_	a.1.10	_[_]	_	_	_	ETCSLLine=c2521.A.1
+a.1.11	du8	_	_	_	_	_	a.1.11	du[spread]	V	_	_	ETCSLLine=c2521.A.1|ePSD2=du[spread]V/t
+a.2.1	{d}nergal	_	_	_	_	_	a.2.1	Nergal[1]	DN	_	_	ETCSLLine=c2521.A.2|Det={d}|ePSD2=Nergal[1]DN
+a.2.2	kar	_	_	_	_	_	a.2.2	kar[harbor]	N	_	_	ETCSLLine=c2521.A.2|ePSD2=kar[harbor]N
+a.2.3	gal	_	_	_	_	_	a.2.3	gal[big]	V	_	_	ETCSLLine=c2521.A.2|ePSD2=gal[big]V/i
+a.2.4	an	_	_	_	_	_	a.2.4	an[sky]	N	_	_	ETCSLLine=c2521.A.2|ePSD2=an[sky]N
+a.2.5	ki	_	_	_	_	_	a.2.5	ki[place]	N	_	_	ETCSLLine=c2521.A.2|ePSD2=ki[place]N
+a.2.6	tud2	_	_	_	_	_	a.2.6	tud[beat]	V	_	_	ETCSLLine=c2521.A.2|ePSD2=tud[beat]V/t
+a.2.7	KU	_	_	_	_	_	a.2.7	KU[KU]	_	_	_	ETCSLLine=c2521.A.2
+a.2.8	zi-gal2	_	_	_	_	_	a.2.8	zigal[living_things]	N	_	_	ETCSLLine=c2521.A.2|ETCSLForm=zi-jal2|ePSD2=ziŋal[living things]N
+a.2.9	szar2-ra	_	_	_	_	_	a.2.9	szar[numerous]	V	_	_	ETCSLLine=c2521.A.2|ETCSLForm=car2-ra|ePSD2=šar[numerous]V/i
+a.3.1	en	_	_	_	_	_	a.3.1	en[lord]	N	_	_	ETCSLLine=c2521.A.3|ePSD2=en[lord]N
+a.3.2	igi	_	_	_	_	_	a.3.2	igi[eye]	N	_	_	ETCSLLine=c2521.A.3|ePSD2=igi[eye]N
+a.3.3	husz	_	_	_	_	_	a.3.3	husz[reddish]	V	_	_	ETCSLLine=c2521.A.3|ETCSLForm=huc|ePSD2=huš[reddish]V/i
+a.3.4	il2-la-ni	_	_	_	_	_	a.3.4	il[raise]	V	_	_	ETCSLLine=c2521.A.3|ePSD2=il[raise]V/t
+a.3.5	ug3	_	_	_	_	_	a.3.5	ug[people]	N	_	_	ETCSLLine=c2521.A.3|ETCSLForm=uj3|ePSD2=uŋ[people]N
+a.3.6	lu-a	_	_	_	_	_	a.3.6	lu[abundant]	V	_	_	ETCSLLine=c2521.A.3|ePSD2=lu[abundant]V/i
+a.3.7	se3-ge	_	_	_	_	_	a.3.7	sig[put]	V	_	_	ETCSLLine=c2521.A.3|ETCSLForm=sig10-ge|ePSD2=sig[put]V/t
+a.3.8	erim2	_	_	_	_	_	a.3.8	erim[enemy]	N	_	_	ETCSLLine=c2521.A.3|ePSD2=erim[enemy]N
+a.3.9	x	_	_	_	_	_	a.3.9	_[_]	_	_	_	ETCSLLine=c2521.A.3
+a.3.10	{gesz}tukul	_	_	_	_	_	a.3.10	tukul[weapon]	N	_	_	ETCSLLine=c2521.A.3|Det={gesz}|ePSD2=tukul[weapon]N
+a.3.11	du8	_	_	_	_	_	a.3.11	du[spread]	V	_	_	ETCSLLine=c2521.A.3|ePSD2=du[spread]V/t
+a.4.1	{d}nergal	_	_	_	_	_	a.4.1	Nergal[1]	DN	_	_	ETCSLLine=c2521.A.4|Det={d}|ePSD2=Nergal[1]DN
+a.4.2	a2-tuku	_	_	_	_	_	a.4.2	atuku[powerful]	AJ	_	_	ETCSLLine=c2521.A.4|ePSD2=atuku[powerful]N
+a.4.3	an	_	_	_	_	_	a.4.3	an[sky]	N	_	_	ETCSLLine=c2521.A.4|ePSD2=an[sky]N
+a.4.4	ki-a	_	_	_	_	_	a.4.4	ki[place]	N	_	_	ETCSLLine=c2521.A.4|ePSD2=ki[place]N
+a.4.5	ug3	_	_	_	_	_	a.4.5	ug[people]	N	_	_	ETCSLLine=c2521.A.4|ETCSLForm=uj3|ePSD2=uŋ[people]N
+a.4.6	x	_	_	_	_	_	a.4.6	_[_]	_	_	_	ETCSLLine=c2521.A.4
+a.4.7	GI	_	_	_	_	_	a.4.7	GI[GI]	_	_	_	ETCSLLine=c2521.A.4
+a.4.8	zar-re-esz	_	_	_	_	_	a.4.8	zar[sheaf]	N	_	_	ETCSLLine=c2521.A.4|ETCSLForm=zar-re-ec|ePSD2=zar[sheaf]N
+# sent_id=t2521.p2	
+# sent_lines=5	
+a.5.1	bar-su3-am3	_	_	_	_	_	a.5.1	barsud[notation]	N	_	_	ETCSLLine=c2521.A.5|ETCSLForm=bar-sud-am3|ePSD2=barsud[notation]N
+# sent_id=t2521.p3	
+# sent_lines=6-11	
+a.6.1	en	_	_	_	_	_	a.6.1	en[lord]	N	_	_	ETCSLLine=c2521.B.6|ePSD2=en[lord]N
+a.6.2	u4	_	_	_	_	_	a.6.2	ud[storm]	N	_	_	ETCSLLine=c2521.B.6|ETCSLForm=ud|ePSD2=ud[storm]N
+a.6.3	gal	_	_	_	_	_	a.6.3	gal[big]	V	_	_	ETCSLLine=c2521.B.6|ePSD2=gal[big]V/i
+a.6.4	me	_	_	_	_	_	a.6.4	me[Being]	N	_	_	ETCSLLine=c2521.B.6|ePSD2=me[Being]N
+a.6.5	mah-zu	_	_	_	_	_	a.6.5	mah[great]	V	_	_	ETCSLLine=c2521.B.6|ePSD2=mah[great]V/i
+a.6.6	du7-ru	_	_	_	_	_	a.6.6	du[perfect]	V	_	_	ETCSLLine=c2521.B.6|ePSD2=du[perfect]V/i
+a.6.7	{tu15}u18-lu	_	_	_	_	_	a.6.7	ulu[wind]	N	_	_	ETCSLLine=c2521.B.6|Det={tum9}|ePSD2=ulu[wind]N
+a.6.8	kalam-ma	_	_	_	_	_	a.6.8	kalam[land]	N	_	_	ETCSLLine=c2521.B.6|ePSD2=kalam[land]N
+a.6.9	dul-lu	_	_	_	_	_	a.6.9	dul[cover]	V	_	_	ETCSLLine=c2521.B.6|ePSD2=dul[cover]V/t
+a.7.1	{d}nergal	_	_	_	_	_	a.7.1	Nergal[1]	DN	_	_	ETCSLLine=c2521.B.7|Det={d}|ePSD2=Nergal[1]DN
+a.7.2	erim2	_	_	_	_	_	a.7.2	erim[enemy]	N	_	_	ETCSLLine=c2521.B.7|ePSD2=erim[enemy]N
+a.7.3	nam	_	_	_	_	_	a.7.3	nam[fate]	N	_	_	ETCSLLine=c2521.B.7|ePSD2=nam[fate]N
+a.7.4	ku5-ra2-ni	_	_	_	_	_	a.7.4	kud[cut]	V	_	_	ETCSLLine=c2521.B.7|ePSD2=kud[cut]V/t
+a.7.5	tu15	_	_	_	_	_	a.7.5	tumu[wind]	N	_	_	ETCSLLine=c2521.B.7|ePSD2=tumu[wind]N
+a.7.6	u8	_	_	_	_	_	a.7.6	u[defeat]	N	_	_	ETCSLLine=c2521.B.7|ePSD2=u[defeat]N
+a.7.7	tu11	_	_	_	_	_	a.7.7	tub[strike]	V	_	_	ETCSLLine=c2521.B.7|ePSD2=tub[strike]V/t
+a.7.8	lil2-e	_	_	_	_	_	a.7.8	lil[ghost]	N	_	_	ETCSLLine=c2521.B.7|ePSD2=lil[ghost]N
+a.7.9	sag3-ge	_	_	_	_	_	a.7.9	sag[beat]	V	_	_	ETCSLLine=c2521.B.7|ePSD2=sag[beat]V/t
+a.8.1	en	_	_	_	_	_	a.8.1	en[lord]	N	_	_	ETCSLLine=c2521.B.8|ePSD2=en[lord]N
+a.8.2	sukux(LIL)-ra2	_	_	_	_	_	a.8.2	sukud[height]	V	_	_	ETCSLLine=c2521.B.8|ETCSLForm=sukux-ra2|ePSD2=sukud[height]N
+a.8.3	kal-ga	_	_	_	_	_	a.8.3	kalag[strong]	V	_	_	ETCSLLine=c2521.B.8|ETCSLForm=kalag-ga|ePSD2=kalag[strong]V/i
+a.8.4	kiszib-la2	_	_	_	_	_	a.8.4	kiszibla[wrist]	N	_	_	ETCSLLine=c2521.B.8|ETCSLForm=kicib-la2|ePSD2=kišibla[wrist]N
+a.8.5	tuku	_	_	_	_	_	a.8.5	tuku[acquire]	V	_	_	ETCSLLine=c2521.B.8|ePSD2=tuku[acquire]V/t
+a.8.6	na-me	_	_	_	_	_	a.8.6	name[any]	PD	_	_	ETCSLLine=c2521.B.8|ePSD2=name[any]AJ|ETCSLType=indefinite
+a.8.7	e-ne-ra	_	_	_	_	_	a.8.7	e-ne[he,_she]	PD	_	_	ETCSLLine=c2521.B.8|ETCSLType=personal
+a.8.8	nu-gub-bu	_	_	_	_	_	a.8.8	gub[stand]	V	_	_	ETCSLLine=c2521.B.8|ePSD2=gub[stand]V/i
+a.9.1	{d}nergal	_	_	_	_	_	a.9.1	Nergal[1]	DN	_	_	ETCSLLine=c2521.B.9|Det={d}|ePSD2=Nergal[1]DN
+a.9.2	dagal	_	_	_	_	_	a.9.2	dagal[wide]	V	_	_	ETCSLLine=c2521.B.9|ETCSLForm=dajal|ePSD2=daŋal[wide]V/i
+a.9.3	il2	_	_	_	_	_	a.9.3	il[raise]	V	_	_	ETCSLLine=c2521.B.9|ePSD2=il[raise]V/t
+a.9.4	u18-ru	_	_	_	_	_	a.9.4	urun[exalted]	V	_	_	ETCSLLine=c2521.B.9|ePSD2=urun[exalted]V/i
+a.9.5	er9	_	_	_	_	_	a.9.5	ir[mighty]	V	_	_	ETCSLLine=c2521.B.9|ePSD2=ir[mighty]AJ
+a.9.6	gur3-ru	_	_	_	_	_	a.9.6	gur[lift]	V	_	_	ETCSLLine=c2521.B.9|ePSD2=gur[lift]V/t
+a.9.7	gal	_	_	_	_	_	a.9.7	gal[big]	V	_	_	ETCSLLine=c2521.B.9|ePSD2=gal[big]V/i
+a.9.8	nig2	_	_	_	_	_	a.9.8	nig[thing]	N	_	_	ETCSLLine=c2521.B.9|ETCSLForm=nij2|ePSD2=niŋ[thing]N
+a.9.9	ar2-re-esz	_	_	_	_	_	a.9.9	ar[praise]	N	_	_	ETCSLLine=c2521.B.9|ETCSLForm=ar2-re-ec|ePSD2=ar[praise]N
+a.9.10	e	_	_	_	_	_	a.9.10	dug[speak]	V	_	_	ETCSLLine=c2521.B.9|ePSD2=dug[speak]V/t|FormType=ppli
+a.10.1	diri	_	_	_	_	_	a.10.1	dirig[exceed]	V	_	_	ETCSLLine=c2521.B.10|ePSD2=dirig[exceed]V/i
+a.10.2	szul	_	_	_	_	_	a.10.2	szul[youth]	N	_	_	ETCSLLine=c2521.B.10|ETCSLForm=cul|ePSD2=šul[youth]N
+a.10.3	gal-e-ne	_	_	_	_	_	a.10.3	gal[big]	V	_	_	ETCSLLine=c2521.B.10|ePSD2=gal[big]V/i
+a.10.4	nam-ur-sag-ga2-ni	_	_	_	_	_	a.10.4	namursag[heroism]	N	_	_	ETCSLLine=c2521.B.10|ETCSLForm=nam-ur-saj-ja2-ni|ePSD2=namursaŋ[heroism]N
+a.10.5	GIR3-e	_	_	_	_	_	a.10.5	GIRI3[GIRI3]	_	_	_	ETCSLLine=c2521.B.10|ETCSLForm=JIRI3-e
+a.10.6	nam-ur-sag-ga2	_	_	_	_	_	a.10.6	namursag[heroism]	N	_	_	ETCSLLine=c2521.B.10|ETCSLForm=nam-ur-saj-ja2|ePSD2=namursaŋ[heroism]N
+a.11.1	{d}nergal	_	_	_	_	_	a.11.1	Nergal[1]	DN	_	_	ETCSLLine=c2521.B.11|Det={d}|ePSD2=Nergal[1]DN
+a.11.2	an	_	_	_	_	_	a.11.2	an[sky]	N	_	_	ETCSLLine=c2521.B.11|ePSD2=an[sky]N
+a.11.3	ki	_	_	_	_	_	a.11.3	ki[place]	N	_	_	ETCSLLine=c2521.B.11|ePSD2=ki[place]N
+a.11.4	za3	_	_	_	_	_	a.11.4	zag[side]	N	_	_	ETCSLLine=c2521.B.11|ETCSLForm=zag|ePSD2=zag[side]N
+a.11.5	til-bi-sze3	_	_	_	_	_	a.11.5	til[complete]	V	_	_	ETCSLLine=c2521.B.11|ETCSLForm=til-bi-ce3|ePSD2=til[complete]V/i
+a.11.6	nam-mah-a-ni	_	_	_	_	_	a.11.6	nammah[greatness]	N	_	_	ETCSLLine=c2521.B.11|ePSD2=nammah[greatness]N
+a.11.7	dul-la	_	_	_	_	_	a.11.7	dul[cover]	V	_	_	ETCSLLine=c2521.B.11|ePSD2=dul[cover]V/t
+# sent_id=t2521.p4	
+# sent_lines=12	
+a.12.1	sza3-ba-tuku-am3	_	_	_	_	_	a.12.1	szagbatuku[notation]	N	_	_	ETCSLLine=c2521.B.12|ETCSLForm=cag4-ba-tuku-am3|ePSD2=šagbatuku[notation]N
+# sent_id=t2521.p5	
+# sent_lines=13-16	
+a.13.1	ur-sag	_	_	_	_	_	a.13.1	ursag[hero]	N	_	_	ETCSLLine=c2521.C.13|ETCSLForm=ur-saj|ePSD2=ursaŋ[hero]N
+a.13.2	sag	_	_	_	_	_	a.13.2	sag[head]	N	_	_	ETCSLLine=c2521.C.13|ETCSLForm=saj|ePSD2=saŋ[head]N
+a.13.3	il2	_	_	_	_	_	a.13.3	il[raise]	V	_	_	ETCSLLine=c2521.C.13|ePSD2=il[raise]V/t
+a.13.4	en	_	_	_	_	_	a.13.4	en[lord]	N	_	_	ETCSLLine=c2521.C.13|ePSD2=en[lord]N
+a.13.5	nir-gal2-lu	_	_	_	_	_	a.13.5	nirgal[authoritative]	AJ	_	_	ETCSLLine=c2521.C.13|ETCSLForm=nir-jal2-lu|ePSD2=nirŋal[authoritative]AJ
+a.13.6	dumu	_	_	_	_	_	a.13.6	dumu[child]	N	_	_	ETCSLLine=c2521.C.13|ePSD2=dumu[child]N
+a.13.7	gaba	_	_	_	_	_	a.13.7	gaba[chest]	N	_	_	ETCSLLine=c2521.C.13|ePSD2=gaba[chest]N
+a.13.8	zi	_	_	_	_	_	a.13.8	zig[rise]	V	_	_	ETCSLLine=c2521.C.13|ETCSLForm=zig3|ePSD2=zig[rise]V/i
+a.13.9	a-a-na	_	_	_	_	_	a.13.9	aya[father]	N	_	_	ETCSLLine=c2521.C.13|ePSD2=aya[father]N
+a.14.1	{d}nergal	_	_	_	_	_	a.14.1	Nergal[1]	DN	_	_	ETCSLLine=c2521.C.14|Det={d}|ePSD2=Nergal[1]DN
+a.14.2	ab	_	_	_	_	_	a.14.2	ab[sea]	N	_	_	ETCSLLine=c2521.C.14|ePSD2=ab[sea]N
+a.14.3	hu-luh	_	_	_	_	_	a.14.3	huluh[frightened]	V	_	_	ETCSLLine=c2521.C.14|ePSD2=huluh[frightened]V/i
+a.14.4	ni2	_	_	_	_	_	a.14.4	ni[fear]	N	_	_	ETCSLLine=c2521.C.14|ePSD2=ni[fear]N
+a.14.5	husz	_	_	_	_	_	a.14.5	husz[reddish]	V	_	_	ETCSLLine=c2521.C.14|ETCSLForm=huc|ePSD2=huš[reddish]V/i
+a.14.6	ri	_	_	_	_	_	a.14.6	ri[impose]	V	_	_	ETCSLLine=c2521.C.14|ePSD2=ri[impose]V/t
+a.14.7	na-me	_	_	_	_	_	a.14.7	name[any]	PD	_	_	ETCSLLine=c2521.C.14|ePSD2=name[any]AJ|ETCSLType=indefinite
+a.14.8	gaba	_	_	_	_	_	a.14.8	gaba[chest]	N	_	_	ETCSLLine=c2521.C.14|ePSD2=gaba[chest]N
+a.14.9	ru-gu2	_	_	_	_	_	a.14.9	rugu[withstand]	V	_	_	ETCSLLine=c2521.C.14|ePSD2=rugu[withstand]V/t
+a.14.10	nu-zu	_	_	_	_	_	a.14.10	zu[know]	V	_	_	ETCSLLine=c2521.C.14|ePSD2=zu[know]V/t
+a.15.1	szul	_	_	_	_	_	a.15.1	szul[youth]	N	_	_	ETCSLLine=c2521.C.15|ETCSLForm=cul|ePSD2=šul[youth]N
+a.15.2	zi-ga-ni	_	_	_	_	_	a.15.2	zig[rise]	V	_	_	ETCSLLine=c2521.C.15|ETCSLForm=zig3-ga-ni|ePSD2=zig[rise]V/i
+a.15.3	mer	_	_	_	_	_	a.15.3	mir[wind]	N	_	_	ETCSLLine=c2521.C.15|ePSD2=mir[wind]N
+a.15.4	a-ma-ru	_	_	_	_	_	a.15.4	amaru[flood]	N	_	_	ETCSLLine=c2521.C.15|ePSD2=amaru[flood]N
+a.15.5	kur-kur	_	_	_	_	_	a.15.5	kur[mountain]	N	_	_	ETCSLLine=c2521.C.15|ePSD2=kur[mountain]N|FormType=RR
+a.15.6	un-tu11-be2	_	_	_	_	_	a.15.6	tub[strike]	V	_	_	ETCSLLine=c2521.C.15|ePSD2=tub[strike]V/t
+a.16.1	{d}nergal	_	_	_	_	_	a.16.1	Nergal[1]	DN	_	_	ETCSLLine=c2521.C.16|Det={d}|ePSD2=Nergal[1]DN
+a.16.2	uszumgal	_	_	_	_	_	a.16.2	uszumgal[dragon]	N	_	_	ETCSLLine=c2521.C.16|ETCSLForm=ucumgal|ePSD2=ušumgal[dragon]N
+a.16.3	u3-mun	_	_	_	_	_	a.16.3	umun[blood]	N	_	_	ETCSLLine=c2521.C.16|ePSD2=umun[blood]N
+a.16.4	dul4-lu	_	_	_	_	_	a.16.4	dul[cover]	V	_	_	ETCSLLine=c2521.C.16|ePSD2=dul[cover]V/t
+a.16.5	usz2	_	_	_	_	_	a.16.5	usz[blood]	N	_	_	ETCSLLine=c2521.C.16|ETCSLForm=uc2|ePSD2=uš[blood]N
+a.16.6	zi-gal2-la	_	_	_	_	_	a.16.6	zigal[living_things]	N	_	_	ETCSLLine=c2521.C.16|ETCSLForm=zi-jal2-la|ePSD2=ziŋal[living things]N
+a.16.7	na8-na8	_	_	_	_	_	a.16.7	nag[drink]	V	_	_	ETCSLLine=c2521.C.16|ePSD2=naŋ[drink]V/t|FormType=rr
+# sent_id=t2521.p6	
+# sent_lines=17	
+a.17.1	bar-su3	_	_	_	_	_	a.17.1	barsud[notation]	N	_	_	ETCSLLine=c2521.C.17|ETCSLForm=bar-sud|ePSD2=barsud[notation]N
+a.17.2	2(disz)-kam-ma-am3	_	_	_	_	_	a.17.2	2-kam-ma[2nd]	NU	_	_	ETCSLLine=c2521.C.17|ETCSLForm=2-kam-ma-am3|ETCSLType=ordinal
+# sent_id=t2521.p7.s1	
+# sent_lines=18	
+a.18.1	en	_	_	_	_	_	a.18.1	en[lord]	N	_	_	ETCSLLine=c2521.D.18|ePSD2=en[lord]N
+a.18.2	a-a	_	_	_	_	_	a.18.2	aya[father]	N	_	_	ETCSLLine=c2521.D.18|ePSD2=aya[father]N
+a.18.3	ugu-ni	_	_	_	_	_	a.18.3	ugu[bear]	V	_	_	ETCSLLine=c2521.D.18|ePSD2=ugu[bear]V/t
+a.18.4	{d}nu-nam-nir-gin7	_	_	_	_	_	a.18.4	Nunamnir[1]	DN	_	_	ETCSLLine=c2521.D.18|Det={d}|ePSD2=Nunamnir[1]DN
+a.18.5	ti	_	_	_	_	_	a.18.5	til[live]	V	_	_	ETCSLLine=c2521.D.18|ETCSLForm=til3|ePSD2=til[live]V/i
+a.18.6	mud	_	_	_	_	_	a.18.6	mud[create]	V	_	_	ETCSLLine=c2521.D.18|ePSD2=mud[create]V/t
+a.18.7	e-ne-da	_	_	_	_	_	a.18.7	e-ne[he,_she]	PD	_	_	ETCSLLine=c2521.D.18|ETCSLType=personal
+a.18.8	gal2	_	_	_	_	_	a.18.8	gal[be]	V	_	_	ETCSLLine=c2521.D.18|ETCSLForm=jal2|ePSD2=ŋal[be]V/i
+# sent_id=t2521.p7.s2	
+# sent_lines=19-21	
+a.19.1	{d}nergal	_	_	_	_	_	a.19.1	Nergal[1]	DN	_	_	ETCSLLine=c2521.D.19|Det={d}|ePSD2=Nergal[1]DN
+a.19.2	e2	_	_	_	_	_	a.19.2	e[house]	N	_	_	ETCSLLine=c2521.D.19|ePSD2=e[house]N
+a.19.3	da-ri2	_	_	_	_	_	a.19.3	dari[eternal]	AJ	_	_	ETCSLLine=c2521.D.19|ePSD2=dari[eternal]V/i
+a.19.4	iri11-gal	_	_	_	_	_	a.19.4	irigal[underworld]	N	_	_	ETCSLLine=c2521.D.19|ePSD2=irigal[underworld]N
+a.19.5	{d}en-lil2	_	_	_	_	_	a.19.5	Enlil[1]	DN	_	_	ETCSLLine=c2521.D.19|Det={d}|ePSD2=Enlil[1]DN
+a.19.6	ban3-da-me-en	_	_	_	_	_	a.19.6	banda[junior]	AJ	_	_	ETCSLLine=c2521.D.19|ePSD2=banda[junior]V/i
+a.20.1	nam	_	_	_	_	_	a.20.1	nam[fate]	N	_	_	ETCSLLine=c2521.D.20|ePSD2=nam[fate]N
+a.20.2	tar-re	_	_	_	_	_	a.20.2	tar[cut]	V	_	_	ETCSLLine=c2521.D.20|ePSD2=tar[cut]V/t
+a.20.3	di	_	_	_	_	_	a.20.3	did[lawsuit]	N	_	_	ETCSLLine=c2521.D.20|ePSD2=did[lawsuit]N
+a.20.4	ku5	_	_	_	_	_	a.20.4	kud[cut]	V	_	_	ETCSLLine=c2521.D.20|ETCSLForm=kud|ePSD2=kud[cut]V/t
+a.20.5	ka-asz	_	_	_	_	_	a.20.5	kasz[decision]	N	_	_	ETCSLLine=c2521.D.20|ETCSLForm=ka-ac|ePSD2=kaš[decision]N
+a.20.6	bar-re-da	_	_	_	_	_	a.20.6	bar[outside]	V	_	_	ETCSLLine=c2521.D.20|ePSD2=bar[place outside]V/t
+a.20.7	za-a-da	_	_	_	_	_	a.20.7	zae[you]	PD	_	_	ETCSLLine=c2521.D.20|ePSD2=zaʾe[you]IP|ETCSLType=personal
+a.20.8	sza-mu-e-da-gal2	_	_	_	_	_	a.20.8	gal[be]	V	_	_	ETCSLLine=c2521.D.20|ETCSLForm=ca-mu-e-da-jal2|ePSD2=ŋal[be]V/i
+a.21.1	{d}nergal	_	_	_	_	_	a.21.1	Nergal[1]	DN	_	_	ETCSLLine=c2521.D.21|Det={d}|ePSD2=Nergal[1]DN
+a.21.2	a-ra2	_	_	_	_	_	a.21.2	ara[times]	N	_	_	ETCSLLine=c2521.D.21|ePSD2=ara[times]N
+a.21.3	gal	_	_	_	_	_	a.21.3	gal[big]	V	_	_	ETCSLLine=c2521.D.21|ePSD2=gal[big]V/i
+a.21.4	me	_	_	_	_	_	a.21.4	me[Being]	N	_	_	ETCSLLine=c2521.D.21|ePSD2=me[Being]N
+a.21.5	husz-bi	_	_	_	_	_	a.21.5	husz[reddish]	V	_	_	ETCSLLine=c2521.D.21|ETCSLForm=huc-bi|ePSD2=huš[reddish]V/i
+a.21.6	szu	_	_	_	_	_	a.21.6	szu[hand]	N	_	_	ETCSLLine=c2521.D.21|ETCSLForm=cu|ePSD2=šu[hand]N
+a.21.7	mah-zu-usz	_	_	_	_	_	a.21.7	mah[great]	V	_	_	ETCSLLine=c2521.D.21|ETCSLForm=mah-zu-uc|ePSD2=mah[great]V/i
+a.21.8	im-si	_	_	_	_	_	a.21.8	si[fill]	V	_	_	ETCSLLine=c2521.D.21|ePSD2=si[fill]V/t
+# sent_id=t2521.p7.s3	
+# sent_lines=22	
+a.22.1	garza	_	_	_	_	_	a.22.1	garza[rites]	N	_	_	ETCSLLine=c2521.D.22|ETCSLForm=jarza|ePSD2=ŋarza[rites]N
+a.22.2	mah	_	_	_	_	_	a.22.2	mah[great]	V	_	_	ETCSLLine=c2521.D.22|ePSD2=mah[great]V/i
+a.22.3	na-me	_	_	_	_	_	a.22.3	name[any]	PD	_	_	ETCSLLine=c2521.D.22|ePSD2=name[any]AJ|ETCSLType=indefinite
+a.22.4	nu-zu-ba	_	_	_	_	_	a.22.4	zu[know]	V	_	_	ETCSLLine=c2521.D.22|ePSD2=zu[know]V/t
+a.22.5	za-a-ra	_	_	_	_	_	a.22.5	zae[you]	PD	_	_	ETCSLLine=c2521.D.22|ePSD2=zaʾe[you]IP|ETCSLType=personal
+a.22.6	si	_	_	_	_	_	a.22.6	si[horn]	N	_	_	ETCSLLine=c2521.D.22|ePSD2=si[horn]N
+a.22.7	ma-ra-ab-sa2	_	_	_	_	_	a.22.7	sa[equal]	V	_	_	ETCSLLine=c2521.D.22|ePSD2=sa[equal]V/t
+# sent_id=t2521.p7.s4	
+# sent_lines=23	
+a.23.1	{d}nergal	_	_	_	_	_	a.23.1	Nergal[1]	DN	_	_	ETCSLLine=c2521.D.23|Det={d}|ePSD2=Nergal[1]DN
+a.23.2	gesz-hur	_	_	_	_	_	a.23.2	geszhur[plan]	N	_	_	ETCSLLine=c2521.D.23|ETCSLForm=jic-hur|ePSD2=ŋešhur[plan]N
+a.23.3	szu-luh	_	_	_	_	_	a.23.3	szuluh[cleansing]	N	_	_	ETCSLLine=c2521.D.23|ETCSLForm=cu-luh|ePSD2=šuluh[cleansing]N
+a.23.4	ug3-ba	_	_	_	_	_	a.23.4	ug[people]	N	_	_	ETCSLLine=c2521.D.23|ETCSLForm=uj3-ba|ePSD2=uŋ[people]N
+a.23.5	sag	_	_	_	_	_	a.23.5	sag[head]	N	_	_	ETCSLLine=c2521.D.23|ETCSLForm=saj|ePSD2=saŋ[head]N
+a.23.6	en3	_	_	_	_	_	a.23.6	en[lord]	N	_	_	ETCSLLine=c2521.D.23|ePSD2=en[lord]N
+a.23.7	tar-bi-me-en	_	_	_	_	_	a.23.7	tar[cut]	V	_	_	ETCSLLine=c2521.D.23|ePSD2=tar[cut]V/t
+# sent_id=t2521.p8	
+# sent_lines=24	
+a.24.1	sza3-ba-tuku	_	_	_	_	_	a.24.1	szagbatuku[notation]	N	_	_	ETCSLLine=c2521.D.24|ETCSLForm=cag4-ba-tuku|ePSD2=šagbatuku[notation]N
+a.24.2	2(disz)-kam-ma-am3	_	_	_	_	_	a.24.2	2-kam-ma[2nd]	NU	_	_	ETCSLLine=c2521.D.24|ETCSLForm=2-kam-ma-am3|ETCSLType=ordinal
+# sent_id=t2521.p9.s1	
+# sent_lines=25	
+a.25.1	ki	_	_	_	_	_	a.25.1	ki[place]	N	_	_	ETCSLLine=c2521.E.25|ePSD2=ki[place]N
+a.25.2	u4	_	_	_	_	_	a.25.2	ud[sun]	N	_	_	ETCSLLine=c2521.E.25|ETCSLForm=ud|ePSD2=ud[sun]N
+a.25.3	szu2-a	_	_	_	_	_	a.25.3	szusz[cover]	V	_	_	ETCSLLine=c2521.E.25|ETCSLForm=cu2-a|ePSD2=šuš[cover]V/t
+a.25.4	{d}utu	_	_	_	_	_	a.25.4	Utu[1]	DN	_	_	ETCSLLine=c2521.E.25|Det={d}|ePSD2=Utu[1]DN
+a.25.5	ma-ra-an-e3	_	_	_	_	_	a.25.5	e[leave]	V	_	_	ETCSLLine=c2521.E.25|ePSD2=e[leave]V/i
+a.25.6	bara2	_	_	_	_	_	a.25.6	barag[sanctum]	N	_	_	ETCSLLine=c2521.E.25|ETCSLForm=barag|ePSD2=barag[sanctum]N
+a.25.7	ni2	_	_	_	_	_	a.25.7	ni[fear]	N	_	_	ETCSLLine=c2521.E.25|ePSD2=ni[fear]N
+a.25.8	gur3-ru	_	_	_	_	_	a.25.8	gur[lift]	V	_	_	ETCSLLine=c2521.E.25|ePSD2=gur[lift]V/t
+a.25.9	ma-ra-an-ri	_	_	_	_	_	a.25.9	ri[impose]	V	_	_	ETCSLLine=c2521.E.25|ePSD2=ri[impose]V/t
+# sent_id=t2521.p9.s2	
+# sent_lines=26	
+a.26.1	{d}nergal	_	_	_	_	_	a.26.1	Nergal[1]	DN	_	_	ETCSLLine=c2521.E.26|Det={d}|ePSD2=Nergal[1]DN
+a.26.2	|DU.DU|-e-bi	_	_	_	_	_	a.26.2	DU[DU]	V	_	_	ETCSLLine=c2521.E.26|ETCSLForm=DU.DU-e-bi
+a.26.3	tum2-mu-bi	_	_	_	_	_	a.26.3	de[carry]	V	_	_	ETCSLLine=c2521.E.26|ePSD2=de[carry]V/t|FormType=isg
+a.26.4	en	_	_	_	_	_	a.26.4	en[lord]	N	_	_	ETCSLLine=c2521.E.26|ePSD2=en[lord]N
+a.26.5	za-a-da	_	_	_	_	_	a.26.5	zae[you]	PD	_	_	ETCSLLine=c2521.E.26|ePSD2=zaʾe[you]IP|ETCSLType=personal
+a.26.6	gal2-me-en	_	_	_	_	_	a.26.6	gal[be]	V	_	_	ETCSLLine=c2521.E.26|ETCSLForm=jal2-me-en|ePSD2=ŋal[be]V/i
+# sent_id=t2521.p9.s3	
+# sent_lines=27-28	
+a.27.1	ki	_	_	_	_	_	a.27.1	ki[place]	N	_	_	ETCSLLine=c2521.E.27|ePSD2=ki[place]N
+a.27.2	u4	_	_	_	_	_	a.27.2	ud[sun]	N	_	_	ETCSLLine=c2521.E.27|ETCSLForm=ud|ePSD2=ud[sun]N
+a.27.3	e3	_	_	_	_	_	a.27.3	e[leave]	V	_	_	ETCSLLine=c2521.E.27|ePSD2=e[leave]V/i
+a.27.4	en	_	_	_	_	_	a.27.4	en[lord]	N	_	_	ETCSLLine=c2521.E.27|ePSD2=en[lord]N
+a.27.5	DIM4	_	_	_	_	_	a.27.5	DIM4[DIM4]	_	_	_	ETCSLLine=c2521.E.27
+a.27.6	u5	_	_	_	_	_	a.27.6	u[ride]	V	_	_	ETCSLLine=c2521.E.27|ePSD2=u[ride]V/t
+a.27.7	IL2-bi	_	_	_	_	_	a.27.7	IL2[IL2]	_	_	_	ETCSLLine=c2521.E.27
+a.27.8	ni2	_	_	_	_	_	a.27.8	ni[fear]	N	_	_	ETCSLLine=c2521.E.27|ePSD2=ni[fear]N
+a.27.9	gal	_	_	_	_	_	a.27.9	gal[big]	V	_	_	ETCSLLine=c2521.E.27|ePSD2=gal[big]V/i
+a.27.10	husz	_	_	_	_	_	a.27.10	husz[reddish]	V	_	_	ETCSLLine=c2521.E.27|ETCSLForm=huc|ePSD2=huš[reddish]V/i
+a.27.11	gur3-ru-me-en	_	_	_	_	_	a.27.11	gur[lift]	V	_	_	ETCSLLine=c2521.E.27|ePSD2=gur[lift]V/t
+a.28.1	{d}nergal	_	_	_	_	_	a.28.1	Nergal[1]	DN	_	_	ETCSLLine=c2521.E.28|Det={d}|ePSD2=Nergal[1]DN
+a.28.2	za3-mi2	_	_	_	_	_	a.28.2	zamin[lyre]	N	_	_	ETCSLLine=c2521.E.28|ePSD2=zamin[lyre]N
+a.28.3	a-re-zu	_	_	_	_	_	a.28.3	ar[praise]	N	_	_	ETCSLLine=c2521.E.28|ePSD2=ar[praise]N
+a.28.4	ni2	_	_	_	_	_	a.28.4	ni[fear]	N	_	_	ETCSLLine=c2521.E.28|ePSD2=ni[fear]N
+a.28.5	su	_	_	_	_	_	a.28.5	su[flesh]	N	_	_	ETCSLLine=c2521.E.28|ePSD2=su[flesh]N
+a.28.6	zi	_	_	_	_	_	a.28.6	zig[rise]	V	_	_	ETCSLLine=c2521.E.28|ETCSLForm=zig3|ePSD2=zig[rise]V/i
+a.28.7	bar-re-dam	_	_	_	_	_	a.28.7	bar[outside]	V	_	_	ETCSLLine=c2521.E.28|ePSD2=bar[place outside]V/t
+# sent_id=t2521.p10	
+# sent_lines=29	
+a.29.1	bar-su3	_	_	_	_	_	a.29.1	barsud[notation]	N	_	_	ETCSLLine=c2521.E.29|ETCSLForm=bar-sud|ePSD2=barsud[notation]N
+a.29.2	3(disz)-kam-ma-am3	_	_	_	_	_	a.29.2	3-kam-ma[3rd]	NU	_	_	ETCSLLine=c2521.E.29|ETCSLForm=3-kam-ma-am3|ETCSLType=ordinal
+# sent_id=t2521.p11.s1	
+# sent_lines=30	
+a.30.1	sipa	_	_	_	_	_	a.30.1	sipad[shepherd]	N	_	_	ETCSLLine=c2521.F.30|ETCSLForm=sipad|ePSD2=sipad[shepherd]N
+a.30.2	gi-ne	_	_	_	_	_	a.30.2	gin[firm]	V	_	_	ETCSLLine=c2521.F.30|ETCSLForm=gen6-ne|ePSD2=gin[firm]V/i
+a.30.3	szul	_	_	_	_	_	a.30.3	szul[youth]	N	_	_	ETCSLLine=c2521.F.30|ETCSLForm=cul|ePSD2=šul[youth]N
+a.30.4	zi	_	_	_	_	_	a.30.4	zid[right]	AJ	_	_	ETCSLLine=c2521.F.30|ETCSLForm=zid|ePSD2=zid[right]V/i
+a.30.5	{d}utu-gin7	_	_	_	_	_	a.30.5	Utu[1]	DN	_	_	ETCSLLine=c2521.F.30|Det={d}|ePSD2=Utu[1]DN
+a.30.6	di	_	_	_	_	_	a.30.6	did[lawsuit]	N	_	_	ETCSLLine=c2521.F.30|ePSD2=did[lawsuit]N
+a.30.7	si	_	_	_	_	_	a.30.7	si[horn]	N	_	_	ETCSLLine=c2521.F.30|ePSD2=si[horn]N
+a.30.8	sa2	_	_	_	_	_	a.30.8	sa[equal]	V	_	_	ETCSLLine=c2521.F.30|ePSD2=sa[equal]V/t
+a.30.9	ku5-ku5	_	_	_	_	_	a.30.9	kud[cut]	V	_	_	ETCSLLine=c2521.F.30|ETCSLForm=kud-kud|ePSD2=kud[cut]V/t|FormType=RR
+# sent_id=t2521.p11.s2	
+# sent_lines=31-32	
+a.31.1	{d}szu-i3-li2-szu	_	_	_	_	_	a.31.1	Szuiliszu[1]	RN	_	_	ETCSLLine=c2521.F.31|ETCSLForm={d}cu-i3-li2-cu|Det={d}|ePSD2=Šuilišu[1]RN
+a.31.2	nun	_	_	_	_	_	a.31.2	nun[prince]	N	_	_	ETCSLLine=c2521.F.31|ePSD2=nun[prince]N
+a.31.3	me	_	_	_	_	_	a.31.3	me[Being]	N	_	_	ETCSLLine=c2521.F.31|ePSD2=me[Being]N
+a.31.4	ul	_	_	_	_	_	a.31.4	ul[distant]	N	_	_	ETCSLLine=c2521.F.31|ePSD2=ul[distant]V/i
+a.31.5	pa	_	_	_	_	_	a.31.5	pa[branch]	N	_	_	ETCSLLine=c2521.F.31|ePSD2=pa[branch]N
+a.31.6	e3	_	_	_	_	_	a.31.6	e[leave]	V	_	_	ETCSLLine=c2521.F.31|ePSD2=e[leave]V/i
+a.31.7	{d}a-nun-na-ke4-ne	_	_	_	_	_	a.31.7	a-nun-na[Anuna]	DN	_	_	ETCSLLine=c2521.F.31|Det={d}
+a.32.1	{d}nergal	_	_	_	_	_	a.32.1	Nergal[1]	DN	_	_	ETCSLLine=c2521.F.32|Det={d}|ePSD2=Nergal[1]DN
+a.32.2	e-ne-ra	_	_	_	_	_	a.32.2	e-ne[he,_she]	PD	_	_	ETCSLLine=c2521.F.32|ETCSLType=personal
+a.32.3	hul-du-ni	_	_	_	_	_	a.32.3	hul-du[wicked]	AJ	_	_	ETCSLLine=c2521.F.32
+a.32.4	zar-re-esz	_	_	_	_	_	a.32.4	zar[sheaf]	N	_	_	ETCSLLine=c2521.F.32|ETCSLForm=zar-re-ec|ePSD2=zar[sheaf]N
+a.32.5	sal-mu-na-ab	_	_	_	_	_	a.32.5	sal[thin]	V	_	_	ETCSLLine=c2521.F.32|ePSD2=sal[thin]V/i
+# sent_id=t2521.p11.s3	
+# sent_lines=33	
+a.33.1	{d}szu-i3-li2-szu	_	_	_	_	_	a.33.1	Szuiliszu[1]	RN	_	_	ETCSLLine=c2521.F.33|ETCSLForm={d}cu-i3-li2-cu|Det={d}|ePSD2=Šuilišu[1]RN
+a.33.2	za-a-ar	_	_	_	_	_	a.33.2	zae[you]	PD	_	_	ETCSLLine=c2521.F.33|ePSD2=zaʾe[you]IP|ETCSLType=personal
+a.33.3	nir	_	_	_	_	_	a.33.3	nir[lord]	N	_	_	ETCSLLine=c2521.F.33|ePSD2=nir[lord]N
+a.33.4	hu-mu-u8-de3-gal2	_	_	_	_	_	a.33.4	gal[be]	V	_	_	ETCSLLine=c2521.F.33|ETCSLForm=hu-mu-u8-de3-jal2|ePSD2=ŋal[be]V/i
+a.33.5	hul2-la	_	_	_	_	_	a.33.5	hul[rejoice]	V	_	_	ETCSLLine=c2521.F.33|ePSD2=hul[rejoice]V/i
+a.33.6	hu-mu-di-ni-ib-tum2	_	_	_	_	_	a.33.6	de[carry]	V	_	_	ETCSLLine=c2521.F.33|ePSD2=de[carry]V/t|FormType=isg
+# sent_id=t2521.p11.s4	
+# sent_lines=34	
+a.34.1	sipa	_	_	_	_	_	a.34.1	sipad[shepherd]	N	_	_	ETCSLLine=c2521.F.34|ETCSLForm=sipad|ePSD2=sipad[shepherd]N
+a.34.2	ha-ba-du	_	_	_	_	_	a.34.2	gen[go]	V	_	_	ETCSLLine=c2521.F.34|ePSD2=ŋen[go]V/i|FormType=isg
+a.34.3	{d}utu-gin7	_	_	_	_	_	a.34.3	Utu[1]	DN	_	_	ETCSLLine=c2521.F.34|Det={d}|ePSD2=Utu[1]DN
+a.34.4	ug3-ba	_	_	_	_	_	a.34.4	ug[people]	N	_	_	ETCSLLine=c2521.F.34|ETCSLForm=uj3-ba|ePSD2=uŋ[people]N
+a.34.5	mu-ni	_	_	_	_	_	a.34.5	mu[name]	N	_	_	ETCSLLine=c2521.F.34|ePSD2=mu[name]N
+a.34.6	he2-em-mi-i-i	_	_	_	_	_	a.34.6	e[leave]	V	_	_	ETCSLLine=c2521.F.34|ePSD2=e[leave]V/i|FormType=RR
+# sent_id=t2521.p11.s5	
+# sent_lines=35	
+a.35.1	{d}szu-i3-li2-szu	_	_	_	_	_	a.35.1	Szuiliszu[1]	RN	_	_	ETCSLLine=c2521.F.35|ETCSLForm={d}cu-i3-li2-cu|Det={d}|ePSD2=Šuilišu[1]RN
+a.35.2	kur-kur	_	_	_	_	_	a.35.2	kur[mountain]	N	_	_	ETCSLLine=c2521.F.35|ePSD2=kur[mountain]N|FormType=RR
+a.35.3	ug3	_	_	_	_	_	a.35.3	ug[people]	N	_	_	ETCSLLine=c2521.F.35|ETCSLForm=uj3|ePSD2=uŋ[people]N
+a.35.4	lu-a	_	_	_	_	_	a.35.4	lu[abundant]	V	_	_	ETCSLLine=c2521.F.35|ePSD2=lu[abundant]V/i
+a.35.5	zi-ni	_	_	_	_	_	a.35.5	zi[life]	N	_	_	ETCSLLine=c2521.F.35|ePSD2=zi[life]N
+a.35.6	he2-em-mi-ib2-ag2	_	_	_	_	_	a.35.6	ag[measure]	V	_	_	ETCSLLine=c2521.F.35|ETCSLForm=he2-em-mi-ib2-aj2|ePSD2=aŋ[measure]V/t
+# sent_id=t2521.p12	
+# sent_lines=36	
+a.36.1	bar-su3-da-am3	_	_	_	_	_	a.36.1	barsud[notation]	N	_	_	ETCSLLine=c2521.F.36|ETCSLForm=bar-sud-da-am3|ePSD2=barsud[notation]N
+# sent_id=t2521.p13	
+# sent_lines=37	
+a.37.1	{d}nergal	_	_	_	_	_	a.37.1	Nergal[1]	DN	_	_	ETCSLLine=c2521.G.37|Det={d}|ePSD2=Nergal[1]DN
+a.37.2	nun	_	_	_	_	_	a.37.2	nun[prince]	N	_	_	ETCSLLine=c2521.G.37|ePSD2=nun[prince]N
+a.37.3	{d}szu-i3-li2-szu	_	_	_	_	_	a.37.3	Szuiliszu[1]	RN	_	_	ETCSLLine=c2521.G.37|ETCSLForm={d}cu-i3-li2-cu|Det={d}|ePSD2=Šuilišu[1]RN
+a.37.4	geszkim-ti-la-ni	_	_	_	_	_	a.37.4	giszkim-til3[(source_of)_trust]	N	_	_	ETCSLLine=c2521.G.37|ETCSLForm=jickim-til3-la-ni
+a.37.5	u4	_	_	_	_	_	a.37.5	ud[sun]	N	_	_	ETCSLLine=c2521.G.37|ETCSLForm=ud|ePSD2=ud[sun]N
+a.37.6	su3-ra2-sze3	_	_	_	_	_	a.37.6	sud[distant]	V	_	_	ETCSLLine=c2521.G.37|ETCSLForm=su3-ra2-ce3|ePSD2=sud[distant]V/i
+a.37.7	he2-me-en	_	_	_	_	_	a.37.7	me[be]	V	_	_	ETCSLLine=c2521.G.37|ePSD2=me[be]V/i
+# sent_id=t2521.p14	
+# sent_lines=38	
+a.38.1	gesz-gi4-gal2	_	_	_	_	_	a.38.1	geszgigal[notation]	N	_	_	ETCSLLine=c2521.G.38|ETCSLForm=jic-gi4-jal2|ePSD2=ŋešgiŋal[notation]N
+a.38.2	sa-gid2-da-bi-im	_	_	_	_	_	a.38.2	sa-gid2-da[composition-division]	N	_	_	ETCSLLine=c2521.G.38
+# sent_id=t2521.p15.s1	
+# sent_lines=39-40	
+a.39.1	en	_	_	_	_	_	a.39.1	en[lord]	N	_	_	ETCSLLine=c2521.H.39|ePSD2=en[lord]N
+a.39.2	kur	_	_	_	_	_	a.39.2	kur[mountain]	N	_	_	ETCSLLine=c2521.H.39|ePSD2=kur[mountain]N
+a.39.3	gal-la	_	_	_	_	_	a.39.3	gal[big]	V	_	_	ETCSLLine=c2521.H.39|ePSD2=gal[big]V/i
+a.39.4	nig2	_	_	_	_	_	a.39.4	nig[thing]	N	_	_	ETCSLLine=c2521.H.39|ETCSLForm=nij2|ePSD2=niŋ[thing]N
+a.39.5	ul4-le-esz-e	_	_	_	_	_	a.39.5	ul[hasten]	V	_	_	ETCSLLine=c2521.H.39|ETCSLForm=ul4-le-ec-e|ePSD2=ul[hasten]V/i
+a.39.6	ak	_	_	_	_	_	a.39.6	ak[do]	V	_	_	ETCSLLine=c2521.H.39|ePSD2=ak[do]V/t
+a.39.7	u3-ma	_	_	_	_	_	a.39.7	uma[triumph]	N	_	_	ETCSLLine=c2521.H.39|ePSD2=uma[triumph]N
+a.39.8	husz	_	_	_	_	_	a.39.8	husz[reddish]	V	_	_	ETCSLLine=c2521.H.39|ETCSLForm=huc|ePSD2=huš[reddish]V/i
+a.39.9	erim2	_	_	_	_	_	a.39.9	erim[enemy]	N	_	_	ETCSLLine=c2521.H.39|ePSD2=erim[enemy]N
+a.39.10	dub2-bu	_	_	_	_	_	a.39.10	dub[tremble]	V	_	_	ETCSLLine=c2521.H.39|ePSD2=dub[tremble]V/t
+a.40.1	{d}nergal	_	_	_	_	_	a.40.1	Nergal[1]	DN	_	_	ETCSLLine=c2521.H.40|Det={d}|ePSD2=Nergal[1]DN
+a.40.2	dub-bu	_	_	_	_	_	a.40.2	dub[heap]	V	_	_	ETCSLLine=c2521.H.40|ePSD2=dub[heap]V/t
+a.40.3	dili-e-bi	_	_	_	_	_	a.40.3	dili[single]	AJ	_	_	ETCSLLine=c2521.H.40|ePSD2=dili[single]V/i
+a.40.4	nu-sze-ga	_	_	_	_	_	a.40.4	szeg[agree]	V	_	_	ETCSLLine=c2521.H.40|ETCSLForm=nu-ce-ga|ePSD2=šeg[agree]V/i
+a.40.5	zi	_	_	_	_	_	a.40.5	zi[life]	N	_	_	ETCSLLine=c2521.H.40|ePSD2=zi[life]N
+a.40.6	ir	_	_	_	_	_	a.40.6	ir[mighty]	V	_	_	ETCSLLine=c2521.H.40|ePSD2=ir[mighty]AJ
+a.40.7	ni2	_	_	_	_	_	a.40.7	ni[self]	N	_	_	ETCSLLine=c2521.H.40|ePSD2=ni[self]RP
+a.40.8	er9-e-ne	_	_	_	_	_	a.40.8	ir[mighty]	V	_	_	ETCSLLine=c2521.H.40|ePSD2=ir[mighty]AJ
+# sent_id=t2521.p15.s2	
+# sent_lines=41-42	
+a.41.1	en	_	_	_	_	_	a.41.1	en[lord]	N	_	_	ETCSLLine=c2521.H.41|ePSD2=en[lord]N
+a.41.2	nir-gal2	_	_	_	_	_	a.41.2	nirgal[authoritative]	AJ	_	_	ETCSLLine=c2521.H.41|ETCSLForm=nir-jal2|ePSD2=nirŋal[authoritative]AJ
+a.41.3	mesz3	_	_	_	_	_	a.41.3	mesz[penis]	N	_	_	ETCSLLine=c2521.H.41|ETCSLForm=mec3|ePSD2=meš[penis]N
+a.41.4	{d}nu-nam-nir-ra	_	_	_	_	_	a.41.4	Nunamnir[1]	DN	_	_	ETCSLLine=c2521.H.41|Det={d}|ePSD2=Nunamnir[1]DN
+a.41.5	u3-tu-da	_	_	_	_	_	a.41.5	utud[bear]	V	_	_	ETCSLLine=c2521.H.41|ETCSLForm=u3-tud-da|ePSD2=utud[bear]V/t
+a.41.6	ki	_	_	_	_	_	a.41.6	ki[place]	N	_	_	ETCSLLine=c2521.H.41|ePSD2=ki[place]N
+a.41.7	gar-ra-ni	_	_	_	_	_	a.41.7	gar[place]	V	_	_	ETCSLLine=c2521.H.41|ETCSLForm=jar-ra-ni|ePSD2=ŋar[place]V/t
+a.41.8	x	_	_	_	_	_	a.41.8	_[_]	_	_	_	ETCSLLine=c2521.H.41
+a.41.9	...	_	_	_	_	_	a.41.9	_[_]	_	_	_	ETCSLLine=c2521.H.41
+a.42.1	{d}nergal	_	_	_	_	_	a.42.1	Nergal[1]	DN	_	_	ETCSLLine=c2521.H.42|Det={d}|ePSD2=Nergal[1]DN|Damaged={d}nergal
+a.42.2	sza3	_	_	_	_	_	a.42.2	szag[heart]	N	_	_	ETCSLLine=c2521.H.42|ETCSLForm=cag4|ePSD2=šag[heart]N
+a.42.3	mer	_	_	_	_	_	a.42.3	mir[angry]	V	_	_	ETCSLLine=c2521.H.42|ePSD2=mir[angry]V/i
+a.42.4	{d}en-lil2-la2	_	_	_	_	_	a.42.4	Enlil[1]	DN	_	_	ETCSLLine=c2521.H.42|Det={d}|ePSD2=Enlil[1]DN
+a.42.5	a	_	_	_	_	_	a.42.5	a[water]	N	_	_	ETCSLLine=c2521.H.42|ePSD2=a[water]N
+a.42.6	sed	_	_	_	_	_	a.42.6	sed[cold]	V	_	_	ETCSLLine=c2521.H.42|ePSD2=sed[cold]V/i
+a.42.7	su3	_	_	_	_	_	a.42.7	su[sprinkle]	V	_	_	ETCSLLine=c2521.H.42|ePSD2=su[sprinkle]V/t
+# sent_id=t2521.p15.s3	
+# sent_lines=43-44	
+a.43.1	en	_	_	_	_	_	a.43.1	en[lord]	N	_	_	ETCSLLine=c2521.H.43|ePSD2=en[lord]N
+a.43.2	gal	_	_	_	_	_	a.43.2	gal[big]	V	_	_	ETCSLLine=c2521.H.43|ePSD2=gal[big]V/i
+a.43.3	giri3	_	_	_	_	_	a.43.3	giri[foot]	N	_	_	ETCSLLine=c2521.H.43|ETCSLForm=jiri3|ePSD2=ŋiri[foot]N
+a.43.4	kur	_	_	_	_	_	a.43.4	kur[mountain]	N	_	_	ETCSLLine=c2521.H.43|ePSD2=kur[mountain]N
+a.43.5	sag	_	_	_	_	_	a.43.5	sag[head]	N	_	_	ETCSLLine=c2521.H.43|ETCSLForm=saj|ePSD2=saŋ[head]N
+a.43.6	dub2-ba	_	_	_	_	_	a.43.6	dub[tremble]	V	_	_	ETCSLLine=c2521.H.43|ePSD2=dub[tremble]V/t
+a.43.7	x	_	_	_	_	_	a.43.7	_[_]	_	_	_	ETCSLLine=c2521.H.43
+a.43.8	x	_	_	_	_	_	a.43.8	_[_]	_	_	_	ETCSLLine=c2521.H.43
+a.43.9	...	_	_	_	_	_	a.43.9	_[_]	_	_	_	ETCSLLine=c2521.H.43
+a.43.10	{gesz}GAL-zu	_	_	_	_	_	a.43.10	GISZGAL[GISZGAL]	_	_	_	ETCSLLine=c2521.H.43|ETCSLForm=JICGAL-zu
+a.43.11	x-ru-usz	_	_	_	_	_	a.43.11	_[_]	_	_	_	ETCSLLine=c2521.H.43|ETCSLForm=x-ru-uc
+a.43.12	i3-gal2	_	_	_	_	_	a.43.12	gal[be]	V	_	_	ETCSLLine=c2521.H.43|ETCSLForm=i3-jal2|ePSD2=ŋal[be]V/i
+a.44.1	{d}nergal	_	_	_	_	_	a.44.1	Nergal[1]	DN	_	_	ETCSLLine=c2521.H.44|Det={d}|ePSD2=Nergal[1]DN|Damaged={d}nergal
+a.44.2	me3-sze3	_	_	_	_	_	a.44.2	me[battle]	N	_	_	ETCSLLine=c2521.H.44|ETCSLForm=me3-ce3|ePSD2=me[battle]N
+a.44.3	gub-be2	_	_	_	_	_	a.44.3	gub[stand]	V	_	_	ETCSLLine=c2521.H.44|ePSD2=gub[stand]V/i
+a.44.4	nir	_	_	_	_	_	a.44.4	nir[lord]	N	_	_	ETCSLLine=c2521.H.44|ePSD2=nir[lord]N
+a.44.5	sag	_	_	_	_	_	a.44.5	sag[head]	N	_	_	ETCSLLine=c2521.H.44|ETCSLForm=saj|ePSD2=saŋ[head]N
+a.44.6	il2-i	_	_	_	_	_	a.44.6	il[raise]	V	_	_	ETCSLLine=c2521.H.44|ePSD2=il[raise]V/t
+# sent_id=t2521.p15.s4	
+# sent_lines=45	
+a.45.1	en	_	_	_	_	_	a.45.1	en[lord]	N	_	_	ETCSLLine=c2521.H.45|ePSD2=en[lord]N
+a.45.2	gu2-erim2-ma	_	_	_	_	_	a.45.2	guerim[hostile]	N	_	_	ETCSLLine=c2521.H.45|ePSD2=guʾerim[hostile]N
+a.45.3	pirig-gin7	_	_	_	_	_	a.45.3	pirig[lion]	N	_	_	ETCSLLine=c2521.H.45|ETCSLForm=pirij-gin7|ePSD2=piriŋ[lion]N
+a.45.4	ka	_	_	_	_	_	a.45.4	kag[mouth]	N	_	_	ETCSLLine=c2521.H.45|ePSD2=kag[mouth]N
+a.45.5	sza-an-ta	_	_	_	_	_	a.45.5	szanszasza[_]	V	_	_	ETCSLLine=c2521.H.45|ETCSLForm=ca-an-ta|ePSD2=šanšaša[cvve]V/t
+a.45.6	|ZA.LAM|	_	_	_	_	_	a.45.6	ZA.LAM[_]	N	_	_	ETCSLLine=c2521.H.45
+a.45.7	za-ra	_	_	_	_	_	a.45.7	zara[pivot]	N	_	_	ETCSLLine=c2521.H.45|ePSD2=zara[pivot]N
+a.45.8	gi4	_	_	_	_	_	a.45.8	gi[turn]	V	_	_	ETCSLLine=c2521.H.45|ePSD2=gi[turn]V/i
+a.45.9	nu-sze-ga	_	_	_	_	_	a.45.9	szeg[agree]	V	_	_	ETCSLLine=c2521.H.45|ETCSLForm=nu-ce-ga|ePSD2=šeg[agree]V/i
+# sent_id=t2521.p15.s5	
+# sent_lines=46-47	
+a.46.1	{d}nergal	_	_	_	_	_	a.46.1	Nergal[1]	DN	_	_	ETCSLLine=c2521.H.46|Det={d}|ePSD2=Nergal[1]DN|Damaged={d}nergal
+a.46.2	{sa}szu2-usz-gal	_	_	_	_	_	a.46.2	szu2-usz-gal[type_of_net]	N	_	_	ETCSLLine=c2521.H.46|ETCSLForm={sa}cu2-uc-gal|Det={sa}
+a.46.3	hul-du	_	_	_	_	_	a.46.3	hul-du[wicked]	AJ	_	_	ETCSLLine=c2521.H.46
+a.46.4	szu	_	_	_	_	_	a.46.4	szu[hand]	N	_	_	ETCSLLine=c2521.H.46|ETCSLForm=cu|ePSD2=šu[hand]N
+a.46.5	szu2-ur	_	_	_	_	_	a.46.5	szusz[cover]	V	_	_	ETCSLLine=c2521.H.46|ETCSLForm=cu2-ur|ePSD2=šuš[cover]V/t
+a.46.6	gu2-erim2-gal2-la	_	_	_	_	_	a.46.6	guerimgal[hostile]	AJ	_	_	ETCSLLine=c2521.H.46|ETCSLForm=gu2-erim2-jal2-la|ePSD2=guʾerimŋal[hostile]AJ
+a.47.1	ur-sag	_	_	_	_	_	a.47.1	ursag[hero]	N	_	_	ETCSLLine=c2521.H.47|ETCSLForm=ur-saj|ePSD2=ursaŋ[hero]N
+a.47.2	kur	_	_	_	_	_	a.47.2	kur[mountain]	N	_	_	ETCSLLine=c2521.H.47|ePSD2=kur[mountain]N
+a.47.3	a-a-zu-sze3	_	_	_	_	_	a.47.3	aya[father]	N	_	_	ETCSLLine=c2521.H.47|ETCSLForm=a-a-zu-ce3|ePSD2=aya[father]N
+a.47.4	nu-sze-ga	_	_	_	_	_	a.47.4	szeg[agree]	V	_	_	ETCSLLine=c2521.H.47|ETCSLForm=nu-ce-ga|ePSD2=šeg[agree]V/i
+a.47.5	u4	_	_	_	_	_	a.47.5	ud[storm]	N	_	_	ETCSLLine=c2521.H.47|ETCSLForm=ud|ePSD2=ud[storm]N
+a.47.6	husz	_	_	_	_	_	a.47.6	husz[reddish]	V	_	_	ETCSLLine=c2521.H.47|ETCSLForm=huc|ePSD2=huš[reddish]V/i
+a.47.7	gal-bi-me-en	_	_	_	_	_	a.47.7	gal[big]	V	_	_	ETCSLLine=c2521.H.47|ePSD2=gal[big]V/i
+# sent_id=t2521.p15.s6	
+# sent_lines=48	
+a.48.1	{d}nergal	_	_	_	_	_	a.48.1	Nergal[1]	DN	_	_	ETCSLLine=c2521.H.48|Det={d}|ePSD2=Nergal[1]DN
+a.48.2	iri-bad3	_	_	_	_	_	a.48.2	iribad[~city]	N	_	_	ETCSLLine=c2521.H.48|ePSD2=iribad[~city]N
+a.48.3	a2-dam-bi	_	_	_	_	_	a.48.3	adam[habitation]	N	_	_	ETCSLLine=c2521.H.48|ePSD2=adam[habitation]N
+a.48.4	ni2	_	_	_	_	_	a.48.4	ni[fear]	N	_	_	ETCSLLine=c2521.H.48|ePSD2=ni[fear]N
+a.48.5	um-szi-te	_	_	_	_	_	a.48.5	teg[near]	V	_	_	ETCSLLine=c2521.H.48|ETCSLForm=um-ci-te|ePSD2=teŋ[near]V/i
+# sent_id=t2521.p15.s7	
+# sent_lines=49	
+a.49.1	am-gin7	_	_	_	_	_	a.49.1	am[bull]	N	_	_	ETCSLLine=c2521.H.49|ePSD2=am[bull]N
+a.49.2	giri3-za	_	_	_	_	_	a.49.2	giri[foot]	N	_	_	ETCSLLine=c2521.H.49|ETCSLForm=jiri3-za|ePSD2=ŋiri[foot]N
+a.49.3	ba-szi-gub-be2-en	_	_	_	_	_	a.49.3	gub[stand]	V	_	_	ETCSLLine=c2521.H.49|ETCSLForm=ba-ci-gub-be2-en|ePSD2=gub[stand]V/i
+a.49.4	si	_	_	_	_	_	a.49.4	si[horn]	N	_	_	ETCSLLine=c2521.H.49|ePSD2=si[horn]N
+a.49.5	gal-zu	_	_	_	_	_	a.49.5	gal[big]	V	_	_	ETCSLLine=c2521.H.49|ePSD2=gal[big]V/i
+a.49.6	bi2-tu11	_	_	_	_	_	a.49.6	tub[strike]	V	_	_	ETCSLLine=c2521.H.49|ePSD2=tub[strike]V/t
+# sent_id=t2521.p15.s8	
+# sent_lines=50	
+a.50.1	{d}nergal	_	_	_	_	_	a.50.1	Nergal[1]	DN	_	_	ETCSLLine=c2521.H.50|Det={d}|ePSD2=Nergal[1]DN
+a.50.2	szeg12-bi	_	_	_	_	_	a.50.2	szeg[brick]	N	_	_	ETCSLLine=c2521.H.50|ETCSLForm=ceg12-bi|ePSD2=šeg[brick]N
+a.50.3	in-dal-gin7	_	_	_	_	_	a.50.3	indal[chaff]	N	_	_	ETCSLLine=c2521.H.50|ePSD2=indal[chaff]N
+a.50.4	an-na	_	_	_	_	_	a.50.4	an[sky]	N	_	_	ETCSLLine=c2521.H.50|ePSD2=an[sky]N
+a.50.5	um-mi-gu7	_	_	_	_	_	a.50.5	gu[eat]	V	_	_	ETCSLLine=c2521.H.50|ePSD2=gu[eat]V/t
+# sent_id=t2521.p15.s9	
+# sent_lines=51-52	
+a.51.1	igi	_	_	_	_	_	a.51.1	igi[eye]	N	_	_	ETCSLLine=c2521.H.51|ePSD2=igi[eye]N
+a.51.2	husz-u3	_	_	_	_	_	a.51.2	husz[reddish]	V	_	_	ETCSLLine=c2521.H.51|ETCSLForm=huc-u3|ePSD2=huš[reddish]V/i
+a.51.3	i3-gur3-u3	_	_	_	_	_	a.51.3	gur[lift]	V	_	_	ETCSLLine=c2521.H.51|ePSD2=gur[lift]V/t
+a.51.4	igi	_	_	_	_	_	a.51.4	igi[eye]	N	_	_	ETCSLLine=c2521.H.51|ePSD2=igi[eye]N
+a.51.5	nu-bar-re	_	_	_	_	_	a.51.5	bar[outside]	V	_	_	ETCSLLine=c2521.H.51|ePSD2=bar[place outside]V/t
+a.51.6	kalam-ma	_	_	_	_	_	a.51.6	kalam[land]	N	_	_	ETCSLLine=c2521.H.51|ePSD2=kalam[land]N
+?	*RETOK*-ug3-ba	?	?	?	?	?	a.51.7	ug[people]	N	_	_	ETCSLLine=c2521.H.51|ETCSLForm=uj3-ba|ePSD2=uŋ[people]N
+a.51.7	um-mi-gar	_	_	_	_	_	a.51.8	gar[place]	V	_	_	ETCSLLine=c2521.H.51|ETCSLForm=um-mi-jar|ePSD2=ŋar[place]V/t
+a.52.1	{d}nergal	_	_	_	_	_	a.52.1	Nergal[1]	DN	_	_	ETCSLLine=c2521.H.52|Det={d}|ePSD2=Nergal[1]DN
+a.52.2	u3-mun-bi	_	_	_	_	_	a.52.2	umun[blood]	N	_	_	ETCSLLine=c2521.H.52|ePSD2=umun[blood]N
+a.52.3	szeg14-gin7	_	_	_	_	_	a.52.3	szeg[rain]	N	_	_	ETCSLLine=c2521.H.52|ETCSLForm=cej14-gin7|ePSD2=šeŋ[rain]V/i
+a.52.4	sur3-sur3-ra	_	_	_	_	_	a.52.4	sur[ditch]	N	_	_	ETCSLLine=c2521.H.52|ePSD2=sur[ditch]N|FormType=RR
+a.52.5	i-ni-in-de2	_	_	_	_	_	a.52.5	de[pour]	V	_	_	ETCSLLine=c2521.H.52|ePSD2=de[pour]V/t
+# sent_id=t2521.p15.s10	
+# sent_lines=53	
+a.53.1	ug3	_	_	_	_	_	a.53.1	ug[people]	N	_	_	ETCSLLine=c2521.H.53|ETCSLForm=uj3|ePSD2=uŋ[people]N
+a.53.2	gu2-erim2-ma	_	_	_	_	_	a.53.2	guerim[hostile]	N	_	_	ETCSLLine=c2521.H.53|ePSD2=guʾerim[hostile]N
+a.53.3	u8	_	_	_	_	_	a.53.3	u8[soothing_expression]	I	_	_	ETCSLLine=c2521.H.53
+a.53.4	i-ne2-gar	_	_	_	_	_	a.53.4	gar[place]	V	_	_	ETCSLLine=c2521.H.53|ETCSLForm=i-ne2-jar|ePSD2=ŋar[place]V/t
+a.53.5	zi	_	_	_	_	_	a.53.5	zi[life]	N	_	_	ETCSLLine=c2521.H.53|ePSD2=zi[life]N
+a.53.6	szar2	_	_	_	_	_	a.53.6	szar[numerous]	V	_	_	ETCSLLine=c2521.H.53|ETCSLForm=car2|ePSD2=šar[numerous]V/i
+a.53.7	kar	_	_	_	_	_	a.53.7	kar[flee]	V	_	_	ETCSLLine=c2521.H.53|ePSD2=kar[flee]V/i
+a.53.8	i3-bi2-du11	_	_	_	_	_	a.53.8	dug[speak]	V	_	_	ETCSLLine=c2521.H.53|ETCSLForm=i3-bi2-dug4|ePSD2=dug[speak]V/t
+# sent_id=t2521.p16.s1	
+# sent_lines=54	
+a.54.1	{d}nergal	_	_	_	_	_	a.54.1	Nergal[1]	DN	_	_	ETCSLLine=c2521.H.54|Det={d}|ePSD2=Nergal[1]DN
+a.54.2	szul	_	_	_	_	_	a.54.2	szul[youth]	N	_	_	ETCSLLine=c2521.H.54|ETCSLForm=cul|ePSD2=šul[youth]N
+a.54.3	za-a-da	_	_	_	_	_	a.54.3	zae[you]	PD	_	_	ETCSLLine=c2521.H.54|ePSD2=zaʾe[you]IP|ETCSLType=personal
+a.54.4	kar-bi	_	_	_	_	_	a.54.4	kar[flee]	V	_	_	ETCSLLine=c2521.H.54|ePSD2=kar[flee]V/i
+a.54.5	ar2-zu	_	_	_	_	_	a.54.5	ar[praise]	N	_	_	ETCSLLine=c2521.H.54|ePSD2=ar[praise]N
+a.54.6	szi-im-galam-e	_	_	_	_	_	a.54.6	galam[skilful]	V	_	_	ETCSLLine=c2521.H.54|ETCSLForm=ci-im-galam-e|ePSD2=galam[skilful]V/i
+# sent_id=t2521.p16.s2	
+# sent_lines=55	
+a.55.1	en	_	_	_	_	_	a.55.1	en[lord]	N	_	_	ETCSLLine=c2521.H.55|ePSD2=en[lord]N
+a.55.2	szu	_	_	_	_	_	a.55.2	szu[hand]	N	_	_	ETCSLLine=c2521.H.55|ETCSLForm=cu|ePSD2=šu[hand]N
+a.55.3	gar	_	_	_	_	_	a.55.3	gar[place]	V	_	_	ETCSLLine=c2521.H.55|ETCSLForm=jar|ePSD2=ŋar[place]V/t
+a.55.4	{d}en-lil2-la2	_	_	_	_	_	a.55.4	Enlil[1]	DN	_	_	ETCSLLine=c2521.H.55|Det={d}|ePSD2=Enlil[1]DN
+a.55.5	mu-u8-gi	_	_	_	_	_	a.55.5	gi[turn]	V	_	_	ETCSLLine=c2521.H.55|ePSD2=gi[turn]V/i
+a.55.6	sza3	_	_	_	_	_	a.55.6	szag[heart]	N	_	_	ETCSLLine=c2521.H.55|ETCSLForm=cag4|ePSD2=šag[heart]N
+a.55.7	a-a-na	_	_	_	_	_	a.55.7	aya[father]	N	_	_	ETCSLLine=c2521.H.55|ePSD2=aya[father]N
+a.55.8	mu-un-sed	_	_	_	_	_	a.55.8	sed[cold]	V	_	_	ETCSLLine=c2521.H.55|ePSD2=sed[cold]V/i
+# sent_id=t2521.p16.s3	
+# sent_lines=56-57	
+a.56.1	{d}nergal	_	_	_	_	_	a.56.1	Nergal[1]	DN	_	_	ETCSLLine=c2521.H.56|Det={d}|ePSD2=Nergal[1]DN
+a.56.2	kal-ga	_	_	_	_	_	a.56.2	kalag[strong]	V	_	_	ETCSLLine=c2521.H.56|ETCSLForm=kalag-ga|ePSD2=kalag[strong]V/i
+a.56.3	dumu	_	_	_	_	_	a.56.3	dumu[child]	N	_	_	ETCSLLine=c2521.H.56|ePSD2=dumu[child]N
+a.56.4	kur	_	_	_	_	_	a.56.4	kur[mountain]	N	_	_	ETCSLLine=c2521.H.56|ePSD2=kur[mountain]N
+a.56.5	gam	_	_	_	_	_	a.56.5	gurum[bow]	V	_	_	ETCSLLine=c2521.H.56|ePSD2=gurum[bow]V/i
+a.56.6	{d}nu-nam-nir-ra-kam	_	_	_	_	_	a.56.6	Nunamnir[1]	DN	_	_	ETCSLLine=c2521.H.56|Det={d}|ePSD2=Nunamnir[1]DN
+a.57.1	sipa	_	_	_	_	_	a.57.1	sipad[shepherd]	N	_	_	ETCSLLine=c2521.H.57|ETCSLForm=sipad|ePSD2=sipad[shepherd]N
+a.57.2	an-ne2	_	_	_	_	_	a.57.2	An[1]	DN	_	_	ETCSLLine=c2521.H.57|ePSD2=An[1]DN
+a.57.3	ug3	_	_	_	_	_	a.57.3	ug[people]	N	_	_	ETCSLLine=c2521.H.57|ETCSLForm=uj3|ePSD2=uŋ[people]N
+a.57.4	szar2-ra	_	_	_	_	_	a.57.4	szar[numerous]	V	_	_	ETCSLLine=c2521.H.57|ETCSLForm=car2-ra|ePSD2=šar[numerous]V/i
+a.57.5	pa3-da	_	_	_	_	_	a.57.5	pad[find]	V	_	_	ETCSLLine=c2521.H.57|ETCSLForm=pad3-da|ePSD2=pad[find]V/t
+a.57.6	szul	_	_	_	_	_	a.57.6	szul[youth]	N	_	_	ETCSLLine=c2521.H.57|ETCSLForm=cul|ePSD2=šul[youth]N
+a.57.7	zi	_	_	_	_	_	a.57.7	zid[right]	AJ	_	_	ETCSLLine=c2521.H.57|ETCSLForm=zid|ePSD2=zid[right]V/i
+a.57.8	il2	_	_	_	_	_	a.57.8	il[raise]	V	_	_	ETCSLLine=c2521.H.57|ePSD2=il[raise]V/t
+a.57.9	kur	_	_	_	_	_	a.57.9	kur[mountain]	N	_	_	ETCSLLine=c2521.H.57|ePSD2=kur[mountain]N
+a.57.10	gal-la	_	_	_	_	_	a.57.10	gal[big]	V	_	_	ETCSLLine=c2521.H.57|ePSD2=gal[big]V/i
+# sent_id=t2521.p16.s4	
+# sent_lines=58-59	
+a.58.1	{d}szu-i3-li2-szu	_	_	_	_	_	a.58.1	Szuiliszu[1]	RN	_	_	ETCSLLine=c2521.H.58|ETCSLForm={d}cu-i3-li2-cu|Det={d}|ePSD2=Šuilišu[1]RN
+a.58.2	szu-luh	_	_	_	_	_	a.58.2	szuluh[cleansing]	N	_	_	ETCSLLine=c2521.H.58|ETCSLForm=cu-luh|ePSD2=šuluh[cleansing]N
+a.58.3	pa	_	_	_	_	_	a.58.3	pa[branch]	N	_	_	ETCSLLine=c2521.H.58|ePSD2=pa[branch]N
+a.58.4	e3	_	_	_	_	_	a.58.4	e[leave]	V	_	_	ETCSLLine=c2521.H.58|ePSD2=e[leave]V/i
+a.58.5	ak-de3	_	_	_	_	_	a.58.5	ak[do]	V	_	_	ETCSLLine=c2521.H.58|ePSD2=ak[do]V/t
+a.58.6	{d}nin-lil2-le	_	_	_	_	_	a.58.6	Ninlil[1]	DN	_	_	ETCSLLine=c2521.H.58|Det={d}|ePSD2=Ninlil[1]DN
+a.58.7	tu-da	_	_	_	_	_	a.58.7	utud[bear]	V	_	_	ETCSLLine=c2521.H.58|ETCSLForm=tud-da|ePSD2=utud[bear]V/t
+a.59.1	hu-mu-un-tah-e	_	_	_	_	_	a.59.1	tah[add]	V	_	_	ETCSLLine=c2521.H.59|ePSD2=tah[add]V/t
+a.59.2	szen-szen	_	_	_	_	_	a.59.2	szen[battle]	N	_	_	ETCSLLine=c2521.H.59|ETCSLForm=cen-cen|ePSD2=šen[battle]N|FormType=RR
+a.59.3	me3-a	_	_	_	_	_	a.59.3	me[battle]	N	_	_	ETCSLLine=c2521.H.59|ePSD2=me[battle]N
+a.59.4	GIR3	_	_	_	_	_	a.59.4	GIRI3[GIRI3]	_	_	_	ETCSLLine=c2521.H.59|ETCSLForm=JIRI3
+a.59.5	gesz	_	_	_	_	_	a.59.5	gesz[tree]	N	_	_	ETCSLLine=c2521.H.59|ETCSLForm=jic|ePSD2=ŋeš[tree]N
+a.59.6	gesz-e	_	_	_	_	_	a.59.6	gesz[tree]	N	_	_	ETCSLLine=c2521.H.59|ETCSLForm=jic-e|ePSD2=ŋeš[tree]N
+a.59.7	la2-a	_	_	_	_	_	a.59.7	la[hang]	V	_	_	ETCSLLine=c2521.H.59|ePSD2=la[hang]V/t
+# sent_id=t2521.p16.s5	
+# sent_lines=60	
+a.60.1	{d}nergal	_	_	_	_	_	a.60.1	Nergal[1]	DN	_	_	ETCSLLine=c2521.H.60|Det={d}|ePSD2=Nergal[1]DN
+a.60.2	e-ne-ra	_	_	_	_	_	a.60.2	e-ne[he,_she]	PD	_	_	ETCSLLine=c2521.H.60|ETCSLType=personal
+a.60.3	hul-du-ni	_	_	_	_	_	a.60.3	hul-du[wicked]	AJ	_	_	ETCSLLine=c2521.H.60
+a.60.4	sim{muszen}-gin7	_	_	_	_	_	a.60.4	sim[swallow]	N	_	_	ETCSLLine=c2521.H.60|Det={muszen}|ePSD2=sim[swallow]N|Bound=L,gin|Morph=EQU
+a.60.5	za-e	_	_	_	_	_	a.60.5	zae[you]	PD	_	_	ETCSLLine=c2521.H.60|ePSD2=zaʾe[you]IP|ETCSLType=personal
+a.60.6	ur4-ur4-u4-mu-na-ab	_	_	_	_	_	a.60.6	ur[pluck]	V	_	_	ETCSLLine=c2521.H.60|ePSD2=ur[pluck]V/t|FormType=RR
+# sent_id=t2521.p16.s6	
+# sent_lines=61	
+a.61.1	kur	_	_	_	_	_	a.61.1	kur[mountain]	N	_	_	ETCSLLine=c2521.H.61|ePSD2=kur[mountain]N
+a.61.2	nu-sze-ga-na	_	_	_	_	_	a.61.2	szeg[agree]	V	_	_	ETCSLLine=c2521.H.61|ETCSLForm=nu-ce-ga-na|ePSD2=šeg[agree]V/i
+a.61.3	u18-lu	_	_	_	_	_	a.61.3	ulu[wind]	N	_	_	ETCSLLine=c2521.H.61|ePSD2=ulu[wind]N
+a.61.4	husz	_	_	_	_	_	a.61.4	husz[reddish]	V	_	_	ETCSLLine=c2521.H.61|ETCSLForm=huc|ePSD2=huš[reddish]V/i
+a.61.5	bi2-dul	_	_	_	_	_	a.61.5	dul[cover]	V	_	_	ETCSLLine=c2521.H.61|ePSD2=dul[cover]V/t
+a.61.6	gesz-gaz-bi	_	_	_	_	_	a.61.6	gisz-gaz[pestle]	N	_	_	ETCSLLine=c2521.H.61|ETCSLForm=jic-gaz-bi
+a.61.7	he2-me-en	_	_	_	_	_	a.61.7	me[be]	V	_	_	ETCSLLine=c2521.H.61|ePSD2=me[be]V/i
+# sent_id=t2521.p16.s7	
+# sent_lines=62	
+a.62.1	{d}szu-i3-li2-szu	_	_	_	_	_	a.62.1	Szuiliszu[1]	RN	_	_	ETCSLLine=c2521.H.62|ETCSLForm={d}cu-i3-li2-cu|Det={d}|ePSD2=Šuilišu[1]RN
+a.62.2	du6-ul-mu-na-ab	_	_	_	_	_	a.62.2	dul[cover]	V	_	_	ETCSLLine=c2521.H.62|ePSD2=dul[cover]V/t
+a.62.3	iri	_	_	_	_	_	a.62.3	iri[city]	N	_	_	ETCSLLine=c2521.H.62|ePSD2=iri[city]N
+a.62.4	e-ne-sze3	_	_	_	_	_	a.62.4	e-ne[he,_she]	PD	_	_	ETCSLLine=c2521.H.62|ETCSLForm=e-ne-ce3|ETCSLType=personal
+a.62.5	nu-gal2	_	_	_	_	_	a.62.5	gal[be]	V	_	_	ETCSLLine=c2521.H.62|ETCSLForm=nu-jal2|ePSD2=ŋal[be]V/i
+# sent_id=t2521.p17	
+# sent_lines=63	
+a.63.1	sa-gar-ra-am3	_	_	_	_	_	a.63.1	sa-gar-ra[composition-division]	N	_	_	ETCSLLine=c2521.H.63|ETCSLForm=sa-jar-ra-am3
+# sent_id=t2521.p18.s1	
+# sent_lines=64-65	
+a.64.1	en	_	_	_	_	_	a.64.1	en[lord]	N	_	_	ETCSLLine=c2521.I.64|ePSD2=en[lord]N
+a.64.2	er9	_	_	_	_	_	a.64.2	ir[mighty]	V	_	_	ETCSLLine=c2521.I.64|ePSD2=ir[mighty]AJ
+a.64.3	a-a	_	_	_	_	_	a.64.3	aya[father]	N	_	_	ETCSLLine=c2521.I.64|ePSD2=aya[father]N
+a.64.4	ugu-na	_	_	_	_	_	a.64.4	ugu[bear]	V	_	_	ETCSLLine=c2521.I.64|ePSD2=ugu[bear]V/t
+a.64.5	nam-nir-gal2	_	_	_	_	_	a.64.5	namnirgal[authority]	N	_	_	ETCSLLine=c2521.I.64|ETCSLForm=nam-nir-jal2|ePSD2=namnirŋal[authority]N
+a.64.6	szum2-ma	_	_	_	_	_	a.64.6	szum[give]	V	_	_	ETCSLLine=c2521.I.64|ETCSLForm=cum2-ma|ePSD2=šum[give]V/t
+a.65.1	{d}nergal	_	_	_	_	_	a.65.1	Nergal[1]	DN	_	_	ETCSLLine=c2521.I.65|Det={d}|ePSD2=Nergal[1]DN
+a.65.2	en	_	_	_	_	_	a.65.2	en[lord]	N	_	_	ETCSLLine=c2521.I.65|ePSD2=en[lord]N
+a.65.3	{d}nu-nam-nir-re	_	_	_	_	_	a.65.3	Nunamnir[1]	DN	_	_	ETCSLLine=c2521.I.65|Det={d}|ePSD2=Nunamnir[1]DN
+a.65.4	nam-nir-gal2	_	_	_	_	_	a.65.4	namnirgal[authority]	N	_	_	ETCSLLine=c2521.I.65|ETCSLForm=nam-nir-jal2|ePSD2=namnirŋal[authority]N
+a.65.5	szum2-ma	_	_	_	_	_	a.65.5	szum[give]	V	_	_	ETCSLLine=c2521.I.65|ETCSLForm=cum2-ma|ePSD2=šum[give]V/t
+# sent_id=t2521.p18.s2	
+# sent_lines=66	
+a.66.1	{d}szu-i3-li2-szu	_	_	_	_	_	a.66.1	Szuiliszu[1]	RN	_	_	ETCSLLine=c2521.I.66|ETCSLForm={d}cu-i3-li2-cu|Det={d}|ePSD2=Šuilišu[1]RN
+a.66.2	zi	_	_	_	_	_	a.66.2	zi[life]	N	_	_	ETCSLLine=c2521.I.66|ePSD2=zi[life]N
+a.66.3	su3-u4-gal2	_	_	_	_	_	a.66.3	sudgal[long-lasting]	AJ	_	_	ETCSLLine=c2521.I.66|ETCSLForm=su3-ud-jal2|ePSD2=sudŋal[long-lasting]AJ
+a.66.4	nam-ti-la-ni	_	_	_	_	_	a.66.4	namtil[life]	N	_	_	ETCSLLine=c2521.I.66|ETCSLForm=nam-til3-la-ni|ePSD2=namtil[life]N
+a.66.5	esz3	_	_	_	_	_	a.66.5	esz[shrine]	N	_	_	ETCSLLine=c2521.I.66|ETCSLForm=ec3|ePSD2=eš[shrine]N
+a.66.6	e2-mesz3-lam-ma	_	_	_	_	_	a.66.6	e2-mesz3-lam[E-meszlam]	TN	_	_	ETCSLLine=c2521.I.66|ETCSLForm=e2-mec3-lam-ma
+a.66.7	ul-sze3	_	_	_	_	_	a.66.7	ul[distant]	N	_	_	ETCSLLine=c2521.I.66|ETCSLForm=ul-ce3|ePSD2=ul[distant]V/i
+a.66.8	sza-mu-ra-ab-mu2-mu2	_	_	_	_	_	a.66.8	mu[grow]	V	_	_	ETCSLLine=c2521.I.66|ETCSLForm=ca-mu-ra-ab-mu2-mu2|ePSD2=mu[grow]V/i|FormType=RR
+# sent_id=t2521.p19	
+# sent_lines=67	
+a.67.1	u18-ru12-bi-im	_	_	_	_	_	a.67.1	uru[city]	N	_	_	ETCSLLine=c2521.I.67|ePSD2=uru[city]N
+# sent_id=t2521.p20	
+# sent_lines=68	
+a.68.1	a-da-ab	_	_	_	_	_	a.68.1	adab[drum]	N	_	_	ETCSLLine=c2521.I.68|ePSD2=adab[drum]N
+a.68.2	{d}nergal-ka-am3	_	_	_	_	_	a.68.2	Nergal[1]	DN	_	_	ETCSLLine=c2521.I.68|Det={d}|ePSD2=Nergal[1]DN

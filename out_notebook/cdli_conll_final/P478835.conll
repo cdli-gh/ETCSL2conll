@@ -1,0 +1,110 @@
+#new_text=P478835
+# ID	FORM	SEGM	XPOSTAG	HEAD	DEPREL	MISC
+# sent_id=t3110.p1
+# sent_lines=1-2
+o.1.1	{disz}puzur4-{d}szul-gi	Puzurszulgir[1]	PN	_	_	ETCSLLine=c3110.1|ETCSLForm={disz}puzur4-{d}cul-gi|Det={disz} {d}|ePSD2=Puzuršulgir[1]PN
+o.1.2	szagina	szagina[general]	N	_	_	ETCSLLine=c3110.1|ETCSLForm=cagina
+o.1.3	bad3	bad[wall]	N	_	_	ETCSLLine=c3110.1|ePSD2=bad[wall]N
+o.1.4	igi-hur-sag-ga2	igi-hur-sag-ga2[Igi-hursaga]	GN	_	_	ETCSLLine=c3110.1|ETCSLForm=igi-hur-saj-ja2
+o.1.5	u3-na-a-du11	dug[speak]	V	_	_	ETCSLLine=c3110.1|ETCSLForm=u3-na-a-dug4|ePSD2=dug[speak]V/t
+o.2.1	{d}szul-gi	Szulgir[1]	RN	_	_	ETCSLLine=c3110.2|ETCSLForm={d}cul-gi|Det={d}|ePSD2=Šulgir[1]RN
+o.2.2	lugal-zu	lugal[king]	N	_	_	ETCSLLine=c3110.2|ePSD2=lugal[king]N
+o.2.3	na-ab-be2-a	dug[speak]	V	_	_	ETCSLLine=c3110.2|ePSD2=dug[speak]V/t|FormType=ppli
+# sent_id=t3110.p2.s1
+# sent_lines=3
+o.3.1	ki	ki[place]	N	_	_	ETCSLLine=c3110.3|ePSD2=ki[place]N
+o.3.2	bad3	bad[wall]	N	_	_	ETCSLLine=c3110.3|ePSD2=bad[wall]N
+o.3.3	gal	gal[big]	V	_	_	ETCSLLine=c3110.3|ePSD2=gal[big]V/i
+o.3.4	igi-hur-sag-ga2	igi-hur-sag-ga2[Igi-hursaga]	GN	_	_	ETCSLLine=c3110.3|ETCSLForm=igi-hur-saj-ja2
+o.3.5	mu-du3-a	du[build]	V	_	_	ETCSLLine=c3110.3|ePSD2=du[build]V/t
+# sent_id=t3110.p2.s2
+# sent_lines=4-5
+o.4.1	x	_[_]	_	_	_	ETCSLLine=c3110.4
+o.4.2	x	_[_]	_	_	_	ETCSLLine=c3110.4
+o.4.3	x	_[_]	_	_	_	ETCSLLine=c3110.4
+o.4.4	x	_[_]	_	_	_	ETCSLLine=c3110.4
+o.4.5	nu-ed2-de3-ne	e[leave]	V	_	_	ETCSLLine=c3110.4|ETCSLForm=nu-ed2-de3-ne|ePSD2=e[leave]V/i
+o.5.1	gu2-giri3-ta	gugiri[breach]	N	_	_	ETCSLLine=c3110.5|ETCSLForm=gu2-jiri3-ta|ePSD2=guŋiri[breach]N
+o.5.2	{i7}idigna	Idigna[1]	WN	_	_	ETCSLLine=c3110.5|Det={id2}|ePSD2=Idigna[1]WN
+o.5.3	{i7}buranun-na	buranuna[Euphrates]	WN	_	_	ETCSLLine=c3110.5|Det={id2}
+o.5.4	a	a[water]	N	_	_	ETCSLLine=c3110.5|ePSD2=a[water]N
+o.5.5	nu-na8-na8-ne	nag[drink]	V	_	_	ETCSLLine=c3110.5|ePSD2=naŋ[drink]V/t|FormType=rr
+# sent_id=t3110.p3
+# sent_lines=6-8
+o.6.1	...-la	_[_]	_	_	_	ETCSLLine=c3110.6
+o.6.2	nu2-de3	nud[lie]	V	_	_	ETCSLLine=c3110.6|ePSD2=nud[lie]V/i
+o.7.1	...	_[_]	_	_	_	ETCSLLine=c3110.7
+o.7.2	luh-luh-e-de3	luh[clean]	V	_	_	ETCSLLine=c3110.7|ePSD2=luh[clean]V/t|FormType=RR
+o.8.1	...-ni	_[_]	_	_	_	ETCSLLine=c3110.8
+o.8.2	se3-ge5-de3	sig[put]	V	_	_	ETCSLLine=c3110.8|ETCSLForm=sig10-ge5-de3|ePSD2=sig[put]V/t
+o.9.1	...	_	_	_	_	_
+o.10.1	...-ki	_	_	_	_	_
+o.10.2	x-ke4	_[_]	_	_	_	ETCSLLine=c3110.10|Det={ki}|ETCSLType=SN
+o.10.3	bi2-in-kur2-en	kur[different]	V	_	_	ETCSLLine=c3110.10|ePSD2=kur[different]V/i
+o.11.1	...	_	_	_	_	_
+# sent_lines=11-12
+o.11.2	x	_[_]	_	_	_	ETCSLLine=c3110.11
+o.11.3	mu-e-gi4-a	gi[turn]	V	_	_	ETCSLLine=c3110.11|ePSD2=gi[turn]V/i
+o.12.1	...-sze3	_[_]	_	_	_	ETCSLLine=c3110.12|ETCSLForm=x-ce3
+o.12.2	a	a[arm]	N	_	_	ETCSLLine=c3110.12|ePSD2=a[arm]N
+o.12.3	mu-da-an-ag2	ag[measure]	V	_	_	ETCSLLine=c3110.12|ETCSLForm=mu-da-an-aj2|ePSD2=aŋ[measure]V/t
+# sent_id=t3110.p4.s3
+# sent_lines=13
+o.13.1	...	_[_]	_	_	_	ETCSLLine=c3110.13|Damaged=x
+o.13.2	bi2-e-du3	du[build]	V	_	_	ETCSLLine=c3110.13|ePSD2=du[build]V/t|Damaged=bi2,e,du3
+o.13.3	...	_[_]	_	_	_	ETCSLLine=c3110.13|Damaged=x
+# sent_id=t3110.p4.s4
+# sent_lines=14
+o.14.1	...	_[_]	_	_	_	ETCSLLine=c3110.14|Damaged=x
+o.14.2	x-gi4-esz	gi[turn]	V	_	_	ETCSLLine=c3110.14|ETCSLForm=x-gi4-ec|ePSD2=gi[turn]V/i|Damaged=x,esz
+# sent_id=t3110.p5.s1
+# sent_lines=15
+o.15.1	...	_[_]	_	_	_	ETCSLLine=c3110.15|Damaged=x
+o.15.2	he2-eb2-dab5	dab[seize]	V	_	_	ETCSLLine=c3110.15|ePSD2=dab[seize]V/t|Damaged=he2,eb2,dab5
+o.16.1	...	_	_	_	_	_
+# sent_lines=16
+o.16.2	x	_[_]	_	_	_	ETCSLLine=c3110.16|Damaged=x
+o.16.3	he2-en-du3	du[build]	V	_	_	ETCSLLine=c3110.16|ePSD2=du[build]V/t|Damaged=he2,en,du3
+o.17.1	...	_	_	_	_	_
+# sent_lines=17
+o.17.2	x	_[_]	_	_	_	ETCSLLine=c3110.17|Damaged=x
+o.17.3	x	_[_]	_	_	_	ETCSLLine=c3110.17|Damaged=x
+o.17.4	x	_[_]	_	_	_	ETCSLLine=c3110.17|Damaged=x
+o.17.5	NU	NU[NU]	_	_	_	ETCSLLine=c3110.17|Damaged=NU
+o.17.6	ma-gi4-gi4	gi[turn]	V	_	_	ETCSLLine=c3110.17|ePSD2=gi[turn]V/i|Damaged=ma,gi4,gi4|FormType=RR
+# sent_id=t3110.p6.s2
+# sent_lines=18
+o.18.1	...	_[_]	_	_	_	ETCSLLine=c3110.18|Damaged=x
+o.18.2	en3	en[lord]	N	_	_	ETCSLLine=c3110.18|ePSD2=en[lord]N|Damaged=en3
+o.18.3	...-ra-ab-tar-re-en	tar[cut]	V	_	_	ETCSLLine=c3110.18|ePSD2=tar[cut]V/t|Damaged=x,ra,ab,tar,re,en
+# sent_id=t3110.p6.s3
+# sent_lines=19-20
+o.19.1	...	_[_]	_	_	_	ETCSLLine=c3110.19|Damaged=x
+o.19.2	zi-mu-dar-ra-ke4	Zimudar[1]	GN	_	_	ETCSLLine=c3110.19|ePSD2=Zimudar[1]GN|Damaged=zi,mu,dar,ra,ke4
+o.20.1	...	_	_	_	_	_
+o.20.2	x	_[_]	_	_	_	ETCSLLine=c3110.20|Damaged=x
+o.20.3	he2-mu-e-szi-gen	gen[go]	V	_	_	ETCSLLine=c3110.20|ETCSLForm=he2-mu-e-ci-jen|ePSD2=ŋen[go]V/i|Damaged=he2,mu,e,szi,gen
+# sent_id=t3110.p6.s4
+# sent_lines=21-22
+o.21.1	...-x-en-na-a	_[_]	_	_	_	ETCSLLine=c3110.21|Damaged=x,x,en,na,a
+o.22.1	...	_[_]	_	_	_	ETCSLLine=c3110.22|Damaged=x
+o.22.2	x-ra-ab-dab5	dab[seize]	V	_	_	ETCSLLine=c3110.22|ePSD2=dab[seize]V/t|Damaged=x,ra,ab,dab5
+# sent_id=t3110.p7.s1
+# sent_lines=23
+o.23.1	...-ra-ab-gi4-gi4	gi[turn]	V	_	_	ETCSLLine=c3110.23|ePSD2=gi[turn]V/i|Damaged=x,ra,ab,gi4,gi4
+# sent_id=t3110.p7.s2
+# sent_lines=24
+o.24.1	...-e	_[_]	_	_	_	ETCSLLine=c3110.24|Damaged=x,e
+o.24.2	i3-zu-zu	zu[know]	V	_	_	ETCSLLine=c3110.24|ePSD2=zu[know]V/t|Damaged=i3,zu,zu|FormType=RR
+# sent_id=t3110.p7.s3
+# sent_lines=25
+o.25.1	...-e-szub-be2-en	szub[fall]	V	_	_	ETCSLLine=c3110.25|ETCSLForm=x-e-cub-be2-en|ePSD2=šub[fall]V/i|Damaged=x,e,szub,be2,en
+# sent_id=t3110.p7.s4
+# sent_lines=26
+o.26.1	...	_[_]	_	_	_	ETCSLLine=c3110.26|Damaged=x
+o.26.2	x-ba	_[_]	_	_	_	ETCSLLine=c3110.26|Damaged=x,ba
+o.26.3	u3-bi2-dab5	dab[seize]	V	_	_	ETCSLLine=c3110.26|ePSD2=dab[seize]V/t|Damaged=u3,bi2,dab5
+# sent_id=t3110.p7.s5
+# sent_lines=27-28
+o.27.1	...-en-ze2-en	_[_]	_	_	_	ETCSLLine=c3110.27|Damaged=x,en,ze2,en
+o.28.1	a-ma-ru-kam	amaru[flood]	N	_	_	ETCSLLine=c3110.28|ePSD2=amaru[flood]N|Damaged=a,ma,ru,kam

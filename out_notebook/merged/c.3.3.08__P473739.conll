@@ -1,0 +1,120 @@
+#new_text=P473739	#new_text=c.3.3.08
+# ID	FORM	SEGM	XPOSTAG	HEAD	DEPREL	MISC							# etcsl_id=c.3.3.08	
+# title=Letter from SZamasz-t,āb to Ilak-ni'id -- a composite transliteration	
+# ID	FORM	SEGM	XPOSTAG	HEAD	DEPREL	MISC	
+# sent_id=t3308.p1	
+# sent_lines=1-2	
+a.1.1	mi-la-ak-ni-id	_	_	_	_	_	a.1.1	i-la-ak-ni-id[Ilak-ni'id]	PN	_	_	ETCSLLine=c3308.1|Det={disz}
+a.1.2	u3-na-du11	_	_	_	_	_	a.1.2	dug[speak]	V	_	_	ETCSLLine=c3308.1|ETCSLForm=u3-na-dug4|ePSD2=dug[speak]V/t
+a.2.1	{disz}{d}utu-du10-e	_	_	_	_	_	a.2.1	UTU-DUG3[Szamasz-t,āb]	PN	_	_	ETCSLLine=c3308.2|Det={disz} {d}
+a.2.2	na-ab-be2-a	_	_	_	_	_	a.2.2	dug[speak]	V	_	_	ETCSLLine=c3308.2|ePSD2=dug[speak]V/t|FormType=ppli
+# sent_id=t3308.p2.s1	
+# sent_lines=3	
+a.3.1	kaskal	_	_	_	_	_	a.3.1	kaskal[way]	N	_	_	ETCSLLine=c3308.3|ePSD2=kaskal[way]N
+a.3.2	iti	_	_	_	_	_	a.3.2	itid[moon(light)]	N	_	_	ETCSLLine=c3308.3|ETCSLForm=itid
+a.3.3	1(disz)	_	_	_	_	_	a.3.3	1[1]	NU	_	_	ETCSLLine=c3308.3|ETCSLForm=1|ETCSLType=cardinal
+a.3.4	u4	_	_	_	_	_	a.3.4	ud[sun]	N	_	_	ETCSLLine=c3308.3|ETCSLForm=ud|ePSD2=ud[sun]N
+a.3.5	1(u)	_	_	_	_	_	?	?	?	?	?	?
+a.3.6	5(disz)-kam	_	_	_	_	_	a.3.5	15[15]	NU	_	_	ETCSLLine=c3308.3|ETCSLType=cardinal
+a.3.7	u4	_	_	_	_	_	a.3.6	ud[sun]	N	_	_	ETCSLLine=c3308.3|ETCSLForm=ud|ePSD2=ud[sun]N
+a.3.8	IM-za	_	_	_	_	_	a.3.7	IM[IM]	_	_	_	ETCSLLine=c3308.3
+a.3.9	he2-bi2-DU	_	_	_	_	_	a.3.8	DU[DU]	V	_	_	ETCSLLine=c3308.3
+# sent_id=t3308.p2.s2	
+# sent_lines=4-5	
+a.4.1	sza3	_	_	_	_	_	a.4.1	szag[heart]	N	_	_	ETCSLLine=c3308.4|ETCSLForm=cag4|ePSD2=šag[heart]N
+a.4.2	ni-qum{ki}-ma-sze3	_	_	_	_	_	a.4.2	ni-qum[Niqqum]	SN	_	_	ETCSLLine=c3308.4|ETCSLForm=ni-qum{ki}-ma-ce3|Det={ki}
+?	*RETOK*-ni-qum{ki}-ma-ta	?	?	?	?	?	a.4.3	ni-qum[Niqqum]	SN	_	_	ETCSLLine=c3308.4|Det={ki}
+a.4.3	a-na-sze-am3	_	_	_	_	_	a.4.4	anasz[why]	AV	_	_	ETCSLLine=c3308.4|ETCSLForm=a-na-ce-am3|ePSD2=anaš[why?]QP
+a.4.4	iti-da	_	_	_	_	_	a.4.5	itid[moon(light)]	N	_	_	ETCSLLine=c3308.4|ETCSLForm=itid-da
+a.4.5	u4	_	_	_	_	_	a.4.6	ud[sun]	N	_	_	ETCSLLine=c3308.4|ETCSLForm=ud|ePSD2=ud[sun]N
+a.4.6	3(disz)-kam-ma-bi	_	_	_	_	_	a.4.7	3-kam-ma[3rd]	NU	_	_	ETCSLLine=c3308.4|ETCSLForm=3-kam-ma-bi|ETCSLType=ordinal
+a.5.1	a2	_	_	_	_	_	a.5.1	a[arm]	N	_	_	ETCSLLine=c3308.5|ePSD2=a[arm]N
+a.5.2	ag2-ga2-zu	_	_	_	_	_	a.5.2	ag[measure]	V	_	_	ETCSLLine=c3308.5|ETCSLForm=aj2-ja2-zu|ePSD2=aŋ[measure]V/t
+a.5.3	na-ma-tum3	_	_	_	_	_	a.5.3	de[carry]	V	_	_	ETCSLLine=c3308.5|ePSD2=de[carry]V/t|FormType=isg
+# sent_id=t3308.p2.s3	
+# sent_lines=6	
+a.6.1	bar-zu	_	_	_	_	_	a.6.1	bar[outside]	N	_	_	ETCSLLine=c3308.6|ePSD2=bar[outside]N
+a.6.2	en3	_	_	_	_	_	a.6.2	en[lord]	N	_	_	ETCSLLine=c3308.6|ePSD2=en[lord]N
+a.6.3	bi2-in-tar	_	_	_	_	_	a.6.3	tar[cut]	V	_	_	ETCSLLine=c3308.6|ePSD2=tar[cut]V/t
+a.6.4	giri3-zu	_	_	_	_	_	a.6.4	giri[foot]	N	_	_	ETCSLLine=c3308.6|ETCSLForm=jiri3-zu|ePSD2=ŋiri[foot]N
+a.6.5	si	_	_	_	_	_	a.6.5	si[horn]	N	_	_	ETCSLLine=c3308.6|ePSD2=si[horn]N
+a.6.6	ba-ab-sa2	_	_	_	_	_	a.6.6	sa[equal]	V	_	_	ETCSLLine=c3308.6|ePSD2=sa[equal]V/t
+# sent_id=t3308.p2.s4	
+# sent_lines=7-11	
+a.7.1	2(disz)	_	_	_	_	_	a.7.1	2[2]	NU	_	_	ETCSLLine=c3308.7|ETCSLForm=2|ETCSLType=cardinal
+a.7.2	ansze-gesz-am3	_	_	_	_	_	a.7.2	ansze-gisz[yoked_donkey]	N	_	_	ETCSLLine=c3308.7|ETCSLForm=ance-jic-am3
+a.7.3	ku3-bi	_	_	_	_	_	a.7.3	kug[metal]	N	_	_	ETCSLLine=c3308.7|ETCSLForm=kug-bi|ePSD2=kug[metal]N
+a.7.4	4(disz)	_	_	_	_	_	a.7.4	4[4]	NU	_	_	ETCSLLine=c3308.7|ETCSLForm=4|ETCSLType=cardinal
+a.7.5	gin2	_	_	_	_	_	a.7.5	gig[unit]	N	_	_	ETCSLLine=c3308.7|ETCSLForm=gij4|ePSD2=giŋ[unit]N
+a.8.1	1(disz)	_	_	_	_	_	a.8.1	1[1]	NU	_	_	ETCSLLine=c3308.8|ETCSLForm=1|ETCSLType=cardinal
+a.8.2	sza3-ga-du3	_	_	_	_	_	a.8.2	szagadu[belt]	N	_	_	ETCSLLine=c3308.8|ETCSLForm=cag4-ga-du3|ePSD2=šagadu[belt]N
+a.8.3	gada	_	_	_	_	_	a.8.3	gada[flax]	N	_	_	ETCSLLine=c3308.8|ePSD2=gada[flax]N
+a.8.4	ku3-bi	_	_	_	_	_	a.8.4	kug[metal]	N	_	_	ETCSLLine=c3308.8|ETCSLForm=kug-bi|ePSD2=kug[metal]N
+a.8.5	MASZ	_	_	_	_	_	a.8.5	1/2[1/2]	NU	_	_	ETCSLLine=c3308.8|ETCSLForm=MAC|ETCSLType=fraction
+a.8.6	gin2	_	_	_	_	_	a.8.6	gig[unit]	N	_	_	ETCSLLine=c3308.8|ETCSLForm=gij4|ePSD2=giŋ[unit]N
+a.9.1	a2	_	_	_	_	_	a.9.1	a[arm]	N	_	_	ETCSLLine=c3308.9|ePSD2=a[arm]N
+a.9.2	{gesz}ma2-zu	_	_	_	_	_	a.9.2	ma[ship]	N	_	_	ETCSLLine=c3308.9|Det={gesz}|ePSD2=ma[ship]N
+a.9.3	1(disz)	_	_	_	_	_	a.9.3	1[1]	NU	_	_	ETCSLLine=c3308.9|ETCSLForm=1|ETCSLType=cardinal
+a.9.4	gin2	_	_	_	_	_	a.9.4	gig[unit]	N	_	_	ETCSLLine=c3308.9|ETCSLForm=gij4|ePSD2=giŋ[unit]N
+a.10.1	a2	_	_	_	_	_	a.10.1	a[arm]	N	_	_	ETCSLLine=c3308.10|ePSD2=a[arm]N
+a.10.2	mas-su	_	_	_	_	_	a.10.2	massu[~hire]	N	_	_	ETCSLLine=c3308.10|ePSD2=massu[~hire]N
+a.10.3	{gesz}ma2-zu	_	_	_	_	_	a.10.3	ma[ship]	N	_	_	ETCSLLine=c3308.10|Det={gesz}|ePSD2=ma[ship]N
+?	*RETOK*-ma-zu	?	?	?	?	?	a.10.4	massu[~hire]	N	_	_	ETCSLLine=c3308.10|ePSD2=massu[~hire]N
+?	*RETOK*-ma-zum	?	?	?	?	?	a.10.5	ma[ship]	N	_	_	ETCSLLine=c3308.10|ePSD2=ma[ship]N
+?	*RETOK*-{gesz}ma2-zu	?	?	?	?	?	a.10.6	massu[~hire]	N	_	_	ETCSLLine=c3308.10|Det={gesz}|ePSD2=massu[~hire]N
+?	*RETOK*-ma2-zu	?	?	?	?	?	a.10.7	ma[ship]	N	_	_	ETCSLLine=c3308.10|ePSD2=ma[ship]N
+a.10.4	1(disz)	_	_	_	_	_	a.10.8	1[1]	NU	_	_	ETCSLLine=c3308.10|ETCSLForm=1|ETCSLType=cardinal
+a.10.5	1/3(disz)	_	_	_	_	_	a.10.9	1/3[1/3]	NU	_	_	ETCSLLine=c3308.10|ETCSLType=fraction
+a.10.6	gin2-am3	_	_	_	_	_	a.10.10	gig[unit]	N	_	_	ETCSLLine=c3308.10|ETCSLForm=gij4-am3|ePSD2=giŋ[unit]N
+a.11.1	a	_	_	_	_	_	a.11.1	a[water]	N	_	_	ETCSLLine=c3308.11|ePSD2=a[water]N
+a.11.2	bi2-si-ig	_	_	_	_	_	a.11.2	sig[clear]	V	_	_	ETCSLLine=c3308.11|ePSD2=sig[clear]V/i
+# sent_id=t3308.p2.s5	
+# sent_lines=12	
+a.12.1	zi-ga	_	_	_	_	_	a.12.1	zig[rise]	V	_	_	ETCSLLine=c3308.12|ETCSLForm=zig3-ga|ePSD2=zig[rise]V/i
+a.12.2	dili-dili-zu	_	_	_	_	_	a.12.2	dili[single]	AJ	_	_	ETCSLLine=c3308.12|ePSD2=dili[single]V/i|FormType=RR
+a.12.3	sza3-bi-ta	_	_	_	_	_	a.12.3	szag[heart]	N	_	_	ETCSLLine=c3308.12|ETCSLForm=cag4-bi-ta|ePSD2=šag[heart]N
+a.12.4	nu-gal2	_	_	_	_	_	a.12.4	gal[be]	V	_	_	ETCSLLine=c3308.12|ETCSLForm=nu-jal2|ePSD2=ŋal[be]V/i
+# sent_id=t3308.p3.s1	
+# sent_lines=13	
+a.13.1	2(asz)	_	_	_	_	_	a.13.1	2[2]	NU	_	_	ETCSLLine=c3308.13|ETCSLForm=2|ETCSLType=cardinal
+a.13.2	gun2	_	_	_	_	_	a.13.2	gun[load]	N	_	_	ETCSLLine=c3308.13|ePSD2=gun[load]N
+a.13.3	siki	_	_	_	_	_	a.13.3	siki[hair]	N	_	_	ETCSLLine=c3308.13|ePSD2=siki[hair]N
+a.13.4	da-gal-tum-ma	_	_	_	_	_	a.13.4	dagaltuma[~wool]	N	_	_	ETCSLLine=c3308.13|ePSD2=dagaltuma[~wool]AJ
+?	*RETOK*-da-ga-al-tum-ma	?	?	?	?	?	a.13.5	dagaltuma[~wool]	N	_	_	ETCSLLine=c3308.13|ePSD2=dagaltuma[~wool]AJ
+?	*RETOK*-da-ga-AN-tum-ma	?	?	?	?	?	a.13.6	dagaltuma[~wool]	N	_	_	ETCSLLine=c3308.13|ePSD2=dagaltuma[~wool]AJ
+a.13.5	ku3-bi	_	_	_	_	_	a.13.7	kug[metal]	N	_	_	ETCSLLine=c3308.13|ETCSLForm=kug-bi|ePSD2=kug[metal]N
+a.13.6	ha-ra-da-szid	_	_	_	_	_	a.13.8	szid[count]	V	_	_	ETCSLLine=c3308.13|ETCSLForm=ha-ra-da-cid|ePSD2=šid[count]V/t
+# sent_id=t3308.p3.s2	
+# sent_lines=14	
+a.14.1	nig2-sa10-ma	_	_	_	_	_	a.14.1	nig2-sam2-ma[purchase]	N	_	_	ETCSLLine=c3308.14|ETCSLForm=nij2-sam2-ma
+a.14.2	ku3	_	_	_	_	_	a.14.2	kug[metal]	N	_	_	ETCSLLine=c3308.14|ETCSLForm=kug|ePSD2=kug[metal]N
+a.14.3	1(disz)	_	_	_	_	_	a.14.3	1[1]	NU	_	_	ETCSLLine=c3308.14|ETCSLForm=1|ETCSLType=cardinal
+a.14.4	2/3(disz)	_	_	_	_	_	a.14.4	2/3[2/3]	NU	_	_	ETCSLLine=c3308.14|ETCSLType=fraction
+?	*RETOK*-2/3	?	?	?	?	?	a.14.5	2/3[2/3]	NU	_	_	ETCSLLine=c3308.14|ETCSLType=fraction
+a.14.5	ma-na-kam	_	_	_	_	_	a.14.6	mana[unit]	N	_	_	ETCSLLine=c3308.14|ePSD2=mana[unit]N
+a.14.6	nagga-a	_	_	_	_	_	a.14.7	nagga[tin]	N	_	_	ETCSLLine=c3308.14
+a.14.7	gi4-ma-ni-ib	_	_	_	_	_	a.14.8	gi[turn]	V	_	_	ETCSLLine=c3308.14|ePSD2=gi[turn]V/i
+# sent_id=t3308.p3.s3	
+# sent_lines=15-16	
+a.15.1	{na4}du8-szi-a	_	_	_	_	_	a.15.1	duszia[stone]	N	_	_	ETCSLLine=c3308.15|ETCSLForm={na4}du8-ci-a|Det={na4}|ePSD2=dušia[stone]N
+a.15.2	{na4}nir7-igi	_	_	_	_	_	a.15.2	nirigi[stone]	N	_	_	ETCSLLine=c3308.15|Det={na4}|ePSD2=nirigi[stone]N
+a.15.3	{na4}nir7-musz-gir2	_	_	_	_	_	a.15.3	nirmuszgir[stone]	N	_	_	ETCSLLine=c3308.15|ETCSLForm={na4}nir7-muc-jir2|Det={na4}|ePSD2=nirmušŋir[stone]N
+?	*RETOK*-{na4}nir7-musz-su3-u4	?	?	?	?	?	a.15.4	nirmuszsud[stone]	N	_	_	ETCSLLine=c3308.15|ETCSLForm={na4}nir7-muc-su3-ud|Det={na4}|ePSD2=nirmušsud[stone]N
+a.16.1	gesztu2-zu	_	_	_	_	_	a.16.1	gesztug[ear]	N	_	_	ETCSLLine=c3308.16|ETCSLForm=jectug2-zu|ePSD2=ŋeštug[ear]N
+a.16.2	he2-en-gal2	_	_	_	_	_	a.16.2	gal[be]	V	_	_	ETCSLLine=c3308.16|ETCSLForm=he2-en-jal2|ePSD2=ŋal[be]V/i
+# sent_id=t3308.p3.s4	
+# sent_lines=17	
+a.17.1	ku3	_	_	_	_	_	a.17.1	kug[metal]	N	_	_	ETCSLLine=c3308.17|ETCSLForm=kug|ePSD2=kug[metal]N
+a.17.2	dili-dili-zu	_	_	_	_	_	a.17.2	dili[single]	AJ	_	_	ETCSLLine=c3308.17|ePSD2=dili[single]V/i|FormType=RR
+a.17.3	sag-bi	_	_	_	_	_	a.17.3	sag[head]	N	_	_	ETCSLLine=c3308.17|ETCSLForm=saj-bi|ePSD2=saŋ[head]N
+a.17.4	ha-ra-ab-dab5	_	_	_	_	_	a.17.4	dab[seize]	V	_	_	ETCSLLine=c3308.17|ePSD2=dab[seize]V/t
+a.17.5	im-ma	_	_	_	_	_	a.17.5	im[clay]	N	_	_	ETCSLLine=c3308.17|ePSD2=im[clay]N
+a.17.6	hu-mu-ra-ab-tag	_	_	_	_	_	a.17.6	tag[touch]	V	_	_	ETCSLLine=c3308.17|ePSD2=tag[touch]V/t
+?	*RETOK*-hu-mu-ra-ab-ak	?	?	?	?	?	a.17.7	ak[do]	V	_	_	ETCSLLine=c3308.17|ePSD2=ak[do]V/t
+# sent_id=t3308.p3.s5	
+# sent_lines=18	
+a.18.1	u4-da-ta	_	_	_	_	_	a.18.1	udata[hereafter]	AV	_	_	ETCSLLine=c3308.18|ETCSLForm=ud-da-ta|ePSD2=udata[hereafter]MA
+a.18.2	a2	_	_	_	_	_	a.18.2	a[arm]	N	_	_	ETCSLLine=c3308.18|ePSD2=a[arm]N
+a.18.3	ag2-ga2-zu	_	_	_	_	_	a.18.3	ag[measure]	V	_	_	ETCSLLine=c3308.18|ETCSLForm=aj2-ja2-zu|ePSD2=aŋ[measure]V/t
+a.18.4	he2-em-tum3	_	_	_	_	_	a.18.4	de[carry]	V	_	_	ETCSLLine=c3308.18|ePSD2=de[carry]V/t|FormType=isg
+a.19.1	a-ma-ru-kam	_	_	_	_	_	a.19.1	amaru[flood]	N	_	_	ETCSLLine=c3308.19|ePSD2=amaru[flood]N

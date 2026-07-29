@@ -1,0 +1,1754 @@
+#new_text=P479895
+# ID	FORM	SEGM	XPOSTAG	HEAD	DEPREL	MISC
+# sent_id=t211.p1.s1
+# sent_lines=1-4
+a.1.1	nam-lugal	namlugal[kingship]	N	_	_	ETCSLLine=c211.1|ePSD2=namlugal[kingship]N
+a.1.2	an-ta	an[sky]	N	_	_	ETCSLLine=c211.1|ePSD2=an[sky]N
+a.1.3	e11-de3-a-ba	ed[ascend]	V	_	_	ETCSLLine=c211.1|ETCSLForm=ed3-de3-a-ba|ePSD2=ed[ascend]V/i
+a.2.1	eridu{ki}	Eridug[1]	SN	_	_	ETCSLLine=c211.2|Det={ki}|ePSD2=Eridug[1]SN|Damaged=eridug{ki}
+a.2.2	nam-lugal-la	namlugal[kingship]	N	_	_	ETCSLLine=c211.2|ePSD2=namlugal[kingship]N
+a.3.1	eridu{ki}	Eridug[1]	SN	_	_	ETCSLLine=c211.3|Det={ki}|ePSD2=Eridug[1]SN
+a.3.2	a2-lu-lim	Alulim[1]	RN	_	_	ETCSLLine=c211.3|ePSD2=Alulim[1]RN
+a.3.3	lugal	lugal[king]	N	_	_	ETCSLLine=c211.3|ePSD2=lugal[king]N
+a.4.1	mu	mu[year]	N	_	_	ETCSLLine=c211.4|ePSD2=mu[year]N
+a.4.2	8(szar2)	28800[28800]	NU	_	_	ETCSLLine=c211.4|ETCSLType=cardinal
+a.4.3	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.4|ePSD2=ak[do]V/t
+# sent_id=t211.p1.s2
+# sent_lines=5
+a.5.1	a2-lal3-gar	Alalgar[1]	RN	_	_	ETCSLLine=c211.5|ETCSLForm=a2-lal3-jar|ePSD2=Alalŋar[1]RN
+a.5.2	mu	mu[year]	N	_	_	ETCSLLine=c211.5|ePSD2=mu[year]N
+a.5.3	1(szar'u)	36000[36000]	NU	_	_	ETCSLLine=c211.5|ETCSLType=cardinal
+a.5.4	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.5|ePSD2=ak[do]V/t
+a.6.1	($blank	_	_	_	_	_
+a.6.2	space$)	_	_	_	_	_
+a.6.3	2(disz)	2[2]	NU	_	_	ETCSLLine=c211.6|ETCSLForm=2|ETCSLType=cardinal
+a.6.4	lugal	lugal[king]	N	_	_	ETCSLLine=c211.6|ePSD2=lugal[king]N
+a.7.1	mu-bi	mu[year]	N	_	_	ETCSLLine=c211.7|ePSD2=mu[year]N
+a.7.2	1(szar'u)	_	_	_	_	_
+a.7.3	8(szar2)	64800[64800]	NU	_	_	ETCSLLine=c211.7|ETCSLType=cardinal
+a.7.4	ib2-ak	ak[do]	V	_	_	ETCSLLine=c211.7|ePSD2=ak[do]V/t
+# sent_id=t211.p1.s4
+# sent_lines=8
+a.8.1	eridu{ki}	Eridug[1]	SN	_	_	ETCSLLine=c211.8|Det={ki}|ePSD2=Eridug[1]SN
+a.8.2	ba-szub	szub[fall]	V	_	_	ETCSLLine=c211.8|ETCSLForm=ba-cub|ePSD2=šub[fall]V/i
+# sent_id=t211.p1.s5
+# sent_lines=9-10
+a.9.1	nam-lugal-bi	namlugal[kingship]	N	_	_	ETCSLLine=c211.9|ePSD2=namlugal[kingship]N
+a.9.2	bad3-tibira{ki}-sze3	Badtibira[1]	SN	_	_	ETCSLLine=c211.9|ETCSLForm=bad3-tibira{ki}-ce3|Det={ki}|ePSD2=Badtibira[1]SN
+a.10.1	ba-de6	de[carry]	V	_	_	ETCSLLine=c211.10|ePSD2=de[carry]V/t
+# sent_id=t211.p1.s6
+# sent_lines=11-12
+a.11.1	bad3-tibira{ki}	Badtibira[1]	SN	_	_	ETCSLLine=c211.11|Det={ki}|ePSD2=Badtibira[1]SN
+a.11.2	en-me-en-lu2-an-na	en-me-en-lu2-an-na[En-men-lu-ana]	RN	_	_	ETCSLLine=c211.11
+a.12.1	mu	mu[year]	N	_	_	ETCSLLine=c211.12|ePSD2=mu[year]N
+a.12.2	1(szar'u)	_	_	_	_	_
+a.12.3	2(szar2)	43200[43200]	NU	_	_	ETCSLLine=c211.12|ETCSLType=cardinal
+a.12.4	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.12|ePSD2=ak[do]V/t
+# sent_id=t211.p1.s7
+# sent_lines=13-14
+a.13.1	en-me-en-gal-an-na	en-me-en-gal-an-na[En-men-gal-ana]	RN	_	_	ETCSLLine=c211.13
+a.14.1	mu	mu[year]	N	_	_	ETCSLLine=c211.14|ePSD2=mu[year]N
+a.14.2	8(szar2)	28800[28800]	NU	_	_	ETCSLLine=c211.14|ETCSLType=cardinal
+a.14.3	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.14|ePSD2=ak[do]V/t
+# sent_id=t211.p1.s8
+# sent_lines=15
+a.15.1	{d}dumu-zi	Dumuzid[1]	RN	_	_	ETCSLLine=c211.15|ETCSLForm={d}dumu-zid|Det={d}|ePSD2=Dumuzid[2]RN
+a.15.2	sipa	sipad[shepherd]	N	_	_	ETCSLLine=c211.15|ETCSLForm=sipad|ePSD2=sipad[shepherd]N
+a.15.3	mu	mu[year]	N	_	_	ETCSLLine=c211.15|ePSD2=mu[year]N
+a.15.4	1(szar'u)	36000[36000]	NU	_	_	ETCSLLine=c211.15|ETCSLType=cardinal
+a.15.5	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.15|ePSD2=ak[do]V/t
+a.16.1	($blank	_	_	_	_	_
+a.16.2	space$)	_	_	_	_	_
+a.16.3	3(disz)	3[3]	NU	_	_	ETCSLLine=c211.16|ETCSLForm=3|ETCSLType=cardinal
+a.16.4	lugal	lugal[king]	N	_	_	ETCSLLine=c211.16|ePSD2=lugal[king]N
+a.17.1	mu-bi	mu[year]	N	_	_	ETCSLLine=c211.17|ePSD2=mu[year]N
+a.17.2	3(szar'u)	108000[108000]	NU	_	_	ETCSLLine=c211.17|ETCSLType=cardinal
+a.17.3	ib2-ak	ak[do]	V	_	_	ETCSLLine=c211.17|ePSD2=ak[do]V/t
+# sent_id=t211.p1.s10
+# sent_lines=18-19
+a.18.1	bad3-tibira{ki}	Badtibira[1]	SN	_	_	ETCSLLine=c211.18|Det={ki}|ePSD2=Badtibira[1]SN
+a.18.2	ba-szub-be2-en	szub[fall]	V	_	_	ETCSLLine=c211.18|ETCSLForm=ba-cub-be2-en|ePSD2=šub[fall]V/i
+a.19.1	nam-lugal-bi	namlugal[kingship]	N	_	_	ETCSLLine=c211.19|ePSD2=namlugal[kingship]N
+a.19.2	la-ra-ag{ki}-sze3	Larag[1]	SN	_	_	ETCSLLine=c211.19|ETCSLForm=la-ra-ag{ki}-ce3|Det={ki}|ePSD2=Larag[1]SN
+a.19.3	ba-de6	de[carry]	V	_	_	ETCSLLine=c211.19|ePSD2=de[carry]V/t
+# sent_id=t211.p1.s11
+# sent_lines=20-21
+a.20.1	la-ra-ag{ki}	Larag[1]	SN	_	_	ETCSLLine=c211.20|Det={ki}|ePSD2=Larag[1]SN
+a.20.2	en-sipa-zi-an-na	en-sipad-zid-an-na[En-sipad-zid-ana]	RN	_	_	ETCSLLine=c211.20|ETCSLForm=en-sipad-zid-an-na
+a.21.1	mu	mu[year]	N	_	_	ETCSLLine=c211.21|ePSD2=mu[year]N
+a.21.2	8(szar2)	28800[28800]	NU	_	_	ETCSLLine=c211.21|ETCSLType=cardinal
+a.21.3	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.21|ePSD2=ak[do]V/t
+a.22.1	($blank	_	_	_	_	_
+a.22.2	space$)	_	_	_	_	_
+a.22.3	1(disz)	1[1]	NU	_	_	ETCSLLine=c211.22|ETCSLForm=1|ETCSLType=cardinal
+a.22.4	lugal	lugal[king]	N	_	_	ETCSLLine=c211.22|ePSD2=lugal[king]N
+a.23.1	mu-bi	mu[year]	N	_	_	ETCSLLine=c211.23|ePSD2=mu[year]N
+a.23.2	8(szar2)	28800[28800]	NU	_	_	ETCSLLine=c211.23|ETCSLType=cardinal
+a.23.3	ib2-ak	ak[do]	V	_	_	ETCSLLine=c211.23|ePSD2=ak[do]V/t
+# sent_id=t211.p1.s13
+# sent_lines=24-25
+a.24.1	la-ra-ag{ki}	Larag[1]	SN	_	_	ETCSLLine=c211.24|Det={ki}|ePSD2=Larag[1]SN
+a.24.2	ba-szub-be2-en	szub[fall]	V	_	_	ETCSLLine=c211.24|ETCSLForm=ba-cub-be2-en|ePSD2=šub[fall]V/i
+a.25.1	nam-lugal-bi	namlugal[kingship]	N	_	_	ETCSLLine=c211.25|ePSD2=namlugal[kingship]N
+a.25.2	zimbir{ki}-sze3	Zimbir[1]	SN	_	_	ETCSLLine=c211.25|ETCSLForm=zimbir{ki}-ce3|Det={ki}|ePSD2=Zimbir[1]SN
+a.25.3	ba-de6	de[carry]	V	_	_	ETCSLLine=c211.25|ePSD2=de[carry]V/t
+# sent_id=t211.p1.s14
+# sent_lines=26-27
+a.26.1	zimbir{ki}	Zimbir[1]	SN	_	_	ETCSLLine=c211.26|Det={ki}|ePSD2=Zimbir[1]SN
+a.26.2	en-me-en-dur2-an-na	en-me-en-dur2-an-na[En-men-dur-ana]	RN	_	_	ETCSLLine=c211.26
+a.27.1	lugal-am3	lugal[king]	N	_	_	ETCSLLine=c211.27|ePSD2=lugal[king]N
+a.27.2	mu	mu[year]	N	_	_	ETCSLLine=c211.27|ePSD2=mu[year]N
+a.27.3	5(szar2)	21000[21000]	NU	_	_	ETCSLLine=c211.27|ETCSLType=cardinal
+a.27.4	5(gesz'u)	_	_	_	_	_
+a.27.5	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.27|ePSD2=ak[do]V/t
+a.28.1	($blank	_	_	_	_	_
+a.28.2	space$)	_	_	_	_	_
+a.28.3	1(disz)	1[1]	NU	_	_	ETCSLLine=c211.28|ETCSLForm=1|ETCSLType=cardinal
+a.28.4	lugal	lugal[king]	N	_	_	ETCSLLine=c211.28|ePSD2=lugal[king]N
+a.29.1	mu-bi	mu[year]	N	_	_	ETCSLLine=c211.29|ePSD2=mu[year]N
+a.29.2	5(szar2)	21000[21000]	NU	_	_	ETCSLLine=c211.29|ETCSLType=cardinal
+a.29.3	5(gesz'u)	_	_	_	_	_
+a.29.4	ib2-ak	ak[do]	V	_	_	ETCSLLine=c211.29|ePSD2=ak[do]V/t
+# sent_id=t211.p1.s16
+# sent_lines=30-31
+a.30.1	zimbir{ki}	Zimbir[1]	SN	_	_	ETCSLLine=c211.30|Det={ki}|ePSD2=Zimbir[1]SN
+a.30.2	ba-szub-be2-en	szub[fall]	V	_	_	ETCSLLine=c211.30|ETCSLForm=ba-cub-be2-en|ePSD2=šub[fall]V/i
+a.31.1	nam-lugal-bi	namlugal[kingship]	N	_	_	ETCSLLine=c211.31|ePSD2=namlugal[kingship]N
+a.31.2	szuruppak{ki}-sze3	Szuruppag[1]	SN	_	_	ETCSLLine=c211.31|ETCSLForm=curuppag{ki}-ce3|Det={ki}|ePSD2=Šuruppag[1]SN
+a.31.3	ba-de6	de[carry]	V	_	_	ETCSLLine=c211.31|ePSD2=de[carry]V/t
+# sent_id=t211.p1.s17
+# sent_lines=32-33
+a.32.1	szuruppak{ki}	Szuruppag[1]	SN	_	_	ETCSLLine=c211.32|ETCSLForm=curuppag{ki}|Det={ki}|ePSD2=Šuruppag[1]SN
+a.32.2	ubur-du-du	ubara-tu-tu[Ubara-Tutu]	RN	_	_	ETCSLLine=c211.32
+a.33.1	lugal-am3	lugal[king]	N	_	_	ETCSLLine=c211.33|ePSD2=lugal[king]N
+a.33.2	mu	mu[year]	N	_	_	ETCSLLine=c211.33|ePSD2=mu[year]N
+a.33.3	5(szar2)	18600[18600]	NU	_	_	ETCSLLine=c211.33|ETCSLType=cardinal
+a.33.4	1(gesz'u)	_	_	_	_	_
+a.33.5	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.33|ePSD2=ak[do]V/t
+a.34.1	($blank	_	_	_	_	_
+a.34.2	space$)	_	_	_	_	_
+a.34.3	1(disz)	1[1]	NU	_	_	ETCSLLine=c211.34|ETCSLForm=1|ETCSLType=cardinal
+a.34.4	lugal	lugal[king]	N	_	_	ETCSLLine=c211.34|ePSD2=lugal[king]N
+a.35.1	mu-bi	mu[year]	N	_	_	ETCSLLine=c211.35|ePSD2=mu[year]N
+a.35.2	5(szar2)	18600[18600]	NU	_	_	ETCSLLine=c211.35|ETCSLType=cardinal
+a.35.3	1(gesz'u)	_	_	_	_	_
+a.35.4	ib2-ak	ak[do]	V	_	_	ETCSLLine=c211.35|ePSD2=ak[do]V/t
+a.36.1	($blank	_	_	_	_	_
+a.36.2	space$)	_	_	_	_	_
+a.36.3	5(disz)	5[5]	NU	_	_	ETCSLLine=c211.36|ETCSLForm=5|ETCSLType=cardinal
+a.36.4	iri{ki}-me-esz	iri[city]	N	_	_	ETCSLLine=c211.36|ETCSLForm=iri{ki}-me-ec|Det={ki}|ePSD2=iri[city]N|Bound=L,mec|Morph=COP-PL
+a.37.1	($blank	_	_	_	_	_
+a.37.2	space$)	_	_	_	_	_
+a.37.3	8(disz)	8[8]	NU	_	_	ETCSLLine=c211.37|ETCSLForm=8|ETCSLType=cardinal
+a.37.4	lugal	lugal[king]	N	_	_	ETCSLLine=c211.37|ePSD2=lugal[king]N
+a.38.1	mu-bi	mu[year]	N	_	_	ETCSLLine=c211.38|ePSD2=mu[year]N
+a.38.2	1(szargal){gal}	_	_	_	_	_
+a.38.3	7(szar2)	241200[241200]	NU	_	_	ETCSLLine=c211.38|ETCSLType=cardinal
+a.38.4	ib2-ak	ak[do]	V	_	_	ETCSLLine=c211.38|ePSD2=ak[do]V/t
+# sent_id=t211.p1.s20
+# sent_lines=39
+a.39.1	a-ma-ru	amaru[flood]	N	_	_	ETCSLLine=c211.39|ePSD2=amaru[flood]N
+a.39.2	ba-ur3-ra-ta	ur[drag]	V	_	_	ETCSLLine=c211.39|ePSD2=ur[drag]V/t
+# sent_id=t211.p2.s1
+# sent_lines=40-43
+a.40.1	egir	egir[back]	N	_	_	ETCSLLine=c211.40|ETCSLForm=ejer|ePSD2=egir[back]N
+a.40.2	a-ma-ru	amaru[flood]	N	_	_	ETCSLLine=c211.40|ePSD2=amaru[flood]N
+a.40.3	ba-ur3-ra-ta	ur[drag]	V	_	_	ETCSLLine=c211.40|ePSD2=ur[drag]V/t
+a.41.1	nam-lugal	namlugal[kingship]	N	_	_	ETCSLLine=c211.41|ePSD2=namlugal[kingship]N
+a.41.2	an-ta	an[sky]	N	_	_	ETCSLLine=c211.41|ePSD2=an[sky]N
+a.41.3	e11-de3-a-ba	ed[ascend]	V	_	_	ETCSLLine=c211.41|ETCSLForm=ed3-de3-a-ba|ePSD2=ed[ascend]V/i
+a.42.1	kisz{ki}	Kisz[1]	SN	_	_	ETCSLLine=c211.42|ETCSLForm=kic{ki}|Det={ki}|ePSD2=Kiš[1]SN
+a.42.2	nam-lugal-la	namlugal[kingship]	N	_	_	ETCSLLine=c211.42|ePSD2=namlugal[kingship]N
+a.43.1	kisz{ki}	Kisz[1]	SN	_	_	ETCSLLine=c211.43|ETCSLForm=kic{ki}|Det={ki}|ePSD2=Kiš[1]SN
+a.43.2	gesz-ur3	guszurx[Guszur]	RN	_	_	ETCSLLine=c211.43|ETCSLForm=jucurx
+# sent_id=t211.p2.s2
+# sent_lines=44-45
+a.44.1	lugal-am3	lugal[king]	N	_	_	ETCSLLine=c211.44|ePSD2=lugal[king]N
+a.45.1	mu	mu[year]	N	_	_	ETCSLLine=c211.45|ePSD2=mu[year]N
+a.45.2	2(gesz'u)	1200[1200]	NU	_	_	ETCSLLine=c211.45|ETCSLType=cardinal
+a.45.3	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.45|ePSD2=ak[do]V/t
+# sent_id=t211.p2.s3
+# sent_lines=46-47
+a.46.1	gul-la-si2-na-be2-el	kul2-la-si2-na-be-el[Kullassina-bel]	RN	_	_	ETCSLLine=c211.46|Damaged=be
+a.47.1	mu	mu[year]	N	_	_	ETCSLLine=c211.47|ePSD2=mu[year]N
+a.47.2	1(gesz'u)	960[960]	NU	_	_	ETCSLLine=c211.47|ETCSLType=cardinal
+a.47.3	6(gesz2)	900[900]	NU	_	_	ETCSLLine=c211.47|ETCSLType=cardinal
+a.47.4	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.47|ePSD2=ak[do]V/t
+# sent_id=t211.p2.s4
+# sent_lines=48-49
+a.48.1	na-an-gesz-li-isz-ma	Nangiszliszma[1]	RN	_	_	ETCSLLine=c211.48|ETCSLForm=na-an-jic-li-ic-ma|ePSD2=Nanŋišlišma[1]RN
+a.49.1	1(gesz'u)	_	_	_	_	_
+a.49.2	1(gesz2)	_	_	_	_	_
+a.49.3	1(u)	670[670]	NU	_	_	ETCSLLine=c211.49|ETCSLType=cardinal
+a.49.4	mu	mu[year]	N	_	_	ETCSLLine=c211.49|ePSD2=mu[year]N
+a.49.5	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.49|ePSD2=ak[do]V/t
+# sent_id=t211.p2.s5
+# sent_lines=50-51
+a.50.1	en-dara4-an-na-ke4	en-tarah-an-na[En-tarah-ana]	RN	_	_	ETCSLLine=c211.50|ETCSLForm=en-tarah-an-na-ke4
+a.51.1	7(gesz2)	420[420]	NU	_	_	ETCSLLine=c211.51|ETCSLType=cardinal
+a.51.2	mu	mu[year]	N	_	_	ETCSLLine=c211.51|ePSD2=mu[year]N
+a.51.3	a-ra2	ara[times]	N	_	_	ETCSLLine=c211.51|ePSD2=ara[times]N
+a.51.4	x	_[_]	_	_	_	ETCSLLine=c211.51
+a.51.5	x-am3	_[_]	_	_	_	ETCSLLine=c211.51
+a.51.6	iti	itid[moon(light)]	N	_	_	ETCSLLine=c211.51|ETCSLForm=itid
+a.51.7	3(disz)	3[3]	NU	_	_	ETCSLLine=c211.51|ETCSLForm=3|ETCSLType=cardinal
+a.51.8	u4	ud[sun]	N	_	_	ETCSLLine=c211.51|ETCSLForm=ud|ePSD2=ud[sun]N
+a.51.9	3(disz)	3[3]	NU	_	_	ETCSLLine=c211.51|ETCSLForm=3|ETCSLType=cardinal
+a.51.10	1/2(disz)	1/2[1/2]	NU	_	_	ETCSLLine=c211.51|ETCSLType=fraction
+a.51.11	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.51|ePSD2=ak[do]V/t
+# sent_id=t211.p2.s6
+# sent_lines=52-53
+a.52.1	ba-bu-um	Babum[1]	RN	_	_	ETCSLLine=c211.52|ePSD2=Babum[1]RN
+a.52.2	x	_[_]	_	_	_	ETCSLLine=c211.52
+a.52.3	x	_[_]	_	_	_	ETCSLLine=c211.52
+a.53.1	6(gesz2)	300[300]	NU	_	_	ETCSLLine=c211.53|ETCSLType=cardinal
+a.53.2	mu	mu[year]	N	_	_	ETCSLLine=c211.53|ePSD2=mu[year]N
+a.53.3	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.53|ePSD2=ak[do]V/t
+# sent_id=t211.p2.s7
+# sent_lines=54
+a.54.1	pu-an-nu-um	Puannum[1]	RN	_	_	ETCSLLine=c211.54|ePSD2=Puannum[1]RN|Damaged=nu,um
+a.54.2	mu	mu[year]	N	_	_	ETCSLLine=c211.54|ePSD2=mu[year]N
+a.54.3	1(gesz'u)	840[840]	NU	_	_	ETCSLLine=c211.54|ETCSLType=cardinal
+a.54.4	4(gesz2)	240[240]	NU	_	_	ETCSLLine=c211.54|ETCSLType=cardinal
+a.54.5	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.54|ePSD2=ak[do]V/t
+# sent_id=t211.p2.s8
+# sent_lines=55-56
+a.55.1	ga-li2-bu-um	Kalibum[1]	RN	_	_	ETCSLLine=c211.55|ePSD2=Kalibum[1]RN
+a.56.1	mu	mu[year]	N	_	_	ETCSLLine=c211.56|ePSD2=mu[year]N
+a.56.2	1(gesz'u)	960[960]	NU	_	_	ETCSLLine=c211.56|ETCSLType=cardinal
+a.56.3	6(gesz2)	900[900]	NU	_	_	ETCSLLine=c211.56|ETCSLType=cardinal
+a.56.4	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.56|ePSD2=ak[do]V/t
+# sent_id=t211.p2.s9
+# sent_lines=57
+a.57.1	ka-lu-mu-um	Kalumum[1]	RN	_	_	ETCSLLine=c211.57|ePSD2=Kalumum[1]RN
+a.57.2	mu	mu[year]	N	_	_	ETCSLLine=c211.57|ePSD2=mu[year]N
+a.57.3	1(gesz'u)	840[840]	NU	_	_	ETCSLLine=c211.57|ETCSLType=cardinal
+a.57.4	4(gesz2)	900[900]	NU	_	_	ETCSLLine=c211.57|ETCSLType=cardinal
+a.57.5	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.57|ePSD2=ak[do]V/t
+# sent_id=t211.p2.s10
+# sent_lines=58-59
+a.58.1	zu2-qa2-qi4-ip	Zuqaqip[1]	RN	_	_	ETCSLLine=c211.58|ePSD2=Zuqaqip[1]RN
+a.59.1	mu	mu[year]	N	_	_	ETCSLLine=c211.59|ePSD2=mu[year]N
+a.59.2	1(gesz'u)	600[600]	NU	_	_	ETCSLLine=c211.59|ETCSLForm=600|ETCSLType=cardinal
+a.59.3	5(gesz2)	_	_	_	_	_
+a.59.4	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.59|ePSD2=ak[do]V/t
+# sent_id=t211.p2.s11
+# sent_lines=60
+a.60.1	a2-tab	Atab[1]	RN	_	_	ETCSLLine=c211.60|ePSD2=Atab[1]RN
+a.60.2	mu	mu[year]	N	_	_	ETCSLLine=c211.60|ePSD2=mu[year]N
+a.60.3	1(gesz'u)	600[600]	NU	_	_	ETCSLLine=c211.60|ETCSLForm=600|ETCSLType=cardinal
+a.60.4	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.60|ePSD2=ak[do]V/t
+# sent_id=t211.p2.s12
+# sent_lines=61
+a.61.1	masz-da3	Maszda[1]	RN	_	_	ETCSLLine=c211.61|ETCSLForm=mac-da3|ePSD2=Mašda[1]RN
+a.61.2	dumu	dumu[child]	N	_	_	ETCSLLine=c211.61|ePSD2=dumu[child]N
+a.61.3	a2-tab-ba	Atab[1]	RN	_	_	ETCSLLine=c211.61|ePSD2=Atab[1]RN
+a.61.4	mu	mu[year]	N	_	_	ETCSLLine=c211.61|ePSD2=mu[year]N
+a.61.5	1(gesz'u)	840[840]	NU	_	_	ETCSLLine=c211.61|ETCSLType=cardinal
+a.61.6	4(gesz2)	720[720]	NU	_	_	ETCSLLine=c211.61|ETCSLType=cardinal
+a.61.7	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.61|ePSD2=ak[do]V/t
+# sent_id=t211.p2.s13
+# sent_lines=62-63
+a.62.1	ar-wi-um	Arwium[1]	RN	_	_	ETCSLLine=c211.62|ePSD2=Arwium[1]RN
+a.62.2	dumu	dumu[child]	N	_	_	ETCSLLine=c211.62|ePSD2=dumu[child]N
+a.62.3	masz-da3-ke4	Maszda[1]	RN	_	_	ETCSLLine=c211.62|ETCSLForm=mac-da3-ke4|ePSD2=Mašda[1]RN
+a.63.1	mu	mu[year]	N	_	_	ETCSLLine=c211.63|ePSD2=mu[year]N
+a.63.2	1(gesz'u)	_	_	_	_	_
+a.63.3	2(gesz2)	720[720]	NU	_	_	ETCSLLine=c211.63|ETCSLType=cardinal
+a.63.4	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.63|ePSD2=ak[do]V/t
+# sent_id=t211.p2.s14
+# sent_lines=64-67
+a.64.1	e-ta-na	Etana[1]	RN	_	_	ETCSLLine=c211.64|ePSD2=Etana[1]RN
+a.64.2	sipa	sipad[shepherd]	N	_	_	ETCSLLine=c211.64|ETCSLForm=sipad|ePSD2=sipad[shepherd]N
+a.64.3	lu2	lu[person]	N	_	_	ETCSLLine=c211.64|ePSD2=lu[person]N
+a.64.4	an-sze3	an[sky]	N	_	_	ETCSLLine=c211.64|ETCSLForm=an-ce3|ePSD2=an[sky]N
+a.65.1	ba-e11-de3	ed[ascend]	V	_	_	ETCSLLine=c211.65|ETCSLForm=ba-ed3-de3|ePSD2=ed[ascend]V/i
+a.66.1	lu2	lu[person]	N	_	_	ETCSLLine=c211.66|ePSD2=lu[person]N
+a.66.2	kur-kur	kur[mountain]	N	_	_	ETCSLLine=c211.66|ePSD2=kur[mountain]N|FormType=RR
+a.66.3	mu-un-ge-na	gin[firm]	V	_	_	ETCSLLine=c211.66|ETCSLForm=mu-un-gen6-na|ePSD2=gin[firm]V/i
+a.67.1	lugal-am3	lugal[king]	N	_	_	ETCSLLine=c211.67|ePSD2=lugal[king]N
+a.67.2	mu	mu[year]	N	_	_	ETCSLLine=c211.67|ePSD2=mu[year]N
+a.67.3	2(gesz'u)	_	_	_	_	_
+a.67.4	5(gesz2)	1500[1500]	NU	_	_	ETCSLLine=c211.67|ETCSLType=cardinal
+a.67.5	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.67|ePSD2=ak[do]V/t
+# sent_id=t211.p2.s15
+# sent_lines=68-70
+a.68.1	ba-li-ih	Balih[1]	RN	_	_	ETCSLLine=c211.68|ePSD2=Balih[1]RN
+a.69.1	dumu	dumu[child]	N	_	_	ETCSLLine=c211.69|ePSD2=dumu[child]N
+a.69.2	e-ta-na-ke4	Etana[1]	RN	_	_	ETCSLLine=c211.69|ePSD2=Etana[1]RN
+a.70.1	mu	mu[year]	N	_	_	ETCSLLine=c211.70|ePSD2=mu[year]N
+a.70.2	6(gesz2)	400[400]	NU	_	_	ETCSLLine=c211.70|ETCSLType=cardinal
+a.70.3	4(u)	410[410]	NU	_	_	ETCSLLine=c211.70|ETCSLType=cardinal
+a.70.4	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.70|ePSD2=ak[do]V/t
+# sent_id=t211.p2.s16
+# sent_lines=71
+a.71.1	en-me-nun-na	en-me-nun-na[En-me-nuna]	RN	_	_	ETCSLLine=c211.71
+a.71.2	mu	mu[year]	N	_	_	ETCSLLine=c211.71|ePSD2=mu[year]N
+a.71.3	1(gesz'u)	660[660]	NU	_	_	ETCSLLine=c211.71|ETCSLType=cardinal
+a.71.4	1(gesz2)	621[621]	NU	_	_	ETCSLLine=c211.71|ETCSLType=cardinal
+a.71.5	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.71|ePSD2=ak[do]V/t
+# sent_id=t211.p2.s17
+# sent_lines=72-73
+a.72.1	me-lam2-kisz{ki}	Melemkisz[1]	RN	_	_	ETCSLLine=c211.72|ETCSLForm=me-lem4-kic{ki}|Det={ki}|ePSD2=Melemkiš[1]RN
+a.72.2	dumu	dumu[child]	N	_	_	ETCSLLine=c211.72|ePSD2=dumu[child]N
+a.72.3	en-me-nun-na-ke4	en-me-nun-na[En-me-nuna]	RN	_	_	ETCSLLine=c211.72
+a.73.1	mu	mu[year]	N	_	_	ETCSLLine=c211.73|ePSD2=mu[year]N
+a.73.2	1(gesz'u)	_	_	_	_	_
+a.73.3	5(gesz2)	900[900]	NU	_	_	ETCSLLine=c211.73|ETCSLType=cardinal
+a.73.4	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.73|ePSD2=ak[do]V/t
+# sent_id=t211.p2.s18
+# sent_lines=73A-75
+a.74.1	bar-sal-nun-na	bar-sal-nun-na[Barsal-nuna]	RN	_	_	ETCSLLine=c211.74
+a.74.2	dumu	dumu[child]	N	_	_	ETCSLLine=c211.74|ePSD2=dumu[child]N
+a.74.3	en-me-nun-na	en-me-nun-na[En-me-nuna]	RN	_	_	ETCSLLine=c211.74
+a.75.1	mu	mu[year]	N	_	_	ETCSLLine=c211.75|ePSD2=mu[year]N
+a.75.2	2(gesz'u)	1200[1200]	NU	_	_	ETCSLLine=c211.75|ETCSLType=cardinal
+a.75.3	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.75|ePSD2=ak[do]V/t
+# sent_id=t211.p2.s19
+# sent_lines=76-77
+a.76.1	zamug{za-mug}	Zamug[1]	RN	_	_	ETCSLLine=c211.76|ePSD2=Zamug[1]RN
+a.76.2	dumu	dumu[child]	N	_	_	ETCSLLine=c211.76|ePSD2=dumu[child]N
+a.76.3	bar-sal-nun-na	bar-sal-nun-na[Barsal-nuna]	RN	_	_	ETCSLLine=c211.76
+a.77.1	mu	mu[year]	N	_	_	ETCSLLine=c211.77|ePSD2=mu[year]N
+a.77.2	2(gesz2)	_	_	_	_	_
+a.77.3	2(u)	140[140]	NU	_	_	ETCSLLine=c211.77|ETCSLType=cardinal
+a.77.4	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.77|ePSD2=ak[do]V/t
+# sent_id=t211.p2.s20
+# sent_lines=78-79
+a.78.1	ti-iz-gar3	Tizqar[1]	RN	_	_	ETCSLLine=c211.78|ePSD2=Tizqar[1]RN
+a.78.2	dumu	dumu[child]	N	_	_	ETCSLLine=c211.78|ePSD2=dumu[child]N
+a.78.3	zamug{za-mug}-ke4	Zamug[1]	RN	_	_	ETCSLLine=c211.78|ePSD2=Zamug[1]RN
+a.79.1	mu	mu[year]	N	_	_	ETCSLLine=c211.79|ePSD2=mu[year]N
+a.79.2	5(disz)	305[305]	NU	_	_	ETCSLLine=c211.79|ETCSLType=cardinal
+a.79.3	szu-szi	_	_	_	_	_
+a.79.4	6(disz)	_	_	_	_	_
+a.79.5	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.79|ePSD2=ak[do]V/t
+# sent_id=t211.p2.s21
+# sent_lines=79A-80
+a.80.1	il-ku-u2	Ilku[1]	RN	_	_	ETCSLLine=c211.80|ePSD2=Ilku[1]RN
+a.80.2	mu	mu[year]	N	_	_	ETCSLLine=c211.80|ePSD2=mu[year]N
+a.80.3	1(gesz'u)	_	_	_	_	_
+a.80.4	5(gesz2)	900[900]	NU	_	_	ETCSLLine=c211.80|ETCSLType=cardinal
+a.80.5	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.80|ePSD2=ak[do]V/t
+# sent_id=t211.p2.s22
+# sent_lines=81-82
+a.81.1	il-ta-sa-du-um	Iltasadum[1]	RN	_	_	ETCSLLine=c211.81|ePSD2=Iltasadum[1]RN
+a.82.1	mu	mu[year]	N	_	_	ETCSLLine=c211.82|ePSD2=mu[year]N
+a.82.2	2(gesz'u)	1200[1200]	NU	_	_	ETCSLLine=c211.82|ETCSLType=cardinal
+a.82.3	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.82|ePSD2=ak[do]V/t
+# sent_id=t211.p2.s23
+# sent_lines=83
+a.83.1	en-me-en-bara2-ge-si	Enmebaragesi[1]	RN	_	_	ETCSLLine=c211.83|ETCSLForm=en-me-en-barag-ge-si|ePSD2=Enmebaragesi[2]RN
+# sent_id=t211.p2.s24
+# sent_lines=84-85
+a.84.1	lu2	lu[person]	N	_	_	ETCSLLine=c211.84|ePSD2=lu[person]N
+a.84.2	ma-da	mada[land]	N	_	_	ETCSLLine=c211.84|ePSD2=mada[land]N
+a.84.3	elam{ki}-ma	Elam[1]	GN	_	_	ETCSLLine=c211.84|Det={ki}|ePSD2=Elam[1]GN
+a.85.1	{gesz}tukul-bi	tukul[weapon]	N	_	_	ETCSLLine=c211.85|Det={gesz}|ePSD2=tukul[weapon]N|Bound=L,bi|Morph=3-SG-NH-POSS
+a.85.2	ib2-ta-an-gam	gurum[bow]	V	_	_	ETCSLLine=c211.85|ePSD2=gurum[bow]V/i
+# sent_id=t211.p2.s25
+# sent_lines=86
+a.86.1	lugal-am3	lugal[king]	N	_	_	ETCSLLine=c211.86|ePSD2=lugal[king]N
+a.86.2	mu	mu[year]	N	_	_	ETCSLLine=c211.86|ePSD2=mu[year]N
+a.86.3	1(gesz'u)	_	_	_	_	_
+a.86.4	5(gesz2)	900[900]	NU	_	_	ETCSLLine=c211.86|ETCSLType=cardinal
+a.86.5	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.86|ePSD2=ak[do]V/t
+# sent_id=t211.p2.s26
+# sent_lines=87-89
+a.87.1	ag-ga	ag-ga[Aga]	RN	_	_	ETCSLLine=c211.87
+a.88.1	dumu	dumu[child]	N	_	_	ETCSLLine=c211.88|ePSD2=dumu[child]N
+a.88.2	en-me-en-bara2-ge-si-ke4	Enmebaragesi[1]	RN	_	_	ETCSLLine=c211.88|ETCSLForm=en-me-en-barag-ge-si-ke4|ePSD2=Enmebaragesi[2]RN
+a.89.1	mu	mu[year]	N	_	_	ETCSLLine=c211.89|ePSD2=mu[year]N
+a.89.2	1(gesz'u)	_	_	_	_	_
+a.89.3	2(u)	625[625]	NU	_	_	ETCSLLine=c211.89|ETCSLType=cardinal
+a.89.4	5(disz)	_	_	_	_	_
+a.89.5	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.89|ePSD2=ak[do]V/t
+a.90.1	($blank	_	_	_	_	_
+# sent_lines=89A-89B
+a.90.2	space$)	1525[1525]	NU	_	_	ETCSLLine=c211.89A|ETCSLType=cardinal
+a.90.3	2(u)	bal[stone]	N	_	_	ETCSLLine=c211.89A|ETCSLForm=bal|ePSD2=bal[stone]N
+a.90.4	3(disz)	Enmebaragesi[1]	RN	_	_	ETCSLLine=c211.89B|ETCSLForm=en-me-barag-ge4-e-si|ePSD2=Enmebaragesi[2]RN|Damaged=bara2
+# sent_id=t211.p2.s28
+# sent_lines=90-92
+a.90.5	lugal	lugal[king]	N	_	_	ETCSLLine=c211.90|ePSD2=lugal[king]N
+a.91.a.1	mu-bi	mu[year]	N	_	_	ETCSLLine=c211.91|ePSD2=mu[year]N
+a.91.a.2	6(szar2)	_	_	_	_	_
+a.91.a.3	4(gesz'u)	_	_	_	_	_
+a.91.a.4	8(gesz2)	_	_	_	_	_
+a.91.a.5	3(u)	24510[24510]	NU	_	_	ETCSLLine=c211.91|ETCSLType=cardinal
+a.91.a.6	iti	itid[moon(light)]	N	_	_	ETCSLLine=c211.91|ETCSLForm=itid
+a.91.a.7	3(disz)	3[3]	NU	_	_	ETCSLLine=c211.91|ETCSLForm=3|ETCSLType=cardinal
+a.92.b.1	u4	ud[sun]	N	_	_	ETCSLLine=c211.92|ETCSLForm=ud|ePSD2=ud[sun]N
+a.92.b.2	3(disz)	3[3]	NU	_	_	ETCSLLine=c211.92|ETCSLForm=3|ETCSLType=cardinal
+a.92.b.3	u4	ud[sun]	N	_	_	ETCSLLine=c211.92|ETCSLForm=ud|ePSD2=ud[sun]N
+a.92.b.4	1/2(disz)	1/2[1/2]	NU	_	_	ETCSLLine=c211.92|ETCSLType=fraction
+a.92.b.5	ib2-ak	ak[do]	V	_	_	ETCSLLine=c211.92|ePSD2=ak[do]V/t
+# sent_id=t211.p2.s29
+# sent_lines=93-94
+a.93.1	kisz{ki}	Kisz[1]	SN	_	_	ETCSLLine=c211.93|ETCSLForm=kic{ki}|Det={ki}|ePSD2=Kiš[1]SN
+a.93.2	{gesz}tukul	tukul[weapon]	N	_	_	ETCSLLine=c211.93|Det={gesz}|ePSD2=tukul[weapon]N
+a.93.3	ba-an-sag3	sag[beat]	V	_	_	ETCSLLine=c211.93|ePSD2=sag[beat]V/t
+a.94.1	nam-lugal-bi	namlugal[kingship]	N	_	_	ETCSLLine=c211.94|ePSD2=namlugal[kingship]N
+a.94.2	e2-an-na-sze3	e2-an-na[E-ana]	TN	_	_	ETCSLLine=c211.94|ETCSLForm=e2-an-na-ce3
+a.94.3	ba-de6	de[carry]	V	_	_	ETCSLLine=c211.94|ePSD2=de[carry]V/t
+# sent_id=t211.p3.s1
+# sent_lines=95-98
+a.95.1	e2-an-na-ka	e2-an-na[E-ana]	TN	_	_	ETCSLLine=c211.95
+a.96.1	mes-ki-ag2-ga-sze-er	Meszkiaggaszer[1]	RN	_	_	ETCSLLine=c211.96|ETCSLForm=mec3-ki-aj2-ga-ce-er|ePSD2=Meškiaŋgašer[1]RN
+a.97.1	dumu	dumu[child]	N	_	_	ETCSLLine=c211.97|ePSD2=dumu[child]N
+a.97.2	{d}utu	Utu[1]	DN	_	_	ETCSLLine=c211.97|Det={d}|ePSD2=Utu[1]DN
+a.97.3	en-am3	en[lord]	N	_	_	ETCSLLine=c211.97|ePSD2=en[lord]N
+a.98.1	lugal-am3	lugal[king]	N	_	_	ETCSLLine=c211.98|ePSD2=lugal[king]N
+a.98.2	mu	mu[year]	N	_	_	ETCSLLine=c211.98|ePSD2=mu[year]N
+a.98.3	5(gesz2)	324[324]	NU	_	_	ETCSLLine=c211.98|ETCSLType=cardinal
+a.98.4	2(u)	325[325]	NU	_	_	ETCSLLine=c211.98|ETCSLType=cardinal
+a.98.5	5(disz)	_	_	_	_	_
+a.98.6	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.98|ePSD2=ak[do]V/t
+# sent_id=t211.p3.s2
+# sent_lines=99-100
+a.99.1	mes-ki-ag2-ga-sze-er	Meszkiaggaszer[1]	RN	_	_	ETCSLLine=c211.99|ETCSLForm=mec3-ki-aj2-ga-ce-er|ePSD2=Meškiaŋgašer[1]RN
+a.100.1	ab-ba	ab[sea]	N	_	_	ETCSLLine=c211.100|ePSD2=ab[sea]N
+a.100.2	ba-an-ku4	kur[enter]	V	_	_	ETCSLLine=c211.100|ETCSLForm=ba-an-kur9|ePSD2=kur[enter]V/i
+# sent_id=t211.p3.s3
+# sent_lines=101-106
+a.101.1	hur-sag-sze3	hursag[mountain]	N	_	_	ETCSLLine=c211.101|ETCSLForm=hur-saj-ce3|ePSD2=hursaŋ[mountain]N
+a.101.2	ba-e11	ed[ascend]	V	_	_	ETCSLLine=c211.101|ETCSLForm=ba-an-ed3|ePSD2=ed[ascend]V/i
+a.102.1	en-me-kar2	Enmerkar[1]	RN	_	_	ETCSLLine=c211.102|ePSD2=Enmerkar[1]RN
+a.102.2	dumu	dumu[child]	N	_	_	ETCSLLine=c211.102|ePSD2=dumu[child]N
+a.102.3	mes-ki-ag2-ga-sze-er	Meszkiaggaszer[1]	RN	_	_	ETCSLLine=c211.102|ETCSLForm=mec3-ki-aj2-ga-ce-er|ePSD2=Meškiaŋgašer[1]RN
+a.103.1	lugal	lugal[king]	N	_	_	ETCSLLine=c211.103|ePSD2=lugal[king]N
+a.103.2	unu{ki}-ga	Unug[1]	SN	_	_	ETCSLLine=c211.103|Det={ki}|ePSD2=Unug[1]SN
+a.103.3	lu2	lu[person]	N	_	_	ETCSLLine=c211.103|ePSD2=lu[person]N
+a.103.4	unu{ki}	Unug[1]	SN	_	_	ETCSLLine=c211.103|Det={ki}|ePSD2=Unug[1]SN
+a.104.1	mu-un-du3-a	du[build]	V	_	_	ETCSLLine=c211.104|ePSD2=du[build]V/t
+a.105.1	lugal-am3	lugal[king]	N	_	_	ETCSLLine=c211.105|ePSD2=lugal[king]N
+a.106.1	mu	mu[year]	N	_	_	ETCSLLine=c211.106|ePSD2=mu[year]N
+a.106.2	7(gesz2)	420[420]	NU	_	_	ETCSLLine=c211.106|ETCSLType=cardinal
+a.106.3	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.106|ePSD2=ak[do]V/t
+# sent_id=t211.p3.s4
+# sent_lines=106A-106B
+# sent_id=t211.p3.s5
+# sent_lines=107-108
+a.107.1	{d}lugal-banda3{da}	Lugalbanda[1]	DN	_	_	ETCSLLine=c211.107|Det={d}|ePSD2=Lugalbanda[1]DN
+a.107.2	sipa	sipad[shepherd]	N	_	_	ETCSLLine=c211.107|ETCSLForm=sipad|ePSD2=sipad[shepherd]N
+a.108.1	mu	mu[year]	N	_	_	ETCSLLine=c211.108|ePSD2=mu[year]N
+a.108.2	2(gesz'u)	1200[1200]	NU	_	_	ETCSLLine=c211.108|ETCSLType=cardinal
+a.108.3	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.108|ePSD2=ak[do]V/t
+# sent_id=t211.p3.s6
+# sent_lines=109-111
+a.109.1	{d}dumu-zi	Dumuzid[1]	RN	_	_	ETCSLLine=c211.109|ETCSLForm={d}dumu-zid|Det={d}|ePSD2=Dumuzid[2]RN
+a.109.2	szu-ku6	szukud[fisherman]	N	_	_	ETCSLLine=c211.109|ETCSLForm=cu-KU6|ePSD2=šukud[fisherman]N
+a.110.1	iri{ki}-ni	iri[city]	N	_	_	ETCSLLine=c211.110|Det={ki}|ePSD2=iri[city]N|Bound=L,ani|Morph=3-SG-H-POSS
+a.110.2	kuara{ki}	Kuara[1]	SN	_	_	ETCSLLine=c211.110|Det={ki}|ePSD2=Kuʾara[1]SN
+a.111.1	mu	mu[year]	N	_	_	ETCSLLine=c211.111|ePSD2=mu[year]N
+a.111.2	1(gesz2)	100[100]	NU	_	_	ETCSLLine=c211.111|ETCSLType=cardinal
+a.111.3	4(u)	110[110]	NU	_	_	ETCSLLine=c211.111|ETCSLType=cardinal
+a.111.4	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.111|ePSD2=ak[do]V/t
+# sent_id=t211.p3.s7
+# sent_lines=111A-111B
+# sent_id=t211.p3.s8
+# sent_lines=112
+a.112.1	{d}gilgamesz	Gilgamesz[1]	DN	_	_	ETCSLLine=c211.112|ETCSLForm={d}gilgamec3|Det={d}|ePSD2=Gilgameš[1]DN
+# sent_id=t211.p3.s9
+# sent_lines=113-115
+a.113.1	ab-ba-ni	abba[father]	N	_	_	ETCSLLine=c211.113|ePSD2=abba[father]N
+a.113.2	lil2-la2	lil[ghost]	N	_	_	ETCSLLine=c211.113|ePSD2=lil[ghost]N
+a.114.1	en	en[lord]	N	_	_	ETCSLLine=c211.114|ePSD2=en[lord]N
+a.114.2	kul-ab-ba-ke4	Kulaba[1]	SN	_	_	ETCSLLine=c211.114|ePSD2=Kulaba[1]SN
+a.115.1	mu	mu[year]	N	_	_	ETCSLLine=c211.115|ePSD2=mu[year]N
+a.115.2	2(gesz2)	126[126]	NU	_	_	ETCSLLine=c211.115|ETCSLType=cardinal
+a.115.3	6(disz)	_	_	_	_	_
+a.115.4	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.115|ePSD2=ak[do]V/t
+# sent_id=t211.p3.s10
+# sent_lines=116-118
+a.116.1	ur-{d}nun-gal	Urnungal[1]	RN	_	_	ETCSLLine=c211.116|Det={d}|ePSD2=Urnungal[1]RN
+a.117.1	dumu	dumu[child]	N	_	_	ETCSLLine=c211.117|ePSD2=dumu[child]N
+a.117.2	{d}gilgamesz	Gilgamesz[1]	DN	_	_	ETCSLLine=c211.117|ETCSLForm={d}gilgamec2|Det={d}|ePSD2=Gilgameš[1]DN
+a.118.1	mu	mu[year]	N	_	_	ETCSLLine=c211.118|ePSD2=mu[year]N
+a.118.2	3(u)	30[30]	NU	_	_	ETCSLLine=c211.118|ETCSLForm=30|ETCSLType=cardinal
+a.118.3	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.118|ePSD2=ak[do]V/t
+# sent_id=t211.p3.s11
+# sent_lines=119-121
+a.119.1	u-dul3-kalam-ma	u-dul3-kalam-ma[Udul-kalama]	RN	_	_	ETCSLLine=c211.119
+a.120.1	dumu	dumu[child]	N	_	_	ETCSLLine=c211.120|ePSD2=dumu[child]N
+a.120.2	ur-{d}nun-gal-ke4	Urnungal[1]	RN	_	_	ETCSLLine=c211.120|Det={d}|ePSD2=Urnungal[1]RN
+a.121.1	mu	mu[year]	N	_	_	ETCSLLine=c211.121|ePSD2=mu[year]N
+a.121.2	1(u)	15[15]	NU	_	_	ETCSLLine=c211.121|ETCSLType=cardinal
+a.121.3	5(disz)	_	_	_	_	_
+a.121.4	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.121|ePSD2=ak[do]V/t
+# sent_id=t211.p3.s12
+# sent_lines=122-123
+a.122.1	la-ba-sze-er	Labaszum[1]	RN	_	_	ETCSLLine=c211.122|ETCSLForm=la-ba-a'-cum|ePSD2=Labaʾšum[1]RN
+a.123.1	mu	mu[year]	N	_	_	ETCSLLine=c211.123|ePSD2=mu[year]N
+a.123.2	9(disz)	9[9]	NU	_	_	ETCSLLine=c211.123|ETCSLForm=9|ETCSLType=cardinal
+a.123.3	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.123|ePSD2=ak[do]V/t
+# sent_id=t211.p3.s13
+# sent_lines=124-125
+a.124.1	en-nun-dara4-an-na	en-nun-tarah-an-na[En-nun-tarah-ana]	RN	_	_	ETCSLLine=c211.124|ETCSLForm=en-nun-tarah-an-na
+a.125.1	mu	mu[year]	N	_	_	ETCSLLine=c211.125|ePSD2=mu[year]N
+a.125.2	8(disz)	8[8]	NU	_	_	ETCSLLine=c211.125|ETCSLForm=8|ETCSLType=cardinal
+a.125.3	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.125|ePSD2=ak[do]V/t
+# sent_id=t211.p3.s14
+# sent_lines=126
+a.126.1	mes-he2	Meszhe[1]	RN	_	_	ETCSLLine=c211.126|ETCSLForm=mec3-he2|ePSD2=Mešhe[1]RN
+a.126.2	simug	simug[smith]	N	_	_	ETCSLLine=c211.126|ePSD2=simug[smith]N
+a.126.3	mu	mu[year]	N	_	_	ETCSLLine=c211.126|ePSD2=mu[year]N
+a.126.4	3(u)	36[36]	NU	_	_	ETCSLLine=c211.126|ETCSLType=cardinal
+a.126.5	6(disz)	_	_	_	_	_
+a.126.6	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.126|ePSD2=ak[do]V/t
+# sent_id=t211.p3.s15
+# sent_lines=127-128
+a.127.1	me-lam2-an-na	me-lem4-an-na[Melem-ana]	RN	_	_	ETCSLLine=c211.127
+a.128.1	mu	mu[year]	N	_	_	ETCSLLine=c211.128|ePSD2=mu[year]N
+a.128.2	6(disz)	6[6]	NU	_	_	ETCSLLine=c211.128|ETCSLForm=6|ETCSLType=cardinal
+a.128.3	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.128|ePSD2=ak[do]V/t
+# sent_id=t211.p3.s16
+# sent_lines=129
+a.129.1	lugal-ki-du5	Lugalkitun[1]	RN	_	_	ETCSLLine=c211.129|ePSD2=Lugalkitun[1]RN
+a.129.2	mu	mu[year]	N	_	_	ETCSLLine=c211.129|ePSD2=mu[year]N
+a.129.3	3(u)	420[420]	NU	_	_	ETCSLLine=c211.129|ETCSLType=cardinal
+a.129.4	6(disz)	_	_	_	_	_
+a.129.5	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.129|ePSD2=ak[do]V/t
+a.130.1	($blank	_	_	_	_	_
+a.130.2	space$)	_	_	_	_	_
+a.130.3	1(u)	12[12]	NU	_	_	ETCSLLine=c211.130|ETCSLType=cardinal
+a.130.4	2(disz)	_	_	_	_	_
+a.130.5	lugal	lugal[king]	N	_	_	ETCSLLine=c211.130|ePSD2=lugal[king]N
+a.131.1	mu-bi	mu[year]	N	_	_	ETCSLLine=c211.131|ePSD2=mu[year]N
+a.131.2	3(gesz'u)	_	_	_	_	_
+a.131.3	8(gesz2)	2310[2310]	NU	_	_	ETCSLLine=c211.131|ETCSLType=cardinal
+a.131.4	3(u)	3588[3588]	NU	_	_	ETCSLLine=c211.131|ETCSLType=cardinal
+a.131.5	ib2-ak	ak[do]	V	_	_	ETCSLLine=c211.131|ePSD2=ak[do]V/t
+# sent_id=t211.p3.s18
+# sent_lines=132-133
+a.132.1	unu{ki}	Unug[1]	SN	_	_	ETCSLLine=c211.132|Det={ki}|ePSD2=Unug[1]SN
+a.132.2	{gesz}tukul	tukul[weapon]	N	_	_	ETCSLLine=c211.132|Det={gesz}|ePSD2=tukul[weapon]N
+a.132.3	ba-an-sag3	sag[beat]	V	_	_	ETCSLLine=c211.132|ePSD2=sag[beat]V/t
+a.133.1	nam-lugal-bi	namlugal[kingship]	N	_	_	ETCSLLine=c211.133|ePSD2=namlugal[kingship]N
+a.133.2	uri2{ki}-sze3	Urim[1]	SN	_	_	ETCSLLine=c211.133|ETCSLForm=urim2{ki}-ce3|Det={ki}|ePSD2=Urim[1]SN
+a.133.3	ba-de6	de[carry]	V	_	_	ETCSLLine=c211.133|ePSD2=de[carry]V/t
+# sent_id=t211.p4.s1
+# sent_lines=134-136
+a.134.1	uri2{ki}-ma	Urim[1]	SN	_	_	ETCSLLine=c211.134|Det={ki}|ePSD2=Urim[1]SN
+a.135.1	mes-an-ne2-pa3-da	mesz3-an-ne2-pad3-da[Mesz-Ane-pada]	RN	_	_	ETCSLLine=c211.135|ETCSLForm=mec3-an-ne2-pad3-da
+a.136.1	lugal-am3	lugal[king]	N	_	_	ETCSLLine=c211.136|ePSD2=lugal[king]N
+a.136.2	mu	mu[year]	N	_	_	ETCSLLine=c211.136|ePSD2=mu[year]N
+a.136.3	1(gesz2)	_	_	_	_	_
+a.136.4	2(u)	80[80]	NU	_	_	ETCSLLine=c211.136|ETCSLType=cardinal
+a.136.5	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.136|ePSD2=ak[do]V/t
+# sent_id=t211.p4.s2
+# sent_lines=137-140
+a.137.1	mes-ki-ag2-{d}nanna	Meszkiagnanna[1]	RN	_	_	ETCSLLine=c211.137|ETCSLForm=mec3-ki-aj2-{d}nanna|Det={d}|ePSD2=Meškiaŋnanna[1]RN
+a.138.1	dumu	dumu[child]	N	_	_	ETCSLLine=c211.138|ePSD2=dumu[child]N
+a.138.2	mes-an-ne2-pa3-da	mesz3-an-ne2-pad3-da[Mesz-Ane-pada]	RN	_	_	ETCSLLine=c211.138|ETCSLForm=mec3-an-ne2-pad3-da
+a.139.1	lugal-am3	lugal[king]	N	_	_	ETCSLLine=c211.139|ePSD2=lugal[king]N
+a.140.1	mu	mu[year]	N	_	_	ETCSLLine=c211.140|ePSD2=mu[year]N
+a.140.2	3(u)	30[30]	NU	_	_	ETCSLLine=c211.140|ETCSLForm=30|ETCSLType=cardinal
+a.140.3	6(disz)	_	_	_	_	_
+a.140.4	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.140|ePSD2=ak[do]V/t
+# sent_id=t211.p4.s3
+# sent_lines=141
+a.141.1	e-lu-lu	Elulu[1]	RN	_	_	ETCSLLine=c211.141|ePSD2=Elulu[1]RN
+a.141.2	mu	mu[year]	N	_	_	ETCSLLine=c211.141|ePSD2=mu[year]N
+a.141.3	2(u)	25[25]	NU	_	_	ETCSLLine=c211.141|ETCSLType=cardinal
+a.141.4	5(disz)	_	_	_	_	_
+a.141.5	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.141|ePSD2=ak[do]V/t
+# sent_id=t211.p4.s4
+# sent_lines=142
+a.142.1	ba-lu-lu	Balulu[1]	RN	_	_	ETCSLLine=c211.142|ePSD2=Balulu[1]RN
+a.142.2	3(u)	36[36]	NU	_	_	ETCSLLine=c211.142|ETCSLType=cardinal
+a.142.3	6(disz)	_	_	_	_	_
+a.142.4	mu	mu[year]	N	_	_	ETCSLLine=c211.142|ePSD2=mu[year]N
+a.142.5	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.142|ePSD2=ak[do]V/t
+a.143.1	($blank	_	_	_	_	_
+a.143.2	space$)	_	_	_	_	_
+a.143.3	4(disz)	4[4]	NU	_	_	ETCSLLine=c211.143|ETCSLForm=4|ETCSLType=cardinal
+a.143.4	lugal	lugal[king]	N	_	_	ETCSLLine=c211.143|ePSD2=lugal[king]N
+a.144.1	mu-bi	mu[year]	N	_	_	ETCSLLine=c211.144|ePSD2=mu[year]N
+a.144.2	2(gesz2)	_	_	_	_	_
+a.144.3	5(u)	171[171]	NU	_	_	ETCSLLine=c211.144|ETCSLType=cardinal
+a.144.4	1(disz)	_	_	_	_	_
+a.144.5	ib2-ak	ak[do]	V	_	_	ETCSLLine=c211.144|ePSD2=ak[do]V/t
+# sent_id=t211.p4.s6
+# sent_lines=145-147
+a.145.1	uri2{ki}	Urim[1]	SN	_	_	ETCSLLine=c211.145|Det={ki}|ePSD2=Urim[1]SN
+a.145.2	{gesz}tukul	tukul[weapon]	N	_	_	ETCSLLine=c211.145|Det={gesz}|ePSD2=tukul[weapon]N
+a.145.3	ba-an-sag3	sag[beat]	V	_	_	ETCSLLine=c211.145|ePSD2=sag[beat]V/t
+a.146.1	nam-lugal-bi	namlugal[kingship]	N	_	_	ETCSLLine=c211.146|ePSD2=namlugal[kingship]N
+a.147.1	a-wa-an{ki}-sze3	Awan[1]	SN	_	_	ETCSLLine=c211.147|ETCSLForm=a-wa-an{ki}-ce3|Det={ki}|ePSD2=Awan[1]SN
+a.147.2	ba-de6	de[carry]	V	_	_	ETCSLLine=c211.147|ePSD2=de[carry]V/t
+# sent_id=t211.p5.s1
+# sent_lines=148-150
+a.148.1	a-wa-an{ki}-na	Awan[1]	SN	_	_	ETCSLLine=c211.148|Det={ki}|ePSD2=Awan[1]SN
+a.149.1	...	_[_]	_	_	_	ETCSLLine=c211.149
+a.149.2	lugal-am3	lugal[king]	N	_	_	ETCSLLine=c211.149|ePSD2=lugal[king]N
+a.150.1	mu	mu[year]	N	_	_	ETCSLLine=c211.150|ePSD2=mu[year]N
+a.150.2	n	_[_]	_	_	_	ETCSLLine=c211.150
+a.150.3	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.150|ePSD2=ak[do]V/t
+a.151.1	...	_	_	_	_	_
+# sent_lines=152
+a.152.1	mu	mu[year]	N	_	_	ETCSLLine=c211.152|ePSD2=mu[year]N
+a.152.2	...	_[_]	_	_	_	ETCSLLine=c211.152
+a.152.3	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.152|ePSD2=ak[do]V/t
+# sent_id=t211.p5.s3
+# sent_lines=153-154
+a.153.1	ku-ul-...	ku-ul-x[Ku-ul-x]	RN	_	_	ETCSLLine=c211.153
+a.154.1	mu	mu[year]	N	_	_	ETCSLLine=c211.154|ePSD2=mu[year]N
+a.154.2	3(u)	36[36]	NU	_	_	ETCSLLine=c211.154|ETCSLType=cardinal
+a.154.3	6(disz)	_	_	_	_	_
+a.154.4	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.154|ePSD2=ak[do]V/t
+a.155.1	($blank	_	_	_	_	_
+a.155.2	space$)	_	_	_	_	_
+a.155.3	3(disz)	3[3]	NU	_	_	ETCSLLine=c211.155|ETCSLForm=3|ETCSLType=cardinal
+a.155.4	lugal	lugal[king]	N	_	_	ETCSLLine=c211.155|ePSD2=lugal[king]N
+a.156.1	mu-bi	mu[year]	N	_	_	ETCSLLine=c211.156|ePSD2=mu[year]N
+a.156.2	5(gesz2)	_	_	_	_	_
+a.156.3	5(u)	356[356]	NU	_	_	ETCSLLine=c211.156|ETCSLType=cardinal
+a.156.4	6(disz)	_	_	_	_	_
+a.156.5	ib2-ak	ak[do]	V	_	_	ETCSLLine=c211.156|ePSD2=ak[do]V/t
+# sent_id=t211.p5.s5
+# sent_lines=157-159
+a.157.1	a-wa-an{ki}	Awan[1]	SN	_	_	ETCSLLine=c211.157|Det={ki}|ePSD2=Awan[1]SN
+a.157.2	{gesz}tukul	tukul[weapon]	N	_	_	ETCSLLine=c211.157|Det={gesz}|ePSD2=tukul[weapon]N|Damaged={gesz}tukul
+a.157.3	ba-an-sag3	sag[beat]	V	_	_	ETCSLLine=c211.157|ePSD2=sag[beat]V/t|Damaged=ba,an
+a.158.1	nam-lugal-bi	namlugal[kingship]	N	_	_	ETCSLLine=c211.158|ePSD2=namlugal[kingship]N
+a.159.1	kisz{ki}-sze3	Kisz[1]	SN	_	_	ETCSLLine=c211.159|ETCSLForm=kic{ki}-ce3|Det={ki}|ePSD2=Kiš[1]SN
+a.159.2	ba-de6	de[carry]	V	_	_	ETCSLLine=c211.159|ePSD2=de[carry]V/t
+# sent_id=t211.p6.s1
+# sent_lines=160-162
+a.160.1	kisz{ki}	Kisz[1]	SN	_	_	ETCSLLine=c211.160|ETCSLForm=kic{ki}|Det={ki}|ePSD2=Kiš[1]SN
+a.160.2	su8-sud3-da	su8-sud3-da[Susuda]	RN	_	_	ETCSLLine=c211.160
+a.160.3	lu2	_	_	_	_	_
+a.160.4	azlag2	azlag[fuller]	N	_	_	ETCSLLine=c211.160|Det={lu2}|ePSD2=azlag[fuller]N
+a.161.1	lugal-am3	lugal[king]	N	_	_	ETCSLLine=c211.161|ePSD2=lugal[king]N
+a.162.1	mu	mu[year]	N	_	_	ETCSLLine=c211.162|ePSD2=mu[year]N
+a.162.2	3(gesz2)	_	_	_	_	_
+a.162.3	2(u)	201[201]	NU	_	_	ETCSLLine=c211.162|ETCSLType=cardinal
+a.162.4	1(disz)	_	_	_	_	_
+a.162.5	n	_[_]	_	_	_	ETCSLLine=c211.162
+a.162.6	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.162|ePSD2=ak[do]V/t
+# sent_id=t211.p6.s2
+# sent_lines=163
+a.163.1	da-da-sig	Dadasig[1]	RN	_	_	ETCSLLine=c211.163|ePSD2=Dadasig[1]RN
+a.163.2	mu	mu[year]	N	_	_	ETCSLLine=c211.163|ePSD2=mu[year]N
+a.163.3	1(gesz2)	_	_	_	_	_
+a.163.4	2(u)	81[81]	NU	_	_	ETCSLLine=c211.163|ETCSLType=cardinal
+a.163.5	1(disz)	_	_	_	_	_
+a.163.6	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.163|ePSD2=ak[do]V/t
+# sent_id=t211.p6.s3
+# sent_lines=164-165
+a.164.1	ma2-ma2-gal	Mamagal[1]	RN	_	_	ETCSLLine=c211.164|ePSD2=Mamagal[1]RN
+a.164.2	lu2	_	_	_	_	_
+a.164.3	ma2-lah4-e	malah[sailor]	N	_	_	ETCSLLine=c211.164|Det={lu2}|ePSD2=malah[sailor]N
+a.165.1	mu	mu[year]	N	_	_	ETCSLLine=c211.165|ePSD2=mu[year]N
+a.165.2	6(disz)	360[360]	NU	_	_	ETCSLLine=c211.165|ETCSLType=cardinal
+a.165.3	szu-szi	420[420]	NU	_	_	ETCSLLine=c211.165|ETCSLType=cardinal
+a.165.4	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.165|ePSD2=ak[do]V/t
+# sent_id=t211.p6.s4
+# sent_lines=166-168
+a.166.1	ka-al-bu-um	Kalbum[1]	RN	_	_	ETCSLLine=c211.166|ePSD2=Kalbum[1]RN
+a.167.1	dumu	dumu[child]	N	_	_	ETCSLLine=c211.167|ePSD2=dumu[child]N
+a.167.2	ma2-gal-gal-la-ke4	Magalgal[1]	RN	_	_	ETCSLLine=c211.167|ePSD2=Magalgal[1]RN|Damaged=la
+a.168.1	mu	mu[year]	N	_	_	ETCSLLine=c211.168|ePSD2=mu[year]N
+a.168.2	3(gesz2)	195[195]	NU	_	_	ETCSLLine=c211.168|ETCSLType=cardinal
+a.168.3	1(u)	132[132]	NU	_	_	ETCSLLine=c211.168|ETCSLType=cardinal
+a.168.4	5(disz)	_	_	_	_	_
+a.168.5	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.168|ePSD2=ak[do]V/t
+# sent_id=t211.p6.s5
+# sent_lines=169
+a.169.1	TUG2-e	TUG2-e[TUG-e]	RN	_	_	ETCSLLine=c211.169
+a.169.2	mu	mu[year]	N	_	_	ETCSLLine=c211.169|ePSD2=mu[year]N
+a.169.3	6(gesz2)	360[360]	NU	_	_	ETCSLLine=c211.169|ETCSLType=cardinal
+a.169.4	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.169|ePSD2=ak[do]V/t
+# sent_id=t211.p6.s6
+# sent_lines=170
+a.170.1	men-nun-na	men-nun-na[Men-nuna]	RN	_	_	ETCSLLine=c211.170
+a.170.2	mu	mu[year]	N	_	_	ETCSLLine=c211.170|ePSD2=mu[year]N
+a.170.3	3(gesz2)	180[180]	NU	_	_	ETCSLLine=c211.170|ETCSLType=cardinal
+a.170.4	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.170|ePSD2=ak[do]V/t
+# sent_id=t211.p6.s7
+# sent_lines=171-172
+a.171.1	i-bi-x-x	i-bi-X-X[I-bi-X-X]	RN	_	_	ETCSLLine=c211.171
+a.172.1	mu	mu[year]	N	_	_	ETCSLLine=c211.172|ePSD2=mu[year]N
+a.172.2	4(gesz2)	_	_	_	_	_
+a.172.3	5(u)	290[290]	NU	_	_	ETCSLLine=c211.172|ETCSLType=cardinal
+a.172.4	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.172|ePSD2=ak[do]V/t
+# sent_id=t211.p6.s8
+# sent_lines=173
+a.173.1	lugal-mu	Lugalgu[1]	RN	_	_	ETCSLLine=c211.173|ETCSLForm=lugal-ju10|ePSD2=Lugalŋu[1]RN
+a.173.2	mu	mu[year]	N	_	_	ETCSLLine=c211.173|ePSD2=mu[year]N
+a.173.3	6(gesz2)	420[420]	NU	_	_	ETCSLLine=c211.173|ETCSLType=cardinal
+a.173.4	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.173|ePSD2=ak[do]V/t
+a.174.1	($blank	_	_	_	_	_
+a.174.2	space$)	_	_	_	_	_
+a.174.3	8(disz)	8[8]	NU	_	_	ETCSLLine=c211.174|ETCSLForm=8|ETCSLType=cardinal
+a.174.4	lugal	lugal[king]	N	_	_	ETCSLLine=c211.174|ePSD2=lugal[king]N
+a.175.1	mu-bi	mu[year]	N	_	_	ETCSLLine=c211.175|ePSD2=mu[year]N
+a.175.2	5(gesz'u)	_	_	_	_	_
+a.175.3	3(gesz2)	3195[3195]	NU	_	_	ETCSLLine=c211.175|ETCSLType=cardinal
+a.175.4	1(u)	3792[3792]	NU	_	_	ETCSLLine=c211.175|ETCSLType=cardinal
+a.175.5	5(disz)	_	_	_	_	_
+a.175.6	ib2-ak	ak[do]	V	_	_	ETCSLLine=c211.175|ePSD2=ak[do]V/t
+a.176.1	kisz{ki}	Kisz[1]	SN	_	_	ETCSLLine=c211.176|ETCSLForm=kic{ki}|Det={ki}|ePSD2=Kiš[1]SN
+a.176.2	{gesz}tukul	tukul[weapon]	N	_	_	ETCSLLine=c211.176|Det={gesz}|ePSD2=tukul[weapon]N
+a.176.3	ba-an-sag3	sag[beat]	V	_	_	ETCSLLine=c211.176|ePSD2=sag[beat]V/t
+# sent_id=t211.p6.s10
+# sent_lines=177-178
+a.177.1	nam-lugal-bi	namlugal[kingship]	N	_	_	ETCSLLine=c211.177|ePSD2=namlugal[kingship]N
+a.178.1	ha-ma-zi2{ki}-sze3	Hamazi[1]	SN	_	_	ETCSLLine=c211.178|ETCSLForm=ha-ma-zi2{ki}-ce3|Det={ki}|ePSD2=Hamazi[1]SN
+a.178.2	ba-de6	de[carry]	V	_	_	ETCSLLine=c211.178|ePSD2=de[carry]V/t
+# sent_id=t211.p7.s1
+# sent_lines=179-181
+a.179.1	ha-ma-zi2{ki}-a	Hamazi[1]	SN	_	_	ETCSLLine=c211.179|Det={ki}|ePSD2=Hamazi[1]SN
+a.179.2	ha-da-ni-isz	Hadanisz[1]	RN	_	_	ETCSLLine=c211.179|ETCSLForm=ha-da-ni-ic|ePSD2=Hadaniš[1]RN
+a.180.1	lugal-am3	lugal[king]	N	_	_	ETCSLLine=c211.180|ePSD2=lugal[king]N
+a.181.1	mu	mu[year]	N	_	_	ETCSLLine=c211.181|ePSD2=mu[year]N
+a.181.2	6(disz)	6[6]	NU	_	_	ETCSLLine=c211.181|ETCSLForm=6|ETCSLType=cardinal
+a.181.3	szu-szi	60[60]	NU	_	_	ETCSLLine=c211.181|ETCSLForm=cu-ci|ETCSLType=cardinal
+a.181.4	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.181|ePSD2=ak[do]V/t
+a.182.1	($blank	_	_	_	_	_
+a.182.2	space$)	_	_	_	_	_
+a.182.3	1(disz)	1[1]	NU	_	_	ETCSLLine=c211.182|ETCSLForm=1|ETCSLType=cardinal
+a.182.4	lugal	lugal[king]	N	_	_	ETCSLLine=c211.182|ePSD2=lugal[king]N
+a.183.1	mu-bi	mu[year]	N	_	_	ETCSLLine=c211.183|ePSD2=mu[year]N
+a.183.2	6(disz)	6[6]	NU	_	_	ETCSLLine=c211.183|ETCSLForm=6|ETCSLType=cardinal
+a.183.3	szu-szi	60[60]	NU	_	_	ETCSLLine=c211.183|ETCSLForm=cu-ci|ETCSLType=cardinal
+a.183.4	ib2-ak	ak[do]	V	_	_	ETCSLLine=c211.183|ePSD2=ak[do]V/t
+# sent_id=t211.p7.s3
+# sent_lines=184-185
+a.184.1	ha-ma-zi2{ki}	Hamazi[1]	SN	_	_	ETCSLLine=c211.184|Det={ki}|ePSD2=Hamazi[1]SN
+a.184.2	{gesz}tukul	tukul[weapon]	N	_	_	ETCSLLine=c211.184|Det={gesz}|ePSD2=tukul[weapon]N
+a.184.3	ba-an-sag3	sag[beat]	V	_	_	ETCSLLine=c211.184|ePSD2=sag[beat]V/t
+a.185.1	nam-lugal-bi	namlugal[kingship]	N	_	_	ETCSLLine=c211.185|ePSD2=namlugal[kingship]N
+a.185.2	unu{ki}-sze3	Unug[1]	SN	_	_	ETCSLLine=c211.185|ETCSLForm=unug{ki}-ce3|Det={ki}|ePSD2=Unug[1]SN
+a.185.3	ba-de6	de[carry]	V	_	_	ETCSLLine=c211.185|ePSD2=de[carry]V/t
+# sent_id=t211.p8.s1
+# sent_lines=186-187
+a.186.1	unu{ki}-ga	Unug[1]	SN	_	_	ETCSLLine=c211.186|Det={ki}|ePSD2=Unug[1]SN|Damaged=unug{ki},ga
+a.186.2	en-szakkan2-sza4-an-na	en-szakkan2-sza4-an-na[En-szag-kusz-ana]	RN	_	_	ETCSLLine=c211.186|ETCSLForm=en-cakkan2-ca4-an-na|Damaged=en,szakkan2,sza4,an,na
+a.187.1	lugal-am3	lugal[king]	N	_	_	ETCSLLine=c211.187|ePSD2=lugal[king]N|Damaged=lugal,am3
+a.187.2	mu	mu[year]	N	_	_	ETCSLLine=c211.187|ePSD2=mu[year]N|Damaged=mu
+a.187.3	1(disz)	1[1]	NU	_	_	ETCSLLine=c211.187|ETCSLForm=1|Damaged=1(disz)|ETCSLType=cardinal
+a.187.4	szu-szi	60[60]	NU	_	_	ETCSLLine=c211.187|ETCSLForm=cu-ci|Damaged=szu,szi|ETCSLType=cardinal
+a.187.5	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.187|ePSD2=ak[do]V/t|Damaged=i3,ak
+# sent_id=t211.p8.s2
+# sent_lines=188
+a.188.1	nam-lugal-bi	Lugalure[1]	RN	_	_	ETCSLLine=c211.188|ePSD2=Lugalure[1]RN|Damaged=lugal,ur,e
+a.188.2	mu	Lugalkiniszedudu[1]	RN	_	_	ETCSLLine=c211.188|ETCSLForm=lugal-ki-ni-ce3-du7-du7|ePSD2=Lugalkinišedudu[1]RN|Damaged=lugal,ki
+a.188.3	2(disz)	2[2]	NU	_	_	ETCSLLine=c211.188|ETCSLForm=2|ETCSLType=cardinal
+a.188.4	szu-szi	60[60]	NU	_	_	ETCSLLine=c211.188|ETCSLForm=cu-ci|ETCSLType=cardinal
+a.188.5	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.188|ePSD2=ak[do]V/t|Damaged=ak
+# sent_id=t211.p8.s3
+# sent_lines=189
+a.189.1	($blank	Argandea[1]	RN	_	_	ETCSLLine=c211.189|ePSD2=Argandea[1]RN|Damaged=ar,ga,an,de2,a
+a.189.2	space$)	7[7]	NU	_	_	ETCSLLine=c211.189|ETCSLForm=7|Damaged=7(disz)|ETCSLType=cardinal
+a.189.3	mu	mu[year]	N	_	_	ETCSLLine=c211.189|ePSD2=mu[year]N|Damaged=mu
+a.189.4	8(disz)	_	_	_	_	_
+a.189.5	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.189|ePSD2=ak[do]V/t|Damaged=i3,ak
+a.190.1	($blank	_	_	_	_	_
+# sent_lines=190
+a.190.2	space$)	3[3]	NU	_	_	ETCSLLine=c211.190|ETCSLForm=3|Damaged=3(disz)|ETCSLType=cardinal
+a.190.3	n	187[187]	NU	_	_	ETCSLLine=c211.190|Damaged=187|ETCSLType=cardinal
+a.190.4	ib2-ak	ak[do]	V	_	_	ETCSLLine=c211.190|ePSD2=ak[do]V/t|Damaged=ib2,ak
+# sent_id=t211.p8.s5
+# sent_lines=191-192
+a.191.1	unu{ki}	Unug[1]	SN	_	_	ETCSLLine=c211.191|Det={ki}|ePSD2=Unug[1]SN|Damaged=unug{ki}
+a.191.2	{gesz}tukul	tukul[weapon]	N	_	_	ETCSLLine=c211.191|Det={gesz}|ePSD2=tukul[weapon]N|Damaged={gesz}tukul
+a.191.3	ba-sag3	sag[beat]	V	_	_	ETCSLLine=c211.191|ePSD2=sag[beat]V/t|Damaged=ba,sag3
+a.192.1	nam-lugal-bi	namlugal[kingship]	N	_	_	ETCSLLine=c211.192|ePSD2=namlugal[kingship]N|Damaged=nam
+a.192.2	uri2-sze3	Urim[1]	SN	_	_	ETCSLLine=c211.192|ETCSLForm=urim2-ce3|ePSD2=Urim[1]SN|Damaged=urim2
+a.192.3	ba-de6	de[carry]	V	_	_	ETCSLLine=c211.192|ePSD2=de[carry]V/t
+# sent_id=t211.p9.s1
+# sent_lines=193-195
+a.193.1	uri2-ma	Urim[1]	SN	_	_	ETCSLLine=c211.193|ePSD2=Urim[1]SN|Damaged=urim2
+a.193.2	na-an-ni	Nanni[1]	RN	_	_	ETCSLLine=c211.193|ePSD2=Nanni[1]RN
+a.194.1	lugal-am3	lugal[king]	N	_	_	ETCSLLine=c211.194|ePSD2=lugal[king]N
+a.195.1	mu	mu[year]	N	_	_	ETCSLLine=c211.195|ePSD2=mu[year]N
+a.195.2	n	_[_]	_	_	_	ETCSLLine=c211.195
+a.195.3	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.195|ePSD2=ak[do]V/t
+# sent_id=t211.p9.s2
+# sent_lines=196-197
+a.196.1	mes-ki-ag2-{d}nanna	Meszkiagnanna[1]	RN	_	_	ETCSLLine=c211.196|ETCSLForm=mec3-ki-aj2-{d}nanna|Det={d}|ePSD2=Meškiaŋnanna[1]RN|Damaged={d}nanna
+a.196.2	dumu	dumu[child]	N	_	_	ETCSLLine=c211.196|ePSD2=dumu[child]N
+a.196.3	na-an-ni-ke4	Nanni[1]	RN	_	_	ETCSLLine=c211.196|ePSD2=Nanni[1]RN
+a.197.1	mu	mu[year]	N	_	_	ETCSLLine=c211.197|ePSD2=mu[year]N
+a.197.2	n	48[48]	NU	_	_	ETCSLLine=c211.197|ETCSLType=cardinal
+a.197.3	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.197|ePSD2=ak[do]V/t
+# sent_id=t211.p9.s3
+# sent_lines=198-200
+a.198.1	...-ak	ak[do]	V	_	_	ETCSLLine=c211.198|ePSD2=ak[do]V/t
+a.199.1	...-x-ke4	_[_]	_	_	_	ETCSLLine=c211.199
+a.200.1	mu	mu[year]	N	_	_	ETCSLLine=c211.200|ePSD2=mu[year]N
+a.200.2	n	2[2]	NU	_	_	ETCSLLine=c211.200|ETCSLForm=2|ETCSLType=cardinal
+a.200.3	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.200|ePSD2=ak[do]V/t
+a.201.1	($blank	_	_	_	_	_
+a.201.2	space$)	_	_	_	_	_
+a.201.3	3(disz)	3[3]	NU	_	_	ETCSLLine=c211.201|ETCSLForm=3|ETCSLType=cardinal
+a.201.4	lugal	lugal[king]	N	_	_	ETCSLLine=c211.201|ePSD2=lugal[king]N
+a.202.1	mu-bi	mu[year]	N	_	_	ETCSLLine=c211.202|ePSD2=mu[year]N
+a.202.2	n	582[582]	NU	_	_	ETCSLLine=c211.202|ETCSLType=cardinal
+a.202.3	ib2-ak	ak[do]	V	_	_	ETCSLLine=c211.202|ePSD2=ak[do]V/t
+# sent_id=t211.p9.s5
+# sent_lines=A-B
+# sent_id=t211.p9.s6
+# sent_lines=203-204
+a.203.1	uri2{ki}	Urim[1]	SN	_	_	ETCSLLine=c211.203|Det={ki}|ePSD2=Urim[1]SN
+a.203.2	{gesz}tukul	tukul[weapon]	N	_	_	ETCSLLine=c211.203|Det={gesz}|ePSD2=tukul[weapon]N
+a.203.3	ba-sag3	sag[beat]	V	_	_	ETCSLLine=c211.203|ePSD2=sag[beat]V/t
+a.204.1	nam-lugal-bi	namlugal[kingship]	N	_	_	ETCSLLine=c211.204|ePSD2=namlugal[kingship]N|Damaged=bi
+a.204.2	adab{ki}-sze3	Adab[1]	SN	_	_	ETCSLLine=c211.204|ETCSLForm=adab{ki}-ce3|Det={ki}|ePSD2=Adab[1]SN|Damaged=adab{ki},sze3
+a.204.3	ba-de6	de[carry]	V	_	_	ETCSLLine=c211.204|ePSD2=de[carry]V/t|Damaged=ba,de6
+# sent_id=t211.p10.s1
+# sent_lines=205-206
+a.205.1	adab{ki}-ba	Adab[1]	SN	_	_	ETCSLLine=c211.205|Det={ki}|ePSD2=Adab[1]SN|Damaged=adab{ki}
+a.205.2	lugal-an-ne2-mu-un-du3	lugal-an-ne2-mu-un-du3[Lugal-Ane-mundu]	RN	_	_	ETCSLLine=c211.205
+a.206.1	lugal-am3	lugal[king]	N	_	_	ETCSLLine=c211.206|ePSD2=lugal[king]N
+a.206.2	mu	mu[year]	N	_	_	ETCSLLine=c211.206|ePSD2=mu[year]N
+a.206.3	n	90[90]	NU	_	_	ETCSLLine=c211.206|ETCSLType=cardinal
+a.206.4	ib2-ak	ak[do]	V	_	_	ETCSLLine=c211.206|ePSD2=ak[do]V/t
+a.207.1	($blank	_	_	_	_	_
+a.207.2	space$)	_	_	_	_	_
+a.207.3	1(disz)	1[1]	NU	_	_	ETCSLLine=c211.207|ETCSLForm=1|ETCSLType=cardinal
+a.207.4	lugal	lugal[king]	N	_	_	ETCSLLine=c211.207|ePSD2=lugal[king]N
+a.208.1	mu-bi	mu[year]	N	_	_	ETCSLLine=c211.208|ePSD2=mu[year]N
+a.208.2	1(gesz2)	_	_	_	_	_
+a.208.3	3(u)	90[90]	NU	_	_	ETCSLLine=c211.208|ETCSLType=cardinal
+a.208.4	ib2-ak	ak[do]	V	_	_	ETCSLLine=c211.208|ePSD2=ak[do]V/t
+# sent_id=t211.p10.s3
+# sent_lines=209-210
+a.209.1	adab{ki}	Adab[1]	SN	_	_	ETCSLLine=c211.209|Det={ki}|ePSD2=Adab[1]SN
+a.209.2	{gesz}tukul	tukul[weapon]	N	_	_	ETCSLLine=c211.209|Det={gesz}|ePSD2=tukul[weapon]N
+a.209.3	ba-an-sag3	sag[beat]	V	_	_	ETCSLLine=c211.209|ePSD2=sag[beat]V/t
+a.210.1	nam-lugal-bi	namlugal[kingship]	N	_	_	ETCSLLine=c211.210|ePSD2=namlugal[kingship]N
+a.210.2	ma-ri2{ki}-sze3	Mari[1]	SN	_	_	ETCSLLine=c211.210|ETCSLForm=ma-ri2{ki}-ce3|Det={ki}|ePSD2=Mari[1]SN
+a.210.3	ba-de6	de[carry]	V	_	_	ETCSLLine=c211.210|ePSD2=de[carry]V/t
+# sent_id=t211.p11.s1
+# sent_lines=211-212
+a.211.1	ma-ri2{ki}-a	Mari[1]	SN	_	_	ETCSLLine=c211.211|Det={ki}|ePSD2=Mari[1]SN
+a.211.2	AN-BU	AN.BU[AN.BU]	RN	_	_	ETCSLLine=c211.211
+a.212.1	lugal-am3	lugal[king]	N	_	_	ETCSLLine=c211.212|ePSD2=lugal[king]N
+a.212.2	mu	mu[year]	N	_	_	ETCSLLine=c211.212|ePSD2=mu[year]N
+a.212.3	3(u)	30[30]	NU	_	_	ETCSLLine=c211.212|ETCSLForm=30|ETCSLType=cardinal
+a.212.4	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.212|ePSD2=ak[do]V/t
+# sent_id=t211.p11.s2
+# sent_lines=213-214
+a.213.1	AN-BA	AN.BA[AN.BA]	RN	_	_	ETCSLLine=c211.213
+a.213.2	dumu	dumu[child]	N	_	_	ETCSLLine=c211.213|ePSD2=dumu[child]N
+a.213.3	AN-BU-ke4	AN.BU[AN.BU]	RN	_	_	ETCSLLine=c211.213
+a.214.1	mu	mu[year]	N	_	_	ETCSLLine=c211.214|ePSD2=mu[year]N
+a.214.2	n	17[17]	NU	_	_	ETCSLLine=c211.214|ETCSLType=cardinal
+a.214.3	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.214|ePSD2=ak[do]V/t
+# sent_id=t211.p11.s3
+# sent_lines=215-216
+a.215.1	ba-zi	Bazi[1]	RN	_	_	ETCSLLine=c211.215|ePSD2=Bazi[1]RN
+a.215.2	lu2	_	_	_	_	_
+a.215.3	aszgab	aszgab[leatherworker]	N	_	_	ETCSLLine=c211.215|ETCSLForm={lu2}acgab|Det={lu2}|ePSD2=ašgab[leatherworker]N
+a.215.4	mu	mu[year]	N	_	_	ETCSLLine=c211.215|ePSD2=mu[year]N
+a.215.5	3(u)	30[30]	NU	_	_	ETCSLLine=c211.215|ETCSLForm=30|ETCSLType=cardinal
+a.215.6	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.215|ePSD2=ak[do]V/t
+a.216.1	zi-zi	Zizi[1]	RN	_	_	ETCSLLine=c211.216|ePSD2=Zizi[1]RN
+a.216.2	lu2	_	_	_	_	_
+a.216.3	azlag2	azlag[fuller]	N	_	_	ETCSLLine=c211.216|Det={lu2}|ePSD2=azlag[fuller]N
+a.216.4	mu	mu[year]	N	_	_	ETCSLLine=c211.216|ePSD2=mu[year]N
+a.216.5	2(u)	20[20]	NU	_	_	ETCSLLine=c211.216|ETCSLType=cardinal
+a.216.6	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.216|ePSD2=ak[do]V/t
+# sent_id=t211.p11.s4
+# sent_lines=217
+a.217.1	li-im-er	Limer[1]	RN	_	_	ETCSLLine=c211.217|ePSD2=Limer[1]RN
+a.217.2	gudu4	gudug[priest]	N	_	_	ETCSLLine=c211.217|ePSD2=gudug[priest]N
+a.217.3	mu	mu[year]	N	_	_	ETCSLLine=c211.217|ePSD2=mu[year]N
+a.217.4	3(u)	30[30]	NU	_	_	ETCSLLine=c211.217|ETCSLForm=30|ETCSLType=cardinal
+a.217.5	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.217|ePSD2=ak[do]V/t
+# sent_id=t211.p11.s5
+# sent_lines=218
+a.218.1	lugal-i-ter	Szarrumiter[1]	RN	_	_	ETCSLLine=c211.218|ETCSLForm=carrum-i-ter|ePSD2=Šarrumiter[1]RN
+a.218.2	mu	mu[year]	N	_	_	ETCSLLine=c211.218|ePSD2=mu[year]N
+a.218.3	9(disz@v)	9[9]	NU	_	_	ETCSLLine=c211.218|ETCSLForm=9|ETCSLType=cardinal
+a.218.4	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.218|ePSD2=ak[do]V/t
+a.219.1	($blank	_	_	_	_	_
+a.219.2	space$)	_	_	_	_	_
+a.219.3	6(disz)	6[6]	NU	_	_	ETCSLLine=c211.219|ETCSLForm=6|ETCSLType=cardinal
+a.219.4	lugal	lugal[king]	N	_	_	ETCSLLine=c211.219|ePSD2=lugal[king]N
+a.220.1	mu-bi	mu[year]	N	_	_	ETCSLLine=c211.220|ePSD2=mu[year]N
+a.220.2	2(gesz2)	136[136]	NU	_	_	ETCSLLine=c211.220|ETCSLType=cardinal
+a.220.3	1(u)	184[184]	NU	_	_	ETCSLLine=c211.220|ETCSLType=cardinal
+a.220.4	6(disz)	_	_	_	_	_
+a.220.5	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.220|ePSD2=ak[do]V/t
+# sent_id=t211.p11.s7
+# sent_lines=221
+a.221.1	ma-ri2{ki}	Mari[1]	SN	_	_	ETCSLLine=c211.221|Det={ki}|ePSD2=Mari[1]SN|Damaged=ma
+a.221.2	{gesz}tukul	tukul[weapon]	N	_	_	ETCSLLine=c211.221|Det={gesz}|ePSD2=tukul[weapon]N
+a.221.3	ba-an-sag3	sag[beat]	V	_	_	ETCSLLine=c211.221|ePSD2=sag[beat]V/t
+# sent_id=t211.p11.s8
+# sent_lines=222-223
+a.222.1	nam-lugal-bi	namlugal[kingship]	N	_	_	ETCSLLine=c211.222|ePSD2=namlugal[kingship]N
+a.223.1	kisz{ki}-sze3	Kisz[1]	SN	_	_	ETCSLLine=c211.223|ETCSLForm=kic{ki}-ce3|Det={ki}|ePSD2=Kiš[1]SN
+a.223.2	ba-de6	de[carry]	V	_	_	ETCSLLine=c211.223|ePSD2=de[carry]V/t
+# sent_id=t211.p12.s1
+# sent_lines=224-227
+a.224.1	kisz{ki}-a	Kisz[1]	SN	_	_	ETCSLLine=c211.224|ETCSLForm=kic{ki}-a|Det={ki}|ePSD2=Kiš[1]SN
+a.224.2	ku3-{d}ba-ba6	Kugbau[1]	RN	_	_	ETCSLLine=c211.224|ETCSLForm=kug-{d}ba-u2|Det={d}|ePSD2=Kugbau[1]RN
+a.225.1	{munus}lu2-kurun-na	lu2-kurun-na[female_innkeeper]	N	_	_	ETCSLLine=c211.225|Det={munus}
+a.226.1	suhusz	suhusz[foundation]	N	_	_	ETCSLLine=c211.226|ETCSLForm=suhuc|ePSD2=suhuš[foundation]N
+a.226.2	kisz{ki}	Kisz[1]	SN	_	_	ETCSLLine=c211.226|ETCSLForm=kic{ki}|Det={ki}|ePSD2=Kiš[1]SN
+a.226.3	mu-un-ge-na	gin[firm]	V	_	_	ETCSLLine=c211.226|ETCSLForm=mu-un-gen6-na|ePSD2=gin[firm]V/i
+a.227.1	lugal-am3	lugal[king]	N	_	_	ETCSLLine=c211.227|ePSD2=lugal[king]N
+a.227.2	mu	mu[year]	N	_	_	ETCSLLine=c211.227|ePSD2=mu[year]N
+a.227.3	1(gesz2)	_	_	_	_	_
+a.227.4	4(u)	100[100]	NU	_	_	ETCSLLine=c211.227|ETCSLType=cardinal
+a.227.5	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.227|ePSD2=ak[do]V/t
+a.228.1	($blank	_	_	_	_	_
+a.228.2	space$)	_	_	_	_	_
+a.228.3	1(disz)	1[1]	NU	_	_	ETCSLLine=c211.228|ETCSLForm=1|ETCSLType=cardinal
+a.228.4	lugal	lugal[king]	N	_	_	ETCSLLine=c211.228|ePSD2=lugal[king]N
+a.229.1	mu-bi	mu[year]	N	_	_	ETCSLLine=c211.229|ePSD2=mu[year]N
+a.229.2	1(gesz2)	_	_	_	_	_
+a.229.3	4(u)	100[100]	NU	_	_	ETCSLLine=c211.229|ETCSLType=cardinal
+a.229.4	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.229|ePSD2=ak[do]V/t
+# sent_id=t211.p12.s3
+# sent_lines=230-231
+a.230.1	kisz{ki}	Kisz[1]	SN	_	_	ETCSLLine=c211.230|ETCSLForm=kic{ki}|Det={ki}|ePSD2=Kiš[1]SN
+a.230.2	{gesz}tukul	tukul[weapon]	N	_	_	ETCSLLine=c211.230|Det={gesz}|ePSD2=tukul[weapon]N
+a.230.3	ba-an-sag3	sag[beat]	V	_	_	ETCSLLine=c211.230|ePSD2=sag[beat]V/t
+a.231.1	nam-lugal-bi	namlugal[kingship]	N	_	_	ETCSLLine=c211.231|ePSD2=namlugal[kingship]N
+a.231.2	akszak{ki}-sze3	Akszak[1]	SN	_	_	ETCSLLine=c211.231|ETCSLForm=akcak{ki}-ce3|Det={ki}|ePSD2=Akšak[1]SN
+a.231.3	ba-de6	de[carry]	V	_	_	ETCSLLine=c211.231|ePSD2=de[carry]V/t
+# sent_id=t211.p13.s1
+# sent_lines=232-233
+a.232.1	akszak{ki}-sze3	Akszak[1]	SN	_	_	ETCSLLine=c211.232|ETCSLForm=akcak{ki}-a|Det={ki}|ePSD2=Akšak[1]SN
+a.232.2	un-zi	Unzi[1]	RN	_	_	ETCSLLine=c211.232|ePSD2=Unzi[1]RN
+a.233.1	lugal-am3	lugal[king]	N	_	_	ETCSLLine=c211.233|ePSD2=lugal[king]N
+a.233.2	mu	mu[year]	N	_	_	ETCSLLine=c211.233|ePSD2=mu[year]N
+a.233.3	3(u)	30[30]	NU	_	_	ETCSLLine=c211.233|ETCSLForm=30|ETCSLType=cardinal
+a.233.4	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.233|ePSD2=ak[do]V/t
+# sent_id=t211.p13.s2
+# sent_lines=234
+a.234.1	un-da-lu-lu	Undalulu[1]	RN	_	_	ETCSLLine=c211.234|ePSD2=Undalulu[1]RN
+a.234.2	mu	mu[year]	N	_	_	ETCSLLine=c211.234|ePSD2=mu[year]N
+a.234.3	6(disz)	6[6]	NU	_	_	ETCSLLine=c211.234|ETCSLForm=6|ETCSLType=cardinal
+a.234.4	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.234|ePSD2=ak[do]V/t
+# sent_id=t211.p13.s3
+# sent_lines=235
+a.235.1	ur-ur	Urur[1]	RN	_	_	ETCSLLine=c211.235|ePSD2=Urur[1]RN
+a.235.2	mu	mu[year]	N	_	_	ETCSLLine=c211.235|ePSD2=mu[year]N
+a.235.3	6(disz)	6[6]	NU	_	_	ETCSLLine=c211.235|ETCSLForm=6|ETCSLType=cardinal
+a.235.4	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.235|ePSD2=ak[do]V/t
+# sent_id=t211.p13.s4
+# sent_lines=236
+a.236.1	puzur4-{d}nerah	Puzurnirah[1]	RN	_	_	ETCSLLine=c211.236|Det={d}|ePSD2=Puzurnirah[1]RN
+a.236.2	mu	mu[year]	N	_	_	ETCSLLine=c211.236|ePSD2=mu[year]N
+a.236.3	n	20[20]	NU	_	_	ETCSLLine=c211.236|ETCSLType=cardinal
+a.236.4	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.236|ePSD2=ak[do]V/t
+# sent_id=t211.p13.s5
+# sent_lines=237
+a.237.1	i-szu-il	Iszuil[1]	RN	_	_	ETCSLLine=c211.237|ETCSLForm=i-cu-il|ePSD2=Išuil[1]RN
+a.237.2	mu	mu[year]	N	_	_	ETCSLLine=c211.237|ePSD2=mu[year]N
+a.237.3	n	24[24]	NU	_	_	ETCSLLine=c211.237|ETCSLType=cardinal
+a.237.4	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.237|ePSD2=ak[do]V/t
+# sent_id=t211.p13.s6
+# sent_lines=238
+a.238.1	szu-{d}suen	Szusuen[1]	RN	_	_	ETCSLLine=c211.238|ETCSLForm=cu-{d}suen|Det={d}|ePSD2=Šusuen[1]RN
+a.238.2	dumu	dumu[child]	N	_	_	ETCSLLine=c211.238|ePSD2=dumu[child]N
+a.238.3	i-szu-il-la-ke4	Iszuil[1]	RN	_	_	ETCSLLine=c211.238|ETCSLForm=i-cu-il-la-ke4|ePSD2=Išuil[1]RN
+a.238.4	mu	mu[year]	N	_	_	ETCSLLine=c211.238|ePSD2=mu[year]N
+a.238.5	n	24[24]	NU	_	_	ETCSLLine=c211.238|ETCSLType=cardinal
+a.238.6	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.238|ePSD2=ak[do]V/t
+a.239.1	($blank	_	_	_	_	_
+# sent_lines=239-240
+a.239.2	space$)	6[6]	NU	_	_	ETCSLLine=c211.239|ETCSLForm=6|ETCSLType=cardinal
+a.239.3	n	5[5]	NU	_	_	ETCSLLine=c211.239|ETCSLForm=5|ETCSLType=cardinal
+a.239.4	lugal	lugal[king]	N	_	_	ETCSLLine=c211.239|ePSD2=lugal[king]N
+a.240.1	mu-bi	mu[year]	N	_	_	ETCSLLine=c211.240|ePSD2=mu[year]N
+a.240.2	n	99[99]	NU	_	_	ETCSLLine=c211.240|ETCSLType=cardinal
+a.240.3	ib2-ak	ak[do]	V	_	_	ETCSLLine=c211.240|ePSD2=ak[do]V/t
+# sent_id=t211.p13.s8
+# sent_lines=241-243
+a.241.1	akszak{ki}	Akszak[1]	SN	_	_	ETCSLLine=c211.241|ETCSLForm=akcak{ki}|Det={ki}|ePSD2=Akšak[1]SN
+a.241.2	{gesz}tukul	tukul[weapon]	N	_	_	ETCSLLine=c211.241|Det={gesz}|ePSD2=tukul[weapon]N
+a.241.3	ba-sag3	sag[beat]	V	_	_	ETCSLLine=c211.241|ePSD2=sag[beat]V/t
+a.242.1	nam-lugal-bi	namlugal[kingship]	N	_	_	ETCSLLine=c211.242|ePSD2=namlugal[kingship]N
+a.243.1	kisz{ki}-sze3	Kisz[1]	SN	_	_	ETCSLLine=c211.243|ETCSLForm=kic{ki}-ce3|Det={ki}|ePSD2=Kiš[1]SN
+a.243.2	ba-de6	de[carry]	V	_	_	ETCSLLine=c211.243|ePSD2=de[carry]V/t
+# sent_id=t211.p14.s1
+# sent_lines=244-246
+a.244.1	kisz{ki}	Kisz[1]	SN	_	_	ETCSLLine=c211.244|ETCSLForm=kic{ki}-a|Det={ki}|ePSD2=Kiš[1]SN
+a.244.2	puzur4-{d}suen	Puzursuen[1]	RN	_	_	ETCSLLine=c211.244|Det={d}|ePSD2=Puzursuen[1]RN
+a.245.1	dumu	dumu[child]	N	_	_	ETCSLLine=c211.245|ePSD2=dumu[child]N
+a.245.2	ku3-{d}ba-ba6-ke4	Kugbau[1]	RN	_	_	ETCSLLine=c211.245|ETCSLForm=kug-{d}ba-u2-ke4|Det={d}|ePSD2=Kugbau[1]RN
+a.246.1	lugal-am3	lugal[king]	N	_	_	ETCSLLine=c211.246|ePSD2=lugal[king]N
+a.246.2	mu	mu[year]	N	_	_	ETCSLLine=c211.246|ePSD2=mu[year]N
+a.246.3	2(u)	25[25]	NU	_	_	ETCSLLine=c211.246|ETCSLType=cardinal
+a.246.4	5(disz)	_	_	_	_	_
+a.246.5	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.246|ePSD2=ak[do]V/t
+# sent_id=t211.p14.s2
+# sent_lines=247
+a.247.1	ur-{d}za-ba4-ba4	Urzababa[1]	RN	_	_	ETCSLLine=c211.247|Det={d}|ePSD2=Urzababa[1]RN
+# sent_id=t211.p14.s3
+# sent_lines=248-249
+a.248.1	dumu	dumu[child]	N	_	_	ETCSLLine=c211.248|ePSD2=dumu[child]N
+a.248.2	puzur4-{d}suen-ke4	Puzursuen[1]	RN	_	_	ETCSLLine=c211.248|Det={d}|ePSD2=Puzursuen[1]RN|Damaged=na
+a.249.1	mu	mu[year]	N	_	_	ETCSLLine=c211.249|ePSD2=mu[year]N
+a.249.2	6(gesz2)	6[6]	NU	_	_	ETCSLLine=c211.249|ETCSLForm=6|ETCSLType=cardinal
+a.249.3	4(u)	4[4]	NU	_	_	ETCSLLine=c211.249|ETCSLForm=4|ETCSLType=cardinal
+a.249.4	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.249|ePSD2=ak[do]V/t
+# sent_id=t211.p14.s4
+# sent_lines=249A-250
+a.250.1	zi-mu-dar-ra	131[131]	NU	_	_	ETCSLLine=c211.249A|ETCSLType=cardinal
+a.250.2	mu	mu[year]	N	_	_	ETCSLLine=c211.249A|ePSD2=mu[year]N
+a.250.3	3(u)	30[30]	NU	_	_	ETCSLLine=c211.250|ETCSLForm=30|ETCSLType=cardinal
+a.250.4	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.250|ePSD2=ak[do]V/t
+# sent_id=t211.p14.s5
+# sent_lines=251
+a.251.1	u2-s,i-wa-tar	u2-s,i2-wa-tar2[Us,i-watar]	RN	_	_	ETCSLLine=c211.251
+a.251.2	mu	mu[year]	N	_	_	ETCSLLine=c211.251|ePSD2=mu[year]N
+a.251.3	7(disz)	7[7]	NU	_	_	ETCSLLine=c211.251|ETCSLForm=7|ETCSLType=cardinal
+a.251.4	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.251|ePSD2=ak[do]V/t
+# sent_id=t211.p14.s6
+# sent_lines=252
+a.252.1	esz18-dar-mu-ti	Esztarmuti[1]	RN	_	_	ETCSLLine=c211.252|ETCSLForm=ec4-tar2-mu-ti|ePSD2=Eštarmuti[1]RN
+a.252.2	mu	mu[year]	N	_	_	ETCSLLine=c211.252|ePSD2=mu[year]N
+a.252.3	1(u)	11[11]	NU	_	_	ETCSLLine=c211.252|ETCSLType=cardinal
+a.252.4	1(disz)	17[17]	NU	_	_	ETCSLLine=c211.252|ETCSLType=cardinal
+a.252.5	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.252|ePSD2=ak[do]V/t
+# sent_id=t211.p14.s7
+# sent_lines=253
+a.253.1	isz-me-{d}utu	Iszmeszamasz[1]	RN	_	_	ETCSLLine=c211.253|ETCSLForm=ic-me-{d}camac|Det={d}|ePSD2=Išmešamaš[1]RN
+a.253.2	mu	mu[year]	N	_	_	ETCSLLine=c211.253|ePSD2=mu[year]N
+a.253.3	1(u)	11[11]	NU	_	_	ETCSLLine=c211.253|ETCSLType=cardinal
+a.253.4	1(disz)	_	_	_	_	_
+a.253.5	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.253|ePSD2=ak[do]V/t
+# sent_id=t211.p14.s8
+# sent_lines=253A-253B
+# sent_id=t211.p14.s9
+# sent_lines=254
+a.254.1	na-an-ni-ia	Nanniya[1]	RN	_	_	ETCSLLine=c211.254|ePSD2=Nanniya[1]RN
+a.254.2	zadim	zadim[stone-cutter]	N	_	_	ETCSLLine=c211.254|ePSD2=zadim[stone-cutter]N
+a.254.3	mu	mu[year]	N	_	_	ETCSLLine=c211.254|ePSD2=mu[year]N
+a.254.4	7(disz)	7[7]	NU	_	_	ETCSLLine=c211.254|ETCSLForm=7|ETCSLType=cardinal
+a.254.5	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.254|ePSD2=ak[do]V/t
+a.255.1	($blank	_	_	_	_	_
+a.255.2	space$)	_	_	_	_	_
+a.255.3	7(disz)	7[7]	NU	_	_	ETCSLLine=c211.255|ETCSLForm=7|ETCSLType=cardinal
+a.255.4	lugal	lugal[king]	N	_	_	ETCSLLine=c211.255|ePSD2=lugal[king]N
+a.256.1	mu-bi	mu[year]	N	_	_	ETCSLLine=c211.256|ePSD2=mu[year]N
+a.256.2	8(gesz2)	491[491]	NU	_	_	ETCSLLine=c211.256|ETCSLType=cardinal
+a.256.3	1(u)	485[485]	NU	_	_	ETCSLLine=c211.256|ETCSLType=cardinal
+a.256.4	1(disz)	586[586]	NU	_	_	ETCSLLine=c211.256|ETCSLType=cardinal
+a.256.5	ib2-ak	ak[do]	V	_	_	ETCSLLine=c211.256|ePSD2=ak[do]V/t
+# sent_id=t211.p14.s11
+# sent_lines=257-258
+a.257.1	kisz{ki}	Kisz[1]	SN	_	_	ETCSLLine=c211.257|ETCSLForm=kic{ki}|Det={ki}|ePSD2=Kiš[1]SN
+a.257.2	{gesz}tukul	tukul[weapon]	N	_	_	ETCSLLine=c211.257|Det={gesz}|ePSD2=tukul[weapon]N
+a.257.3	ba-an-sag3	sag[beat]	V	_	_	ETCSLLine=c211.257|ePSD2=sag[beat]V/t
+a.258.1	nam-lugal-bi	namlugal[kingship]	N	_	_	ETCSLLine=c211.258|ePSD2=namlugal[kingship]N|Damaged=nam,lugal,bi
+a.258.2	unu{ki}-sze3	Unug[1]	SN	_	_	ETCSLLine=c211.258|ETCSLForm=unug{ki}-ce3|Det={ki}|ePSD2=Unug[1]SN|Damaged=unug{ki},sze3
+a.258.3	ba-de6	de[carry]	V	_	_	ETCSLLine=c211.258|ePSD2=de[carry]V/t|Damaged=ba,de6
+# sent_id=t211.p15.s1
+# sent_lines=259-260
+a.259.1	unu{ki}-ga	Unug[1]	SN	_	_	ETCSLLine=c211.259|Det={ki}|ePSD2=Unug[1]SN
+a.259.2	lugal-za3-ge-si	Lugalzagesi[1]	RN	_	_	ETCSLLine=c211.259|ETCSLForm=lugal-zag-ge-si|ePSD2=Lugalzagesi[1]RN
+a.260.1	lugal-am3	lugal[king]	N	_	_	ETCSLLine=c211.260|ePSD2=lugal[king]N
+a.260.2	mu	mu[year]	N	_	_	ETCSLLine=c211.260|ePSD2=mu[year]N
+a.260.3	2(u)	25[25]	NU	_	_	ETCSLLine=c211.260|ETCSLType=cardinal
+a.260.4	5(disz)	34[34]	NU	_	_	ETCSLLine=c211.260|ETCSLType=cardinal
+a.260.5	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.260|ePSD2=ak[do]V/t
+a.261.1	($blank	_	_	_	_	_
+a.261.2	space$)	_	_	_	_	_
+a.261.3	1(disz)	1[1]	NU	_	_	ETCSLLine=c211.261|ETCSLForm=1|ETCSLType=cardinal
+a.261.4	lugal	lugal[king]	N	_	_	ETCSLLine=c211.261|ePSD2=lugal[king]N
+a.262.1	mu-bi	mu[year]	N	_	_	ETCSLLine=c211.262|ePSD2=mu[year]N
+a.262.2	2(u)	25[25]	NU	_	_	ETCSLLine=c211.262|ETCSLType=cardinal
+a.262.3	5(disz)	34[34]	NU	_	_	ETCSLLine=c211.262|ETCSLType=cardinal
+a.262.4	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.262|ePSD2=ak[do]V/t
+# sent_id=t211.p15.s3
+# sent_lines=263-265
+a.263.1	unu{ki}	Unug[1]	SN	_	_	ETCSLLine=c211.263|Det={ki}|ePSD2=Unug[1]SN
+a.263.2	{gesz}tukul	tukul[weapon]	N	_	_	ETCSLLine=c211.263|Det={gesz}|ePSD2=tukul[weapon]N
+a.263.3	ba-an-sag3	sag[beat]	V	_	_	ETCSLLine=c211.263|ePSD2=sag[beat]V/t
+a.264.1	nam-lugal-bi	namlugal[kingship]	N	_	_	ETCSLLine=c211.264|ePSD2=namlugal[kingship]N
+a.265.1	a-ga-de3{ki}-sze3	Agade[1]	SN	_	_	ETCSLLine=c211.265|ETCSLForm=a-ga-de3{ki}-ce3|Det={ki}|ePSD2=Agade[1]SN
+a.265.2	ba-de6	de[carry]	V	_	_	ETCSLLine=c211.265|ePSD2=de[carry]V/t
+# sent_id=t211.p16.s1
+# sent_lines=266-271
+a.266.1	a-ga-de3	Agade[1]	SN	_	_	ETCSLLine=c211.266|Det={ki}|ePSD2=Agade[1]SN
+a.266.2	szar-ru-ki-in	szar-ru-um-ki-in[Sargon]	RN	_	_	ETCSLLine=c211.266|ETCSLForm=car-ru-ki-in
+a.267.1	ab-ba-ni	abba[father]	N	_	_	ETCSLLine=c211.267|ePSD2=abba[father]N
+a.267.2	nu-{gesz}kiri6	nukirik[gardener]	N	_	_	ETCSLLine=c211.267|ePSD2=nukirik[gardener]N
+a.268.1	sagi	sagida[notation]	N	_	_	ETCSLLine=c211.268|ePSD2=sagida[notation]N
+a.268.2	ur-{d}za-ba4-ba4	Urzababa[1]	RN	_	_	ETCSLLine=c211.268|Det={d}|ePSD2=Urzababa[1]RN
+a.269.1	lugal	lugal[king]	N	_	_	ETCSLLine=c211.269|ePSD2=lugal[king]N
+a.269.2	a-ga-de3{ki}	Agade[1]	SN	_	_	ETCSLLine=c211.269|Det={ki}|ePSD2=Agade[1]SN
+a.269.3	lu2	lu[person]	N	_	_	ETCSLLine=c211.269|ePSD2=lu[person]N
+a.269.4	a-ga-de3{ki}	Agade[1]	SN	_	_	ETCSLLine=c211.269|Det={ki}|ePSD2=Agade[1]SN
+a.270.1	mu-un-du3-a	du[build]	V	_	_	ETCSLLine=c211.270|ePSD2=du[build]V/t
+a.271.1	lugal-am3	lugal[king]	N	_	_	ETCSLLine=c211.271|ePSD2=lugal[king]N
+a.271.2	mu	mu[year]	N	_	_	ETCSLLine=c211.271|ePSD2=mu[year]N
+a.271.3	5(u)	56[56]	NU	_	_	ETCSLLine=c211.271|ETCSLType=cardinal
+a.271.4	6(disz)	55[55]	NU	_	_	ETCSLLine=c211.271|ETCSLType=cardinal
+a.271.5	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.271|ePSD2=ak[do]V/t
+# sent_id=t211.p16.s2
+# sent_lines=272-273
+a.272.1	ri2-mu-usz	Rimusz[1]	RN	_	_	ETCSLLine=c211.272|ETCSLForm=ri2-mu-uc|ePSD2=Rimuš[1]RN
+a.272.2	dumu	dumu[child]	N	_	_	ETCSLLine=c211.272|ePSD2=dumu[child]N
+a.272.3	szar-ru-ki-in	szar-ru-um-ki-in[Sargon]	RN	_	_	ETCSLLine=c211.272|ETCSLForm=car-ru-ki-in
+a.273.1	mu	mu[year]	N	_	_	ETCSLLine=c211.273|ePSD2=mu[year]N
+a.273.2	9(disz@v)	9[9]	NU	_	_	ETCSLLine=c211.273|ETCSLForm=9|ETCSLType=cardinal
+a.273.3	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.273|ePSD2=ak[do]V/t
+# sent_id=t211.p16.s3
+# sent_lines=274-277
+a.274.1	ma-ni-isz-ti-isz-szu	Manisztiszszu[1]	RN	_	_	ETCSLLine=c211.274|ETCSLForm=ma-ni-ic-ti-ic-cu|ePSD2=Maništiššu[1]RN
+a.275.1	szesz-gal	szeszgal[relation]	N	_	_	ETCSLLine=c211.275|ETCSLForm=cec-gal|ePSD2=šešgal[relation]N
+a.275.2	ri2-mu-usz	Rimusz[1]	RN	_	_	ETCSLLine=c211.275|ETCSLForm=ri2-mu-uc|ePSD2=Rimuš[1]RN
+a.276.1	dumu	dumu[child]	N	_	_	ETCSLLine=c211.276|ePSD2=dumu[child]N
+a.276.2	szar-ru-ki-in	szar-ru-um-ki-in[Sargon]	RN	_	_	ETCSLLine=c211.276|ETCSLForm=car-ru-ki-in
+a.277.1	mu	mu[year]	N	_	_	ETCSLLine=c211.277|ePSD2=mu[year]N
+a.277.2	1(u)	15[15]	NU	_	_	ETCSLLine=c211.277|ETCSLType=cardinal
+a.277.3	5(disz)	7[7]	NU	_	_	ETCSLLine=c211.277|ETCSLForm=7|ETCSLType=cardinal
+a.277.4	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.277|ePSD2=ak[do]V/t
+# sent_id=t211.p16.s4
+# sent_lines=278
+a.278.1	na-ra-am-{d}suen	Naramsuen[1]	RN	_	_	ETCSLLine=c211.278|Det={d}|ePSD2=Naramsuen[1]RN|Damaged={d}suen
+# sent_id=t211.p16.s5
+# sent_lines=279-280
+a.279.1	dumu	dumu[child]	N	_	_	ETCSLLine=c211.279|ePSD2=dumu[child]N
+a.279.2	ma-ni-isz-ti-isz-szu	Manisztiszszu[1]	RN	_	_	ETCSLLine=c211.279|ETCSLForm=ma-ni-ic-ti-ic-cu|ePSD2=Maništiššu[1]RN
+a.280.1	mu	mu[year]	N	_	_	ETCSLLine=c211.280|ePSD2=mu[year]N
+a.280.2	5(u)	56[56]	NU	_	_	ETCSLLine=c211.280|ETCSLType=cardinal
+a.280.3	6(disz)	_	_	_	_	_
+a.280.4	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.280|ePSD2=ak[do]V/t
+# sent_id=t211.p16.s6
+# sent_lines=281
+a.281.1	szar-ka3-li2-szar-ri2	Szarkaliszarri[1]	RN	_	_	ETCSLLine=c211.281|ETCSLForm=car-ka3-li2-car-ri2|ePSD2=Šarkališarri[1]RN
+# sent_id=t211.p16.s7
+# sent_lines=282-283
+a.282.1	dumu	dumu[child]	N	_	_	ETCSLLine=c211.282|ePSD2=dumu[child]N
+a.282.2	na-ra-am-{d}suen	Naramsuen[1]	RN	_	_	ETCSLLine=c211.282|Det={d}|ePSD2=Naramsuen[1]RN
+a.283.1	mu	mu[year]	N	_	_	ETCSLLine=c211.283|ePSD2=mu[year]N
+a.283.2	n	25[25]	NU	_	_	ETCSLLine=c211.283|ETCSLType=cardinal
+a.283.3	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.283|ePSD2=ak[do]V/t
+# sent_id=t211.p16.s8
+# sent_lines=283A
+# sent_id=t211.p16.s9
+# sent_lines=283B
+# sent_id=t211.p16.s10
+# sent_lines=284-286
+a.284.1	a-ba-am3	aba[who]	PD	_	_	ETCSLLine=c211.284|ePSD2=aba[who?]QP|Damaged=am3|ETCSLType=interrogative
+a.284.2	lugal	lugal[king]	N	_	_	ETCSLLine=c211.284|ePSD2=lugal[king]N|Damaged=lugal
+a.284.3	a-ba-am3	aba[who]	PD	_	_	ETCSLLine=c211.284|ePSD2=aba[who?]QP|Damaged=a,ba,am3|ETCSLType=interrogative
+a.284.4	nu-lugal	lugal[king]	N	_	_	ETCSLLine=c211.284|ePSD2=lugal[king]N|Damaged=lugal
+a.285.1	ir-gi4-gi4	Irgigi[1]	RN	_	_	ETCSLLine=c211.285|ePSD2=Irgigi[1]RN|Damaged=ir,gi4,gi4
+a.285.2	lugal	lugal[king]	N	_	_	ETCSLLine=c211.285|ePSD2=lugal[king]N|Damaged=lugal
+a.286.1	i-mi	Imi[1]	RN	_	_	ETCSLLine=c211.286|ePSD2=Imi[1]RN|Damaged=i,mi
+a.286.2	lugal	lugal[king]	N	_	_	ETCSLLine=c211.286|ePSD2=lugal[king]N|Damaged=lugal
+# sent_id=t211.p16.s11
+# sent_lines=287
+a.287.1	na-nu-um	Nanum[1]	RN	_	_	ETCSLLine=c211.287|ePSD2=Nanum[1]RN|Damaged=na,nu,um
+a.287.2	lugal	lugal[king]	N	_	_	ETCSLLine=c211.287|ePSD2=lugal[king]N|Damaged=lugal
+# sent_id=t211.p16.s12
+# sent_lines=288-289
+a.288.1	i-lu-lu	Ilulu[1]	RN	_	_	ETCSLLine=c211.288|ePSD2=Ilulu[1]RN|Damaged=i,lu,lu
+a.288.2	lugal	lugal[king]	N	_	_	ETCSLLine=c211.288|ePSD2=lugal[king]N|Damaged=lugal
+a.289.1	n	3[3]	NU	_	_	ETCSLLine=c211.289|ETCSLForm=3|Damaged=3(disz)|ETCSLType=cardinal
+a.289.2	mu	mu[year]	N	_	_	ETCSLLine=c211.289|ePSD2=mu[year]N|Damaged=mu
+a.289.3	ib2-ak	ak[do]	V	_	_	ETCSLLine=c211.289|ePSD2=ak[do]V/t|Damaged=ib2
+# sent_id=t211.p16.s13
+# sent_lines=290-292
+a.290.1	du-du	Dudu[1]	RN	_	_	ETCSLLine=c211.290|ePSD2=Dudu[1]RN
+a.290.2	mu	mu[year]	N	_	_	ETCSLLine=c211.290|ePSD2=mu[year]N
+a.290.3	2(u)	21[21]	NU	_	_	ETCSLLine=c211.290|ETCSLType=cardinal
+a.290.4	1(disz)	_	_	_	_	_
+a.290.5	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.290|ePSD2=ak[do]V/t
+a.291.1	szu-dur-ul3	Szudurul[1]	RN	_	_	ETCSLLine=c211.291|ETCSLForm=cu-dur-ul3|ePSD2=Šudurul[1]RN
+a.291.2	dumu	dumu[child]	N	_	_	ETCSLLine=c211.291|ePSD2=dumu[child]N
+a.291.3	du-du-ke4	Dudu[1]	RN	_	_	ETCSLLine=c211.291|ePSD2=Dudu[1]RN
+a.292.1	mu	mu[year]	N	_	_	ETCSLLine=c211.292|ePSD2=mu[year]N
+a.292.2	1(u)	15[15]	NU	_	_	ETCSLLine=c211.292|ETCSLType=cardinal
+a.292.3	5(disz)	18[18]	NU	_	_	ETCSLLine=c211.292|ETCSLType=cardinal
+a.292.4	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.292|ePSD2=ak[do]V/t
+a.293.1	($blank	_	_	_	_	_
+# sent_lines=293-296
+a.293.2	space$)	11[11]	NU	_	_	ETCSLLine=c211.293|ETCSLType=cardinal
+a.293.3	1(u)	12[12]	NU	_	_	ETCSLLine=c211.293|ETCSLType=cardinal
+a.293.4	1(disz)	9[9]	NU	_	_	ETCSLLine=c211.293|ETCSLForm=9|ETCSLType=cardinal
+a.293.5	lugal	lugal[king]	N	_	_	ETCSLLine=c211.293|ePSD2=lugal[king]N
+a.294.1	mu-bi	mu[year]	N	_	_	ETCSLLine=c211.294|ePSD2=mu[year]N
+a.294.2	3(gesz2)	181[181]	NU	_	_	ETCSLLine=c211.294|ETCSLType=cardinal
+a.294.3	1(disz)	161[161]	NU	_	_	ETCSLLine=c211.294|ETCSLType=cardinal
+a.294.4	ib2-ak	ak[do]	V	_	_	ETCSLLine=c211.294|ePSD2=ak[do]V/t
+a.295.1	a-ga-de3{ki}	Agade[1]	SN	_	_	ETCSLLine=c211.295|Det={ki}|ePSD2=Agade[1]SN
+a.295.2	{gesz}tukul	tukul[weapon]	N	_	_	ETCSLLine=c211.295|Det={gesz}|ePSD2=tukul[weapon]N
+a.295.3	ba-an-sag3	sag[beat]	V	_	_	ETCSLLine=c211.295|ePSD2=sag[beat]V/t
+a.296.1	nam-lugal-bi	namlugal[kingship]	N	_	_	ETCSLLine=c211.296|ePSD2=namlugal[kingship]N
+a.296.2	unu{ki}-sze3	Unug[1]	SN	_	_	ETCSLLine=c211.296|ETCSLForm=unug{ki}-ce3|Det={ki}|ePSD2=Unug[1]SN
+a.296.3	ba-de6	de[carry]	V	_	_	ETCSLLine=c211.296|ePSD2=de[carry]V/t
+# sent_id=t211.p17.s1
+# sent_lines=297-298
+a.297.1	unu{ki}-sze3	Unug[1]	SN	_	_	ETCSLLine=c211.297|Det={ki}|ePSD2=Unug[1]SN
+a.297.2	ur-nigar	Urnigin[1]	RN	_	_	ETCSLLine=c211.297|ETCSLForm=ur-nijin3|ePSD2=Urniŋin[1]RN
+a.297.3	lugal-am3	lugal[king]	N	_	_	ETCSLLine=c211.297|ePSD2=lugal[king]N
+a.298.1	mu	mu[year]	N	_	_	ETCSLLine=c211.298|ePSD2=mu[year]N
+a.298.2	7(disz)	7[7]	NU	_	_	ETCSLLine=c211.298|ETCSLForm=7|ETCSLType=cardinal
+a.298.3	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.298|ePSD2=ak[do]V/t
+# sent_id=t211.p17.s2
+# sent_lines=299-300
+a.299.1	ur-{gesz}gigir	Urgigir[1]	RN	_	_	ETCSLLine=c211.299|Det={gesz}|ePSD2=Urgigir[1]RN
+a.299.2	dumu	dumu[child]	N	_	_	ETCSLLine=c211.299|ePSD2=dumu[child]N
+a.299.3	ur-nigar-ke4	Urnigin[1]	RN	_	_	ETCSLLine=c211.299|ETCSLForm=ur-nijin3-ke4|ePSD2=Urniŋin[1]RN
+a.300.1	mu	mu[year]	N	_	_	ETCSLLine=c211.300|ePSD2=mu[year]N
+a.300.2	6(disz)	6[6]	NU	_	_	ETCSLLine=c211.300|ETCSLForm=6|ETCSLType=cardinal
+a.300.3	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.300|ePSD2=ak[do]V/t
+# sent_id=t211.p17.s3
+# sent_lines=301
+a.301.1	ku5-da	Kuda[1]	RN	_	_	ETCSLLine=c211.301|ETCSLForm=kud-da|ePSD2=Kuda[1]RN
+a.301.2	mu	mu[year]	N	_	_	ETCSLLine=c211.301|ePSD2=mu[year]N
+a.301.3	6(disz)	6[6]	NU	_	_	ETCSLLine=c211.301|ETCSLForm=6|ETCSLType=cardinal
+a.301.4	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.301|ePSD2=ak[do]V/t
+# sent_id=t211.p17.s4
+# sent_lines=302
+a.302.1	puzur4-i3-li2	Puzurili[1]	RN	_	_	ETCSLLine=c211.302|ePSD2=Puzurili[1]RN
+a.302.2	mu	mu[year]	N	_	_	ETCSLLine=c211.302|ePSD2=mu[year]N
+a.302.3	5(disz)	5[5]	NU	_	_	ETCSLLine=c211.302|ETCSLForm=5|ETCSLType=cardinal
+a.302.4	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.302|ePSD2=ak[do]V/t
+# sent_id=t211.p17.s5
+# sent_lines=303
+a.303.1	ur-{d}utu	Urutu[1]	RN	_	_	ETCSLLine=c211.303|Det={d}|ePSD2=Urutu[1]RN
+a.303.2	mu	mu[year]	N	_	_	ETCSLLine=c211.303|ePSD2=mu[year]N
+a.303.3	6(disz)	6[6]	NU	_	_	ETCSLLine=c211.303|ETCSLForm=6|ETCSLType=cardinal
+a.303.4	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.303|ePSD2=ak[do]V/t
+a.304.1	($blank	_	_	_	_	_
+a.304.2	space$)	_	_	_	_	_
+a.304.3	5(disz)	5[5]	NU	_	_	ETCSLLine=c211.304|ETCSLForm=5|ETCSLType=cardinal
+a.304.4	lugal	lugal[king]	N	_	_	ETCSLLine=c211.304|ePSD2=lugal[king]N
+a.304.a.1	mu-bi	mu[year]	N	_	_	ETCSLLine=c211.304|ePSD2=mu[year]N
+a.304.a.2	3(u)	30[30]	NU	_	_	ETCSLLine=c211.304|ETCSLForm=30|ETCSLType=cardinal
+a.304.a.3	ib2-ak	ak[do]	V	_	_	ETCSLLine=c211.304|ePSD2=ak[do]V/t
+a.305.1	unu{ki}	Unug[1]	SN	_	_	ETCSLLine=c211.305|Det={ki}|ePSD2=Unug[1]SN
+a.305.2	{gesz}tukul	tukul[weapon]	N	_	_	ETCSLLine=c211.305|Det={gesz}|ePSD2=tukul[weapon]N
+a.305.3	ba-an-sag3	sag[beat]	V	_	_	ETCSLLine=c211.305|ePSD2=sag[beat]V/t
+# sent_id=t211.p17.s7
+# sent_lines=306-307
+a.306.1	nam-lugal-bi	namlugal[kingship]	N	_	_	ETCSLLine=c211.306|ePSD2=namlugal[kingship]N
+a.307.1	ugnim	ugnim[army]	N	_	_	ETCSLLine=c211.307|ePSD2=ugnim[army]N
+a.307.2	gu-tu-um	Gutium[1]	GN	_	_	ETCSLLine=c211.307|ETCSLForm=gu-tu-um{ki}-ce3|Det={ki}|ePSD2=Gutium[1]GN
+a.307.3	ba-de6	de[carry]	V	_	_	ETCSLLine=c211.307|ePSD2=de[carry]V/t
+# sent_id=t211.p18.s1
+# sent_lines=308-311
+a.308.1	ugnim	ugnim[army]	N	_	_	ETCSLLine=c211.308|ePSD2=ugnim[army]N
+a.308.2	gu-tu-um{ki}	Gutium[1]	GN	_	_	ETCSLLine=c211.308|Det={ki}|ePSD2=Gutium[1]GN|Damaged=gu,tu,um{ki}
+a.309.1	lugal	lugal[king]	N	_	_	ETCSLLine=c211.309|ePSD2=lugal[king]N|Damaged=lugal
+a.309.2	mu	mu[name]	N	_	_	ETCSLLine=c211.309|ePSD2=mu[name]N|Damaged=mu
+a.309.3	nu-tuku	tuku[acquire]	V	_	_	ETCSLLine=c211.309|ePSD2=tuku[acquire]V/t|Damaged=nu,tuku
+a.310.1	ni2-ta-a	ni2-te-a-ni[himself,_herself]	PD	_	_	ETCSLLine=c211.310|Damaged=ni2,ta,a|ETCSLType=reflexive
+a.310.2	lugal-am3	lugal[king]	N	_	_	ETCSLLine=c211.310|ePSD2=lugal[king]N|Damaged=lugal,am3
+a.310.3	mu	mu[year]	N	_	_	ETCSLLine=c211.310|ePSD2=mu[year]N|Damaged=mu
+a.310.4	3(disz)	3[3]	NU	_	_	ETCSLLine=c211.310|ETCSLForm=3|Damaged=3(disz)|ETCSLType=cardinal
+a.310.5	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.310|ePSD2=ak[do]V/t|Damaged=i3,ak
+a.311.1	in-ki-szusz2	Inkiszusz[1]	RN	_	_	ETCSLLine=c211.311|ETCSLForm=in-ki-cuc2|ePSD2=Inkišuš[1]RN|Damaged=in,ki,szusz2
+a.311.2	mu	mu[year]	N	_	_	ETCSLLine=c211.311|ePSD2=mu[year]N
+a.311.3	6(disz)	6[6]	NU	_	_	ETCSLLine=c211.311|ETCSLForm=6|ETCSLType=cardinal
+a.311.4	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.311|ePSD2=ak[do]V/t
+# sent_id=t211.p18.s2
+# sent_lines=312
+a.312.1	zar2-lagab-la-gab	Zarlagab[1]	RN	_	_	ETCSLLine=c211.312|ePSD2=Zarlagab[1]RN
+a.312.2	mu	mu[year]	N	_	_	ETCSLLine=c211.312|ePSD2=mu[year]N
+a.312.3	6(disz)	6[6]	NU	_	_	ETCSLLine=c211.312|ETCSLForm=6|ETCSLType=cardinal
+a.312.4	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.312|ePSD2=ak[do]V/t
+# sent_id=t211.p18.s3
+# sent_lines=313
+a.313.1	szul-me-e	Szulme[1]	RN	_	_	ETCSLLine=c211.313|ETCSLForm=cul-me-e|ePSD2=Šulme[1]RN
+a.313.2	mu	mu[year]	N	_	_	ETCSLLine=c211.313|ePSD2=mu[year]N
+a.313.3	6(disz)	6[6]	NU	_	_	ETCSLLine=c211.313|ETCSLForm=6|ETCSLType=cardinal
+a.313.4	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.313|ePSD2=ak[do]V/t
+# sent_id=t211.p18.s4
+# sent_lines=314
+a.314.1	se3-lu-lu-me-esz	Silulumesz[1]	RN	_	_	ETCSLLine=c211.314|ETCSLForm=si-lu-lu-me-ec|ePSD2=Silulumeš[1]RN
+a.314.2	mu	mu[year]	N	_	_	ETCSLLine=c211.314|ePSD2=mu[year]N
+a.314.3	6(disz)	6[6]	NU	_	_	ETCSLLine=c211.314|ETCSLForm=6|ETCSLType=cardinal
+a.314.4	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.314|ePSD2=ak[do]V/t
+# sent_id=t211.p18.s5
+# sent_lines=315
+a.315.1	i-ni-ma-ba-ke-esz	Inimabakesz[1]	RN	_	_	ETCSLLine=c211.315|ETCSLForm=i-ni-ma-ba-ke-ec|ePSD2=Inimabakeš[1]RN
+a.315.2	mu	mu[year]	N	_	_	ETCSLLine=c211.315|ePSD2=mu[year]N
+a.315.3	5(disz)	5[5]	NU	_	_	ETCSLLine=c211.315|ETCSLForm=5|ETCSLType=cardinal
+a.315.4	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.315|ePSD2=ak[do]V/t
+# sent_id=t211.p18.s6
+# sent_lines=316
+a.316.1	i-ge4-esz-a-usz	Igeszausz[1]	RN	_	_	ETCSLLine=c211.316|ETCSLForm=i-ge4-ec-a-uc|ePSD2=Igešauš[1]RN
+a.316.2	mu	mu[year]	N	_	_	ETCSLLine=c211.316|ePSD2=mu[year]N
+a.316.3	6(disz)	6[6]	NU	_	_	ETCSLLine=c211.316|ETCSLForm=6|ETCSLType=cardinal
+a.316.4	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.316|ePSD2=ak[do]V/t
+# sent_id=t211.p18.s7
+# sent_lines=317-318
+a.317.1	ia-ar-la-gab	ia-ar-la-gab[Yarlagab]	RN	_	_	ETCSLLine=c211.317
+a.317.2	mu	mu[year]	N	_	_	ETCSLLine=c211.317|ePSD2=mu[year]N
+a.317.3	1(u)	15[15]	NU	_	_	ETCSLLine=c211.317|ETCSLType=cardinal
+a.317.4	5(disz)	5[5]	NU	_	_	ETCSLLine=c211.317|ETCSLForm=5|ETCSLType=cardinal
+a.317.5	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.317|ePSD2=ak[do]V/t
+a.318.1	i-ba-te	Ibate[1]	RN	_	_	ETCSLLine=c211.318|ePSD2=Ibate[1]RN
+a.318.2	mu	mu[year]	N	_	_	ETCSLLine=c211.318|ePSD2=mu[year]N
+a.318.3	3(disz)	3[3]	NU	_	_	ETCSLLine=c211.318|ETCSLForm=3|ETCSLType=cardinal
+a.318.4	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.318|ePSD2=ak[do]V/t
+# sent_id=t211.p18.s8
+# sent_lines=319
+a.319.1	ia-ar-la	ia-ar-la[Yarla]	RN	_	_	ETCSLLine=c211.319
+a.319.2	mu	mu[year]	N	_	_	ETCSLLine=c211.319|ePSD2=mu[year]N
+a.319.3	3(disz)	3[3]	NU	_	_	ETCSLLine=c211.319|ETCSLForm=3|ETCSLType=cardinal
+a.319.4	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.319|ePSD2=ak[do]V/t
+# sent_id=t211.p18.s9
+# sent_lines=320
+a.320.1	ku-ru-um	Kurum[1]	RN	_	_	ETCSLLine=c211.320|ePSD2=Kurum[1]RN
+a.320.2	mu	mu[year]	N	_	_	ETCSLLine=c211.320|ePSD2=mu[year]N
+a.320.3	1(disz)	1[1]	NU	_	_	ETCSLLine=c211.320|ETCSLForm=1|ETCSLType=cardinal
+a.320.4	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.320|ePSD2=ak[do]V/t
+# sent_id=t211.p18.s10
+# sent_lines=321
+a.321.1	a-pil-ki-in	Apilkin[1]	RN	_	_	ETCSLLine=c211.321|ePSD2=Apilkin[1]RN|Damaged=a
+a.321.2	mu	mu[year]	N	_	_	ETCSLLine=c211.321|ePSD2=mu[year]N
+a.321.3	3(disz)	3[3]	NU	_	_	ETCSLLine=c211.321|ETCSLForm=3|ETCSLType=cardinal
+a.321.4	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.321|ePSD2=ak[do]V/t
+# sent_id=t211.p18.s11
+# sent_lines=322
+a.322.1	la-e2-ra-bu-um	Laerabum[1]	RN	_	_	ETCSLLine=c211.322|ePSD2=Laerabum[1]RN
+a.322.2	mu	mu[year]	N	_	_	ETCSLLine=c211.322|ePSD2=mu[year]N
+a.322.3	2(disz)	2[2]	NU	_	_	ETCSLLine=c211.322|ETCSLForm=2|ETCSLType=cardinal
+a.322.4	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.322|ePSD2=ak[do]V/t
+# sent_id=t211.p18.s12
+# sent_lines=323
+a.323.1	i-ra-ru-um	Irarum[1]	RN	_	_	ETCSLLine=c211.323|ePSD2=Irarum[1]RN
+a.323.2	mu	mu[year]	N	_	_	ETCSLLine=c211.323|ePSD2=mu[year]N
+a.323.3	2(disz)	2[2]	NU	_	_	ETCSLLine=c211.323|ETCSLForm=2|ETCSLType=cardinal
+a.323.4	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.323|ePSD2=ak[do]V/t
+# sent_id=t211.p18.s13
+# sent_lines=324
+a.324.1	ib-ra-nu-um	Ibranum[1]	RN	_	_	ETCSLLine=c211.324|ePSD2=Ibranum[1]RN
+a.324.2	mu	mu[year]	N	_	_	ETCSLLine=c211.324|ePSD2=mu[year]N
+a.324.3	1(disz)	1[1]	NU	_	_	ETCSLLine=c211.324|ETCSLForm=1|ETCSLType=cardinal
+a.324.4	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.324|ePSD2=ak[do]V/t
+# sent_id=t211.p18.s14
+# sent_lines=325
+a.325.1	ha-ab-lum	Hablum[1]	RN	_	_	ETCSLLine=c211.325|ePSD2=Hablum[1]RN
+a.325.2	mu	mu[year]	N	_	_	ETCSLLine=c211.325|ePSD2=mu[year]N
+a.325.3	2(disz)	2[2]	NU	_	_	ETCSLLine=c211.325|ETCSLForm=2|ETCSLType=cardinal
+a.325.4	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.325|ePSD2=ak[do]V/t
+# sent_id=t211.p18.s15
+# sent_lines=326-326A
+a.326.1	puzur4-{d}suen	Puzursuen[1]	RN	_	_	ETCSLLine=c211.326|Det={d}|ePSD2=Puzursuen[1]RN
+a.326.2	dumu	dumu[child]	N	_	_	ETCSLLine=c211.326|ePSD2=dumu[child]N
+a.326.3	ha-ab-lum	Hablum[1]	RN	_	_	ETCSLLine=c211.326|ePSD2=Hablum[1]RN
+a.326.a.1	mu	mu[year]	N	_	_	ETCSLLine=c211.326A|ePSD2=mu[year]N
+a.326.a.2	7(disz)	7[7]	NU	_	_	ETCSLLine=c211.326A|ETCSLForm=7|ETCSLType=cardinal
+a.326.a.3	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.326A|ePSD2=ak[do]V/t
+# sent_id=t211.p18.s16
+# sent_lines=327
+a.327.1	ia-ar-la-ga-an-da	ia-ar-la-ga-an-da[Yarlaganda]	RN	_	_	ETCSLLine=c211.327
+a.327.2	mu	mu[year]	N	_	_	ETCSLLine=c211.327|ePSD2=mu[year]N
+a.327.3	7(disz)	7[7]	NU	_	_	ETCSLLine=c211.327|ETCSLForm=7|ETCSLType=cardinal
+a.327.4	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.327|ePSD2=ak[do]V/t
+# sent_id=t211.p18.s17
+# sent_lines=328
+a.328.1	si-u4	SiUD[1]	RN	_	_	ETCSLLine=c211.328|ePSD2=SiUD[1]RN|Damaged=UD
+a.328.2	mu	mu[year]	N	_	_	ETCSLLine=c211.328|ePSD2=mu[year]N
+a.328.3	7(disz)	7[7]	NU	_	_	ETCSLLine=c211.328|ETCSLForm=7|ETCSLType=cardinal
+a.328.4	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.328|ePSD2=ak[do]V/t
+# sent_id=t211.p18.s18
+# sent_lines=329
+a.329.1	ti-ri-ga	Tirigan[1]	RN	_	_	ETCSLLine=c211.329|ePSD2=Tirigan[1]RN|Damaged=ga
+a.329.2	u4	ud[sun]	N	_	_	ETCSLLine=c211.329|ETCSLForm=ud|ePSD2=ud[sun]N
+a.329.3	4(u)	40[40]	NU	_	_	ETCSLLine=c211.329|ETCSLType=cardinal
+a.329.4	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.329|ePSD2=ak[do]V/t
+a.330.1	($blank	_	_	_	_	_
+a.330.2	space$)	_	_	_	_	_
+a.330.3	2(u)	21[21]	NU	_	_	ETCSLLine=c211.330|ETCSLType=cardinal
+a.330.4	1(disz)	_	_	_	_	_
+a.330.5	lugal	lugal[king]	N	_	_	ETCSLLine=c211.330|ePSD2=lugal[king]N
+# sent_id=t211.p18.s20
+# sent_lines=331
+a.331.1	mu-bi	mu[year]	N	_	_	ETCSLLine=c211.331|ePSD2=mu[year]N
+a.331.2	n	124[124]	NU	_	_	ETCSLLine=c211.331|ETCSLType=cardinal
+a.331.3	u4	ud[sun]	N	_	_	ETCSLLine=c211.331|ETCSLForm=ud|ePSD2=ud[sun]N
+a.331.4	4(u)	40[40]	NU	_	_	ETCSLLine=c211.331|ETCSLType=cardinal
+a.331.5	ib2-ak	ak[do]	V	_	_	ETCSLLine=c211.331|ePSD2=ak[do]V/t
+# sent_id=t211.p18.s21
+# sent_lines=332-333
+a.332.1	ugnim	ugnim[army]	N	_	_	ETCSLLine=c211.332|ePSD2=ugnim[army]N
+a.332.2	gu-ti-um{ki}	Gutium[1]	GN	_	_	ETCSLLine=c211.332|Det={ki}|ePSD2=Gutium[1]GN
+a.333.1	{gesz}tukul	tukul[weapon]	N	_	_	ETCSLLine=c211.333|Det={gesz}|ePSD2=tukul[weapon]N
+a.333.2	ba-an-sag3	sag[beat]	V	_	_	ETCSLLine=c211.333|ePSD2=sag[beat]V/t
+# sent_id=t211.p18.s22
+# sent_lines=334
+a.334.1	nam-lugal-bi	namlugal[kingship]	N	_	_	ETCSLLine=c211.334|ePSD2=namlugal[kingship]N|Damaged=nam,lugal,bi
+a.334.2	unu{ki}-sze3	Unug[1]	SN	_	_	ETCSLLine=c211.334|ETCSLForm=unug{ki}-ce3|Det={ki}|ePSD2=Unug[1]SN|Damaged=unug{ki},sze3
+a.334.3	ba-de6	de[carry]	V	_	_	ETCSLLine=c211.334|ePSD2=de[carry]V/t|Damaged=ba,de6
+# sent_id=t211.p19.s1
+# sent_lines=335-336
+a.335.1	unu{ki}-ga	Unug[1]	SN	_	_	ETCSLLine=c211.335|Det={ki}|ePSD2=Unug[1]SN|Damaged=unug{ki},ga
+a.335.2	{d}utu-he2-gal2	Utuhegal[1]	RN	_	_	ETCSLLine=c211.335|ETCSLForm={d}utu-he2-jal2|Det={d}|ePSD2=Utuheŋal[1]RN|Damaged={d}utu,he2,gal2
+a.335.3	lugal-am3	lugal[king]	N	_	_	ETCSLLine=c211.335|ePSD2=lugal[king]N|Damaged=lugal,am3
+a.336.1	mu	mu[year]	N	_	_	ETCSLLine=c211.336|ePSD2=mu[year]N|Damaged=mu
+a.336.2	7(disz)	7[7]	NU	_	_	ETCSLLine=c211.336|ETCSLForm=7|Damaged=7(disz)|ETCSLType=cardinal
+a.336.3	szu-szi	60[60]	NU	_	_	ETCSLLine=c211.336|ETCSLForm=cu-ci|Damaged=szu,szi|ETCSLType=cardinal
+a.336.4	7(disz)	7[7]	NU	_	_	ETCSLLine=c211.336|ETCSLForm=7|Damaged=7(disz)|ETCSLType=cardinal
+a.336.5	u4	ud[sun]	N	_	_	ETCSLLine=c211.336|ETCSLForm=ud|ePSD2=ud[sun]N|Damaged=u4
+a.336.6	...	itid[moon(light)]	N	_	_	ETCSLLine=c211.336|ETCSLForm=itid|Damaged=iti
+a.336.7	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.336|ePSD2=ak[do]V/t|Damaged=i3,ak
+a.337.1	($blank	_	_	_	_	_
+a.337.2	space$)	_	_	_	_	_
+a.337.3	1(disz)	1[1]	NU	_	_	ETCSLLine=c211.337|ETCSLForm=1|Damaged=1(disz)|ETCSLType=cardinal
+a.337.4	lugal	lugal[king]	N	_	_	ETCSLLine=c211.337|ePSD2=lugal[king]N|Damaged=lugal
+a.338.1	mu-bi	mu[year]	N	_	_	ETCSLLine=c211.338|ePSD2=mu[year]N|Damaged=mu,bi
+a.338.2	7(disz)	7[7]	NU	_	_	ETCSLLine=c211.338|ETCSLForm=7|Damaged=7(disz)|ETCSLType=cardinal
+a.338.3	szu-szi	60[60]	NU	_	_	ETCSLLine=c211.338|ETCSLForm=cu-ci|Damaged=szu,szi|ETCSLType=cardinal
+a.338.4	7(disz)	7[7]	NU	_	_	ETCSLLine=c211.338|ETCSLForm=7|Damaged=7(disz)|ETCSLType=cardinal
+a.338.5	u4	ud[sun]	N	_	_	ETCSLLine=c211.338|ETCSLForm=ud|ePSD2=ud[sun]N|Damaged=u4
+a.338.6	...	itid[moon(light)]	N	_	_	ETCSLLine=c211.338|ETCSLForm=itid|Damaged=iti
+a.338.7	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.338|ePSD2=ak[do]V/t|Damaged=i3,ak
+a.339.1	unu{ki}	Unug[1]	SN	_	_	ETCSLLine=c211.339|Det={ki}|ePSD2=Unug[1]SN|Damaged=unug{ki}
+a.339.2	{gesz}tukul	tukul[weapon]	N	_	_	ETCSLLine=c211.339|Det={gesz}|ePSD2=tukul[weapon]N|Damaged={gesz}tukul
+a.339.3	ba-an-sag3	sag[beat]	V	_	_	ETCSLLine=c211.339|ePSD2=sag[beat]V/t|Damaged=ba,an,sag3
+# sent_id=t211.p19.s3
+# sent_lines=340
+a.340.1	nam-lugal-bi	namlugal[kingship]	N	_	_	ETCSLLine=c211.340|ePSD2=namlugal[kingship]N|Damaged=nam,lugal,bi
+a.340.2	uri2{ki}-sze3	Urim[1]	SN	_	_	ETCSLLine=c211.340|ETCSLForm=urim2{ki}-ce3|Det={ki}|ePSD2=Urim[1]SN|Damaged=urim2{ki},sze3
+a.340.3	ba-de6	de[carry]	V	_	_	ETCSLLine=c211.340|ePSD2=de[carry]V/t|Damaged=ba,de6
+# sent_id=t211.p20.s1
+# sent_lines=341-342
+a.341.1	uri2{ki}-ma	Urim[1]	SN	_	_	ETCSLLine=c211.341|Det={ki}|ePSD2=Urim[1]SN|Damaged=urim2{ki},ma
+a.341.2	ur-{d}namma	Urnamma[1]	RN	_	_	ETCSLLine=c211.341|Det={d}|ePSD2=Urnamma[1]RN|Damaged=ur,{d}namma
+a.341.3	lugal-am3	lugal[king]	N	_	_	ETCSLLine=c211.341|ePSD2=lugal[king]N|Damaged=lugal,am3
+a.342.1	mu	mu[year]	N	_	_	ETCSLLine=c211.342|ePSD2=mu[year]N|Damaged=mu
+a.342.2	1(u)	18[18]	NU	_	_	ETCSLLine=c211.342|Damaged=18|ETCSLType=cardinal
+a.342.3	8(disz)	_	_	_	_	_
+a.342.4	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.342|ePSD2=ak[do]V/t|Damaged=i3,ak
+# sent_id=t211.p20.s2
+# sent_lines=343-344
+a.343.1	{d}szul-gi	Szulgir[1]	RN	_	_	ETCSLLine=c211.343|ETCSLForm={d}cul-gi|Det={d}|ePSD2=Šulgir[1]RN|Damaged={d}szul,gi
+a.343.2	dumu	dumu[child]	N	_	_	ETCSLLine=c211.343|ePSD2=dumu[child]N|Damaged=dumu
+a.343.3	ur-{d}namma-ke4	Urnamma[1]	RN	_	_	ETCSLLine=c211.343|Det={d}|ePSD2=Urnamma[1]RN|Damaged=ur,{d}namma,ke4
+a.344.1	mu	mu[year]	N	_	_	ETCSLLine=c211.344|ePSD2=mu[year]N|Damaged=mu
+a.344.2	4(u)	46[46]	NU	_	_	ETCSLLine=c211.344|Damaged=46|ETCSLType=cardinal
+a.344.3	6(disz)	48[48]	NU	_	_	ETCSLLine=c211.344|Damaged=48|ETCSLType=cardinal
+a.344.4	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.344|ePSD2=ak[do]V/t|Damaged=i3,ak
+# sent_id=t211.p20.s3
+# sent_lines=345-346
+a.345.1	{d}amar-{d}suen	amar-suen-na[Amar-Suena]	RN	_	_	ETCSLLine=c211.345|Det={d}|Damaged={d}amar,{d}suen,na
+a.345.2	dumu	dumu[child]	N	_	_	ETCSLLine=c211.345|ePSD2=dumu[child]N|Damaged=dumu
+a.345.3	{d}szul-gi-ke4	Szulgir[1]	RN	_	_	ETCSLLine=c211.345|ETCSLForm={d}cul-gi-ke4|Det={d}|ePSD2=Šulgir[1]RN|Damaged={d}szul,gi,ke4
+a.346.1	mu	mu[year]	N	_	_	ETCSLLine=c211.346|ePSD2=mu[year]N|Damaged=mu
+a.346.2	9(disz)	9[9]	NU	_	_	ETCSLLine=c211.346|ETCSLForm=9|Damaged=9(disz)|ETCSLType=cardinal
+a.346.3	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.346|ePSD2=ak[do]V/t|Damaged=i3,ak
+# sent_id=t211.p20.s4
+# sent_lines=347-348
+a.347.1	szu-{d}suen	Szusuen[1]	RN	_	_	ETCSLLine=c211.347|ETCSLForm=cu-{d}suen|Det={d}|ePSD2=Šusuen[1]RN|Damaged=szu,{d}suen
+a.347.2	dumu	dumu[child]	N	_	_	ETCSLLine=c211.347|ePSD2=dumu[child]N|Damaged=dumu
+a.347.3	{d}amar-{d}suen	amar-suen-na[Amar-Suena]	RN	_	_	ETCSLLine=c211.347|Det={d}|Damaged={d}amar,{d}suen,na,ke4
+a.348.1	mu	mu[year]	N	_	_	ETCSLLine=c211.348|ePSD2=mu[year]N|Damaged=mu
+a.348.2	9(disz)	9[9]	NU	_	_	ETCSLLine=c211.348|ETCSLForm=9|Damaged=9(disz)|ETCSLType=cardinal
+a.348.3	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.348|ePSD2=ak[do]V/t|Damaged=i3,ak
+# sent_id=t211.p20.s5
+# sent_lines=349-350
+a.349.1	i-bi2-{d}suen	i-bi-suen[Ibbi-Suen]	RN	_	_	ETCSLLine=c211.349|Det={d}|Damaged=i,bi2,{d}suen
+a.349.2	dumu	dumu[child]	N	_	_	ETCSLLine=c211.349|ePSD2=dumu[child]N|Damaged=dumu
+a.349.3	szu-{d}suen-ke4	Szusuen[1]	RN	_	_	ETCSLLine=c211.349|ETCSLForm=cu-{d}suen-ke4|Det={d}|ePSD2=Šusuen[1]RN|Damaged=szu,{d}suen,ke4
+a.350.1	mu	mu[year]	N	_	_	ETCSLLine=c211.350|ePSD2=mu[year]N|Damaged=mu
+a.350.2	2(u)	24[24]	NU	_	_	ETCSLLine=c211.350|Damaged=24|ETCSLType=cardinal
+a.350.3	4(disz)	25[25]	NU	_	_	ETCSLLine=c211.350|Damaged=25|ETCSLType=cardinal
+a.350.4	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.350|ePSD2=ak[do]V/t|Damaged=i3,ak
+a.351.1	($blank	_	_	_	_	_
+a.351.2	space$)	_	_	_	_	_
+a.351.3	4(disz)	4[4]	NU	_	_	ETCSLLine=c211.351|ETCSLForm=4|Damaged=4(disz)|ETCSLType=cardinal
+a.351.4	lugal	lugal[king]	N	_	_	ETCSLLine=c211.351|ePSD2=lugal[king]N|Damaged=lugal
+a.352.1	mu-bi	mu[year]	N	_	_	ETCSLLine=c211.352|ePSD2=mu[year]N|Damaged=mu,bi
+a.352.2	1(gesz2)	108[108]	NU	_	_	ETCSLLine=c211.352|Damaged=108|ETCSLType=cardinal
+a.352.3	4(u)	120[120]	NU	_	_	ETCSLLine=c211.352|Damaged=120|ETCSLType=cardinal
+a.352.4	8(disz)	123[123]	NU	_	_	ETCSLLine=c211.352|Damaged=123|ETCSLType=cardinal
+a.352.5	ib2-ak	ak[do]	V	_	_	ETCSLLine=c211.352|ePSD2=ak[do]V/t|Damaged=ib2,ak
+# sent_id=t211.p20.s7
+# sent_lines=353
+a.353.1	uri2{ki}-ma	Urim[1]	SN	_	_	ETCSLLine=c211.353|Det={ki}|ePSD2=Urim[1]SN|Damaged=urim2{ki},ma
+a.353.2	{gesz}tukul	tukul[weapon]	N	_	_	ETCSLLine=c211.353|Det={gesz}|ePSD2=tukul[weapon]N|Damaged={gesz}tukul
+a.353.3	ba-an-sag3	sag[beat]	V	_	_	ETCSLLine=c211.353|ePSD2=sag[beat]V/t|Damaged=ba,an,sag3
+# sent_id=t211.p20.s8
+# sent_lines=353A
+# sent_id=t211.p20.s9
+# sent_lines=354
+a.354.1	nam-lugal-bi	namlugal[kingship]	N	_	_	ETCSLLine=c211.354|ePSD2=namlugal[kingship]N
+a.354.2	i3-si-in{ki}-sze3	Isin[1]	SN	_	_	ETCSLLine=c211.354|ETCSLForm=i3-si-in{ki}-ce3|Det={ki}|ePSD2=Isin[1]SN
+a.354.3	ba-de6	de[carry]	V	_	_	ETCSLLine=c211.354|ePSD2=de[carry]V/t
+# sent_id=t211.p21.s1
+# sent_lines=355-356
+a.355.1	i3-si-in{ki}-na	Isin[1]	SN	_	_	ETCSLLine=c211.355|Det={ki}|ePSD2=Isin[1]SN
+a.355.2	isz-bi-{d}er3-ra	Iszbierra[1]	RN	_	_	ETCSLLine=c211.355|ETCSLForm=ic-bi-{d}er3-ra|Det={d}|ePSD2=Išbierra[1]RN
+a.355.3	lugal-am3	lugal[king]	N	_	_	ETCSLLine=c211.355|ePSD2=lugal[king]N
+a.356.1	mu	mu[year]	N	_	_	ETCSLLine=c211.356|ePSD2=mu[year]N
+a.356.2	3(u)	33[33]	NU	_	_	ETCSLLine=c211.356|ETCSLType=cardinal
+a.356.3	3(disz)	32[32]	NU	_	_	ETCSLLine=c211.356|ETCSLType=cardinal
+a.356.4	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.356|ePSD2=ak[do]V/t
+# sent_id=t211.p21.s2
+# sent_lines=357-358
+a.357.1	{d}szu-i3-li2-szu	Szuiliszu[1]	RN	_	_	ETCSLLine=c211.357|ETCSLForm=cu-i3-li2-cu|ePSD2=Šuilišu[1]RN
+a.357.2	dumu	dumu[child]	N	_	_	ETCSLLine=c211.357|ePSD2=dumu[child]N
+a.357.3	isz-bi-{d}er3-ra-ke4	Iszbierra[1]	RN	_	_	ETCSLLine=c211.357|ETCSLForm=ic-bi-{d}er3-ra-ke4|Det={d}|ePSD2=Išbierra[1]RN
+a.358.1	mu	mu[year]	N	_	_	ETCSLLine=c211.358|ePSD2=mu[year]N
+a.358.2	2(u)	10[10]	NU	_	_	ETCSLLine=c211.358|ETCSLForm=10|ETCSLType=cardinal
+a.358.3	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.358|ePSD2=ak[do]V/t
+# sent_id=t211.p21.s3
+# sent_lines=359-360
+a.359.1	i-din-{d}da-gan	i-din-da-gan[Iddin-Dagan]	RN	_	_	ETCSLLine=c211.359|Det={d}
+a.359.2	dumu	dumu[child]	N	_	_	ETCSLLine=c211.359|ePSD2=dumu[child]N
+a.359.3	szu-i3-li2-szu-ke4	Szuiliszu[1]	RN	_	_	ETCSLLine=c211.359|ETCSLForm=cu-i3-li2-cu-ke4|ePSD2=Šuilišu[1]RN
+a.360.1	mu	mu[year]	N	_	_	ETCSLLine=c211.360|ePSD2=mu[year]N
+a.360.2	2(u)	21[21]	NU	_	_	ETCSLLine=c211.360|ETCSLType=cardinal
+a.360.3	1(disz)	25[25]	NU	_	_	ETCSLLine=c211.360|ETCSLType=cardinal
+a.360.4	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.360|ePSD2=ak[do]V/t
+# sent_id=t211.p21.s4
+# sent_lines=361-362
+a.361.1	isz-me-{d}da-gan	Iszmedagan[1]	RN	_	_	ETCSLLine=c211.361|ETCSLForm=ic-me-{d}da-gan|Det={d}|ePSD2=Išmedagan[1]RN
+a.361.2	dumu	dumu[child]	N	_	_	ETCSLLine=c211.361|ePSD2=dumu[child]N
+a.361.3	i-din-{d}da-gan-ke4	i-din-da-gan[Iddin-Dagan]	RN	_	_	ETCSLLine=c211.361|Det={d}
+a.362.1	mu	mu[year]	N	_	_	ETCSLLine=c211.362|ePSD2=mu[year]N
+a.362.2	n	20[20]	NU	_	_	ETCSLLine=c211.362|ETCSLType=cardinal
+a.362.3	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.362|ePSD2=ak[do]V/t
+# sent_id=t211.p21.s5
+# sent_lines=363-364
+a.363.1	li-pi2-it-esz18-dar	Lipitesztar[1]	RN	_	_	ETCSLLine=c211.363|ETCSLForm=li-pi2-it-ec4-tar2|ePSD2=Lipiteštar[1]RN
+a.363.2	dumu	dumu[child]	N	_	_	ETCSLLine=c211.363|ePSD2=dumu[child]N
+a.363.3	isz-me-{d}da-gan-ke4	Iszmedagan[1]	RN	_	_	ETCSLLine=c211.363|ETCSLForm=ic-me-{d}da-gan-ke4|Det={d}|ePSD2=Išmedagan[1]RN
+a.364.1	mu	mu[year]	N	_	_	ETCSLLine=c211.364|ePSD2=mu[year]N
+a.364.2	n	11[11]	NU	_	_	ETCSLLine=c211.364|ETCSLType=cardinal
+a.364.3	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.364|ePSD2=ak[do]V/t
+# sent_id=t211.p21.s6
+# sent_lines=365-367
+a.365.1	{d}ur-{d}nin-urta	Urninurta[1]	RN	_	_	ETCSLLine=c211.365|Det={d}|ePSD2=Urninurta[1]RN
+a.365.2	mu	mu[year]	N	_	_	ETCSLLine=c211.365|ePSD2=mu[year]N
+a.365.3	n	_[_]	_	_	_	ETCSLLine=c211.365
+a.365.4	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.365|ePSD2=ak[do]V/t
+a.366.1	{d}bur-{d}suen	Bursuenak[1]	RN	_	_	ETCSLLine=c211.366|Det={d}|ePSD2=Bursuenak[1]RN
+a.366.2	dumu	dumu[child]	N	_	_	ETCSLLine=c211.366|ePSD2=dumu[child]N
+a.366.3	{d}ur-{d}nin-urta-ke4	Urninurta[1]	RN	_	_	ETCSLLine=c211.366|Det={d}|ePSD2=Urninurta[1]RN
+a.367.1	mu	mu[year]	N	_	_	ETCSLLine=c211.367|ePSD2=mu[year]N
+a.367.2	2(u)	21[21]	NU	_	_	ETCSLLine=c211.367|ETCSLType=cardinal
+a.367.3	1(disz)	_	_	_	_	_
+a.367.4	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.367|ePSD2=ak[do]V/t
+# sent_id=t211.p21.s7
+# sent_lines=368-369
+a.368.1	{d}li-pi2-it-{d}en-lil2	Lipitenlil[1]	RN	_	_	ETCSLLine=c211.368|Det={d}|ePSD2=Lipitenlil[1]RN
+a.369.1	dumu	dumu[child]	N	_	_	ETCSLLine=c211.369|ePSD2=dumu[child]N
+a.369.2	bur-{d}suen-ke4	Bursuenak[1]	RN	_	_	ETCSLLine=c211.369|Det={d}|ePSD2=Bursuenak[1]RN
+a.369.3	mu	mu[year]	N	_	_	ETCSLLine=c211.369|ePSD2=mu[year]N
+a.369.4	5(disz)	5[5]	NU	_	_	ETCSLLine=c211.369|ETCSLForm=5|ETCSLType=cardinal
+a.369.5	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.369|ePSD2=ak[do]V/t
+# sent_id=t211.p21.s8
+# sent_lines=370
+a.370.1	{d}er3-ra-i-mi-ti	er3-ra-i-mi-ti[Erra-imitti]	RN	_	_	ETCSLLine=c211.370|Det={d}
+a.370.2	mu	mu[year]	N	_	_	ETCSLLine=c211.370|ePSD2=mu[year]N
+a.370.3	8(disz)	8[8]	NU	_	_	ETCSLLine=c211.370|ETCSLForm=8|ETCSLType=cardinal
+a.370.4	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.370|ePSD2=ak[do]V/t
+# sent_id=t211.p21.s9
+# sent_lines=370A
+# sent_id=t211.p21.s10
+# sent_lines=371
+a.371.1	{d}en-lil2-ba-ni	Enlilbani[1]	RN	_	_	ETCSLLine=c211.371|Det={d}|ePSD2=Enlilbani[1]RN
+a.371.2	mu	mu[year]	N	_	_	ETCSLLine=c211.371|ePSD2=mu[year]N
+a.371.3	2(u)	24[24]	NU	_	_	ETCSLLine=c211.371|ETCSLType=cardinal
+a.371.4	4(disz)	_	_	_	_	_
+a.371.5	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.371|ePSD2=ak[do]V/t
+# sent_id=t211.p21.s11
+# sent_lines=372
+a.372.1	{d}za-am-bi-ia	Zambiya[1]	RN	_	_	ETCSLLine=c211.372|Det={d}|ePSD2=Zambiya[1]RN
+a.372.2	mu	mu[year]	N	_	_	ETCSLLine=c211.372|ePSD2=mu[year]N
+a.372.3	3(disz)	3[3]	NU	_	_	ETCSLLine=c211.372|ETCSLForm=3|ETCSLType=cardinal
+a.372.4	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.372|ePSD2=ak[do]V/t
+# sent_id=t211.p21.s12
+# sent_lines=373
+a.373.1	{d}i-te-er-pi4-sza	Iterpisza[1]	RN	_	_	ETCSLLine=c211.373|ETCSLForm={d}i-te-er-pi4-ca|Det={d}|ePSD2=Iterpiša[1]RN
+a.373.2	mu	mu[year]	N	_	_	ETCSLLine=c211.373|ePSD2=mu[year]N
+a.373.3	4(disz)	4[4]	NU	_	_	ETCSLLine=c211.373|ETCSLForm=4|ETCSLType=cardinal
+a.373.4	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.373|ePSD2=ak[do]V/t
+# sent_id=t211.p21.s13
+# sent_lines=374
+a.374.1	{d}ur-du6-ku3-ga	Urdukuga[1]	RN	_	_	ETCSLLine=c211.374|ETCSLForm={d}ur-du6-kug-ga|Det={d}|ePSD2=Urdukuga[1]RN
+a.374.2	mu	mu[year]	N	_	_	ETCSLLine=c211.374|ePSD2=mu[year]N
+a.374.3	4(disz)	4[4]	NU	_	_	ETCSLLine=c211.374|ETCSLForm=4|ETCSLType=cardinal
+a.374.4	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.374|ePSD2=ak[do]V/t
+# sent_id=t211.p21.s14
+# sent_lines=375
+a.375.1	{d}suen-ma-gir	suen-ma-gir[Sîn-magir]	RN	_	_	ETCSLLine=c211.375|Det={d}
+a.375.2	mu	mu[year]	N	_	_	ETCSLLine=c211.375|ePSD2=mu[year]N
+a.375.3	1(u)	11[11]	NU	_	_	ETCSLLine=c211.375|ETCSLType=cardinal
+a.375.4	1(disz)	_	_	_	_	_
+a.375.5	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.375|ePSD2=ak[do]V/t
+# sent_id=t211.p21.s15
+# sent_lines=375A
+a.376.1	($blank	Damiqiliszu[1]	RN	_	_	ETCSLLine=c211.375A|ETCSLForm=da-mi-iq-i3-li2-cu|ePSD2=Damiqilišu[1]RN|Damaged=mi
+a.376.2	space$)	_	_	_	_	_
+a.376.3	1(u)	dumu[child]	N	_	_	ETCSLLine=c211.375A|ePSD2=dumu[child]N
+a.376.4	3(disz)	ak[do]	V	_	_	ETCSLLine=c211.375A|ePSD2=ak[do]V/t
+# sent_id=t211.p21.s16
+# sent_lines=376
+a.376.5	lugal	lugal[king]	N	_	_	ETCSLLine=c211.376|ePSD2=lugal[king]N
+# sent_id=t211.p21.s17
+# sent_lines=377
+a.377.1	mu-bi	mu[year]	N	_	_	ETCSLLine=c211.377|ePSD2=mu[year]N
+a.377.2	3(gesz2)	225[225]	NU	_	_	ETCSLLine=c211.377|ETCSLType=cardinal
+a.377.3	3(u)	itid[moon(light)]	N	_	_	ETCSLLine=c211.377|ETCSLForm=itid
+a.377.4	3(disz)	6[6]	NU	_	_	ETCSLLine=c211.377|ETCSLForm=6|ETCSLType=cardinal
+a.377.5	ib2-ak	ak[do]	V	_	_	ETCSLLine=c211.377|ePSD2=ak[do]V/t
+# sent_id=t211.p22.s1
+# sent_lines=378-383
+a.378.1	szunigin	szunigin[total]	N	_	_	ETCSLLine=c211.378|ETCSLForm=cu-nijin2|ePSD2=šuniŋin[total]N
+a.378.2	4(u)	_	_	_	_	_
+a.378.3	la2	_	_	_	_	_
+a.378.4	1(disz)	40[40]	NU	_	_	ETCSLLine=c211.378|ETCSLForm=40-la2-1|ETCSLType=cardinal
+a.378.5	lugal	lugal[king]	N	_	_	ETCSLLine=c211.378|ePSD2=lugal[king]N
+a.379.1	mu-bi	mu[year]	N	_	_	ETCSLLine=c211.379|ePSD2=mu[year]N
+a.379.2	4(szar2)	14400[14400]	NU	_	_	ETCSLLine=c211.379|ETCSLType=cardinal
+a.379.3	n	_[_]	_	_	_	ETCSLLine=c211.379
+a.379.4	9(disz)	9[9]	NU	_	_	ETCSLLine=c211.379|ETCSLForm=9|ETCSLType=cardinal
+a.379.5	mu	mu[year]	N	_	_	ETCSLLine=c211.379|ePSD2=mu[year]N
+a.379.6	3(disz)	3[3]	NU	_	_	ETCSLLine=c211.379|ETCSLForm=3|ETCSLType=cardinal
+a.379.7	iti	itid[moon(light)]	N	_	_	ETCSLLine=c211.379|ETCSLForm=itid
+a.379.8	1(u)	_	_	_	_	_
+a.379.9	2(disz)	3[3]	NU	_	_	ETCSLLine=c211.379|ETCSLForm=3|ETCSLType=cardinal
+a.379.10	u4	ud[sun]	N	_	_	ETCSLLine=c211.379|ETCSLForm=ud|ePSD2=ud[sun]N
+a.379.11	ib2-ak	ak[do]	V	_	_	ETCSLLine=c211.379|ePSD2=ak[do]V/t
+a.380.1	a-ra2	ara[times]	N	_	_	ETCSLLine=c211.380|ePSD2=ara[times]N
+a.380.2	4(disz)-kam	4-kam-ma[4th]	NU	_	_	ETCSLLine=c211.380|ETCSLForm=4-kam|ETCSLType=ordinal
+a.381.1	sza3	szag[heart]	N	_	_	ETCSLLine=c211.381|ETCSLForm=cag4|ePSD2=šag[heart]N
+a.381.2	kisz{ki}	Kisz[1]	SN	_	_	ETCSLLine=c211.381|ETCSLForm=kic{ki}|Det={ki}|ePSD2=Kiš[1]SN
+a.382.1	szunigin	szunigin[total]	N	_	_	ETCSLLine=c211.382|ETCSLForm=cu-nijin2|ePSD2=šuniŋin[total]N
+a.382.2	2(u)	22[22]	NU	_	_	ETCSLLine=c211.382|ETCSLType=cardinal
+a.382.3	2(disz)	_	_	_	_	_
+a.382.4	lugal	lugal[king]	N	_	_	ETCSLLine=c211.382|ePSD2=lugal[king]N
+a.383.1	mu-bi	mu[year]	N	_	_	ETCSLLine=c211.383|ePSD2=mu[year]N
+a.383.2	4(gesz'u)	_	_	_	_	_
+a.383.3	3(gesz2)	_	_	_	_	_
+a.383.4	3(u)	2610[2610]	NU	_	_	ETCSLLine=c211.383|ETCSLType=cardinal
+a.383.5	n	_[_]	_	_	_	ETCSLLine=c211.383
+a.383.6	6(disz)	6[6]	NU	_	_	ETCSLLine=c211.383|ETCSLForm=6|ETCSLType=cardinal
+a.383.7	iti	itid[moon(light)]	N	_	_	ETCSLLine=c211.383|ETCSLForm=itid
+a.383.8	1(u)	15[15]	NU	_	_	ETCSLLine=c211.383|ETCSLType=cardinal
+a.383.9	5(disz)	_	_	_	_	_
+a.383.10	u4	ud[sun]	N	_	_	ETCSLLine=c211.383|ETCSLForm=ud|ePSD2=ud[sun]N
+a.383.11	ib2-ak	ak[do]	V	_	_	ETCSLLine=c211.383|ePSD2=ak[do]V/t
+# sent_id=t211.p22.s2
+# sent_lines=384-387
+a.384.1	a-ra2	ara[times]	N	_	_	ETCSLLine=c211.384|ePSD2=ara[times]N
+a.384.2	5(disz)-kam	5-kam-ma[5th]	NU	_	_	ETCSLLine=c211.384|ETCSLForm=5-kam|ETCSLType=ordinal
+a.385.1	sza3	szag[heart]	N	_	_	ETCSLLine=c211.385|ETCSLForm=cag4|ePSD2=šag[heart]N
+a.385.2	unu{ki}-ga	Unug[1]	SN	_	_	ETCSLLine=c211.385|Det={ki}|ePSD2=Unug[1]SN
+a.386.1	szunigin	szunigin[total]	N	_	_	ETCSLLine=c211.386|ETCSLForm=cu-nijin2|ePSD2=šuniŋin[total]N
+a.386.2	1(u)	12[12]	NU	_	_	ETCSLLine=c211.386|ETCSLType=cardinal
+a.386.3	2(disz)	_	_	_	_	_
+a.386.4	lugal	lugal[king]	N	_	_	ETCSLLine=c211.386|ePSD2=lugal[king]N
+a.387.1	mu-bi	mu[year]	N	_	_	ETCSLLine=c211.387|ePSD2=mu[year]N
+a.387.2	6(gesz2)	_	_	_	_	_
+a.387.3	3(u)	396[396]	NU	_	_	ETCSLLine=c211.387|ETCSLType=cardinal
+a.387.4	6(disz)	_	_	_	_	_
+a.387.5	mu	mu[year]	N	_	_	ETCSLLine=c211.387|ePSD2=mu[year]N
+a.387.6	ib2-ak	ak[do]	V	_	_	ETCSLLine=c211.387|ePSD2=ak[do]V/t
+# sent_id=t211.p22.s3
+# sent_lines=388-391
+a.388.1	a-ra2	ara[times]	N	_	_	ETCSLLine=c211.388|ePSD2=ara[times]N
+a.388.2	3(disz)-kam	3-kam-ma[3rd]	NU	_	_	ETCSLLine=c211.388|ETCSLForm=3-kam|ETCSLType=ordinal
+a.389.1	sza3	szag[heart]	N	_	_	ETCSLLine=c211.389|ETCSLForm=cag4|ePSD2=šag[heart]N
+a.389.2	uri2{ki}-ma	Urim[1]	SN	_	_	ETCSLLine=c211.389|Det={ki}|ePSD2=Urim[1]SN
+a.390.1	szunigin	szunigin[total]	N	_	_	ETCSLLine=c211.390|ETCSLForm=cu-nijin2|ePSD2=šuniŋin[total]N
+a.390.2	3(disz)	3[3]	NU	_	_	ETCSLLine=c211.390|ETCSLForm=3|ETCSLType=cardinal
+a.390.3	lugal	lugal[king]	N	_	_	ETCSLLine=c211.390|ePSD2=lugal[king]N
+a.391.1	mu-bi	mu[year]	N	_	_	ETCSLLine=c211.391|ePSD2=mu[year]N
+a.391.2	5(gesz2)	_	_	_	_	_
+a.391.3	5(u)	356[356]	NU	_	_	ETCSLLine=c211.391|ETCSLType=cardinal
+a.391.4	6(disz)	_	_	_	_	_
+a.391.5	mu	mu[year]	N	_	_	ETCSLLine=c211.391|ePSD2=mu[year]N
+a.391.6	ib2-ak	ak[do]	V	_	_	ETCSLLine=c211.391|ePSD2=ak[do]V/t
+# sent_id=t211.p22.s4
+# sent_lines=392-393
+a.392.1	a-ra2	ara[times]	N	_	_	ETCSLLine=c211.392|ePSD2=ara[times]N
+a.392.2	1(disz)-kam	1-kam-ma[1st]	NU	_	_	ETCSLLine=c211.392|ETCSLForm=1-kam|ETCSLType=ordinal
+a.393.1	sza3	szag[heart]	N	_	_	ETCSLLine=c211.393|ETCSLForm=cag4|ePSD2=šag[heart]N
+a.393.2	a-wa-an{ki}	Awan[1]	SN	_	_	ETCSLLine=c211.393|Det={ki}|ePSD2=Awan[1]SN
+# sent_id=t211.p22.s5
+# sent_lines=394-395
+a.394.1	szunigin	szunigin[total]	N	_	_	ETCSLLine=c211.394|ETCSLForm=cu-nijin2|ePSD2=šuniŋin[total]N
+a.394.2	1(disz)	1[1]	NU	_	_	ETCSLLine=c211.394|ETCSLForm=1|ETCSLType=cardinal
+a.394.3	lugal	lugal[king]	N	_	_	ETCSLLine=c211.394|ePSD2=lugal[king]N
+a.395.1	mu-bi	mu[year]	N	_	_	ETCSLLine=c211.395|ePSD2=mu[year]N
+a.395.2	7(gesz2)	420[420]	NU	_	_	ETCSLLine=c211.395|ETCSLType=cardinal
+a.395.3	mu	mu[year]	N	_	_	ETCSLLine=c211.395|ePSD2=mu[year]N
+a.395.4	i3-ak	ak[do]	V	_	_	ETCSLLine=c211.395|ePSD2=ak[do]V/t
+# sent_id=t211.p22.s6
+# sent_lines=396-415
+a.396.1	a-ra2	ara[times]	N	_	_	ETCSLLine=c211.396|ePSD2=ara[times]N
+a.396.2	1(disz)-kam	1-kam-ma[1st]	NU	_	_	ETCSLLine=c211.396|ETCSLForm=1-kam|ETCSLType=ordinal
+a.397.1	sza3	szag[heart]	N	_	_	ETCSLLine=c211.397|ETCSLForm=cag4|ePSD2=šag[heart]N
+a.397.2	ha-ma-zi{ki}-a	Hamazi[1]	SN	_	_	ETCSLLine=c211.397|Det={ki}|ePSD2=Hamazi[1]SN|Damaged=zi{ki}
+a.398'.1	szunigin	szunigin[total]	N	_	_	ETCSLLine=c211.414|ETCSLForm=cu-nijin2|ePSD2=šuniŋin[total]N
+a.398'.2	1(u)	12[12]	NU	_	_	ETCSLLine=c211.414|ETCSLType=cardinal
+a.398'.3	2(disz)	_	_	_	_	_
+a.398'.4	lugal	lugal[king]	N	_	_	ETCSLLine=c211.414|ePSD2=lugal[king]N
+a.399'.1	mu-bi	mu[year]	N	_	_	ETCSLLine=c211.415|ePSD2=mu[year]N
+a.399'.2	3(gesz2)	60[60]	NU	_	_	ETCSLLine=c211.415|ETCSLType=cardinal
+a.399'.3	1(u)	137[137]	NU	_	_	ETCSLLine=c211.415|ETCSLType=cardinal
+a.399'.4	7(disz)	_	_	_	_	_
+a.399'.5	mu	mu[year]	N	_	_	ETCSLLine=c211.415|ePSD2=mu[year]N
+a.399'.6	ib2-ak	ak[do]	V	_	_	ETCSLLine=c211.415|ePSD2=ak[do]V/t
+# sent_id=t211.p22.s7
+# sent_lines=416-421
+a.400'.1	a-ra2	ara[times]	N	_	_	ETCSLLine=c211.416|ePSD2=ara[times]N|Damaged=ra2
+a.400'.2	1(disz)-kam	1-kam-ma[1st]	NU	_	_	ETCSLLine=c211.416|ETCSLForm=1-kam|Damaged=1(disz),kam|ETCSLType=ordinal
+a.401'.1	sza3	szag[heart]	N	_	_	ETCSLLine=c211.417|ETCSLForm=cag4|ePSD2=šag[heart]N|Damaged=sza3
+a.401'.2	a-ga-de3{ki}	Agade[1]	SN	_	_	ETCSLLine=c211.417|Det={ki}|ePSD2=Agade[1]SN|Damaged=a
+a.402'.1	szunigin	szunigin[total]	N	_	_	ETCSLLine=c211.418|ETCSLForm=cu-nijin2|ePSD2=šuniŋin[total]N
+a.402'.2	2(u)	21[21]	NU	_	_	ETCSLLine=c211.418|ETCSLType=cardinal
+a.402'.3	1(disz)	23[23]	NU	_	_	ETCSLLine=c211.418|ETCSLType=cardinal
+a.402'.4	lugal	lugal[king]	N	_	_	ETCSLLine=c211.418|ePSD2=lugal[king]N
+a.403'.1	mu-bi	mu[year]	N	_	_	ETCSLLine=c211.419|ePSD2=mu[year]N
+a.403'.2	2(gesz2)	125[125]	NU	_	_	ETCSLLine=c211.419|ETCSLType=cardinal
+a.403'.3	5(disz)	_	_	_	_	_
+a.403'.4	mu	mu[year]	N	_	_	ETCSLLine=c211.419|ePSD2=mu[year]N
+a.403'.5	4(u)	40[40]	NU	_	_	ETCSLLine=c211.419|ETCSLType=cardinal
+a.403'.6	u4	ud[sun]	N	_	_	ETCSLLine=c211.419|ETCSLForm=ud|ePSD2=ud[sun]N
+a.403'.7	ib2-ak	ak[do]	V	_	_	ETCSLLine=c211.419|ePSD2=ak[do]V/t
+a.404'.1	a-ra2	ara[times]	N	_	_	ETCSLLine=c211.420|ePSD2=ara[times]N
+a.404'.2	1(disz)-kam	1-kam-ma[1st]	NU	_	_	ETCSLLine=c211.420|ETCSLForm=1-kam|ETCSLType=ordinal
+a.405'.1	sza3	szag[heart]	N	_	_	ETCSLLine=c211.421|ETCSLForm=cag4|ePSD2=šag[heart]N
+a.405'.2	ugnim	ugnim[army]	N	_	_	ETCSLLine=c211.421|ePSD2=ugnim[army]N
+# sent_id=t211.p22.s8
+# sent_lines=422-424
+a.406'.1	gu-ti-um{ki}	Gutium[1]	GN	_	_	ETCSLLine=c211.422|Det={ki}|ePSD2=Gutium[1]GN|Damaged=gu
+a.407'.1	szunigin	szunigin[total]	N	_	_	ETCSLLine=c211.423|ETCSLForm=cu-nijin|ePSD2=šuniŋin[total]N
+a.407'.2	1(u)	11[11]	NU	_	_	ETCSLLine=c211.423|ETCSLType=cardinal
+a.407'.3	1(disz)	16[16]	NU	_	_	ETCSLLine=c211.423|ETCSLType=cardinal
+a.407'.4	lugal	lugal[king]	N	_	_	ETCSLLine=c211.423|ePSD2=lugal[king]N
+a.408'.1	mu-bi	mu[year]	N	_	_	ETCSLLine=c211.424|ePSD2=mu[year]N|Damaged=bi
+a.408'.2	2(gesz2)	159[159]	NU	_	_	ETCSLLine=c211.424|Damaged=159|ETCSLType=cardinal
+a.408'.3	3(u)	226[226]	NU	_	_	ETCSLLine=c211.424|Damaged=226|ETCSLType=cardinal
+a.408'.4	9(disz)	_	_	_	_	_
+a.408'.5	mu	mu[year]	N	_	_	ETCSLLine=c211.424|ePSD2=mu[year]N|Damaged=mu
+a.408'.6	ib2-ak	ak[do]	V	_	_	ETCSLLine=c211.424|ePSD2=ak[do]V/t|Damaged=ib2,ak
+# sent_id=t211.p22.s9
+# sent_lines=425-427
+a.409'.1	sza3	szag[heart]	N	_	_	ETCSLLine=c211.425|ETCSLForm=cag4|ePSD2=šag[heart]N|Damaged=sza3
+a.409'.2	i-si-in{ki}-na	Isin[1]	SN	_	_	ETCSLLine=c211.425|Det={ki}|ePSD2=Isin[1]SN|Damaged=i,si,in{ki}
+a.410'.1	1(u)	11[11]	NU	_	_	ETCSLLine=c211.426|ETCSLType=cardinal
+a.410'.2	1(disz)	_	_	_	_	_
+a.410'.3	iri{ki}	iri[city]	N	_	_	ETCSLLine=c211.426|Det={ki}|ePSD2=iri[city]N
+a.411'.1	iri{ki}	iri[city]	N	_	_	ETCSLLine=c211.427|Det={ki}|ePSD2=iri[city]N|Damaged=iri{ki}
+a.411'.2	nam-lugal-la	namlugal[kingship]	N	_	_	ETCSLLine=c211.427|ePSD2=namlugal[kingship]N|Damaged=nam,lugal,la
+a.411'.3	ib2-ak-ka3	ak[do]	V	_	_	ETCSLLine=c211.427|ePSD2=ak[do]V/t|Damaged=ib2
+# sent_id=t211.p22.s10
+# sent_lines=428-430
+a.412'.1	szunigin	szunigin[total]	N	_	_	ETCSLLine=c211.428|ETCSLForm=cu-nijin2|ePSD2=šuniŋin[total]N
+a.412'.2	2(gesz2)	134[134]	NU	_	_	ETCSLLine=c211.428|ETCSLType=cardinal
+a.412'.3	1(u)	139[139]	NU	_	_	ETCSLLine=c211.428|ETCSLType=cardinal
+a.412'.4	4(disz)	_	_	_	_	_
+a.412'.5	lugal	lugal[king]	N	_	_	ETCSLLine=c211.428|ePSD2=lugal[king]N
+a.413'.1	mu-bi	mu[year]	N	_	_	ETCSLLine=c211.430|ePSD2=mu[year]N
+a.413'.2	8(szar2)	28800[28800]	NU	_	_	ETCSLLine=c211.430|ETCSLType=cardinal
+a.413'.3	n	_[_]	_	_	_	ETCSLLine=c211.430
+a.413'.4	1(gesz2)	76[76]	NU	_	_	ETCSLLine=c211.430|ETCSLType=cardinal
+a.413'.5	1(u)	3443[3443]	NU	_	_	ETCSLLine=c211.430|ETCSLType=cardinal
+a.413'.6	6(disz)	_	_	_	_	_
+# sent_lines=431
+a.414'.1	2(u)	21[21]	NU	_	_	ETCSLLine=c211.431|ETCSLType=cardinal
+a.414'.2	1(disz)	_	_	_	_	_

@@ -1,0 +1,61 @@
+#new_text=c.3.3.11
+# etcsl_id=c.3.3.11
+# title=Letter from Inim-Inana to Enlil-massu -- a composite transliteration
+# ID	FORM	SEGM	XPOSTAG	HEAD	DEPREL	MISC
+1.1	{disz}{d}en-lil2-mas-su	en-lil2-mas-su[Enlil-massu]	PN	_	_	ETCSLLine=c3311.1|Det={disz} {d}
+1.2	u3-na-a-dug4	dug4[to_say]	V	_	_	ETCSLLine=c3311.1
+2.1	{disz}inim-{d}inana-ke4	inim-inana[Inim-Inana]	PN	_	_	ETCSLLine=c3311.2|Det={disz} {d}
+2.2	na-ab-be2-a	dug4[to_say]	V	_	_	ETCSLLine=c3311.2|FormType=ppli
+3.1	inim	inim[word]	N	_	_	ETCSLLine=c3311.3
+3.2	na-me	na-me[any]	PD	_	_	ETCSLLine=c3311.3|ETCSLType=indefinite
+3.3	ma-an-ne-esz-ma	dug4[to_say]	V	_	_	ETCSLLine=c3311.3|ETCSLForm=ma-an-ne-ec-ma|FormType=ppli
+3.4	lul-asz	lul[to_be_false]	V	_	_	ETCSLLine=c3311.3|ETCSLForm=lul-ac
+3.5	ba-hul2-le	hul2[to_be_happy]	V	_	_	ETCSLLine=c3311.3
+4.1	{d}lamma	lamma[guardian_deity]	N	_	_	ETCSLLine=c3311.4|Det={d}
+4.2	ud	ud[day(light)]	N	_	_	ETCSLLine=c3311.4
+4.3	til3-la-a	til3[to_live]	V	_	_	ETCSLLine=c3311.4
+4.4	kal-le	kal[to_be_rare]	V	_	_	ETCSLLine=c3311.4
+4.5	lugal-szu2	lugal-szu2[Lugal-szu]	PN	_	_	ETCSLLine=c3311.4|ETCSLForm=lugal-cu2
+5.1	{disz}na-bi-{d}en-lil2	na-bi-en-lil2[Nabi-Enlil]	PN	_	_	ETCSLLine=c3311.5|Det={disz} {d}
+5.2	u3	u3[and]	C	_	_	ETCSLLine=c3311.5
+5.3	{d}en-lil2-al-sag9	en-lil2-al-sag9[Enlil-alsag]	PN	_	_	ETCSLLine=c3311.5|Det={d}
+6.1	um-mi-a	um-mi-a[scholar]	N	_	_	ETCSLLine=c3311.6
+6.2	szu	szu[hand]	N	_	_	ETCSLLine=c3311.6|ETCSLForm=cu
+6.3	igi	igi[eye]	N	_	_	ETCSLLine=c3311.6
+6.4	du-zu-ne	gen[to_go]	V	_	_	ETCSLLine=c3311.6|FormType=isg
+7.1	{d}nin-imma3	nin-imma3[Ninimma]	DN	_	_	ETCSLLine=c3311.7|Det={d}
+7.2	digir-zu	digir[deity]	N	_	_	ETCSLLine=c3311.7|ETCSLForm=dijir-zu
+8.1	u3	u3[and]	C	_	_	ETCSLLine=c3311.8
+8.2	{d}nisaba	nisaba[Nisaba]	DN	_	_	ETCSLLine=c3311.8|Det={d}
+8.3	nin	nin[lady]	N	_	_	ETCSLLine=c3311.8
+8.4	gesztug2	gesztug2[ear]	N	_	_	ETCSLLine=c3311.8|ETCSLForm=jectug2
+8.5	dagal-la-ke4	dagal[to_be_wide]	V	_	_	ETCSLLine=c3311.8|ETCSLForm=dajal-la-ke4
+9.1	gesztug2	gesztug2[ear]	N	_	_	ETCSLLine=c3311.9|ETCSLForm=jectug2
+9.2	ha-ra-ab-szum2-mu-ne	szum2[to_give]	V	_	_	ETCSLLine=c3311.9|ETCSLForm=ha-ra-ab-cum2-mu-ne
+10.1	nig2	nig2[thing]	N	_	_	ETCSLLine=c3311.10|ETCSLForm=nij2
+10.2	im-ma	im[clay]	N	_	_	ETCSLLine=c3311.10
+10.3	im-sar-re-a	sar[to_write]	V	_	_	ETCSLLine=c3311.10
+11.1	iri	iri[town]	N	_	_	ETCSLLine=c3311.11
+11.2	szu-bi	szu[hand]	N	_	_	ETCSLLine=c3311.11|ETCSLForm=cu-bi
+11.3	nu-gi4	gi4[to_return]	V	_	_	ETCSLLine=c3311.11
+11.4	al-me-a	me[to_be]	V	_	_	ETCSLLine=c3311.11
+11.5	nu-e-zu-u3	zu[to_know]	V	_	_	ETCSLLine=c3311.11
+12.1	2	2[2]	NU	_	_	ETCSLLine=c3311.12|ETCSLType=cardinal
+12.2	gig4	gig4[weight_measure]	N	_	_	ETCSLLine=c3311.12|ETCSLForm=gij4
+12.3	kug-babbar	kug-babbar[silver]	N	_	_	ETCSLLine=c3311.12
+12.4	1	1[1]	NU	_	_	ETCSLLine=c3311.12|ETCSLType=cardinal
+12.5	tug2	tug2[garment]	N	_	_	ETCSLLine=c3311.12
+12.6	2	2[2]	NU	_	_	ETCSLLine=c3311.12|ETCSLType=cardinal
+12.7	{tug2}bar-sig9	bar-sig9[sash]	N	_	_	ETCSLLine=c3311.12|Det={tug2}
+13.1	lu2-gen6-na	lu2-gen6-na[Lu-gena]	PN	_	_	ETCSLLine=c3311.13
+13.2	szu	szu[hand]	N	_	_	ETCSLLine=c3311.13|ETCSLForm=cu
+13.3	mu-ra-da13-da13	taka4[to_leave_behind]	V	_	_	ETCSLLine=c3311.13|FormType=rr
+13.4	szu	szu[hand]	N	_	_	ETCSLLine=c3311.13|ETCSLForm=cu
+13.5	ti-ba-ab	te[to_approach]	V	_	_	ETCSLLine=c3311.13
+14.1	ha-la	ha-la[share]	N	_	_	ETCSLLine=c3311.14
+14.2	da13-da13	taka4[to_leave_behind]	V	_	_	ETCSLLine=c3311.14|FormType=rr
+14.3	da-da	taka4[to_leave_behind]	V	_	_	ETCSLLine=c3311.14|FormType=rr
+14.4	ama-zu	ama[mother]	N	_	_	ETCSLLine=c3311.14
+14.5	szu	szu[hand]	N	_	_	ETCSLLine=c3311.14|ETCSLForm=cu
+14.6	nam-bi2-te-en-teg3	te[to_approach]	V	_	_	ETCSLLine=c3311.14|ETCSLForm=nam-bi2-te-en-tej3|FormType=RR
+15.1	a-ma-ru-kam	a-ma-ru[flood]	N	_	_	ETCSLLine=c3311.15

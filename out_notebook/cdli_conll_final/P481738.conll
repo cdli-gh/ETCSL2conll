@@ -1,0 +1,85 @@
+#new_text=P481738
+# ID	FORM	SEGM	XPOSTAG	HEAD	DEPREL	MISC
+# sent_id=t254b.p1
+# sent_lines=1-5
+a.1'.1	ambar-bi	ambar[reed-bed]	N	_	_	ETCSLLine=c254b.1|ePSD2=ambar[reed-bed]N
+a.1'.2	KA	KA[KA]	_	_	_	ETCSLLine=c254b.1
+a.1'.3	x	_[_]	_	_	_	ETCSLLine=c254b.1
+a.1'.4	...	_[_]	_	_	_	ETCSLLine=c254b.1
+a.2'.1	a-gar3	agar[meadow]	N	_	_	ETCSLLine=c254b.2|ePSD2=agar[meadow]N
+a.2'.2	gal-gal	gal[big]	V	_	_	ETCSLLine=c254b.2|ePSD2=gal[big]V/i|FormType=RR
+a.2'.3	gan2-ne2	gana[field]	N	_	_	ETCSLLine=c254b.2|ePSD2=gana[field]N
+a.2'.4	E	E[E]	_	_	_	ETCSLLine=c254b.2
+a.2'.5	...	_[_]	_	_	_	ETCSLLine=c254b.2
+a.3'.1	pu2-{gesz}kiri6	pukiri[orchard]	N	_	_	ETCSLLine=c254b.3|Det={gesz}|ePSD2=pukiri[orchard]N
+a.3'.2	x	_[_]	_	_	_	ETCSLLine=c254b.3
+a.3'.3	ku3	kug[pure]	AJ	_	_	ETCSLLine=c254b.3|ETCSLForm=kug|ePSD2=kug[pure]V/i
+a.3'.4	il2	il[raise]	V	_	_	ETCSLLine=c254b.3|ePSD2=il[raise]V/t
+a.3'.5	...	_[_]	_	_	_	ETCSLLine=c254b.3
+a.4'.1	u2-gu7	ugu[food]	N	_	_	ETCSLLine=c254b.4|ePSD2=ugu[food]N
+a.4'.2	a	a[water]	N	_	_	ETCSLLine=c254b.4|ePSD2=a[water]N
+a.4'.3	nag	nag[drink]	V	_	_	ETCSLLine=c254b.4|ETCSLForm=naj|ePSD2=naŋ[drink]V/t
+a.4'.4	{d}a-nun-ke4-ne	a-nun-na[Anuna]	DN	_	_	ETCSLLine=c254b.4|Det={d}
+a.4'.5	(x	_[_]	_	_	_	ETCSLLine=c254b.4
+a.4'.6	x)	_[_]	_	_	_	ETCSLLine=c254b.4
+a.5'.1	a-a	aya[father]	N	_	_	ETCSLLine=c254b.5|ePSD2=aya[father]N
+a.5'.2	{d}en-lil2	Enlil[1]	DN	_	_	ETCSLLine=c254b.5|Det={d}|ePSD2=Enlil[1]DN
+a.5'.3	ama	ama[mother]	N	_	_	ETCSLLine=c254b.5|ePSD2=ama[mother]N
+a.5'.4	gal	gal[big]	V	_	_	ETCSLLine=c254b.5|ePSD2=gal[big]V/i
+a.5'.5	{d}nin-lil2-bi	Ninlil[1]	DN	_	_	ETCSLLine=c254b.5|Det={d}|ePSD2=Ninlil[1]DN
+a.5'.6	sag-e-esz	sag[head]	N	_	_	ETCSLLine=c254b.5|ETCSLForm=saj-e-ec|ePSD2=saŋ[head]N
+a.5'.7	mu-ni-rig7-esz	rig[donate]	V	_	_	ETCSLLine=c254b.5|ETCSLForm=mu-ni-rig7-ec|ePSD2=rig[donate]V/t
+# sent_id=t254b.p2.s1
+# sent_lines=6
+a.6'.1	nibru{ki}	Nibru[1]	SN	_	_	ETCSLLine=c254b.6|Det={ki}|ePSD2=Nibru[1]SN
+a.6'.2	mah	mah[great]	V	_	_	ETCSLLine=c254b.6|ePSD2=mah[great]V/i
+a.6'.3	en	en[lord]	N	_	_	ETCSLLine=c254b.6|ePSD2=en[lord]N
+a.6'.4	nin-zu-gin7	nin[lady]	N	_	_	ETCSLLine=c254b.6|ePSD2=nin[lady]N
+a.6'.5	dingir	digir[deity]	N	_	_	ETCSLLine=c254b.6|ETCSLForm=dijir|ePSD2=diŋir[deity]N
+a.6'.6	na-me	name[any]	PD	_	_	ETCSLLine=c254b.6|ePSD2=name[any]AJ|ETCSLType=indefinite
+a.6'.7	nu-dib2	dib[pass]	V	_	_	ETCSLLine=c254b.6|ePSD2=dib[pass]V/t
+# sent_id=t254b.p2.s2
+# sent_lines=7
+a.7'.1	e-ne-e-ne	e-ne[he,_she]	PD	_	_	ETCSLLine=c254b.7|ETCSLType=personal
+a.7'.2	nun	nun[prince]	N	_	_	ETCSLLine=c254b.7|ePSD2=nun[prince]N
+a.7'.3	er9-me-esz	ir[mighty]	V	_	_	ETCSLLine=c254b.7|ETCSLForm=er9-me-ec|ePSD2=ir[mighty]AJ
+a.7'.4	dingir	digir[deity]	N	_	_	ETCSLLine=c254b.7|ETCSLForm=dijir|ePSD2=diŋir[deity]N
+a.7'.5	pa	pa[branch]	N	_	_	ETCSLLine=c254b.7|ePSD2=pa[branch]N
+a.7'.6	e3-me-esz	e[leave]	V	_	_	ETCSLLine=c254b.7|ETCSLForm=e3-me-ec|ePSD2=e[leave]V/i
+# sent_id=t254b.p2.s3
+# sent_lines=8
+a.8'.1	{d}en-lil2	Enlil[1]	DN	_	_	ETCSLLine=c254b.8|Det={d}|ePSD2=Enlil[1]DN
+a.8'.2	{d}nin-lil2-gin7	Ninlil[1]	DN	_	_	ETCSLLine=c254b.8|Det={d}|ePSD2=Ninlil[1]DN
+a.8'.3	dingir	digir[deity]	N	_	_	ETCSLLine=c254b.8|ETCSLForm=dijir|ePSD2=diŋir[deity]N
+a.8'.4	na-me	name[any]	PD	_	_	ETCSLLine=c254b.8|ePSD2=name[any]AJ|ETCSLType=indefinite
+a.8'.5	nu-dib2	dib[pass]	V	_	_	ETCSLLine=c254b.8|ePSD2=dib[pass]V/t
+# sent_id=t254b.p2.s4
+# sent_lines=9
+a.9'.1	e-ne-e-ne	e-ne[he,_she]	PD	_	_	ETCSLLine=c254b.9|ETCSLType=personal
+a.9'.2	nun	nun[prince]	N	_	_	ETCSLLine=c254b.9|ePSD2=nun[prince]N
+a.9'.3	er9-me-esz	ir[mighty]	V	_	_	ETCSLLine=c254b.9|ETCSLForm=er9-me-ec|ePSD2=ir[mighty]AJ
+a.9'.4	en	en[lord]	N	_	_	ETCSLLine=c254b.9|ePSD2=en[lord]N
+a.9'.5	nam	nam[fate]	N	_	_	ETCSLLine=c254b.9|ePSD2=nam[fate]N
+a.9'.6	tar-re-me-esz	tar[cut]	V	_	_	ETCSLLine=c254b.9|ETCSLForm=tar-re-me-ec|ePSD2=tar[cut]V/t
+# sent_id=t254b.p2.s5
+# sent_lines=10
+a.10'.1	sza3-zu-a	szag[heart]	N	_	_	ETCSLLine=c254b.10|ETCSLForm=cag4-zu-a|ePSD2=šag[heart]N
+a.10'.2	lugal	lugal[king]	N	_	_	ETCSLLine=c254b.10|ePSD2=lugal[king]N
+a.10'.3	{d}en-ki-ra	Enki[1]	DN	_	_	ETCSLLine=c254b.10|Det={d}|ePSD2=Enki[1]DN|Damaged={d}en,ki,ra
+a.10'.4	me	me[Being]	N	_	_	ETCSLLine=c254b.10|ePSD2=me[Being]N
+a.10'.5	mu-na-ni-szum2-mu-usz	szum[give]	V	_	_	ETCSLLine=c254b.10|ETCSLForm=mu-na-ni-cum2-mu-uc|ePSD2=šum[give]V/t
+# sent_id=t254b.p2.s6
+# sent_lines=11
+a.11'.1	nibru{ki}	Nibru[1]	SN	_	_	ETCSLLine=c254b.11|Det={ki}|ePSD2=Nibru[1]SN
+a.11'.2	szir3	szir[song]	N	_	_	ETCSLLine=c254b.11|ETCSLForm=cir3|ePSD2=šir[song]N
+a.11'.3	ku3-zu	kug[pure]	AJ	_	_	ETCSLLine=c254b.11|ETCSLForm=kug-zu|ePSD2=kug[pure]V/i
+a.11'.4	nig2	nig[thing]	N	_	_	ETCSLLine=c254b.11|ETCSLForm=nij2|ePSD2=niŋ[thing]N
+a.11'.5	kal-kal	kal[rare]	V	_	_	ETCSLLine=c254b.11|ePSD2=kal[rare]V/i|FormType=RR
+a.11'.6	a-re-esz-sze3	ar[praise]	N	_	_	ETCSLLine=c254b.11|ETCSLForm=a-re-ec-ce3|ePSD2=ar[praise]N
+a.11'.7	dib2-am3	dib[pass]	V	_	_	ETCSLLine=c254b.11|ePSD2=dib[pass]V/t
+# sent_id=t254b.p2.s7
+# sent_lines=12
+a.12'.1	{d}isz-me-{d}da-gan-me-en	Iszmedagan[1]	RN	_	_	ETCSLLine=c254b.12|ETCSLForm={d}ic-me-{d}da-gan-me-en|Det={d}|ePSD2=Išmedagan[1]RN
+a.12'.2	du-ri2-sze3	duri[forever]	N	_	_	ETCSLLine=c254b.12|ETCSLForm=du-ri2-ce3|ePSD2=duri[forever]AJ
+a.12'.3	ka-ga14	kag[mouth]	N	_	_	ETCSLLine=c254b.12|ePSD2=kag[mouth]N
+a.12'.4	mu-ni-gar	gar[place]	V	_	_	ETCSLLine=c254b.12|ETCSLForm=mu-ni-jar|ePSD2=ŋar[place]V/t

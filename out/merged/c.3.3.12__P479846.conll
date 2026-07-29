@@ -1,0 +1,54 @@
+#new_text=P479846	#new_text=c.3.3.12
+# ID	FORM	SEGM	XPOSTAG	HEAD	DEPREL	MISC							# etcsl_id=c.3.3.12	
+# title=Letter from Inim-Inana to Lugal-ibila -- a composite transliteration	
+# ID	FORM	SEGM	XPOSTAG	HEAD	DEPREL	MISC	
+a.1.1	{disz}lugal-ibila	_	_	_	_	_	1.1	lugal-ibila[Lugal-ibila]	PN	_	_	ETCSLLine=c3312.1|Det={disz}
+a.1.2	u3-na-du11	_	_	_	_	_	1.2	dug4[to_say]	V	_	_	ETCSLLine=c3312.1
+a.2.1	{disz}inim-{d}inanna-ke4	_	_	_	_	_	2.1	inim-inana[Inim-Inana]	PN	_	_	ETCSLLine=c3312.2|Det={disz} {d}
+a.2.2	na-ab-be2-a	_	_	_	_	_	2.2	dug4[to_say]	V	_	_	ETCSLLine=c3312.2|FormType=ppli
+a.3.1	eme-gi7-sze3	_	_	_	_	_	3.1	eme-gir15[Sumerian_language]	N	_	_	ETCSLLine=c3312.3|ETCSLForm=eme-gir15-ce3
+a.3.2	gu2-zu	_	_	_	_	_	3.2	gu2[neck]	N	_	_	ETCSLLine=c3312.3
+a.3.3	na-ab-szub-be2-en	_	_	_	_	_	3.3	szub[to_fall]	V	_	_	ETCSLLine=c3312.3|ETCSLForm=na-ab-cub-be2-en
+a.4.1	2(disz)-kam-ma-sze3	_	_	_	_	_	4.1	2-kam-ma[2nd]	NU	_	_	ETCSLLine=c3312.4|ETCSLForm=2-kam-ma-ce3|ETCSLType=ordinal
+a.4.2	eme	_	_	_	_	_	4.2	eme[tongue]	N	_	_	ETCSLLine=c3312.4
+a.4.3	si	_	_	_	_	_	4.3	si[horn]	N	_	_	ETCSLLine=c3312.4
+a.4.4	sa2-bi-sze3	_	_	_	_	_	4.4	sa2[to_equal]	V	_	_	ETCSLLine=c3312.4|ETCSLForm=sa2-bi-ce3
+a.4.5	lu2	_	_	_	_	_	4.5	lu2[person]	N	_	_	ETCSLLine=c3312.4
+a.4.6	mu-e-szi-in-gi4-gi4	_	_	_	_	_	4.6	gi4[to_return]	V	_	_	ETCSLLine=c3312.4|ETCSLForm=mu-e-ci-in-gi4-gi4|FormType=rr
+a.4a.1	...	_	_	_	_	_	4A.1	_	X	_	_	ETCSLLine=c3312.4A
+a.4a.2	he2-gal2	_	_	_	_	_	4A.2	gal2[to_be_(located)]	V	_	_	ETCSLLine=c3312.4A|ETCSLForm=he2-jal2
+a.5.1	lu2-tur	_	_	_	_	_	5.1	lu2-tur[child]	N	_	_	ETCSLLine=c3312.5
+a.5.2	igi-zu-sze3	_	_	_	_	_	5.2	igi[eye]	N	_	_	ETCSLLine=c3312.5|ETCSLForm=igi-zu-ce3
+a.5.3	al-durun-na	_	_	_	_	_	5.3	tusz[to_sit]	V	_	_	ETCSLLine=c3312.5|FormType=pl
+a.6.1	e2-dub-ba-a-ta	_	_	_	_	_	6.1	e2-dub-ba-a[scribal_school]	N	_	_	ETCSLLine=c3312.6
+a.6.2	na-ab-ta-e3-en	_	_	_	_	_	6.2	e3[to_go_out_or_in]	V	_	_	ETCSLLine=c3312.6
+a.7.1	na-an-ga-ma	_	_	_	_	_	7.1	na-an-ga-ma[be_that_as_it_may]	AV	_	_	ETCSLLine=c3312.7
+a.7.2	lu2	_	_	_	_	_	7.2	lu2[person]	N	_	_	ETCSLLine=c3312.7
+a.7.3	na-me	_	_	_	_	_	7.3	na-me[any]	PD	_	_	ETCSLLine=c3312.7|ETCSLType=indefinite
+a.7.4	lul	_	_	_	_	_	7.4	lul[to_be_false]	V	_	_	ETCSLLine=c3312.7
+a.7.5	i-ri-ib-se3-ge5	_	_	_	_	_	7.5	sig10[to_place]	V	_	_	ETCSLLine=c3312.7
+a.8.1	ugu	_	_	_	_	_	8.1	ugu[skull]	N	_	_	ETCSLLine=c3312.8
+a.8.2	ad-da-na-sze3	_	_	_	_	_	8.2	ad-da[father]	N	_	_	ETCSLLine=c3312.8|ETCSLForm=ad-da-na-ce3
+a.8.3	ga-am3-gen	_	_	_	_	_	8.3	gen[to_go]	V	_	_	ETCSLLine=c3312.8|ETCSLForm=ga-am3-jen
+a.8.4	a-ra-ab-be2	_	_	_	_	_	8.4	dug4[to_say]	V	_	_	ETCSLLine=c3312.8|FormType=ppli
+a.9.1	en-na	_	_	_	_	_	9.1	en-na[as_long_as]	C	_	_	ETCSLLine=c3312.9
+a.9.2	geszkim	_	_	_	_	_	9.2	giszkim[sign]	N	_	_	ETCSLLine=c3312.9|ETCSLForm=jickim
+a.9.3	ge26-e	_	_	_	_	_	9.3	ge26[I]	PD	_	_	ETCSLLine=c3312.9|ETCSLForm=je26-e|ETCSLType=personal
+a.9.4	u3	_	_	_	_	_	9.4	u3[and]	C	_	_	ETCSLLine=c3312.9
+a.9.5	za-e	_	_	_	_	_	9.5	za[you_(sg.)]	PD	_	_	ETCSLLine=c3312.9|ETCSLType=personal
+a.9.6	inim	_	_	_	_	_	9.6	inim[word]	N	_	_	ETCSLLine=c3312.9
+a.9.7	i3-bala-en-da-na	_	_	_	_	_	9.7	bal[to_turn_over]	V	_	_	ETCSLLine=c3312.9
+a.10.1	lu2-u3	_	_	_	_	_	10.1	lu2[person]	N	_	_	ETCSLLine=c3312.10
+a.10.2	mu-e-szi-in-gi4-gi4-a	_	_	_	_	_	10.2	gi4[to_return]	V	_	_	ETCSLLine=c3312.10|ETCSLForm=mu-e-ci-in-gi4-gi4-a|FormType=rr
+a.11.1	lu2-tur	_	_	_	_	_	11.1	lu2-tur[child]	N	_	_	ETCSLLine=c3312.11
+a.11.2	szu	_	_	_	_	_	11.2	szu[hand]	N	_	_	ETCSLLine=c3312.11|ETCSLForm=cu
+a.11.3	nam-bi2-bar-re-en	_	_	_	_	_	11.3	bar[to_set_aside]	V	_	_	ETCSLLine=c3312.11
+a.12.1	x	_	_	_	_	_	12.1	_	X	_	_	ETCSLLine=c3312.12
+a.12.2	ma	_	_	_	_	_	12.2	MA[MA]	_	_	_	ETCSLLine=c3312.12
+a.12.3	bi2-tuku	_	_	_	_	_	12.3	tuku[to_have]	V	_	_	ETCSLLine=c3312.12
+?	*RETOK*-lu2-tur	?	?	?	?	?	12.4	lu2-tur[child]	N	_	_	ETCSLLine=c3312.12
+?	*RETOK*-silim-ma-ni	?	?	?	?	?	12.5	silim[to_be_healthy]	V	_	_	ETCSLLine=c3312.12
+?	*RETOK*-ad-da-x	?	?	?	?	?	12.6	ad-da[father]	N	_	_	ETCSLLine=c3312.12
+?	*RETOK*-KA-za	?	?	?	?	?	12.7	KA[KA]	_	_	_	ETCSLLine=c3312.12
+?	*RETOK*-in-tuku	?	?	?	?	?	12.8	tuku[to_have]	V	_	_	ETCSLLine=c3312.12
+a.12.4	a-ma-ru-kam	_	_	_	_	_	12.9	a-ma-ru[flood]	N	_	_	ETCSLLine=c3312.12

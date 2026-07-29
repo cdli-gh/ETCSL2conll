@@ -1,0 +1,54 @@
+#new_text=c.3.3.12
+# etcsl_id=c.3.3.12
+# title=Letter from Inim-Inana to Lugal-ibila -- a composite transliteration
+# ID	FORM	SEGM	XPOSTAG	HEAD	DEPREL	MISC
+1.1	{disz}lugal-ibila	lugal-ibila[Lugal-ibila]	PN	_	_	ETCSLLine=c3312.1|Det={disz}
+1.2	u3-na-dug4	dug4[to_say]	V	_	_	ETCSLLine=c3312.1
+2.1	{disz}inim-{d}inana-ke4	inim-inana[Inim-Inana]	PN	_	_	ETCSLLine=c3312.2|Det={disz} {d}
+2.2	na-ab-be2-a	dug4[to_say]	V	_	_	ETCSLLine=c3312.2|FormType=ppli
+3.1	eme-gir15-sze3	eme-gir15[Sumerian_language]	N	_	_	ETCSLLine=c3312.3|ETCSLForm=eme-gir15-ce3
+3.2	gu2-zu	gu2[neck]	N	_	_	ETCSLLine=c3312.3
+3.3	na-ab-szub-be2-en	szub[to_fall]	V	_	_	ETCSLLine=c3312.3|ETCSLForm=na-ab-cub-be2-en
+4.1	2-kam-ma-sze3	2-kam-ma[2nd]	NU	_	_	ETCSLLine=c3312.4|ETCSLForm=2-kam-ma-ce3|ETCSLType=ordinal
+4.2	eme	eme[tongue]	N	_	_	ETCSLLine=c3312.4
+4.3	si	si[horn]	N	_	_	ETCSLLine=c3312.4
+4.4	sa2-bi-sze3	sa2[to_equal]	V	_	_	ETCSLLine=c3312.4|ETCSLForm=sa2-bi-ce3
+4.5	lu2	lu2[person]	N	_	_	ETCSLLine=c3312.4
+4.6	mu-e-szi-in-gi4-gi4	gi4[to_return]	V	_	_	ETCSLLine=c3312.4|ETCSLForm=mu-e-ci-in-gi4-gi4|FormType=rr
+4A.1	x	_	X	_	_	ETCSLLine=c3312.4A
+4A.2	he2-gal2	gal2[to_be_(located)]	V	_	_	ETCSLLine=c3312.4A|ETCSLForm=he2-jal2
+5.1	lu2-tur	lu2-tur[child]	N	_	_	ETCSLLine=c3312.5
+5.2	igi-zu-sze3	igi[eye]	N	_	_	ETCSLLine=c3312.5|ETCSLForm=igi-zu-ce3
+5.3	al-durun-na	tusz[to_sit]	V	_	_	ETCSLLine=c3312.5|FormType=pl
+6.1	e2-dub-ba-a-ta	e2-dub-ba-a[scribal_school]	N	_	_	ETCSLLine=c3312.6
+6.2	na-ab-ta-ed2-en	e3[to_go_out_or_in]	V	_	_	ETCSLLine=c3312.6
+7.1	na-an-ga-ma	na-an-ga-ma[be_that_as_it_may]	AV	_	_	ETCSLLine=c3312.7
+7.2	lu2	lu2[person]	N	_	_	ETCSLLine=c3312.7
+7.3	na-me	na-me[any]	PD	_	_	ETCSLLine=c3312.7|ETCSLType=indefinite
+7.4	lul	lul[to_be_false]	V	_	_	ETCSLLine=c3312.7
+7.5	i-ri-ib-sig10-ge5	sig10[to_place]	V	_	_	ETCSLLine=c3312.7
+8.1	ugu	ugu[skull]	N	_	_	ETCSLLine=c3312.8
+8.2	ad-da-na-sze3	ad-da[father]	N	_	_	ETCSLLine=c3312.8|ETCSLForm=ad-da-na-ce3
+8.3	ga-am3-gen	gen[to_go]	V	_	_	ETCSLLine=c3312.8|ETCSLForm=ga-am3-jen
+8.4	a-ra-ab-be2	dug4[to_say]	V	_	_	ETCSLLine=c3312.8|FormType=ppli
+9.1	en-na	en-na[as_long_as]	C	_	_	ETCSLLine=c3312.9
+9.2	giszkim	giszkim[sign]	N	_	_	ETCSLLine=c3312.9|ETCSLForm=jickim
+9.3	ge26-e	ge26[I]	PD	_	_	ETCSLLine=c3312.9|ETCSLForm=je26-e|ETCSLType=personal
+9.4	u3	u3[and]	C	_	_	ETCSLLine=c3312.9
+9.5	za-e	za[you_(sg.)]	PD	_	_	ETCSLLine=c3312.9|ETCSLType=personal
+9.6	inim	inim[word]	N	_	_	ETCSLLine=c3312.9
+9.7	i3-bal-en-da-na	bal[to_turn_over]	V	_	_	ETCSLLine=c3312.9
+10.1	lu2-u3	lu2[person]	N	_	_	ETCSLLine=c3312.10
+10.2	mu-e-szi-in-gi4-gi4-a	gi4[to_return]	V	_	_	ETCSLLine=c3312.10|ETCSLForm=mu-e-ci-in-gi4-gi4-a|FormType=rr
+11.1	lu2-tur	lu2-tur[child]	N	_	_	ETCSLLine=c3312.11
+11.2	szu	szu[hand]	N	_	_	ETCSLLine=c3312.11|ETCSLForm=cu
+11.3	nam-bi2-bar-re-en	bar[to_set_aside]	V	_	_	ETCSLLine=c3312.11
+12.1	x	_	X	_	_	ETCSLLine=c3312.12
+12.2	MA	MA[MA]	_	_	_	ETCSLLine=c3312.12
+12.3	bi2-tuku	tuku[to_have]	V	_	_	ETCSLLine=c3312.12
+12.4	lu2-tur	lu2-tur[child]	N	_	_	ETCSLLine=c3312.12
+12.5	silim-ma-ni	silim[to_be_healthy]	V	_	_	ETCSLLine=c3312.12
+12.6	ad-da-x	ad-da[father]	N	_	_	ETCSLLine=c3312.12
+12.7	KA-za	KA[KA]	_	_	_	ETCSLLine=c3312.12
+12.8	in-tuku	tuku[to_have]	V	_	_	ETCSLLine=c3312.12
+12.9	a-ma-ru-kam	a-ma-ru[flood]	N	_	_	ETCSLLine=c3312.12

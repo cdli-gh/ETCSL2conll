@@ -1,0 +1,43 @@
+#new_text=c.3.3.07
+# etcsl_id=c.3.3.07
+# title=Letter from Ugubi to his mother -- a composite transliteration
+# ID	FORM	SEGM	XPOSTAG	HEAD	DEPREL	MISC
+1.1	lu2	lu2[person]	N	_	_	ETCSLLine=c3307.1
+1.2	di	gen[to_go]	V	_	_	ETCSLLine=c3307.1|Emesal=di
+1.3	du	gen[to_go]	V	_	_	ETCSLLine=c3307.1|FormType=isg
+1.4	lu2	lu2[person]	N	_	_	ETCSLLine=c3307.1
+1.5	di	gen[to_go]	V	_	_	ETCSLLine=c3307.1|Emesal=di
+1.6	du	gen[to_go]	V	_	_	ETCSLLine=c3307.1|FormType=isg
+1.7	ama-gu10-ra	ama[mother]	N	_	_	ETCSLLine=c3307.1|ETCSLForm=ama-ju10-ra
+2.1	u3-na-dug4	dug4[to_say]	V	_	_	ETCSLLine=c3307.2
+3.1	ugu4-bi	ugu4-bi[Ugubi]	ON	_	_	ETCSLLine=c3307.3
+3.2	{disz}ugu4-bi	ugu4-bi[Ugubi]	ON	_	_	ETCSLLine=c3307.3|Det={disz}
+3.3	na-ab-be2-a	dug4[to_say]	V	_	_	ETCSLLine=c3307.3|FormType=ppli
+4.1	urim2{ki}	urim2[Urim]	SN	_	_	ETCSLLine=c3307.4|Det={ki}
+4.2	iri	iri[town]	N	_	_	ETCSLLine=c3307.4
+4.3	giri17-zal	giri17-zal[joy]	N	_	_	ETCSLLine=c3307.4
+4.4	{d}nanna-kam	nanna[Nanna]	DN	_	_	ETCSLLine=c3307.4|Det={d}
+5.1	eridug{ki}	eridug[Eridug]	SN	_	_	ETCSLLine=c3307.5|Det={ki}
+5.2	iri	iri[town]	N	_	_	ETCSLLine=c3307.5
+5.3	he2-gal2	he2-gal2[plenty]	N	_	_	ETCSLLine=c3307.5|ETCSLForm=he2-jal2
+5.4	{d}en-ki-ka3-ka	en-ki[Enki]	DN	_	_	ETCSLLine=c3307.5|Det={d}
+6.1	ge26-e	ge26[I]	PD	_	_	ETCSLLine=c3307.6|ETCSLForm=je26-e|ETCSLType=personal
+6.2	eger	eger[back]	N	_	_	ETCSLLine=c3307.6|ETCSLForm=ejer
+6.3	{gesz}ig	ig[door]	N	_	_	ETCSLLine=c3307.6|Det={gesz}
+6.4	e2	e2[house(hold)]	N	_	_	ETCSLLine=c3307.6
+6.5	nar-gal-ka	nar-gal[chief_musician]	N	_	_	ETCSLLine=c3307.6
+6.6	al-tusz-en	tusz[to_sit]	V	_	_	ETCSLLine=c3307.6|ETCSLForm=al-tuc-en
+7.1	igi-tum3	igi-tum3[coveting]	N	_	_	ETCSLLine=c3307.7
+7.2	la2	la2[to_hang]	V	_	_	ETCSLLine=c3307.7
+7.3	mu-gu7-en	gu7[to_eat]	V	_	_	ETCSLLine=c3307.7
+8.1	nam-ba-da-ug7-en	usz2[to_die]	V	_	_	ETCSLLine=c3307.8|FormType=plisg
+9.1	ninda	ninda[bread]	N	_	_	ETCSLLine=c3307.9
+9.2	ba-ra-gibil-la2	gibil[to_be_new]	V	_	_	ETCSLLine=c3307.9
+9.3	kasz	kasz[beer]	N	_	_	ETCSLLine=c3307.9|ETCSLForm=kac
+9.4	ba-ra-gibil-la2	gibil[to_be_new]	V	_	_	ETCSLLine=c3307.9
+10.1	lu2	lu2[person]	N	_	_	ETCSLLine=c3307.10
+10.2	du	gen[to_go]	V	_	_	ETCSLLine=c3307.10|FormType=isg
+10.3	kaskal-e	kaskal[(high)way]	N	_	_	ETCSLLine=c3307.10
+10.4	szu	szu[hand]	N	_	_	ETCSLLine=c3307.10|ETCSLForm=cu
+10.5	taka4-ma-ab	taka4[to_leave_behind]	V	_	_	ETCSLLine=c3307.10
+11.1	a-ma-ru-kam	a-ma-ru[flood]	N	_	_	ETCSLLine=c3307.11

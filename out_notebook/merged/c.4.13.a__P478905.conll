@@ -1,0 +1,195 @@
+#new_text=P478905	#new_text=c.4.13.a
+# ID	FORM	SEGM	XPOSTAG	HEAD	DEPREL	MISC							# etcsl_id=c.4.13.a	
+# title=A hymn to Nanna -- a composite transliteration	
+# ID	FORM	SEGM	XPOSTAG	HEAD	DEPREL	MISC	
+# sent_id=t413a.p1.s1	
+# sent_lines=1	
+a.1.1	nam2	_	_	_	_	_	a.1.1	nam[lord]	N	_	_	ETCSLLine=c413a.1|ePSD2=nam[lord]N
+a.1.2	nun-e	_	_	_	_	_	a.1.2	nun[prince]	N	_	_	ETCSLLine=c413a.1|ePSD2=nun[prince]N
+a.1.3	sag-kal	_	_	_	_	_	a.1.3	sagkal[foremost]	AJ	_	_	ETCSLLine=c413a.1|ETCSLForm=saj-kal|ePSD2=saŋkal[foremost]AJ
+a.1.4	e2-kur-ra	_	_	_	_	_	a.1.4	Ekur[1]	TN	_	_	ETCSLLine=c413a.1|ePSD2=Ekur[1]TN
+a.1.5	ni2	_	_	_	_	_	a.1.5	ni[fear]	N	_	_	ETCSLLine=c413a.1|ePSD2=ni[fear]N
+a.1.6	x	_	_	_	_	_	a.1.6	_[_]	_	_	_	ETCSLLine=c413a.1
+a.1.7	...	_	_	_	_	_	a.1.7	_[_]	_	_	_	ETCSLLine=c413a.1
+# sent_id=t413a.p1.s2	
+# sent_lines=2-3	
+a.2.1	{d}suen-e	_	_	_	_	_	a.2.1	Suen[1]	DN	_	_	ETCSLLine=c413a.2|Det={d}|ePSD2=Suen[1]DN
+a.2.2	zi-le	_	_	_	_	_	a.2.2	zil[good]	V	_	_	ETCSLLine=c413a.2|ePSD2=zil[good]V/i
+a.2.3	{d}en-lil2-la2	_	_	_	_	_	a.2.3	Enlil[1]	DN	_	_	ETCSLLine=c413a.2|Det={d}|ePSD2=Enlil[1]DN
+a.2.4	zi-gal2	_	_	_	_	_	a.2.4	zigal[living_things]	AJ	_	_	ETCSLLine=c413a.2|ETCSLForm=zi-jal2|ePSD2=ziŋal[living things]N
+a.2.5	...	_	_	_	_	_	a.2.5	_[_]	_	_	_	ETCSLLine=c413a.2
+a.3.1	amar	_	_	_	_	_	a.3.1	amar[young]	N	_	_	ETCSLLine=c413a.3|ePSD2=amar[young]N
+a.3.2	gug	_	_	_	_	_	a.3.2	gug[carnelian]	N	_	_	ETCSLLine=c413a.3|ePSD2=gug[carnelian]N
+a.3.3	hi-li	_	_	_	_	_	a.3.3	hili[attractiveness]	N	_	_	ETCSLLine=c413a.3|ePSD2=hili[attractiveness]N
+a.3.4	szu	_	_	_	_	_	a.3.4	szu[hand]	N	_	_	ETCSLLine=c413a.3|ETCSLForm=cu|ePSD2=šu[hand]N
+a.3.5	tag-ga	_	_	_	_	_	a.3.5	tag[touch]	V	_	_	ETCSLLine=c413a.3|ePSD2=tag[touch]V/t
+a.3.6	su3-ra2-ag2	_	_	_	_	_	a.3.6	sudag[material]	N	_	_	ETCSLLine=c413a.3|ETCSLForm=su3-ra2-aj2|ePSD2=sudaŋ[material]N|Damaged=ra2,ag2
+a.3.7	...	_	_	_	_	_	a.3.7	_[_]	_	_	_	ETCSLLine=c413a.3|Damaged=x
+# sent_id=t413a.p1.s3	
+# sent_lines=4	
+a.4.1	nun	_	_	_	_	_	a.4.1	nun[prince]	N	_	_	ETCSLLine=c413a.4|ePSD2=nun[prince]N|Damaged=nun
+a.4.2	x-asz	_	_	_	_	_	a.4.2	_[_]	_	_	_	ETCSLLine=c413a.4|ETCSLForm=x-ac|Damaged=x,asz
+a.4.3	sag-ki-bi	_	_	_	_	_	a.4.3	sagki[forehead]	N	_	_	ETCSLLine=c413a.4|ETCSLForm=saj-ki-bi|ePSD2=saŋki[forehead]N|Damaged=sag,ki,bi
+a.4.4	lum-lum	_	_	_	_	_	a.4.4	lum[fruit]	V	_	_	ETCSLLine=c413a.4|ePSD2=lum[fruit]V/i|Damaged=lum,lum|FormType=RR
+a.4.5	musz3-bi	_	_	_	_	_	a.4.5	musz[face]	N	_	_	ETCSLLine=c413a.4|ETCSLForm=muc3-bi|ePSD2=muš[face]N|Damaged=musz3,bi
+a.4.6	x	_	_	_	_	_	a.4.6	_[_]	_	_	_	ETCSLLine=c413a.4|Damaged=x
+a.4.7	...	_	_	_	_	_	a.4.7	_[_]	_	_	_	ETCSLLine=c413a.4|Damaged=x
+# sent_id=t413a.p1.s4	
+# sent_lines=5-6	
+a.5.1	{d}suen-e	_	_	_	_	_	a.5.1	Suen[1]	DN	_	_	ETCSLLine=c413a.5|Det={d}|ePSD2=Suen[1]DN|Damaged={d}suen
+a.5.2	ur-sag	_	_	_	_	_	a.5.2	ursag[hero]	N	_	_	ETCSLLine=c413a.5|ETCSLForm=ur-saj|ePSD2=ursaŋ[hero]N
+a.5.3	ne3	_	_	_	_	_	a.5.3	ne[strength]	N	_	_	ETCSLLine=c413a.5|ePSD2=ne[strength]N
+a.5.4	gal	_	_	_	_	_	a.5.4	gal[big]	V	_	_	ETCSLLine=c413a.5|ePSD2=gal[big]V/i
+a.5.5	tuku	_	_	_	_	_	a.5.5	tuku[acquire]	V	_	_	ETCSLLine=c413a.5|ePSD2=tuku[acquire]V/t
+a.5.6	nam-gur4-bi	_	_	_	_	_	a.5.6	namgur[thickness]	N	_	_	ETCSLLine=c413a.5|ePSD2=namgur[thickness]N
+a.5.7	...	_	_	_	_	_	a.5.7	_[_]	_	_	_	ETCSLLine=c413a.5
+a.6.1	...	_	_	_	_	_	a.6.1	_[_]	_	_	_	ETCSLLine=c413a.6
+a.6.2	utah-he	_	_	_	_	_	a.6.2	utah[heaven]	N	_	_	ETCSLLine=c413a.6|ePSD2=utah[heaven]N
+a.6.3	sikil	_	_	_	_	_	a.6.3	sikil[pure]	V	_	_	ETCSLLine=c413a.6|ePSD2=sikil[pure]V/i
+a.6.4	i-lim	_	_	_	_	_	a.6.4	ilim[radiance]	N	_	_	ETCSLLine=c413a.6|ePSD2=ilim[radiance]N
+a.6.5	ki	_	_	_	_	_	a.6.5	ki[place]	N	_	_	ETCSLLine=c413a.6|ePSD2=ki[place]N
+a.6.6	dagal-la	_	_	_	_	_	a.6.6	dagal[wide]	V	_	_	ETCSLLine=c413a.6|ETCSLForm=dajal-la|ePSD2=daŋal[wide]V/i
+a.6.7	ni2	_	_	_	_	_	a.6.7	ni[fear]	N	_	_	ETCSLLine=c413a.6|ePSD2=ni[fear]N
+a.6.8	te	_	_	_	_	_	a.6.8	teg[near]	V	_	_	ETCSLLine=c413a.6|ePSD2=teŋ[near]V/i
+a.6.9	A	_	_	_	_	_	a.6.9	A[A]	_	_	_	ETCSLLine=c413a.6
+a.6.10	...	_	_	_	_	_	a.6.10	_[_]	_	_	_	ETCSLLine=c413a.6
+# sent_id=t413a.p1.s5	
+# sent_lines=7-13	
+a.7.1	...	_	_	_	_	_	a.7.1	_[_]	_	_	_	ETCSLLine=c413a.7
+a.7.2	dingir-re-e-ne	_	_	_	_	_	a.7.2	digir[deity]	N	_	_	ETCSLLine=c413a.7|ETCSLForm=dijir-re-e-ne|ePSD2=diŋir[deity]N
+a.7.3	pa	_	_	_	_	_	a.7.3	pa[branch]	N	_	_	ETCSLLine=c413a.7|ePSD2=pa[branch]N
+a.7.4	e3	_	_	_	_	_	a.7.4	e[leave]	V	_	_	ETCSLLine=c413a.7|ePSD2=e[leave]V/i
+a.7.5	...	_	_	_	_	_	a.7.5	_[_]	_	_	_	ETCSLLine=c413a.7
+a.8.1	...	_	_	_	_	_	a.8.1	_[_]	_	_	_	ETCSLLine=c413a.8
+a.8.2	gal-le-esz	_	_	_	_	_	a.8.2	gal[big]	V	_	_	ETCSLLine=c413a.8|ETCSLForm=gal-le-ec|ePSD2=gal[big]V/i
+a.8.3	IGI	_	_	_	_	_	a.8.3	IGI[IGI]	_	_	_	ETCSLLine=c413a.8
+a.8.4	x	_	_	_	_	_	a.8.4	_[_]	_	_	_	ETCSLLine=c413a.8
+a.8.5	x	_	_	_	_	_	a.8.5	_[_]	_	_	_	ETCSLLine=c413a.8
+a.8.6	...	_	_	_	_	_	?	?	?	?	?	?
+a.9.1	...	_	_	_	_	_	?	?	?	?	?	?
+a.9.2	x	_	_	_	_	_	a.8.6	_[_]	_	_	_	ETCSLLine=c413a.8
+?	*RETOK*-x	?	?	?	?	?	a.9.1	_[_]	_	_	_	ETCSLLine=c413a.9
+?	*RETOK*-x	?	?	?	?	?	a.9.2	_[_]	_	_	_	ETCSLLine=c413a.9
+a.9.3	te-bi	_	_	_	_	_	a.9.3	teg[near]	V	_	_	ETCSLLine=c413a.9|ePSD2=teŋ[near]V/i
+a.9.4	an	_	_	_	_	_	a.9.4	an[sky]	N	_	_	ETCSLLine=c413a.9|ePSD2=an[sky]N
+a.9.5	ki-a	_	_	_	_	_	a.9.5	ki[place]	N	_	_	ETCSLLine=c413a.9|ePSD2=ki[place]N
+a.9.6	kur2	_	_	_	_	_	a.9.6	kur[different]	V	_	_	ETCSLLine=c413a.9|ePSD2=kur[different]V/i
+a.9.7	...	_	_	_	_	_	a.9.7	_[_]	_	_	_	ETCSLLine=c413a.9
+a.10.1	...	_	_	_	_	_	a.10.1	_[_]	_	_	_	ETCSLLine=c413a.10
+a.10.2	ti-la-bi	_	_	_	_	_	a.10.2	til[live]	V	_	_	ETCSLLine=c413a.10|ETCSLForm=til3-la-bi|ePSD2=til[live]V/i
+a.10.3	sag	_	_	_	_	_	a.10.3	sag[head]	N	_	_	ETCSLLine=c413a.10|ETCSLForm=saj|ePSD2=saŋ[head]N
+a.10.4	x	_	_	_	_	_	a.10.4	_[_]	_	_	_	ETCSLLine=c413a.10
+a.10.5	...	_	_	_	_	_	?	?	?	?	?	?
+a.11.1	...-da	_	_	_	_	_	?	?	?	?	?	?
+a.11.2	mi-ni-...	_	_	_	_	_	?	?	?	?	?	?
+a.12.1	...	_	_	_	_	_	?	?	?	?	?	?
+a.12.2	x	_	_	_	_	_	a.10.5	_[_]	_	_	_	ETCSLLine=c413a.10
+?	*RETOK*-x-da	?	?	?	?	?	a.11.1	_[_]	_	_	_	ETCSLLine=c413a.11
+?	*RETOK*-mi-ni-x	?	?	?	?	?	a.11.2	_[_]	_	_	_	ETCSLLine=c413a.11
+a.12.3	x	_	_	_	_	_	a.12.1	_[_]	_	_	_	ETCSLLine=c413a.12
+a.12.4	...	_	_	_	_	_	?	?	?	?	?	?
+a.13.1	...	_	_	_	_	_	?	?	?	?	?	?
+a.13.2	x	_	_	_	_	_	a.12.2	_[_]	_	_	_	ETCSLLine=c413a.12
+a.13.3	...	_	_	_	_	_	a.12.3	_[_]	_	_	_	ETCSLLine=c413a.12
+a.14.1	...	_	_	_	_	_	a.12.4	_[_]	_	_	_	ETCSLLine=c413a.12
+?	*RETOK*-x	?	?	?	?	?	a.13.1	_[_]	_	_	_	ETCSLLine=c413a.13
+?	*RETOK*-x	?	?	?	?	?	a.13.2	_[_]	_	_	_	ETCSLLine=c413a.13
+?	*RETOK*-x	?	?	?	?	?	a.13.3	_[_]	_	_	_	ETCSLLine=c413a.13
+# sent_id=t413a.p2.s1	
+# sent_lines=14-15	
+?	*RETOK*-x	?	?	?	?	?	a.14.1	_[_]	_	_	_	ETCSLLine=c413a.14
+a.14.2	nam-te	_	_	_	_	_	a.14.2	namte[fear]	N	_	_	ETCSLLine=c413a.14|ePSD2=namte[fear]N
+a.14.3	x	_	_	_	_	_	a.14.3	_[_]	_	_	_	ETCSLLine=c413a.14
+a.14.4	...	_	_	_	_	_	?	?	?	?	?	?
+a.15.1	...	_	_	_	_	_	?	?	?	?	?	?
+a.15.2	x	_	_	_	_	_	a.14.4	_[_]	_	_	_	ETCSLLine=c413a.14
+?	*RETOK*-x	?	?	?	?	?	a.15.1	_[_]	_	_	_	ETCSLLine=c413a.15
+?	*RETOK*-x	?	?	?	?	?	a.15.2	_[_]	_	_	_	ETCSLLine=c413a.15
+a.15.3	nam-gu10	_	_	_	_	_	a.15.3	nam[fate]	N	_	_	ETCSLLine=c413a.15|ETCSLForm=nam-ju10|ePSD2=nam[fate]N
+a.15.4	nu-mu-un-...	_	_	_	_	_	a.15.4	_[_]	_	_	_	ETCSLLine=c413a.15
+# sent_id=t413a.p2.s2	
+# sent_lines=16-17	
+a.16.1	x	_	_	_	_	_	a.16.1	_[_]	_	_	_	ETCSLLine=c413a.16
+a.16.2	{d}en-lil2-la2-me-en	_	_	_	_	_	a.16.2	Enlil[1]	DN	_	_	ETCSLLine=c413a.16|Det={d}|ePSD2=Enlil[1]DN|Damaged={d}en,lil2
+a.16.3	mu	_	_	_	_	_	a.16.3	mu[name]	N	_	_	ETCSLLine=c413a.16|ePSD2=mu[name]N
+a.16.4	mu-un-gi	_	_	_	_	_	a.16.4	gin[firm]	V	_	_	ETCSLLine=c413a.16|ETCSLForm=mu-un-gen6|ePSD2=gin[firm]V/i
+a.16.5	i3-pa3-de3	_	_	_	_	_	a.16.5	pad[find]	V	_	_	ETCSLLine=c413a.16|ETCSLForm=i3-pad3-de3|ePSD2=pad[find]V/t
+a.16.6	...	_	_	_	_	_	a.16.6	_[_]	_	_	_	ETCSLLine=c413a.16
+a.17.1	ni2	_	_	_	_	_	a.17.1	ni[fear]	N	_	_	ETCSLLine=c413a.17|ePSD2=ni[fear]N
+a.17.2	nam-en-nam	_	_	_	_	_	a.17.2	namen[priesthood]	N	_	_	ETCSLLine=c413a.17|ePSD2=namen[priesthood]N
+a.17.3	nam-gal-la-ka	_	_	_	_	_	a.17.3	namgal[greatness]	N	_	_	ETCSLLine=c413a.17|ePSD2=namgal[greatness]N
+a.17.4	mu	_	_	_	_	_	a.17.4	mu[name]	N	_	_	ETCSLLine=c413a.17|ePSD2=mu[name]N
+a.17.5	du10	_	_	_	_	_	a.17.5	dug[good]	V	_	_	ETCSLLine=c413a.17|ETCSLForm=dug3|ePSD2=dug[good]V/i
+a.17.6	nu-pa3-de3	_	_	_	_	_	a.17.6	pad[find]	V	_	_	ETCSLLine=c413a.17|ETCSLForm=nu-pad3-de3|ePSD2=pad[find]V/t
+a.17.7	nam-gal	_	_	_	_	_	a.17.7	namgal[greatness]	N	_	_	ETCSLLine=c413a.17|ePSD2=namgal[greatness]N
+a.17.8	...	_	_	_	_	_	a.17.8	_[_]	_	_	_	ETCSLLine=c413a.17
+# sent_id=t413a.p2.s3	
+# sent_lines=18-19	
+a.18.1	ama-gu10	_	_	_	_	_	a.18.1	ama[mother]	N	_	_	ETCSLLine=c413a.18|ETCSLForm=ama-ju10|ePSD2=ama[mother]N
+a.18.2	a-a-gu10-ur2	_	_	_	_	_	a.18.2	aya[father]	N	_	_	ETCSLLine=c413a.18|ETCSLForm=a-a-ju10-ur2|ePSD2=aya[father]N
+a.18.3	du11-ga-na-ab	_	_	_	_	_	a.18.3	dug[speak]	V	_	_	ETCSLLine=c413a.18|ETCSLForm=dug4-ga-na-ab|ePSD2=dug[speak]V/t
+a.18.4	nam-x	_	_	_	_	_	a.18.4	_[_]	_	_	_	ETCSLLine=c413a.18
+a.18.5	...	_	_	_	_	_	a.18.5	_[_]	_	_	_	ETCSLLine=c413a.18
+a.19.1	kur	_	_	_	_	_	a.19.1	kur[mountain]	N	_	_	ETCSLLine=c413a.19|ePSD2=kur[mountain]N
+a.19.2	gal	_	_	_	_	_	a.19.2	gal[big]	V	_	_	ETCSLLine=c413a.19|ePSD2=gal[big]V/i
+a.19.3	{d}en-lil2-ra	_	_	_	_	_	a.19.3	Enlil[1]	DN	_	_	ETCSLLine=c413a.19|Det={d}|ePSD2=Enlil[1]DN
+a.19.4	du11-ga-na-ab	_	_	_	_	_	a.19.4	dug[speak]	V	_	_	ETCSLLine=c413a.19|ETCSLForm=dug4-ga-na-ab|ePSD2=dug[speak]V/t|Damaged=ab
+a.19.5	...	_	_	_	_	_	a.19.5	_[_]	_	_	_	ETCSLLine=c413a.19|Damaged=x
+# sent_id=t413a.p2.s4	
+# sent_lines=20	
+a.20.1	dingir	_	_	_	_	_	a.20.1	digir[deity]	N	_	_	ETCSLLine=c413a.20|ETCSLForm=dijir|ePSD2=diŋir[deity]N|Damaged=dingir
+a.20.2	szesz-gu10-gin7	_	_	_	_	_	a.20.2	szesz[brother]	N	_	_	ETCSLLine=c413a.20|ETCSLForm=cec-ju10-gin7|ePSD2=šeš[brother]N|Damaged=szesz,gu10,gin7
+a.20.3	nam-{gesz}gal	_	_	_	_	_	a.20.3	nam-GISZGAL[_]	N	_	_	ETCSLLine=c413a.20|ETCSLForm=nam-JICGAL|Damaged=nam
+a.20.4	nam-...	_	_	_	_	_	a.20.4	_[_]	_	_	_	ETCSLLine=c413a.20
+# sent_id=t413a.p3.s1	
+# sent_lines=21-23	
+a.21.1	ama-a-ni	_	_	_	_	_	a.21.1	ama[mother]	N	_	_	ETCSLLine=c413a.21|ePSD2=ama[mother]N
+a.21.2	{d}nin-lil2-le	_	_	_	_	_	a.21.2	Ninlil[1]	DN	_	_	ETCSLLine=c413a.21|Det={d}|ePSD2=Ninlil[1]DN
+a.21.3	nitalam	_	_	_	_	_	a.21.3	nitalam[spouse]	N	_	_	ETCSLLine=c413a.21
+a.21.4	x	_	_	_	_	_	a.21.4	_[_]	_	_	_	ETCSLLine=c413a.21
+a.21.5	...	_	_	_	_	_	a.21.5	_[_]	_	_	_	ETCSLLine=c413a.21
+a.22.1	kur	_	_	_	_	_	a.22.1	kur[mountain]	N	_	_	ETCSLLine=c413a.22|ePSD2=kur[mountain]N
+a.22.2	gal	_	_	_	_	_	a.22.2	gal[big]	V	_	_	ETCSLLine=c413a.22|ePSD2=gal[big]V/i
+a.22.3	{d}en-lil2-ra	_	_	_	_	_	a.22.3	Enlil[1]	DN	_	_	ETCSLLine=c413a.22|Det={d}|ePSD2=Enlil[1]DN
+a.22.4	inim-ma	_	_	_	_	_	a.22.4	inim[word]	N	_	_	ETCSLLine=c413a.22|ePSD2=inim[word]N
+a.22.5	mi-ni-...	_	_	_	_	_	a.22.5	_[_]	_	_	_	ETCSLLine=c413a.22|Damaged=ni
+a.23.1	mu-u4-na-gu10	_	_	_	_	_	a.23.1	nitalam[spouse]	N	_	_	ETCSLLine=c413a.23|ETCSLForm=mu-ud-na-ju10|Emesal=mu-ud-na
+a.23.2	dumu-zu	_	_	_	_	_	a.23.2	dumu[child]	N	_	_	ETCSLLine=c413a.23|ePSD2=dumu[child]N
+a.23.3	{d}suen-e	_	_	_	_	_	a.23.3	Suen[1]	DN	_	_	ETCSLLine=c413a.23|Det={d}|ePSD2=Suen[1]DN
+a.23.4	...	_	_	_	_	_	a.23.4	_[_]	_	_	_	ETCSLLine=c413a.23
+# sent_id=t413a.p3.s2	
+# sent_lines=24-25	
+a.24.1	du5-mu	_	_	_	_	_	a.24.1	dumu[child]	N	_	_	ETCSLLine=c413a.24|Emesal=du5-mu|ePSD2=dumu[child]N
+a.24.2	zi-le	_	_	_	_	_	a.24.2	zil[good]	V	_	_	ETCSLLine=c413a.24|ePSD2=zil[good]V/i
+a.24.3	i-lu	_	_	_	_	_	a.24.3	ilu[lament]	N	_	_	ETCSLLine=c413a.24|ePSD2=ilu[lament]N
+a.24.4	sza3-ba	_	_	_	_	_	a.24.4	szag[heart]	N	_	_	ETCSLLine=c413a.24|ETCSLForm=ca3-ba|Emesal=sza3-ab|ePSD2=šag[heart]N
+a.24.5	nam	_	_	_	_	_	a.24.5	nam[fate]	N	_	_	ETCSLLine=c413a.24|ePSD2=nam[fate]N
+a.24.6	...	_	_	_	_	_	a.24.6	_[_]	_	_	_	ETCSLLine=c413a.24
+a.25.1	u3-tu	_	_	_	_	_	a.25.1	utud[bear]	V	_	_	ETCSLLine=c413a.25|ETCSLForm=u3-tud|ePSD2=utud[bear]V/t
+a.25.2	ama	_	_	_	_	_	a.25.2	ama[mother]	N	_	_	ETCSLLine=c413a.25|ePSD2=ama[mother]N
+a.25.3	ab-a	_	_	_	_	_	a.25.3	abba[father]	N	_	_	ETCSLLine=c413a.25|ePSD2=abba[father]N
+a.25.4	za-e	_	_	_	_	_	a.25.4	zae[you]	PD	_	_	ETCSLLine=c413a.25|ePSD2=zaʾe[you]IP|ETCSLType=personal
+a.25.5	mu-un-x	_	_	_	_	_	a.25.5	_[_]	_	_	_	ETCSLLine=c413a.25
+a.25.6	x	_	_	_	_	_	a.25.6	_[_]	_	_	_	ETCSLLine=c413a.25
+a.25.7	...	_	_	_	_	_	a.25.7	_[_]	_	_	_	ETCSLLine=c413a.25
+# sent_id=t413a.p3.s3	
+# sent_lines=26	
+a.26.1	nun	_	_	_	_	_	a.26.1	nun[prince]	N	_	_	ETCSLLine=c413a.26|ePSD2=nun[prince]N
+a.26.2	ka	_	_	_	_	_	a.26.2	kag[mouth]	N	_	_	ETCSLLine=c413a.26|ePSD2=kag[mouth]N
+a.26.3	silim	_	_	_	_	_	a.26.3	silim[healthy]	V	_	_	ETCSLLine=c413a.26|ePSD2=silim[healthy]V/i
+a.26.4	e2-kur-ra	_	_	_	_	_	a.26.4	Ekur[1]	TN	_	_	ETCSLLine=c413a.26|ePSD2=Ekur[1]TN
+a.26.5	lum-lum	_	_	_	_	_	a.26.5	lum[fruit]	V	_	_	ETCSLLine=c413a.26|ePSD2=lum[fruit]V/i|FormType=RR
+a.26.6	ki-ur3-ra	_	_	_	_	_	a.26.6	Kiur[1]	TN	_	_	ETCSLLine=c413a.26|ePSD2=Kiʾur[1]TN|Damaged=ra
+a.26.7	...	_	_	_	_	_	a.26.7	_[_]	_	_	_	ETCSLLine=c413a.26
+# sent_id=t413a.p3.s4	
+# sent_lines=27-29	
+a.27.1	mu-nu12	_	_	_	_	_	a.27.1	unud[cowherd]	N	_	_	ETCSLLine=c413a.27|Emesal=mu-nu10|ePSD2=unud[cowherd]N
+a.27.2	ab2	_	_	_	_	_	a.27.2	ab[cow]	N	_	_	ETCSLLine=c413a.27|ePSD2=ab[cow]N
+a.27.3	x	_	_	_	_	_	a.27.3	_[_]	_	_	_	ETCSLLine=c413a.27
+a.27.4	...	_	_	_	_	_	a.27.4	_[_]	_	_	_	ETCSLLine=c413a.27
+a.28.1	{d}suen-e	_	_	_	_	_	a.28.1	Suen[1]	DN	_	_	ETCSLLine=c413a.28|Det={d}|ePSD2=Suen[1]DN
+a.28.2	x	_	_	_	_	_	a.28.2	_[_]	_	_	_	ETCSLLine=c413a.28
+a.28.3	...	_	_	_	_	_	a.28.3	_[_]	_	_	_	ETCSLLine=c413a.28
+a.29.1	du5-mu	_	_	_	_	_	a.29.1	dumu[child]	N	_	_	ETCSLLine=c413a.29|Emesal=du5-mu|ePSD2=dumu[child]N
+a.29.2	nun	_	_	_	_	_	a.29.2	nun[prince]	N	_	_	ETCSLLine=c413a.29|ePSD2=nun[prince]N
+a.29.3	...	_	_	_	_	_	a.29.3	_[_]	_	_	_	ETCSLLine=c413a.29

@@ -1,0 +1,121 @@
+#new_text=P491667
+# ID	FORM	SEGM	XPOSTAG	HEAD	DEPREL	MISC
+# sent_id=t25416.p1.s1
+# sent_lines=1-2
+.1'.1	AN	AN[AN]	_	_	_	ETCSLLine=c25416.A.1
+.1'.2	...	_[_]	_	_	_	ETCSLLine=c25416.A.1
+.2'.1	IM	IM[IM]	_	_	_	ETCSLLine=c25416.A.2
+.2'.2	...	_[_]	_	_	_	ETCSLLine=c25416.A.2
+# sent_id=t25416.p1.s2
+# sent_lines=3
+.3'.1	AN	AN[AN]	_	_	_	ETCSLLine=c25416.A.3
+.3'.2	x	_[_]	_	_	_	ETCSLLine=c25416.A.3
+.3'.3	...	_[_]	_	_	_	ETCSLLine=c25416.A.3
+# sent_id=t25416.p1.s3
+# sent_lines=4
+.4'.1	ur-sag	ursag[hero]	N	_	_	ETCSLLine=c25416.A.4|ETCSLForm=ur-saj|ePSD2=ursaŋ[hero]N
+.4'.2	gal	gal[big]	V	_	_	ETCSLLine=c25416.A.4|ePSD2=gal[big]V/i
+.4'.3	...	_[_]	_	_	_	ETCSLLine=c25416.A.4
+# sent_id=t25416.p1.s4
+# sent_lines=5-8
+.5'.1	lipisz-tuku	lipisztuku[furious]	AJ	_	_	ETCSLLine=c25416.A.5|ETCSLForm=lipic-tuku|ePSD2=lipištuku[furious]AJ|Damaged=tuku
+.5'.2	...	_[_]	_	_	_	ETCSLLine=c25416.A.5|Damaged=x
+.6'.1	me-lem4-ma-ni	me-lem4[(awesome)_radiance]	N	_	_	ETCSLLine=c25416.A.6|Damaged=me,lem4,ma,ni
+.6'.2	...	_[_]	_	_	_	ETCSLLine=c25416.A.6|Damaged=x
+.7'.1	sag	sag[head]	N	_	_	ETCSLLine=c25416.A.7|ETCSLForm=saj|ePSD2=saŋ[head]N|Damaged=sag
+.7'.2	gal	gal[big]	V	_	_	ETCSLLine=c25416.A.7|ePSD2=gal[big]V/i|Damaged=gal
+.7'.3	x	_[_]	_	_	_	ETCSLLine=c25416.A.7|Damaged=x
+.7'.4	ZI	ZI[ZI]	_	_	_	ETCSLLine=c25416.A.7|Damaged=ZI
+.7'.5	...	_[_]	_	_	_	ETCSLLine=c25416.A.7|Damaged=x
+.8'.1	iri	iri[city]	N	_	_	ETCSLLine=c25416.A.8|ePSD2=iri[city]N|Damaged=iri
+.8'.2	a2-dam	adam[habitation]	N	_	_	ETCSLLine=c25416.A.8|ePSD2=adam[habitation]N|Damaged=a2,dam
+.8'.3	...	_[_]	_	_	_	ETCSLLine=c25416.A.8|Damaged=x
+# sent_id=t25416.p1.s5
+# sent_lines=9-10
+.9'.1	pirig	pirig[lion]	N	_	_	ETCSLLine=c25416.A.9|ETCSLForm=pirij|ePSD2=piriŋ[lion]N|Damaged=pirig
+.9'.2	gu3	gu[voice]	N	_	_	ETCSLLine=c25416.A.9|ePSD2=gu[voice]N|Damaged=gu3
+.9'.3	di	dug[speak]	V	_	_	ETCSLLine=c25416.A.9|ePSD2=dug[speak]V/t|Damaged=di|FormType=nfi
+.9'.4	MU	MU[MU]	_	_	_	ETCSLLine=c25416.A.9|Damaged=MU
+.9'.5	...	_[_]	_	_	_	ETCSLLine=c25416.A.9|Damaged=x
+.10'.1	{d}nin-urta-ra	Ninurtak[1]	DN	_	_	ETCSLLine=c25416.A.10|Det={d}|ePSD2=Ninurtak[1]DN|Damaged={d}nin,urta,ra
+.10'.2	...	_[_]	_	_	_	ETCSLLine=c25416.A.10
+# sent_id=t25416.p1.s6
+# sent_lines=11
+.11'.1	u4-ta-u18-lu	Utaulu[1]	DN	_	_	ETCSLLine=c25416.A.11|ePSD2=Utaʾulu[1]DN
+.11'.2	...	_[_]	_	_	_	ETCSLLine=c25416.A.11
+# sent_id=t25416.p2
+# sent_lines=12
+.12'.1	sa-gid2-da-am3	sa-gid2-da[composition-division]	N	_	_	ETCSLLine=c25416.A.12|Damaged=gid2
+# sent_id=t25416.p3
+# sent_lines=13
+.13'.1	en	en[lord]	N	_	_	ETCSLLine=c25416.B.13|ePSD2=en[lord]N
+.13'.2	AN	AN[AN]	_	_	_	ETCSLLine=c25416.B.13
+.13'.3	x	_[_]	_	_	_	ETCSLLine=c25416.B.13
+.13'.4	x	_[_]	_	_	_	ETCSLLine=c25416.B.13
+.13'.5	...	_[_]	_	_	_	ETCSLLine=c25416.B.13
+# sent_id=t25416.p4
+# sent_lines=14
+.14'.1	gesz-gi4-gal2	geszgigal[notation]	N	_	_	ETCSLLine=c25416.B.14|ETCSLForm=jic-gi4-jal2|ePSD2=ŋešgiŋal[notation]N|Damaged=gal2
+.14'.2	sa-gid2-da-bi-im	sa-gid2-da[composition-division]	N	_	_	ETCSLLine=c25416.B.14|Damaged=sa,gid2,da,bi,im
+# sent_id=t25416.p5.s1
+# sent_lines=15-16
+.15'.1	AN	AN[AN]	_	_	_	ETCSLLine=c25416.C.15|Damaged=AN
+.15'.2	ZI	ZI[ZI]	_	_	_	ETCSLLine=c25416.C.15|Damaged=ZI
+.15'.3	KA	KA[KA]	_	_	_	ETCSLLine=c25416.C.15|Damaged=KA
+.15'.4	...	_[_]	_	_	_	ETCSLLine=c25416.C.15|Damaged=x
+.16'.1	KA-KA	KA[KA]	_	_	_	ETCSLLine=c25416.C.16|Damaged=KA|FormType=RR
+.16'.2	...	_[_]	_	_	_	ETCSLLine=c25416.C.16|Damaged=x
+# sent_id=t25416.p5.s2
+# sent_lines=17
+.17'.1	ub-szu-unken-na	ub-szu-unken-na[Ubszu-unkena]	TN	_	_	ETCSLLine=c25416.C.17|ETCSLForm=ub-cu-unken-na|Damaged=ub,szu,ukken
+.17'.2	...	_[_]	_	_	_	ETCSLLine=c25416.C.17
+# sent_id=t25416.p5.s3
+# sent_lines=18-19
+.18'.1	nam-{d}en-lil2	namenlil[1]	DN	_	_	ETCSLLine=c25416.C.18|Det={d}|ePSD2=namenlil[sovereignty]N
+.18'.2	...	_[_]	_	_	_	ETCSLLine=c25416.C.18
+.19'.1	a2	a[arm]	N	_	_	ETCSLLine=c25416.C.19|ePSD2=a[arm]N
+.19'.2	kur	kur[mountain]	N	_	_	ETCSLLine=c25416.C.19|ePSD2=kur[mountain]N
+.19'.3	gal	gal[big]	V	_	_	ETCSLLine=c25416.C.19|ePSD2=gal[big]V/i
+.19'.4	{d}en-lil2-la2	Enlil[1]	DN	_	_	ETCSLLine=c25416.C.19|Det={d}|ePSD2=Enlil[1]DN|Damaged={d}en
+.19'.5	...	_[_]	_	_	_	ETCSLLine=c25416.C.19
+# sent_id=t25416.p5.s4
+# sent_lines=20
+.20'.1	lu2-gu10	lu[person]	N	_	_	ETCSLLine=c25416.C.20|ETCSLForm=lu2-ju10|ePSD2=lu[person]N
+.20'.2	a-da-...	_[_]	_	_	_	ETCSLLine=c25416.C.20
+# sent_id=t25416.p5.s5
+# sent_lines=21
+.21'.1	nun	nun[prince]	N	_	_	ETCSLLine=c25416.C.21|ePSD2=nun[prince]N
+.21'.2	{d}isz-me-{d}da-gan	Iszmedagan[1]	RN	_	_	ETCSLLine=c25416.C.21|ETCSLForm={d}ic-me-{d}da-gan|Det={d}|ePSD2=Išmedagan[1]RN|Damaged=gan
+.21'.3	...	_[_]	_	_	_	ETCSLLine=c25416.C.21
+# sent_id=t25416.p5.s6
+# sent_lines=22
+.22'.1	lu2	lu[person]	N	_	_	ETCSLLine=c25416.C.22|ePSD2=lu[person]N
+.22'.2	{d}nin-urta	Ninurtak[1]	DN	_	_	ETCSLLine=c25416.C.22|Det={d}|ePSD2=Ninurtak[1]DN
+.22'.3	x	_[_]	_	_	_	ETCSLLine=c25416.C.22
+.22'.4	...	_[_]	_	_	_	ETCSLLine=c25416.C.22
+# sent_id=t25416.p5.s7
+# sent_lines=23
+.23'.1	szita2	szita[weapon]	N	_	_	ETCSLLine=c25416.C.23|ETCSLForm=cita2|ePSD2=šita[weapon]N
+.23'.2	sag	sag[head]	N	_	_	ETCSLLine=c25416.C.23|ETCSLForm=saj|ePSD2=saŋ[head]N
+.23'.3	5(u)	50[50]	NU	_	_	ETCSLLine=c25416.C.23|ETCSLForm=50|ETCSLType=cardinal
+.23'.4	ki	ki[place]	N	_	_	ETCSLLine=c25416.C.23|ePSD2=ki[place]N
+.23'.5	...	_[_]	_	_	_	ETCSLLine=c25416.C.23
+# sent_id=t25416.p5.s8
+# sent_lines=24
+.24'.1	{d}isz-me-{d}da-gan	Iszmedagan[1]	RN	_	_	ETCSLLine=c25416.C.24|ETCSLForm={d}ic-me-{d}da-gan|Det={d}|ePSD2=Išmedagan[1]RN
+.24'.2	...	_[_]	_	_	_	ETCSLLine=c25416.C.24
+# sent_id=t25416.p5.s9
+# sent_lines=25
+.25'.1	tun3	tun[ax]	N	_	_	ETCSLLine=c25416.C.25|ePSD2=tun[ax]N
+.25'.2	urud	urud[copper]	N	_	_	ETCSLLine=c25416.C.25|ETCSLForm=urud|ePSD2=urud[copper]N
+.25'.3	AN-gin7	AN[AN]	_	_	_	ETCSLLine=c25416.C.25
+.25'.4	sa6	sag[good]	V	_	_	ETCSLLine=c25416.C.25|ETCSLForm=sag9|ePSD2=sag[good]V/i
+.25'.5	...	_[_]	_	_	_	ETCSLLine=c25416.C.25
+# sent_id=t25416.p5.s10
+# sent_lines=26-27
+.26'.1	{urud}gu-za	guza[chair]	N	_	_	ETCSLLine=c25416.C.26|Det={urud}|ePSD2=guza[chair]N
+.26'.2	mah	mah[great]	V	_	_	ETCSLLine=c25416.C.26|ePSD2=mah[great]V/i
+.26'.3	...	_	_	_	_	_
+.27'.1	x	_[_]	_	_	_	ETCSLLine=c25416.C.26
+.27'.2	x	_[_]	_	_	_	ETCSLLine=c25416.C.27
+.27'.3	...	_[_]	_	_	_	ETCSLLine=c25416.C.27

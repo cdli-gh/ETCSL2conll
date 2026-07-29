@@ -1,0 +1,70 @@
+#new_text=P479846	#new_text=c.3.3.12
+# ID	FORM	SEGM	XPOSTAG	HEAD	DEPREL	MISC							# etcsl_id=c.3.3.12	
+# title=Letter from Inim-Inana to Lugal-ibila -- a composite transliteration	
+# ID	FORM	SEGM	XPOSTAG	HEAD	DEPREL	MISC	
+# sent_id=t3312.p1	
+# sent_lines=1-2	
+a.1.1	{disz}lugal-ibila	_	_	_	_	_	a.1.1	Lugalibila[1]	PN	_	_	ETCSLLine=c3312.1|Det={disz}|ePSD2=Lugalibila[1]PN
+a.1.2	u3-na-du11	_	_	_	_	_	a.1.2	dug[speak]	V	_	_	ETCSLLine=c3312.1|ETCSLForm=u3-na-dug4|ePSD2=dug[speak]V/t
+a.2.1	{disz}inim-{d}inanna-ke4	_	_	_	_	_	a.2.1	Iniminana[1]	PN	_	_	ETCSLLine=c3312.2|Det={disz} {d}|ePSD2=Iniminana[1]PN
+a.2.2	na-ab-be2-a	_	_	_	_	_	a.2.2	dug[speak]	V	_	_	ETCSLLine=c3312.2|ePSD2=dug[speak]V/t|FormType=ppli
+# sent_id=t3312.p2.s1	
+# sent_lines=3	
+a.3.1	eme-gi7-sze3	_	_	_	_	_	a.3.1	emegir[Sumerian]	N	_	_	ETCSLLine=c3312.3|ETCSLForm=eme-gir15-ce3|ePSD2=emegir[Sumerian]N
+a.3.2	gu2-zu	_	_	_	_	_	a.3.2	gu[neck]	N	_	_	ETCSLLine=c3312.3|ePSD2=gu[neck]N
+a.3.3	na-ab-szub-be2-en	_	_	_	_	_	a.3.3	szub[fall]	V	_	_	ETCSLLine=c3312.3|ETCSLForm=na-ab-cub-be2-en|ePSD2=šub[fall]V/i
+# sent_id=t3312.p2.s2	
+# sent_lines=4	
+a.4.1	2(disz)-kam-ma-sze3	_	_	_	_	_	a.4.1	2-kam-ma[2nd]	NU	_	_	ETCSLLine=c3312.4|ETCSLForm=2-kam-ma-ce3|ETCSLType=ordinal
+a.4.2	eme	_	_	_	_	_	a.4.2	eme[tongue]	N	_	_	ETCSLLine=c3312.4|ePSD2=eme[tongue]N
+a.4.3	si	_	_	_	_	_	a.4.3	si[horn]	N	_	_	ETCSLLine=c3312.4|ePSD2=si[horn]N
+a.4.4	sa2-bi-sze3	_	_	_	_	_	a.4.4	sa[equal]	V	_	_	ETCSLLine=c3312.4|ETCSLForm=sa2-bi-ce3|ePSD2=sa[equal]V/t
+a.4.5	lu2	_	_	_	_	_	a.4.5	lu[person]	N	_	_	ETCSLLine=c3312.4|ePSD2=lu[person]N
+a.4.6	mu-e-szi-in-gi4-gi4	_	_	_	_	_	a.4.6	gi[turn]	V	_	_	ETCSLLine=c3312.4|ETCSLForm=mu-e-ci-in-gi4-gi4|ePSD2=gi[turn]V/i|FormType=rr
+# sent_id=t3312.p2.s3	
+# sent_lines=4A	
+a.4a.1	...	_	_	_	_	_	a.4A.1	_[_]	_	_	_	ETCSLLine=c3312.4A
+a.4a.2	he2-gal2	_	_	_	_	_	a.4A.2	gal[be]	V	_	_	ETCSLLine=c3312.4A|ETCSLForm=he2-jal2|ePSD2=ŋal[be]V/i
+# sent_id=t3312.p2.s4	
+# sent_lines=5-6	
+a.5.1	lu2-tur	_	_	_	_	_	a.5.1	lutur[child]	N	_	_	ETCSLLine=c3312.5|ePSD2=lutur[child]N
+a.5.2	igi-zu-sze3	_	_	_	_	_	a.5.2	igi[eye]	N	_	_	ETCSLLine=c3312.5|ETCSLForm=igi-zu-ce3|ePSD2=igi[eye]N
+a.5.3	al-durun-na	_	_	_	_	_	a.5.3	tusz[sit]	V	_	_	ETCSLLine=c3312.5|ePSD2=tuš[sit]V/i|FormType=pl
+a.6.1	e2-dub-ba-a-ta	_	_	_	_	_	a.6.1	edubbaa[scribal_school]	N	_	_	ETCSLLine=c3312.6|ePSD2=edubbaʾa[scribal school]N
+a.6.2	na-ab-ta-e3-en	_	_	_	_	_	a.6.2	e[leave]	V	_	_	ETCSLLine=c3312.6|ETCSLForm=na-ab-ta-ed2-en|ePSD2=e[leave]V/i
+# sent_id=t3312.p2.s5	
+# sent_lines=7-10	
+a.7.1	na-an-ga-ma	_	_	_	_	_	a.7.1	nangama[be_that_as_it_may]	AV	_	_	ETCSLLine=c3312.7|ePSD2=nangama[be that as it may]MA
+a.7.2	lu2	_	_	_	_	_	a.7.2	lu[person]	N	_	_	ETCSLLine=c3312.7|ePSD2=lu[person]N
+a.7.3	na-me	_	_	_	_	_	a.7.3	name[any]	PD	_	_	ETCSLLine=c3312.7|ePSD2=name[any]AJ|ETCSLType=indefinite
+a.7.4	lul	_	_	_	_	_	a.7.4	lul[false]	V	_	_	ETCSLLine=c3312.7|ePSD2=lul[false]V/i
+a.7.5	i-ri-ib-se3-ge5	_	_	_	_	_	a.7.5	sig[put]	V	_	_	ETCSLLine=c3312.7|ETCSLForm=i-ri-ib-sig10-ge5|ePSD2=sig[put]V/t
+a.8.1	ugu	_	_	_	_	_	a.8.1	ugu[skull]	N	_	_	ETCSLLine=c3312.8|ePSD2=ugu[skull]N
+a.8.2	ad-da-na-sze3	_	_	_	_	_	a.8.2	adda[father]	N	_	_	ETCSLLine=c3312.8|ETCSLForm=ad-da-na-ce3|ePSD2=adda[father]N
+a.8.3	ga-am3-gen	_	_	_	_	_	a.8.3	gen[go]	V	_	_	ETCSLLine=c3312.8|ETCSLForm=ga-am3-jen|ePSD2=ŋen[go]V/i
+a.8.4	a-ra-ab-be2	_	_	_	_	_	a.8.4	dug[speak]	V	_	_	ETCSLLine=c3312.8|ePSD2=dug[speak]V/t|FormType=ppli
+a.9.1	en-na	_	_	_	_	_	a.9.1	en-na[as_long_as]	C	_	_	ETCSLLine=c3312.9
+a.9.2	geszkim	_	_	_	_	_	a.9.2	geszkim[sign]	N	_	_	ETCSLLine=c3312.9|ETCSLForm=jickim|ePSD2=ŋeškim[sign]N
+a.9.3	ge26-e	_	_	_	_	_	a.9.3	ge26[I]	PD	_	_	ETCSLLine=c3312.9|ETCSLForm=je26-e|ETCSLType=personal
+a.9.4	u3	_	_	_	_	_	a.9.4	u[and]	C	_	_	ETCSLLine=c3312.9|ePSD2=u[and]CNJ
+a.9.5	za-e	_	_	_	_	_	a.9.5	zae[you]	PD	_	_	ETCSLLine=c3312.9|ePSD2=zaʾe[you]IP|ETCSLType=personal
+a.9.6	inim	_	_	_	_	_	a.9.6	inim[word]	N	_	_	ETCSLLine=c3312.9|ePSD2=inim[word]N
+a.9.7	i3-bala-en-da-na	_	_	_	_	_	a.9.7	bala[turn]	V	_	_	ETCSLLine=c3312.9|ETCSLForm=i3-bal-en-da-na|ePSD2=bala[turn]V/t
+a.10.1	lu2-u3	_	_	_	_	_	a.10.1	lu[person]	N	_	_	ETCSLLine=c3312.10|ePSD2=lu[person]N
+a.10.2	mu-e-szi-in-gi4-gi4-a	_	_	_	_	_	a.10.2	gi[turn]	V	_	_	ETCSLLine=c3312.10|ETCSLForm=mu-e-ci-in-gi4-gi4-a|ePSD2=gi[turn]V/i|FormType=rr
+# sent_id=t3312.p2.s6	
+# sent_lines=11	
+a.11.1	lu2-tur	_	_	_	_	_	a.11.1	lutur[child]	N	_	_	ETCSLLine=c3312.11|ePSD2=lutur[child]N
+a.11.2	szu	_	_	_	_	_	a.11.2	szu[hand]	N	_	_	ETCSLLine=c3312.11|ETCSLForm=cu|ePSD2=šu[hand]N
+a.11.3	nam-bi2-bar-re-en	_	_	_	_	_	a.11.3	bar[outside]	V	_	_	ETCSLLine=c3312.11|ePSD2=bar[place outside]V/t
+# sent_id=t3312.p2.s7	
+# sent_lines=12	
+a.12.1	x	_	_	_	_	_	a.12.1	_[_]	_	_	_	ETCSLLine=c3312.12
+a.12.2	ma	_	_	_	_	_	a.12.2	MA[MA]	_	_	_	ETCSLLine=c3312.12
+a.12.3	bi2-tuku	_	_	_	_	_	a.12.3	tuku[acquire]	V	_	_	ETCSLLine=c3312.12|ePSD2=tuku[acquire]V/t
+?	*RETOK*-lu2-tur	?	?	?	?	?	a.12.4	lutur[child]	N	_	_	ETCSLLine=c3312.12|ePSD2=lutur[child]N
+?	*RETOK*-silim-ma-ni	?	?	?	?	?	a.12.5	silim[healthy]	V	_	_	ETCSLLine=c3312.12|ePSD2=silim[healthy]V/i
+?	*RETOK*-ad-da-x	?	?	?	?	?	a.12.6	adda[father]	N	_	_	ETCSLLine=c3312.12|ePSD2=adda[father]N
+?	*RETOK*-KA-za	?	?	?	?	?	a.12.7	KA[KA]	_	_	_	ETCSLLine=c3312.12
+?	*RETOK*-in-tuku	?	?	?	?	?	a.12.8	tuku[acquire]	V	_	_	ETCSLLine=c3312.12|ePSD2=tuku[acquire]V/t
+a.12.4	a-ma-ru-kam	_	_	_	_	_	a.12.9	amaru[flood]	N	_	_	ETCSLLine=c3312.12|ePSD2=amaru[flood]N

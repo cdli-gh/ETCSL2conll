@@ -1,0 +1,43 @@
+#new_text=c.0.2.12
+# etcsl_id=c.0.2.12
+# title=OB catalogue at Yale (Y2) -- a composite transliteration
+# ID	FORM	SEGM	XPOSTAG	HEAD	DEPREL	MISC
+a.1.1	lugal-me-en	lugal[king]	N	_	_	ETCSLLine=c0212.A.1|ePSD2=lugal[king]N|Damaged=en
+a.2.1	lugal	lugal[king]	N	_	_	ETCSLLine=c0212.A.2|ePSD2=lugal[king]N|Damaged=lugal
+a.2.2	mi2	mi[_]	N	_	_	ETCSLLine=c0212.A.2|ePSD2=mi[cvne]N|Damaged=mi2
+a.2.3	du11	dug[speak]	V	_	_	ETCSLLine=c0212.A.2|ETCSLForm=dug4|ePSD2=dug[speak]V/t|Damaged=du11
+a.3.1	en-e	en[lord]	N	_	_	ETCSLLine=c0212.A.3|ePSD2=en[lord]N|Damaged=en,e
+a.3.2	nig2	nigdu[appropriate_thing]	N	_	_	ETCSLLine=c0212.A.3|ETCSLForm=nij2|ePSD2=niŋdu[appropriate thing]N|Damaged=nig2
+a.4.1	nin	nin[lady]	N	_	_	ETCSLLine=c0212.A.4|ePSD2=nin[lady]N|Damaged=nin
+a.4.2	me	me[Being]	N	_	_	ETCSLLine=c0212.A.4|ePSD2=me[Being]N|Damaged=me
+a.5.1	bur-szu	bur-szu-um[old_woman]	N	_	_	ETCSLLine=c0212.A.5|ETCSLForm=bur-cu|Damaged=bur,szu
+a.6.1	dumu	dumu[child]	N	_	_	ETCSLLine=c0212.A.6|ePSD2=dumu[child]N|Damaged=dumu
+a.6.2	e2	edubbaa[scribal_school]	N	_	_	ETCSLLine=c0212.A.6|ePSD2=edubbaʾa[scribal school]N|Damaged=e2
+a.7.1	dumu	dumu[child]	N	_	_	ETCSLLine=c0212.A.7|ePSD2=dumu[child]N|Damaged=dumu
+a.7.2	e2	edubbaa[scribal_school]	N	_	_	ETCSLLine=c0212.A.7|ePSD2=edubbaʾa[scribal school]N|Damaged=e2
+a.8.1	dumu	dumu[child]	N	_	_	ETCSLLine=c0212.A.8|ePSD2=dumu[child]N|Damaged=dumu
+a.8.2	e2	edubbaa[scribal_school]	N	_	_	ETCSLLine=c0212.A.8|ePSD2=edubbaʾa[scribal school]N|Damaged=e2
+a.9.1	NAM	NAM[NAM]	_	_	_	ETCSLLine=c0212.A.9|Damaged=NAM
+a.10.1	{d}inana	Inanak[1]	DN	_	_	ETCSLLine=c0212.A.10|Det={d}|ePSD2=Inanak[1]DN|Damaged={d}inana
+a.11.1	sza3-ga	szag[heart]	N	_	_	ETCSLLine=c0212.A.11|ETCSLForm=cag4-ga|ePSD2=šag[heart]N|Damaged=sza3
+a.11.2	AN	AN[AN]	_	_	_	ETCSLLine=c0212.A.11|Damaged=AN
+a.12.1	in-nin	innin[lady]	N	_	_	ETCSLLine=c0212.A.12|ePSD2=innin[lady]N|Damaged=in,nin
+a.13.1	u6	Eunir[1]	TN	_	_	ETCSLLine=c0212.A.13|ePSD2=Eunir[1]TN|Damaged=u6
+a.1.1	DISZ	DISZ[DISZ]	_	_	_	ETCSLLine=c0212.B.1|ETCSLForm=DIC|Damaged=DISZ
+a.1.2	a	aya[father]	N	_	_	ETCSLLine=c0212.B.1|ePSD2=aya[father]N|Damaged=a
+a.2.1	DISZ	DISZ[DISZ]	_	_	_	ETCSLLine=c0212.B.2|ETCSLForm=DIC|Damaged=DISZ
+a.2.2	an	An[1]	DN	_	_	ETCSLLine=c0212.B.2|ePSD2=An[1]DN|Damaged=an
+a.3.1	{gesz}taszkarin	taszkarin[boxwood]	N	_	_	ETCSLLine=c0212.B.3|ETCSLForm={gesz}tackarin|Det={gesz}|ePSD2=taškarin[boxwood]N|Damaged={gesz}taszkarin
+a.4.1	{gi}gaszam	gaszam[reed]	N	_	_	ETCSLLine=c0212.B.4|ETCSLForm={gi}gacam|Det={gi}|ePSD2=gašam[reed]N|Damaged={gi}gaszam
+a.5.1	udu	udu[sheep]	N	_	_	ETCSLLine=c0212.B.5|ePSD2=udu[sheep]N|Damaged=udu
+a.6.1	{na4}ka-gi-na	kagina[stone]	N	_	_	ETCSLLine=c0212.B.6|ETCSLForm={na4}ka-gen6-na|Det={na4}|ePSD2=kagina[stone]N|Damaged={na4}ka,gi,na
+a.7.1	ZI	ZI[ZI]	_	_	_	ETCSLLine=c0212.B.7|Damaged=ZI
+a.7.2	DU8	DU8[DU8]	_	_	_	ETCSLLine=c0212.B.7|Damaged=DU8
+a.8.1	lu2	lu[person]	N	_	_	ETCSLLine=c0212.B.8|ePSD2=lu[person]N|Damaged=lu2
+a.8.2	x	_[_]	_	_	_	ETCSLLine=c0212.B.8|Damaged=x
+a.9.1	NE	NE[NE]	_	_	_	ETCSLLine=c0212.B.9|Damaged=NE
+a.9.2	BI	BI[BI]	_	_	_	ETCSLLine=c0212.B.9|Damaged=BI
+a.10.1	x	_[_]	_	_	_	ETCSLLine=c0212.B.10|Damaged=x
+a.10.2	x	_[_]	_	_	_	ETCSLLine=c0212.B.10|Damaged=x
+a.11.1	x	_[_]	_	_	_	ETCSLLine=c0212.B.11|Damaged=x
+a.11.2	x	_[_]	_	_	_	ETCSLLine=c0212.B.11|Damaged=x

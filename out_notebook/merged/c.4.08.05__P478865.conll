@@ -1,0 +1,79 @@
+#new_text=P478865	#new_text=c.4.08.05
+# ID	FORM	SEGM	XPOSTAG	HEAD	DEPREL	MISC							# etcsl_id=c.4.08.05	
+# title=The song of the lettuce: a balbale to Inana (Dumuzid-Inana E) -- a composite transliteration	
+# ID	FORM	SEGM	XPOSTAG	HEAD	DEPREL	MISC	
+# sent_id=t40805.p1	
+# sent_lines=1-4	
+a.1.1	ba-lam	_	_	_	_	_	a.1.1	lam[flourish]	V	_	_	ETCSLLine=c40805.1|ePSD2=lam[flourish]V/i
+a.1.2	ba-lam-lam	_	_	_	_	_	a.1.2	lam[flourish]	V	_	_	ETCSLLine=c40805.1|ePSD2=lam[flourish]V/i|FormType=RR
+a.1.3	hi-iz{sar}-am3	_	_	_	_	_	a.1.3	hiz[vegetable]	N	_	_	ETCSLLine=c40805.1|Det={sar}|ePSD2=hiz[vegetable]N|Bound=L,am|Morph=COP-3-SG
+a.1.4	a	_	_	_	_	_	a.1.4	a[water]	N	_	_	ETCSLLine=c40805.1|ePSD2=a[water]N
+a.1.5	ba-an-du11	_	_	_	_	_	a.1.5	dug[speak]	V	_	_	ETCSLLine=c40805.1|ETCSLForm=ba-an-dug4|ePSD2=dug[speak]V/t
+a.2.1	{gesz}kiri6	_	_	_	_	_	a.2.1	kiri[orchard]	N	_	_	ETCSLLine=c40805.2|Det={gesz}|ePSD2=kiri[orchard]N
+a.2.2	ge6-edin-na	_	_	_	_	_	a.2.2	gi6-edin[deep_shade]	N	_	_	ETCSLLine=c40805.2|ETCSLForm=ji6-edin-na
+a.2.3	gu2	_	_	_	_	_	a.2.3	gu[neck]	N	_	_	ETCSLLine=c40805.2|ePSD2=gu[neck]N
+a.2.4	gar-gar-ra-na	_	_	_	_	_	a.2.4	gar[place]	V	_	_	ETCSLLine=c40805.2|ETCSLForm=jar-jar-ra-na|ePSD2=ŋar[place]V/t|FormType=RR
+a.2.5	sa6-ga	_	_	_	_	_	a.2.5	sag[good]	V	_	_	ETCSLLine=c40805.2|ETCSLForm=sag9-ga|ePSD2=sag[good]V/i
+a.2.6	ama-na-gu10	_	_	_	_	_	a.2.6	ama[mother]	N	_	_	ETCSLLine=c40805.2|ETCSLForm=ama-na-ju10|ePSD2=ama[mother]N
+?	*RETOK*-hi-iz{sar}	?	?	?	?	?	a.2.7	hiz[vegetable]	N	_	_	ETCSLLine=c40805.2|Det={sar}|ePSD2=hiz[vegetable]N
+?	*RETOK*-a	?	?	?	?	?	a.2.8	a[water]	N	_	_	ETCSLLine=c40805.2|ePSD2=a[water]N
+?	*RETOK*-ba-an-de2	?	?	?	?	?	a.2.9	de[pour]	V	_	_	ETCSLLine=c40805.2|ePSD2=de[pour]V/t
+a.3.1	sze	_	_	_	_	_	a.3.1	sze[barley]	N	_	_	ETCSLLine=c40805.3|ETCSLForm=ce|ePSD2=še[barley]N
+a.3.2	ab-sin2-ba	_	_	_	_	_	a.3.2	absin[furrow]	N	_	_	ETCSLLine=c40805.3|ePSD2=absin[furrow]N
+a.3.3	hi-li-a	_	_	_	_	_	a.3.3	hili[attractiveness]	N	_	_	ETCSLLine=c40805.3|ePSD2=hili[attractiveness]N
+a.3.4	sa6-gu10	_	_	_	_	_	a.3.4	sag[good]	V	_	_	ETCSLLine=c40805.3|ETCSLForm=sag9-ju10|ePSD2=sag[good]V/i
+a.3.5	hi-iz{sar}-am3	_	_	_	_	_	a.3.5	hiz[vegetable]	N	_	_	ETCSLLine=c40805.3|Det={sar}|ePSD2=hiz[vegetable]N|Bound=L,am|Morph=COP-3-SG
+a.3.6	a	_	_	_	_	_	a.3.6	a[water]	N	_	_	ETCSLLine=c40805.3|ePSD2=a[water]N
+a.3.7	ba-an-du11	_	_	_	_	_	a.3.7	dug[speak]	V	_	_	ETCSLLine=c40805.3|ETCSLForm=ba-an-dug4|ePSD2=dug[speak]V/t
+a.4.1	{gesz}haszhur	_	_	_	_	_	a.4.1	haszhur[apple]	N	_	_	ETCSLLine=c40805.4|ETCSLForm={gesz}hachur|Det={gesz}|ePSD2=hašhur[apple]N
+a.4.2	ag2	_	_	_	_	_	a.4.2	nig[thing]	N	_	_	ETCSLLine=c40805.4|ETCSLForm=aj2|Emesal=ag2|ePSD2=niŋ[thing]N
+a.4.3	sag-ga2	_	_	_	_	_	a.4.3	sag[head]	N	_	_	ETCSLLine=c40805.4|ETCSLForm=saj-ja2|ePSD2=saŋ[head]N
+a.4.4	gurun	_	_	_	_	_	a.4.4	gurun[fruit]	N	_	_	ETCSLLine=c40805.4|ePSD2=gurun[fruit]N
+a.4.5	il2-la-gu10	_	_	_	_	_	a.4.5	il[raise]	V	_	_	ETCSLLine=c40805.4|ETCSLForm=il2-la-ju10|ePSD2=il[raise]V/t
+a.4.6	hi-iz{sar}-am3	_	_	_	_	_	a.4.6	hiz[vegetable]	N	_	_	ETCSLLine=c40805.4|Det={sar}|ePSD2=hiz[vegetable]N|Bound=L,am|Morph=COP-3-SG
+a.4.7	a	_	_	_	_	_	a.4.7	a[water]	N	_	_	ETCSLLine=c40805.4|ePSD2=a[water]N
+a.4.8	ba-an-du11	_	_	_	_	_	a.4.8	dug[speak]	V	_	_	ETCSLLine=c40805.4|ETCSLForm=ba-an-dug4|ePSD2=dug[speak]V/t
+# sent_id=t40805.p2	
+# sent_lines=5-8	
+a.5.1	lu2-lal3-e	_	_	_	_	_	a.5.1	lulal[dear]	N	_	_	ETCSLLine=c40805.5|ePSD2=lulal[dear]N
+a.5.2	lu2-lal3-e	_	_	_	_	_	a.5.2	lulal[dear]	N	_	_	ETCSLLine=c40805.5|ePSD2=lulal[dear]N
+a.5.3	me-e	_	_	_	_	_	a.5.3	ge26[I]	PD	_	_	ETCSLLine=c40805.5|Emesal=me|ETCSLType=personal
+a.5.4	mu-ku7-ku7-de3-en	_	_	_	_	_	a.5.4	ku7-ku7[to_be_sweet]	V	_	_	ETCSLLine=c40805.5|FormType=RR
+a.6.1	en-gu10	_	_	_	_	_	a.6.1	en[lord]	N	_	_	ETCSLLine=c40805.6|ETCSLForm=en-ju10|ePSD2=en[lord]N
+a.6.2	lu2-lal3-e	_	_	_	_	_	a.6.2	lulal[dear]	N	_	_	ETCSLLine=c40805.6|ePSD2=lulal[dear]N
+a.6.3	dim3-me-er-ra	_	_	_	_	_	a.6.3	digir[deity]	N	_	_	ETCSLLine=c40805.6|Emesal=dim3-me-er|ePSD2=diŋir[deity]N
+a.6.4	sa6-ga	_	_	_	_	_	a.6.4	sag[good]	V	_	_	ETCSLLine=c40805.6|ETCSLForm=sag9-ga|ePSD2=sag[good]V/i
+a.6.5	ama-na-gu10	_	_	_	_	_	a.6.5	ama[mother]	N	_	_	ETCSLLine=c40805.6|ETCSLForm=ama-na-ju10|ePSD2=ama[mother]N
+a.7.1	szu-ni	_	_	_	_	_	a.7.1	szu[hand]	N	_	_	ETCSLLine=c40805.7|ETCSLForm=cu-ni|ePSD2=šu[hand]N
+a.7.2	lal3-e	_	_	_	_	_	a.7.2	lal[syrup]	N	_	_	ETCSLLine=c40805.7|ePSD2=lal[syrup]N
+a.7.3	me-ri-ni	_	_	_	_	_	a.7.3	giri[foot]	N	_	_	ETCSLLine=c40805.7|Emesal=me-ri|ePSD2=ŋiri[foot]N
+a.7.4	lal3-e	_	_	_	_	_	a.7.4	lal[syrup]	N	_	_	ETCSLLine=c40805.7|ePSD2=lal[syrup]N
+a.7.5	ge26-e	_	_	_	_	_	a.7.5	ge26[I]	PD	_	_	ETCSLLine=c40805.7|ETCSLForm=je26-e|ETCSLType=personal
+a.7.6	mu-un-ku7-ku7-de3-en	_	_	_	_	_	a.7.6	ku7-ku7[to_be_sweet]	V	_	_	ETCSLLine=c40805.7|FormType=RR
+a.8.1	a2-szu-giri3-ni	_	_	_	_	_	a.8.1	aszugiri[limbs]	N	_	_	ETCSLLine=c40805.8|ETCSLForm=a2-cu-jiri3-ni|ePSD2=ašuŋiri[limbs]N
+a.8.2	lal3	_	_	_	_	_	a.8.2	lal[syrup]	N	_	_	ETCSLLine=c40805.8|ePSD2=lal[syrup]N
+a.8.3	ku7-ku7-dam	_	_	_	_	_	a.8.3	ku7-ku7[to_be_sweet]	V	_	_	ETCSLLine=c40805.8|FormType=RR
+a.8.4	ge26-e	_	_	_	_	_	a.8.4	ge26[I]	PD	_	_	ETCSLLine=c40805.8|ETCSLForm=je26-e|ETCSLType=personal
+a.8.5	mu-un-ku7-ku7-de3-en	_	_	_	_	_	a.8.5	ku7-ku7[to_be_sweet]	V	_	_	ETCSLLine=c40805.8|FormType=RR
+# sent_id=t40805.p3.s1	
+# sent_lines=9	
+a.9.1	en3-dur	_	_	_	_	_	a.9.1	endur[navel]	N	_	_	ETCSLLine=c40805.9|ePSD2=endur[navel?]N
+a.9.2	szu-nigin2	_	_	_	_	_	a.9.2	szunigin[total]	N	_	_	ETCSLLine=c40805.9|ETCSLForm=cu-nijin2|ePSD2=šuniŋin[total]N
+a.9.3	tukum	_	_	_	_	_	a.9.3	tukum[_]	AV	_	_	ETCSLLine=c40805.9
+a.9.4	ku7-ku7-gu10	_	_	_	_	_	a.9.4	ku7-ku7[to_be_sweet]	V	_	_	ETCSLLine=c40805.9|ETCSLForm=ku7-ku7-ju10|FormType=RR
+a.9.5	sa6-ga	_	_	_	_	_	a.9.5	sag[good]	V	_	_	ETCSLLine=c40805.9|ETCSLForm=sag9-ga|ePSD2=sag[good]V/i
+a.9.6	ama-na-gu10	_	_	_	_	_	a.9.6	ama[mother]	N	_	_	ETCSLLine=c40805.9|ETCSLForm=ama-na-ju10|ePSD2=ama[mother]N
+# sent_id=t40805.p3.s2	
+# sent_lines=10	
+a.10.1	hasz4	_	_	_	_	_	a.10.1	hasz[thigh]	N	_	_	ETCSLLine=c40805.10|ETCSLForm=hac4|ePSD2=haš[thigh]N
+a.10.2	sa6-sa6	_	_	_	_	_	a.10.2	sag[good]	V	_	_	ETCSLLine=c40805.10|ETCSLForm=sag9-sag9|ePSD2=sag[good]V/i|FormType=RR
+a.10.3	a2	_	_	_	_	_	a.10.3	a[arm]	N	_	_	ETCSLLine=c40805.10|ePSD2=a[arm]N
+a.10.4	bulug5	_	_	_	_	_	a.10.4	bulug[grow]	V	_	_	ETCSLLine=c40805.10|ETCSLForm=buluj5|ePSD2=buluŋ[grow]V/t
+a.10.5	e-ru-gu10	_	_	_	_	_	a.10.5	e-ru[_]	N	_	_	ETCSLLine=c40805.10|ETCSLForm=e-ru-ju10
+a.10.6	hi-iz{sar}-am3	_	_	_	_	_	a.10.6	hiz[vegetable]	N	_	_	ETCSLLine=c40805.10|Det={sar}|ePSD2=hiz[vegetable]N|Bound=L,am|Morph=COP-3-SG
+a.10.7	a	_	_	_	_	_	a.10.7	a[water]	N	_	_	ETCSLLine=c40805.10|ePSD2=a[water]N
+a.10.8	ba-an-du11	_	_	_	_	_	a.10.8	dug[speak]	V	_	_	ETCSLLine=c40805.10|ETCSLForm=ba-an-dug4|ePSD2=dug[speak]V/t
+# sent_id=t40805.p4	
+# sent_lines=11	
+a.11.1	bala-bala-e	_	_	_	_	_	a.11.1	balbale[subscript]	N	_	_	ETCSLLine=c40805.11|ETCSLForm=bal-bal-e|ePSD2=balbale[subscript]N|FormType=RR
+a.11.2	{d}inanna-kam	_	_	_	_	_	a.11.2	Inanak[1]	DN	_	_	ETCSLLine=c40805.11|Det={d}|ePSD2=Inanak[1]DN

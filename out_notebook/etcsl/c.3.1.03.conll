@@ -1,0 +1,128 @@
+#new_text=c.3.1.03
+# etcsl_id=c.3.1.03
+# title=Letter from Aradgu to SZulgi about irrigation work -- a composite transliteration
+# ID	FORM	SEGM	XPOSTAG	HEAD	DEPREL	MISC
+# sent_id=t3103.p1
+# sent_lines=1-2
+a.1.1	lugal-gu10-ra	lugal[king]	N	_	_	ETCSLLine=c3103.1|ETCSLForm=lugal-ju10-ra|ePSD2=lugal[king]N
+a.1.2	u3-na-a-du11	dug[speak]	V	_	_	ETCSLLine=c3103.1|ETCSLForm=u3-na-a-dug4|ePSD2=dug[speak]V/t
+a.2.1	{disz}arad-gu10	Aradgu[1]	PN	_	_	ETCSLLine=c3103.2|ETCSLForm={disz}arad-ju10|Det={disz}|ePSD2=Aradŋu[1]PN
+a.2.2	arad-zu	arad[slave]	N	_	_	ETCSLLine=c3103.2|ePSD2=arad[slave]N
+a.2.3	na-ab-be2-a	dug[speak]	V	_	_	ETCSLLine=c3103.2|ePSD2=dug[speak]V/t|FormType=ppli
+# sent_id=t3103.p2
+# sent_lines=3-6
+a.3.1	lugal-gu10	lugal[king]	N	_	_	ETCSLLine=c3103.3|ETCSLForm=lugal-ju10|ePSD2=lugal[king]N
+a.3.2	nig2	nig[thing]	N	_	_	ETCSLLine=c3103.3|ETCSLForm=nij2|ePSD2=niŋ[thing]N
+a.3.3	na-me-sze3	name[any]	PD	_	_	ETCSLLine=c3103.3|ETCSLForm=na-me-ce3|ePSD2=name[any]AJ|ETCSLType=indefinite
+a.3.4	a2-sze	asze[now]	AV	_	_	ETCSLLine=c3103.3|ETCSLForm=a2-ce|ePSD2=aše[now]N
+a.3.5	mu-e-da-a-ag2	ag[measure]	V	_	_	ETCSLLine=c3103.3|ETCSLForm=mu-e-da-a-aj2|ePSD2=aŋ[measure]V/t
+a.4.1	a-ab-ba	abba[father]	N	_	_	ETCSLLine=c3103.4|ePSD2=abba[father]N
+a.4.2	kur	kur[mountain]	N	_	_	ETCSLLine=c3103.4|ePSD2=kur[mountain]N
+a.4.3	dilmun{ki}-na-ta	Dilmun[1]	GN	_	_	ETCSLLine=c3103.4|Det={ki}|ePSD2=Dilmun[1]GN
+a.5.1	a	a[water]	N	_	_	ETCSLLine=c3103.5|ePSD2=a[water]N
+a.5.2	mun4	mun[salt]	N	_	_	ETCSLLine=c3103.5|ePSD2=mun[salt]N
+a.5.3	gaba	gaba[chest]	N	_	_	ETCSLLine=c3103.5|ePSD2=gaba[chest]N
+a.5.4	kur	kur[mountain]	N	_	_	ETCSLLine=c3103.5|ePSD2=kur[mountain]N
+a.5.5	mar-tu{ki}-ta	Martu[1]	EN	_	_	ETCSLLine=c3103.5|Det={ki}|ePSD2=Martu[1]EN
+a.5.6	a	a[water]	N	_	_	ETCSLLine=c3103.5|ePSD2=a[water]N
+a.5.7	mun4	mun[salt]	N	_	_	ETCSLLine=c3103.5|ePSD2=mun[salt]N
+a.5.8	gaba	gaba[chest]	N	_	_	ETCSLLine=c3103.5|ePSD2=gaba[chest]N
+a.5.9	kur	kur[mountain]	N	_	_	ETCSLLine=c3103.5|ePSD2=kur[mountain]N
+a.5.10	mar-tu{ki}-sze3	Martu[1]	EN	_	_	ETCSLLine=c3103.5|ETCSLForm=mar-tu{ki}-ce3|Det={ki}|ePSD2=Martu[1]EN
+a.6.1	da	dag[side]	N	_	_	ETCSLLine=c3103.6|ePSD2=dag[side]N
+a.6.2	gaba	gaba[chest]	N	_	_	ETCSLLine=c3103.6|ePSD2=gaba[chest]N
+a.6.3	si-mu-ur-ru-um	Simurrum[1]	SN	_	_	ETCSLLine=c3103.6|ePSD2=Simurrum[1]SN
+a.6.4	ma-da	mada[land]	N	_	_	ETCSLLine=c3103.6|ePSD2=mada[land]N
+a.6.5	X{ki}-sze3	_[_]	_	_	_	ETCSLLine=c3103.6|ETCSLForm=X{ki}-ce3|Det={ki}|ETCSLType=SN
+a.6.6	ma-da	mada[land]	N	_	_	ETCSLLine=c3103.6|ePSD2=mada[land]N
+a.6.7	su-bir4{ki}-ta	Subir[1]	GN	_	_	ETCSLLine=c3103.6|Det={ki}|ePSD2=Subir[1]GN
+# sent_id=t3103.p3.s1
+# sent_lines=7-10
+a.7.1	iri{ki}	iri[city]	N	_	_	ETCSLLine=c3103.7|Det={ki}|ePSD2=iri[city]N
+a.7.2	dili-dili-bi	dili[single]	AJ	_	_	ETCSLLine=c3103.7|ePSD2=dili[single]V/i|FormType=RR
+a.7.3	ma-da-ma-da-bi	mada[land]	N	_	_	ETCSLLine=c3103.7|ePSD2=mada[land]N|FormType=RR
+a.7.4	ugnim-be2-ne	ugnim[army]	N	_	_	ETCSLLine=c3103.7|ePSD2=ugnim[army]N
+a.8.1	i7	id[river]	N	_	_	ETCSLLine=c3103.8|ETCSLForm=id2|ePSD2=id[river]N
+a.8.2	a-sza3	aszag[field]	N	_	_	ETCSLLine=c3103.8|ETCSLForm=a-cag4|ePSD2=ašag[field]N
+a.8.3	a-gar3-bi	agar[meadow]	N	_	_	ETCSLLine=c3103.8|ePSD2=agar[meadow]N
+a.8.4	u3	u[and]	C	_	_	ETCSLLine=c3103.8|ePSD2=u[and]CNJ
+a.8.5	e	eg[levee]	N	_	_	ETCSLLine=c3103.8|ETCSLForm=eg2|ePSD2=eg[levee]N
+a.8.6	pa5-bi	par[canal]	N	_	_	ETCSLLine=c3103.8|ePSD2=par[canal]N
+a.9.1	igi	igi[eye]	N	_	_	ETCSLLine=c3103.9|ePSD2=igi[eye]N
+a.9.2	x	_[_]	_	_	_	ETCSLLine=c3103.9
+a.9.3	IN	IN[INe]	_	_	_	ETCSLLine=c3103.9
+a.9.4	x	_[_]	_	_	_	ETCSLLine=c3103.9
+a.9.5	x	_[_]	_	_	_	ETCSLLine=c3103.9
+a.9.6	DU	DU[DU]	_	_	_	ETCSLLine=c3103.9
+a.9.7	en	en[lord]	N	_	_	ETCSLLine=c3103.9|ePSD2=en[lord]N
+a.9.8	sza3	szag[heart]	N	_	_	ETCSLLine=c3103.9|ETCSLForm=cag4|ePSD2=šag[heart]N
+a.9.9	x	_[_]	_	_	_	ETCSLLine=c3103.9
+a.9.10	x	_[_]	_	_	_	ETCSLLine=c3103.9
+a.10.1	iri{ki}-iri{ki}	iri[city]	N	_	_	ETCSLLine=c3103.10|Det={ki}|ePSD2=iri[city]N|FormType=RR
+a.10.2	gesz	gesz[tree]	N	_	_	ETCSLLine=c3103.10|ETCSLForm=jic|ePSD2=ŋeš[tree]N
+a.10.3	tuku	tuku[acquire]	V	_	_	ETCSLLine=c3103.10|ePSD2=tuku[acquire]V/t
+a.10.4	lugal-gu10	lugal[king]	N	_	_	ETCSLLine=c3103.10|ETCSLForm=lugal-ju10|ePSD2=lugal[king]N
+# sent_id=t3103.p3.s2
+# sent_lines=11
+a.11.1	ki	ki[place]	N	_	_	ETCSLLine=c3103.11|ePSD2=ki[place]N
+a.11.2	x	_[_]	_	_	_	ETCSLLine=c3103.11
+a.11.3	x	_[_]	_	_	_	ETCSLLine=c3103.11
+a.11.4	x	_[_]	_	_	_	ETCSLLine=c3103.11
+a.11.5	BI	BI[BI]	_	_	_	ETCSLLine=c3103.11
+a.11.6	x	_[_]	_	_	_	ETCSLLine=c3103.11
+a.11.7	x	_[_]	_	_	_	ETCSLLine=c3103.11
+a.11.8	x	_[_]	_	_	_	ETCSLLine=c3103.11
+a.11.9	ur2	ur[root]	N	_	_	ETCSLLine=c3103.11|ePSD2=ur[root]N
+a.11.10	x	_[_]	_	_	_	ETCSLLine=c3103.11
+a.11.11	x	_[_]	_	_	_	ETCSLLine=c3103.11
+a.11.12	x	_[_]	_	_	_	ETCSLLine=c3103.11
+a.11.13	x	_[_]	_	_	_	ETCSLLine=c3103.11
+# sent_id=t3103.p4.s1
+# sent_lines=12-13
+a.12.1	bad3-bi	bad[wall]	N	_	_	ETCSLLine=c3103.12|ePSD2=bad[wall]N
+a.12.2	en-nu-ug3	ennug[imprisonment]	N	_	_	ETCSLLine=c3103.12|ETCSLForm=en-nu-uj3|ePSD2=ennuŋ[imprisonment]N
+a.12.3	kal-ga	kalag[strong]	V	_	_	ETCSLLine=c3103.12|ETCSLForm=kalag-ga|ePSD2=kalag[strong]V/i
+a.12.4	bi2-gub	gub[stand]	V	_	_	ETCSLLine=c3103.12|ePSD2=gub[stand]V/i
+a.13.1	ugnim-bi	ugnim[army]	N	_	_	ETCSLLine=c3103.13|ePSD2=ugnim[army]N
+a.13.2	gu2	gu[neck]	N	_	_	ETCSLLine=c3103.13|ePSD2=gu[neck]N
+a.13.3	gesz	gesz[tree]	N	_	_	ETCSLLine=c3103.13|ETCSLForm=jic|ePSD2=ŋeš[tree]N
+a.13.4	bi2-gar-gar	gar[place]	V	_	_	ETCSLLine=c3103.13|ETCSLForm=bi2-jar-jar|ePSD2=ŋar[place]V/t|FormType=RR
+# sent_id=t3103.p4.s2
+# sent_lines=14
+a.14.1	x	_[_]	_	_	_	ETCSLLine=c3103.14
+a.14.2	sig	sig[weak]	V	_	_	ETCSLLine=c3103.14|ePSD2=sig[weak]V/i
+a.14.3	x	_[_]	_	_	_	ETCSLLine=c3103.14
+a.14.4	x	_[_]	_	_	_	ETCSLLine=c3103.14
+a.14.5	x	_[_]	_	_	_	ETCSLLine=c3103.14
+a.14.6	x	_[_]	_	_	_	ETCSLLine=c3103.14
+a.14.7	NE	NE[NE]	_	_	_	ETCSLLine=c3103.14
+a.14.8	x	_[_]	_	_	_	ETCSLLine=c3103.14
+a.14.9	x	_[_]	_	_	_	ETCSLLine=c3103.14
+# sent_id=t3103.p5.s1
+# sent_lines=15
+a.15.1	a-gar3	agar[meadow]	N	_	_	ETCSLLine=c3103.15|ePSD2=agar[meadow]N
+a.15.2	a	a[water]	N	_	_	ETCSLLine=c3103.15|ePSD2=a[water]N
+a.15.3	gar-ra-bi	gar[place]	V	_	_	ETCSLLine=c3103.15|ETCSLForm=jar-ra-bi|ePSD2=ŋar[place]V/t
+a.15.4	a-ta	a[water]	N	_	_	ETCSLLine=c3103.15|ePSD2=a[water]N
+a.15.5	im-ta-e3	e[leave]	V	_	_	ETCSLLine=c3103.15|ePSD2=e[leave]V/i
+# sent_id=t3103.p5.s2
+# sent_lines=16
+a.16.1	x	_[_]	_	_	_	ETCSLLine=c3103.16
+a.16.2	e	eg[levee]	N	_	_	ETCSLLine=c3103.16|ETCSLForm=eg2|ePSD2=eg[levee]N
+a.16.3	zal-la-bi	zal[pass]	V	_	_	ETCSLLine=c3103.16|ePSD2=zal[pass]V/t
+a.16.4	x	_[_]	_	_	_	ETCSLLine=c3103.16
+a.16.5	bi2-ak	ak[do]	V	_	_	ETCSLLine=c3103.16|ePSD2=ak[do]V/t
+# sent_id=t3103.p5.s3
+# sent_lines=17
+a.17.1	x	_[_]	_	_	_	ETCSLLine=c3103.17
+a.17.2	x	_[_]	_	_	_	ETCSLLine=c3103.17
+a.17.3	a-sza3-bi	aszag[field]	N	_	_	ETCSLLine=c3103.17|ETCSLForm=a-cag4-bi|ePSD2=ašag[field]N
+a.17.4	gesz-gi	geszgi[thicket]	N	_	_	ETCSLLine=c3103.17|ETCSLForm=jic-gi|ePSD2=ŋešgi[thicket]N
+a.17.5	x-ra	_[_]	_	_	_	ETCSLLine=c3103.17
+# sent_id=t3103.p5.s4
+# sent_lines=18
+a.18.1	x	_[_]	_	_	_	ETCSLLine=c3103.18
+a.18.2	x-ke4	_[_]	_	_	_	ETCSLLine=c3103.18
+a.18.3	sag	sag[head]	N	_	_	ETCSLLine=c3103.18|ETCSLForm=saj|ePSD2=saŋ[head]N
+a.18.4	sag3-ge	sag[beat]	V	_	_	ETCSLLine=c3103.18|ePSD2=sag[beat]V/t
+a.18.5	x-bi	_[_]	_	_	_	ETCSLLine=c3103.18

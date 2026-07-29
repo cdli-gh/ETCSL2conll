@@ -1,0 +1,51 @@
+#new_text=P481151
+# ID	FORM	SEGM	XPOSTAG	HEAD	DEPREL	MISC
+# sent_id=t2837.p1
+# sent_lines=1-6
+a.1a.1	{d}en-ki	Enki[1]	DN	_	_	ETCSLLine=c2837.1|Det={d}|ePSD2=Enki[1]DN
+a.1a.2	da-sa-lim	Asalim[1]	DN	_	_	ETCSLLine=c2837.1|Det={d}|ePSD2=Asalim[1]DN
+a.1a.3	u3	u[and]	C	_	_	ETCSLLine=c2837.1|ePSD2=u[and]CNJ
+a.1a.4	dingir-dumu	digirdumu[son]	N	_	_	ETCSLLine=c2837.1|ETCSLForm=dijir-dumu|ePSD2=diŋirdumu[son]N
+a.1a.5	eridu{ki}-ga	Eridug[1]	SN	_	_	ETCSLLine=c2837.1|Det={ki}|ePSD2=Eridug[1]SN
+a.1b.1	e2-a	_	_	_	_	_
+a.1b.2	{d}marduk	_	_	_	_	_
+a.1b.3	u3	_	_	_	_	_
+a.1b.4	da-sa-lu-ha	_	_	_	_	_
+a.2.1	dingir	digir[deity]	N	_	_	ETCSLLine=c2837.2|ETCSLForm=dijir|ePSD2=diŋir[deity]N
+a.2.2	gal-gal-e-ne	gal[big]	V	_	_	ETCSLLine=c2837.2|ePSD2=gal[big]V/i|FormType=RR
+a.2.3	szu-du-um	szudu[handcuffs]	N	_	_	ETCSLLine=c2837.2|ETCSLForm=cu-du-um|ePSD2=šudu[handcuffs]N
+a.2.4	mu-un-na-an-sza	sza[_]	V	_	_	ETCSLLine=c2837.2|ETCSLForm=mu-un-na-an-ca|ePSD2=ša[cvve]V/t
+a.3a.1	{gesz}gu-za	guza[chair]	N	_	_	ETCSLLine=c2837.3|Det={gesz}|ePSD2=guza[chair]N|Damaged={gesz}gu,za
+a.3a.2	ku3-sig17	kugsig[gold]	N	_	_	ETCSLLine=c2837.3|ETCSLForm=kug-sig17|ePSD2=kugsig[gold]N|Damaged=ku3,sig17
+a.3a.3	nam-lugal	namlugal[kingship]	N	_	_	ETCSLLine=c2837.3|ePSD2=namlugal[kingship]N|Damaged=nam,lugal
+a.3a.4	sag	sag[head]	N	_	_	ETCSLLine=c2837.3|ETCSLForm=saj|ePSD2=saŋ[head]N|Damaged=sag
+a.3a.5	il5-la	il[raise]	V	_	_	ETCSLLine=c2837.3|ePSD2=il[raise]V/t|Damaged=il5,la
+a.3b.1	i-na	_	_	_	_	_
+a.3b.2	|GU.ZA|	_	_	_	_	_
+a.3b.3	|KUG.SIG17|	_	_	_	_	_
+a.3b.4	sza	_	_	_	_	_
+a.3b.5	sza-ar-ru-ti-i-ka	_	_	_	_	_
+a.3b.6	sza	_	_	_	_	_
+a.3b.7	re-sza-sza	_	_	_	_	_
+a.3b.8	i-li-a	_	_	_	_	_
+a.4a.1	sza3-bi	szag[heart]	N	_	_	ETCSLLine=c2837.4|ETCSLForm=cag4-bi|ePSD2=šag[heart]N|Damaged=sza3
+a.4a.2	an-na	a[arm]	N	_	_	ETCSLLine=c2837.4|ePSD2=a[arm]N|Damaged=na
+a.4a.3	nam-ur-sag-ga2-ak-ka-ni	namursag[heroism]	N	_	_	ETCSLLine=c2837.4|ETCSLForm=nam-ur-saj-ja2-ak-ka-ni|ePSD2=namursaŋ[heroism]N|Damaged=nam,ur,sag,ga2,ak,ka,ni
+a.4a.4	mah-bi	mah[great]	V	_	_	ETCSLLine=c2837.4|ePSD2=mah[great]V/i|Damaged=mah,bi
+a.4a.5	su-usz-a	tusz[sit]	V	_	_	ETCSLLine=c2837.4|ETCSLForm=su-uc-a|ePSD2=tuš[sit]V/i|Damaged=su,usz,a
+a.4b.1	a-na	_	_	_	_	_
+a.4b.2	i-di	_	_	_	_	_
+a.4b.3	qar-ra-du-ti-ka	_	_	_	_	_
+a.4b.4	s,i-ri-isz	_	_	_	_	_
+a.4b.5	lu-u2	_	_	_	_	_
+a.4b.6	wa-asz-ba-a-ti	_	_	_	_	_
+a.4b.7	sa-am-su-i-lu-na	_	_	_	_	_
+a.4b.8	LUGAL	_	_	_	_	_
+a.4b.9	szi-in-nu-u2	_	_	_	_	_
+a.5.1	lugal	lugal[king]	N	_	_	ETCSLLine=c2837.5|ePSD2=lugal[king]N|Damaged=lugal
+a.5.2	uri2{ki}-ma	Urim[1]	SN	_	_	ETCSLLine=c2837.5|Det={ki}|ePSD2=Urim[1]SN|Damaged=urim2{ki},ma
+a.5.3	lugal	lugal[king]	N	_	_	ETCSLLine=c2837.5|ePSD2=lugal[king]N|Damaged=lugal
+a.5.4	larsa{ki}-ma	Larsam[1]	SN	_	_	ETCSLLine=c2837.5|Det={ki}|ePSD2=Larsam[1]SN|Damaged=larsam{ki},ma
+a.6.1	lugal	lugal[king]	N	_	_	ETCSLLine=c2837.6|ePSD2=lugal[king]N|Damaged=lugal
+a.6.2	ki-en6-ge6	ki-en-gi[Sumer]	GN	_	_	ETCSLLine=c2837.6|ETCSLForm=ki-en6-ji6|Damaged=ki,en6,ge6
+a.6.3	ge6-u2-ri-ke4	ki-uri[Akkad]	GN	_	_	ETCSLLine=c2837.6|ETCSLForm=ji6-u2-ri-ke4|Damaged=ge6,u2,ri,ke4

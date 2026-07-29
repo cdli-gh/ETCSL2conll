@@ -1,0 +1,45 @@
+#new_text=c.3.3.06
+# etcsl_id=c.3.3.06
+# title=Letter from Aba-tah-lugalga to his brothers -- a composite transliteration
+# ID	FORM	SEGM	XPOSTAG	HEAD	DEPREL	MISC
+1.1	szesz-gu10-ne	szesz[brother]	N	_	_	ETCSLLine=c3306.1|ETCSLForm=cec-ju10-ne
+1.2	u3-na-dug4	dug4[to_say]	V	_	_	ETCSLLine=c3306.1
+2.1	{disz}{d}a-ba4-tah-lugal-ga2-ke4	a-ba4-tah-lugal-ga2[Aba-tah-lugalga]	PN	_	_	ETCSLLine=c3306.2|ETCSLForm={disz}{d}a-ba4-tah-lugal-ja2-ke4|Det={disz} {d}
+2.2	na-ab-be2-a	dug4[to_say]	V	_	_	ETCSLLine=c3306.2|FormType=ppli
+3.1	al-su3-ud	sud[to_be_distant]	V	_	_	ETCSLLine=c3306.3
+3.2	kaskal	kaskal[(high)way]	N	_	_	ETCSLLine=c3306.3
+3.3	i-im-re7-de3-en	gen[to_go]	V	_	_	ETCSLLine=c3306.3|FormType=ppl
+4.1	u3	u3[and]	C	_	_	ETCSLLine=c3306.4
+4.2	lugal	lugal[king]	N	_	_	ETCSLLine=c3306.4
+4.3	gen6-na	gen6[to_be_firm]	V	_	_	ETCSLLine=c3306.4
+4.4	lugal-me	lugal[king]	N	_	_	ETCSLLine=c3306.4
+4.5	giri3	giri3[foot]	N	_	_	ETCSLLine=c3306.4|ETCSLForm=jiri3
+4.6	ba-an-us2	us2[to_be_adjacent]	V	_	_	ETCSLLine=c3306.4
+5.1	kaskal-kaskal-e	kaskal[(high)way]	N	_	_	ETCSLLine=c3306.5|FormType=RR
+5.2	kaskal	kaskal[(high)way]	N	_	_	ETCSLLine=c3306.5
+5.3	ba-an-tah	tah[to_add]	V	_	_	ETCSLLine=c3306.5
+6.1	ama-me	ama[mother]	N	_	_	ETCSLLine=c3306.6
+6.2	en3	en3[noun_part_of_multiword_verb]	N	_	_	ETCSLLine=c3306.6
+6.3	li-bi2-in-tar-re-de3-en	tar[to_cut]	V	_	_	ETCSLLine=c3306.6
+7.1	dag-gi4-me	dag-gi4[city_quarter]	N	_	_	ETCSLLine=c3306.7
+7.2	ud	ud[day(light)]	N	_	_	ETCSLLine=c3306.7
+7.3	na-an-szu2-usz-a	szu2[to_cover]	V	_	_	ETCSLLine=c3306.7|ETCSLForm=na-an-cu2-uc-a
+7.4	lul-asz	lul[to_be_false]	V	_	_	ETCSLLine=c3306.7|ETCSLForm=lul-ac
+8.1	1	1[1]	NU	_	_	ETCSLLine=c3306.8|ETCSLType=cardinal
+8.2	sila3	sila3[capacity_measure_(container)]	N	_	_	ETCSLLine=c3306.8
+8.3	mun	mun[salt]	N	_	_	ETCSLLine=c3306.8
+8.4	1	1[1]	NU	_	_	ETCSLLine=c3306.8|ETCSLType=cardinal
+8.5	sila3	sila3[capacity_measure_(container)]	N	_	_	ETCSLLine=c3306.8
+8.6	gazi	gazi[mustard?]	N	_	_	ETCSLLine=c3306.8
+8A.1	x	_	X	_	_	ETCSLLine=c3306.8A
+8A.2	USZ	USZ[USZ]	_	_	_	ETCSLLine=c3306.8A|ETCSLForm=UC
+8A.3	szu-ta	szu[hand]	N	_	_	ETCSLLine=c3306.8A|ETCSLForm=cu-ta
+8A.4	e-x	_	X	_	_	ETCSLLine=c3306.8A
+9.1	1	1[1]	NU	_	_	ETCSLLine=c3306.9|ETCSLType=cardinal
+9.2	szag4-ga-du3{tug2}	szag4-ga-du3[type_of_garment]	N	_	_	ETCSLLine=c3306.9|ETCSLForm=cag4-ga-du3{tug2}|Det={tug2}
+10.1	lu2	lu2[person]	N	_	_	ETCSLLine=c3306.10
+10.2	du	gen[to_go]	V	_	_	ETCSLLine=c3306.10|FormType=isg
+10.3	hu-mu-e-x	_	X	_	_	ETCSLLine=c3306.10
+11.1	kaskal-me	kaskal[(high)way]	N	_	_	ETCSLLine=c3306.11
+11.2	al-su3-ud	sud[to_be_distant]	V	_	_	ETCSLLine=c3306.11
+12.1	a-ma-ru-kam	a-ma-ru[flood]	N	_	_	ETCSLLine=c3306.12

@@ -1,0 +1,69 @@
+#new_text=P481143	#new_text=c.2.8.2.5
+# ID	FORM	SEGM	XPOSTAG	HEAD	DEPREL	MISC							# etcsl_id=c.2.8.2.5	
+.1'.1	...	_	_	_	_	_	# title=A prayer for Hammu-rābi (Hammu-rābi E) -- a composite transliteration	?	?	?	?	?
+# ID	FORM	SEGM	XPOSTAG	HEAD	DEPREL	MISC	
+# sent_id=t2825.p2.s1	
+# sent_lines=38-39	
+.1'.2	x	_	_	_	_	_	a.38.1	_[_]	_	_	_	ETCSLLine=c2825.38
+.1'.3	...	_	_	_	_	_	a.38.2	_[_]	_	_	_	ETCSLLine=c2825.38
+.2'.1	...	_	_	_	_	_	a.38.3	_[_]	_	_	_	ETCSLLine=c2825.38
+?	*RETOK*-x	?	?	?	?	?	a.39.1	_[_]	_	_	_	ETCSLLine=c2825.39
+.2'.2	sag	_	_	_	_	_	a.39.2	sag[head]	N	_	_	ETCSLLine=c2825.39|ETCSLForm=saj|ePSD2=saŋ[head]N
+.2'.3	an-sze3	_	_	_	_	_	a.39.3	an[sky]	N	_	_	ETCSLLine=c2825.39|ETCSLForm=an-ce3|ePSD2=an[sky]N
+.2'.4	mi-...-il2	_	_	_	_	_	a.39.4	il[raise]	V	_	_	ETCSLLine=c2825.39|ePSD2=il[raise]V/t
+# sent_id=t2825.p2.s2	
+# sent_lines=40	
+.3'.1	...	_	_	_	_	_	a.40.1	_[_]	_	_	_	ETCSLLine=c2825.40
+.3'.2	igi-ni-sze3	_	_	_	_	_	a.40.2	igi[eye]	N	_	_	ETCSLLine=c2825.40|ETCSLForm=igi-ni-ce3|ePSD2=igi[eye]N
+.3'.3	x	_	_	_	_	_	a.40.3	_[_]	_	_	_	ETCSLLine=c2825.40
+.3'.4	...	_	_	_	_	_	a.40.4	_[_]	_	_	_	ETCSLLine=c2825.40
+# sent_id=t2825.p2.s3	
+# sent_lines=41	
+.4'.1	...	_	_	_	_	_	a.41.1	_[_]	_	_	_	ETCSLLine=c2825.41
+.4'.2	mu-un-na-e-hul2-hul2	_	_	_	_	_	a.41.2	hul[rejoice]	V	_	_	ETCSLLine=c2825.41|ePSD2=hul[rejoice]V/i|FormType=RR
+.4'.3	...	_	_	_	_	_	a.41.3	_[_]	_	_	_	ETCSLLine=c2825.41
+# sent_id=t2825.p2.s4	
+# sent_lines=42	
+.5'.1	...	_	_	_	_	_	a.42.1	_[_]	_	_	_	ETCSLLine=c2825.42
+.5'.2	gu2-da	_	_	_	_	_	a.42.2	gu[neck]	N	_	_	ETCSLLine=c2825.42|ePSD2=gu[neck]N
+.5'.3	mu-ni-in-la2	_	_	_	_	_	a.42.3	la[hang]	V	_	_	ETCSLLine=c2825.42|ePSD2=la[hang]V/t|Damaged=in
+.5'.4	x	_	_	_	_	_	a.42.4	_[_]	_	_	_	ETCSLLine=c2825.42
+# sent_id=t2825.p2.s5	
+# sent_lines=43	
+.6'.1	x	_	_	_	_	_	a.43.1	_[_]	_	_	_	ETCSLLine=c2825.43
+.6'.2	...	_	_	_	_	_	a.43.2	_[_]	_	_	_	ETCSLLine=c2825.43
+.6'.3	x-da-zu	_	_	_	_	_	a.43.3	_[_]	_	_	_	ETCSLLine=c2825.43
+.6'.4	nam	_	_	_	_	_	a.43.4	nam[fate]	N	_	_	ETCSLLine=c2825.43|ePSD2=nam[fate]N
+.6'.5	mu-ni-ib2-tar	_	_	_	_	_	a.43.5	tar[cut]	V	_	_	ETCSLLine=c2825.43|ePSD2=tar[cut]V/t|Damaged=tar
+.6'.6	x	_	_	_	_	_	a.43.6	_[_]	_	_	_	ETCSLLine=c2825.43|Damaged=x
+# sent_id=t2825.p2.s6	
+# sent_lines=44	
+.7'.1	x	_	_	_	_	_	a.44.1	_[_]	_	_	_	ETCSLLine=c2825.44|Damaged=x
+.7'.2	...	_	_	_	_	_	a.44.2	_[_]	_	_	_	ETCSLLine=c2825.44|Damaged=x
+.7'.3	x-da-bi	_	_	_	_	_	a.44.3	_[_]	_	_	_	ETCSLLine=c2825.44|Damaged=x,da,bi
+.7'.4	he2-me-en	_	_	_	_	_	a.44.4	me[be]	V	_	_	ETCSLLine=c2825.44|ePSD2=me[be]V/i|Damaged=he2,me,en
+.7'.5	nam-nun-bi	_	_	_	_	_	a.44.5	namnun[magnificence]	N	_	_	ETCSLLine=c2825.44|ePSD2=namnun[magnificence]N|Damaged=nam,nun,bi
+.7'.6	ak-de3	_	_	_	_	_	a.44.6	ak[do]	V	_	_	ETCSLLine=c2825.44|ePSD2=ak[do]V/t|Damaged=ak,de3
+# sent_id=t2825.p2.s7	
+# sent_lines=45	
+.8'.1	x	_	_	_	_	_	a.45.1	_[_]	_	_	_	ETCSLLine=c2825.45|Damaged=x
+.8'.2	x	_	_	_	_	_	a.45.2	_[_]	_	_	_	ETCSLLine=c2825.45|Damaged=x
+.8'.3	sag-e-esz	_	_	_	_	_	a.45.3	sag[head]	N	_	_	ETCSLLine=c2825.45|ETCSLForm=saj-e-ec|ePSD2=saŋ[head]N|Damaged=sag
+.8'.4	mi-ni-in-rig7-ga-zu	_	_	_	_	_	a.45.4	rig[donate]	V	_	_	ETCSLLine=c2825.45|ePSD2=rig[donate]V/t
+.8'.5	musz3	_	_	_	_	_	a.45.5	musz[face]	N	_	_	ETCSLLine=c2825.45|ETCSLForm=muc3|ePSD2=muš[face]N
+.8'.6	nam-ba-tum2-mu	_	_	_	_	_	a.45.6	de[carry]	V	_	_	ETCSLLine=c2825.45|ePSD2=de[carry]V/t|FormType=isg
+.9'.1	...	_	_	_	_	_	# sent_id=t2825.p2.s8	?	?	?	?	?
+# sent_lines=46-47	
+.9'.2	x	_	_	_	_	_	a.46.1	_[_]	_	_	_	ETCSLLine=c2825.46
+?	*RETOK*-x	?	?	?	?	?	a.46.2	_[_]	_	_	_	ETCSLLine=c2825.46
+.9'.3	GI	_	_	_	_	_	a.46.3	GI[GI]	_	_	_	ETCSLLine=c2825.46
+.9'.4	szi-bi2-du7	_	_	_	_	_	a.46.4	du[perfect]	V	_	_	ETCSLLine=c2825.46|ETCSLForm=ci-bi2-du7|ePSD2=du[perfect]V/i
+.9'.5	u4-bi	_	_	_	_	_	a.46.5	ud[sun]	N	_	_	ETCSLLine=c2825.46|ETCSLForm=ud-bi|ePSD2=ud[sun]N
+.9'.6	ha-ra-su3-u4-de3	_	_	_	_	_	a.46.6	sud[distant]	V	_	_	ETCSLLine=c2825.46|ETCSLForm=ha-ra-su3-ud-de3|ePSD2=sud[distant]V/i
+.10'.1	nam	_	_	_	_	_	a.47.1	nam[fate]	N	_	_	ETCSLLine=c2825.47|ePSD2=nam[fate]N
+.10'.2	tar-ra	_	_	_	_	_	a.47.2	tar[cut]	V	_	_	ETCSLLine=c2825.47|ePSD2=tar[cut]V/t
+.10'.3	mu	_	_	_	_	_	a.47.3	mu[name]	N	_	_	ETCSLLine=c2825.47|ePSD2=mu[name]N
+.10'.4	sa4-a-me-en	_	_	_	_	_	a.47.4	sze[call]	V	_	_	ETCSLLine=c2825.47|ePSD2=še[call by name]V/t
+.10'.5	gaba	_	_	_	_	_	a.47.5	gaba[chest]	N	_	_	ETCSLLine=c2825.47|ePSD2=gaba[chest]N
+.10'.6	gi	_	_	_	_	_	a.47.6	gi[turn]	V	_	_	ETCSLLine=c2825.47|ePSD2=gi[turn]V/i
+.10'.7	na-an-...-tuku	_	_	_	_	_	a.47.7	tuku[acquire]	V	_	_	ETCSLLine=c2825.47|ePSD2=tuku[acquire]V/t

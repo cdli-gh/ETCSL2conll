@@ -1,0 +1,31 @@
+# Guide-word synonyms for the ETCSL -> ePSD2 lemma match (derive_lemma_map.py).
+# ETCSL glosses and ePSD2 guide words often say the same thing in different words;
+# a row here makes any token of etcsl_gw count as overlapping any token of epsd2_gw.
+# One direction only (ETCSL side -> ePSD2 side). Edit freely and re-run derive_lemma_map.py.
+etcsl_gw,epsd2_gw
+approach,near
+give birth,bear
+say,speak
+shining,pure
+located,be
+go out,leave
+lie down,lie
+happy,rejoice
+multicoloured,speckled
+majestic,great
+erect,build
+have,acquire
+place,put
+superior,exceed
+ill,sick
+firm,confirm
+collect,pour
+release,spread
+low,weak
+turn over,turn
+adjacent,follow
+direct,impose
+return,turn
+go down,ascend
+go up,ascend
+bull,ox

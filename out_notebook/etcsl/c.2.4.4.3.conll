@@ -1,0 +1,99 @@
+#new_text=c.2.4.4.3
+# etcsl_id=c.2.4.4.3
+# title=A balbale to Inana for SZu-Suen (SZu-Suen C) -- a composite transliteration
+# ID	FORM	SEGM	XPOSTAG	HEAD	DEPREL	MISC
+# sent_id=t2443.p1.s1
+# sent_lines=1
+a.1.1	siki-gu10	siki[hair]	N	_	_	ETCSLLine=c2443.1|ETCSLForm=siki-ju10|ePSD2=siki[hair]N
+a.1.2	hi-iz{sar}-am3	hiz[vegetable]	N	_	_	ETCSLLine=c2443.1|Det={sar}|ePSD2=hiz[vegetable]N|Bound=L,am|Morph=COP-3-SG
+a.1.3	a	a[water]	N	_	_	ETCSLLine=c2443.1|ePSD2=a[water]N
+a.1.4	im-ma-an-du11	dug[speak]	V	_	_	ETCSLLine=c2443.1|ETCSLForm=im-ma-an-dug4|ePSD2=dug[speak]V/t|Damaged=ma
+# sent_id=t2443.p1.s2
+# sent_lines=2
+a.2.1	hi-iz	hiz[vegetable]	N	_	_	ETCSLLine=c2443.2|ePSD2=hiz[vegetable]N
+a.2.2	gakkul3{sar}-am3	gakkul[heart]	N	_	_	ETCSLLine=c2443.2|Det={sar}|ePSD2=gakkul[heart]N|Bound=L,am|Morph=COP-3-SG
+a.2.3	a	a[water]	N	_	_	ETCSLLine=c2443.2|ePSD2=a[water]N
+a.2.4	im-ma-an-du11	dug[speak]	V	_	_	ETCSLLine=c2443.2|ETCSLForm=im-ma-an-dug4|ePSD2=dug[speak]V/t
+# sent_id=t2443.p1.s3
+# sent_lines=3
+a.3.1	su-hu-uh2-hu-ub4-bi	suh[confuse]	V	_	_	ETCSLLine=c2443.3|ePSD2=suh[confuse]V/t|FormType=RR
+a.3.2	ba-tag-tag	tag[touch]	V	_	_	ETCSLLine=c2443.3|ePSD2=tag[touch]V/t|FormType=RR
+a.3.3	x	_[_]	_	_	_	ETCSLLine=c2443.3
+# sent_id=t2443.p1.s4
+# sent_lines=4-5
+a.4.1	emeda-gu10	emeda[nursemaid]	N	_	_	ETCSLLine=c2443.4|ETCSLForm=emeda-ju10|ePSD2=emeda[nursemaid]N
+a.4.2	mah	mah[great]	V	_	_	ETCSLLine=c2443.4|ePSD2=mah[great]V/i
+a.4.3	mu-un-x-x	_[_]	_	_	_	ETCSLLine=c2443.4
+a.4.4	x	_[_]	_	_	_	ETCSLLine=c2443.4
+a.5.1	siki-gu10	siki[hair]	N	_	_	ETCSLLine=c2443.5|ETCSLForm=siki-ju10|ePSD2=siki[hair]N
+a.5.2	a-a-lum	ayalum[stag]	N	_	_	ETCSLLine=c2443.5|ePSD2=ayalum[stag]N
+a.5.3	im-mi-in-ak	ak[do]	V	_	_	ETCSLLine=c2443.5|ePSD2=ak[do]V/t
+# sent_id=t2443.p1.s5
+# sent_lines=6-8
+a.6.1	suh	suh[crown]	N	_	_	ETCSLLine=c2443.6|ePSD2=suh[crown]N
+a.6.2	tur-tur-bi	tur[small]	V	_	_	ETCSLLine=c2443.6|ePSD2=tur[small]V/i|FormType=RR
+a.6.3	mu-un-dub-dub	dub[heap]	V	_	_	ETCSLLine=c2443.6|ePSD2=dub[heap]V/t|FormType=RR
+a.7.1	he2-em-du-gu10	gen[go]	V	_	_	ETCSLLine=c2443.7|ETCSLForm=he2-em-du-ju10|ePSD2=ŋen[go]V/i|FormType=isg
+a.7.2	si	si[horn]	N	_	_	ETCSLLine=c2443.7|ePSD2=si[horn]N
+a.7.3	im-sa2-sa2-e	sa[equal]	V	_	_	ETCSLLine=c2443.7|ePSD2=sa[equal]V/t|FormType=RR
+a.8.1	he2-em-du	gen[go]	V	_	_	ETCSLLine=c2443.8|ePSD2=ŋen[go]V/i|FormType=isg
+a.8.2	siki-gu10	siki[hair]	N	_	_	ETCSLLine=c2443.8|ETCSLForm=siki-ju10|ePSD2=siki[hair]N
+a.8.3	hi-iz{sar}	hiz[vegetable]	N	_	_	ETCSLLine=c2443.8|Det={sar}|ePSD2=hiz[vegetable]N
+a.8.4	nisi	nisig[greenery]	N	_	_	ETCSLLine=c2443.8|ETCSLForm=nisig|ePSD2=nisig[greenery]N
+a.8.5	sa6-sa6-ga-am3	sag[good]	V	_	_	ETCSLLine=c2443.8|ETCSLForm=sag9-sag9-ga-am3|ePSD2=sag[good]V/i|FormType=RR
+# sent_id=t2443.p2.s1
+# sent_lines=9-10
+a.9.1	szesz-e	szesz[brother]	N	_	_	ETCSLLine=c2443.9|ETCSLForm=cec-e|ePSD2=šeš[brother]N
+a.9.2	igi	igi[eye]	N	_	_	ETCSLLine=c2443.9|ePSD2=igi[eye]N
+a.9.3	bar	bar[outside]	V	_	_	ETCSLLine=c2443.9|ePSD2=bar[place outside]V/t
+a.9.4	lu2	lu[person]	N	_	_	ETCSLLine=c2443.9|ePSD2=lu[person]N
+a.9.5	ti-la-na	til[live]	V	_	_	ETCSLLine=c2443.9|ETCSLForm=til3-la-na|ePSD2=til[live]V/i
+a.9.6	im-ma-ni-in-ku4-re-en	kur[enter]	V	_	_	ETCSLLine=c2443.9|ETCSLForm=im-ma-ni-in-kur9-re-en|ePSD2=kur[enter]V/i|Damaged=ni
+a.10.1	{d}szu-{d}suen	Szusuen[1]	RN	_	_	ETCSLLine=c2443.10|ETCSLForm={d}cu-{d}suen|Det={d}|ePSD2=Šusuen[1]RN
+a.10.2	sag-ba	sag[head]	N	_	_	ETCSLLine=c2443.10|ETCSLForm=saj-ba|ePSD2=saŋ[head]N
+a.10.3	lu2	lu[person]	N	_	_	ETCSLLine=c2443.10|ePSD2=lu[person]N
+a.10.4	sa6-ga	sag[good]	V	_	_	ETCSLLine=c2443.10|ETCSLForm=sag9-ga|ePSD2=sag[good]V/i
+a.10.5	im-ma-ni-in-pa3-de3-en	pad[find]	V	_	_	ETCSLLine=c2443.10|ETCSLForm=im-ma-ni-in-pad3-de3-en|ePSD2=pad[find]V/t|Damaged=de3
+# sent_id=t2443.p2.s2
+# sent_lines=11-12
+a.11.1	x	_[_]	_	_	_	ETCSLLine=c2443.11
+a.11.2	x	_[_]	_	_	_	ETCSLLine=c2443.11
+a.11.3	x	_[_]	_	_	_	ETCSLLine=c2443.11
+a.11.4	x	_[_]	_	_	_	ETCSLLine=c2443.11
+a.11.5	hi-li-gu10	hili[attractiveness]	N	_	_	ETCSLLine=c2443.11|ETCSLForm=hi-li-ju10|ePSD2=hili[attractiveness]N
+a.11.6	nu-til-le-dam	til[complete]	V	_	_	ETCSLLine=c2443.11|ePSD2=til[complete]V/i|Damaged=til
+a.12.1	x-re-dam	_[_]	_	_	_	ETCSLLine=c2443.12
+# sent_id=t2443.p3.s1
+# sent_lines=18-19
+a.18.1	u3-mu-un-me	en[lord]	N	_	_	ETCSLLine=c2443.18|Emesal=u3-mu-un|ePSD2=en[lord]N
+a.18.2	he2-me-en	me[be]	V	_	_	ETCSLLine=c2443.18|ePSD2=me[be]V/i
+a.18.3	u3-mu-un-me	en[lord]	N	_	_	ETCSLLine=c2443.18|Emesal=u3-mu-un|ePSD2=en[lord]N|Damaged=un
+a.18.4	he2-me-en	me[be]	V	_	_	ETCSLLine=c2443.18|ePSD2=me[be]V/i
+a.19.1	ku3	kug[metal]	N	_	_	ETCSLLine=c2443.19|ETCSLForm=kug|ePSD2=kug[metal]N
+a.19.2	{na4}za-gin3-na	zagin[lapis]	N	_	_	ETCSLLine=c2443.19|Det={na4}|ePSD2=zagin[lapis]N|Bound=L,ak|Morph=GEN
+a.19.3	u3-mu-un-me	en[lord]	N	_	_	ETCSLLine=c2443.19|Emesal=u3-mu-un|ePSD2=en[lord]N
+a.19.4	he2-me-en	me[be]	V	_	_	ETCSLLine=c2443.19|ePSD2=me[be]V/i
+# sent_id=t2443.p3.s2
+# sent_lines=20
+a.20.1	mu-un-gar3	engar[farmer]	N	_	_	ETCSLLine=c2443.20|Emesal=mu-un-gar3|ePSD2=engar[farmer]N
+a.20.2	sze	sze[barley]	N	_	_	ETCSLLine=c2443.20|ETCSLForm=ce|ePSD2=še[barley]N
+a.20.3	mah	mah[great]	V	_	_	ETCSLLine=c2443.20|ePSD2=mah[great]V/i
+a.20.4	tum3-me	de[carry]	V	_	_	ETCSLLine=c2443.20|ePSD2=de[carry]V/t|FormType=isg
+a.20.5	he2-me-en	me[be]	V	_	_	ETCSLLine=c2443.20|ePSD2=me[be]V/i
+# sent_id=t2443.p4.s1
+# sent_lines=21
+a.21.1	igi-ga2	igi[eye]	N	_	_	ETCSLLine=c2443.21|ETCSLForm=igi-ja2|ePSD2=igi[eye]N
+a.21.2	lal3-bi-im	lal[syrup]	N	_	_	ETCSLLine=c2443.21|ePSD2=lal[syrup]N
+a.21.3	sza3-ga2	szag[heart]	N	_	_	ETCSLLine=c2443.21|ETCSLForm=cag4-ja2|ePSD2=šag[heart]N
+a.21.4	hi-li-bi-im	hili[attractiveness]	N	_	_	ETCSLLine=c2443.21|ePSD2=hili[attractiveness]N
+# sent_id=t2443.p4.s2
+# sent_lines=22
+a.22.1	u4	ud[sun]	N	_	_	ETCSLLine=c2443.22|ETCSLForm=ud|ePSD2=ud[sun]N
+a.22.2	nam-ti-la	namtil[life]	N	_	_	ETCSLLine=c2443.22|ETCSLForm=nam-til3-la|ePSD2=namtil[life]N
+a.22.3	he2-en-na-e3	e[leave]	V	_	_	ETCSLLine=c2443.22|ePSD2=e[leave]V/i
+a.22.4	{d}szu-{d}suen	Szusuen[1]	RN	_	_	ETCSLLine=c2443.22|ETCSLForm={d}cu-{d}suen|Det={d}|ePSD2=Šusuen[1]RN
+a.22.5	x	_[_]	_	_	_	ETCSLLine=c2443.22
+# sent_id=t2443.p5
+# sent_lines=23
+a.23.1	bala-bala-e	balbale[subscript]	N	_	_	ETCSLLine=c2443.23|ETCSLForm=bal-bal-e|ePSD2=balbale[subscript]N|FormType=RR
+a.23.2	{d}inana-kam	Inanak[1]	DN	_	_	ETCSLLine=c2443.23|Det={d}|ePSD2=Inanak[1]DN

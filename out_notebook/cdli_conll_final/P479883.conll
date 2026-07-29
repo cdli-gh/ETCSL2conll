@@ -1,0 +1,205 @@
+#new_text=P479883
+# ID	FORM	SEGM	XPOSTAG	HEAD	DEPREL	MISC
+# sent_id=t242a.p1.s1
+# sent_lines=1
+a.1.1	x	_[_]	_	_	_	ETCSLLine=c242a.1
+a.1.2	sza3-ta	szag[heart]	N	_	_	ETCSLLine=c242a.1|ETCSLForm=cag4-ta|ePSD2=šag[heart]N
+a.1.3	ku3-ga	kug[pure]	AJ	_	_	ETCSLLine=c242a.1|ETCSLForm=kug-ga|ePSD2=kug[pure]V/i
+a.1.4	x	_[_]	_	_	_	ETCSLLine=c242a.1
+a.1.5	...	_[_]	_	_	_	ETCSLLine=c242a.1
+a.1.6	e3	e[leave]	V	_	_	ETCSLLine=c242a.1|ePSD2=e[leave]V/i
+a.2.1	...	_	_	_	_	_
+# sent_lines=2-3
+a.2.2	x	_[_]	_	_	_	ETCSLLine=c242a.2
+a.2.3	kalam-ma	kalam[land]	N	_	_	ETCSLLine=c242a.2|ePSD2=kalam[land]N
+a.2.4	...	_[_]	_	_	_	ETCSLLine=c242a.2
+a.2.5	ki	ki[place]	N	_	_	ETCSLLine=c242a.2|ePSD2=ki[place]N
+a.2.6	hul2	hul[rejoice]	V	_	_	ETCSLLine=c242a.2|ePSD2=hul[rejoice]V/i
+a.2.7	...	_	_	_	_	_
+a.3.1	...	_	_	_	_	_
+a.3.2	x	_[_]	_	_	_	ETCSLLine=c242a.2
+a.3.3	x	_[_]	_	_	_	ETCSLLine=c242a.3
+a.3.4	x	_[_]	_	_	_	ETCSLLine=c242a.3
+a.3.5	x	_[_]	_	_	_	ETCSLLine=c242a.3
+a.3.6	x	_[_]	_	_	_	ETCSLLine=c242a.3
+a.3.7	x	_[_]	_	_	_	ETCSLLine=c242a.3
+a.3.8	...	_	_	_	_	_
+a.3.9	x	_[_]	_	_	_	ETCSLLine=c242a.3
+a.3.10	KI	KI[KI]	_	_	_	ETCSLLine=c242a.3
+a.3.11	x	_[_]	_	_	_	ETCSLLine=c242a.3
+a.3.12	x	_[_]	_	_	_	ETCSLLine=c242a.3
+a.4.1	...	_	_	_	_	_
+# sent_lines=4
+a.4.2	x	_[_]	_	_	_	ETCSLLine=c242a.4
+a.4.3	du11-ga	dug[speak]	V	_	_	ETCSLLine=c242a.4|ETCSLForm=dug4-ga|ePSD2=dug[speak]V/t
+a.4.4	...	_	_	_	_	_
+a.4.5	x	_[_]	_	_	_	ETCSLLine=c242a.4
+a.4.6	NA	NA[NA]	_	_	_	ETCSLLine=c242a.4
+a.4.7	x	_[_]	_	_	_	ETCSLLine=c242a.4
+a.4.8	x	_[_]	_	_	_	ETCSLLine=c242a.4
+# sent_id=t242a.p2.s1
+# sent_lines=5
+a.5.1	lugal-gu10	lugal[king]	N	_	_	ETCSLLine=c242a.5|ETCSLForm=lugal-ju10|ePSD2=lugal[king]N
+a.5.2	eridu{ki}-sze3	Eridug[1]	SN	_	_	ETCSLLine=c242a.5|ETCSLForm=eridug{ki}-ce3|Det={ki}|ePSD2=Eridug[1]SN
+a.5.3	na-gen	gen[go]	V	_	_	ETCSLLine=c242a.5|ETCSLForm=na-jen|ePSD2=ŋen[go]V/i
+# sent_id=t242a.p2.s2
+# sent_lines=6
+a.6.1	nun	nun[prince]	N	_	_	ETCSLLine=c242a.6|ePSD2=nun[prince]N
+a.6.2	gal	gal[big]	V	_	_	ETCSLLine=c242a.6|ePSD2=gal[big]V/i
+a.6.3	a-a	aya[father]	N	_	_	ETCSLLine=c242a.6|ePSD2=aya[father]N
+a.6.4	{d}en-ki	Enki[1]	DN	_	_	ETCSLLine=c242a.6|Det={d}|ePSD2=Enki[1]DN
+a.6.5	hul2-la-a	hul[rejoice]	V	_	_	ETCSLLine=c242a.6|ePSD2=hul[rejoice]V/i|Damaged=la,a
+# sent_id=t242a.p2.s3
+# sent_lines=7
+a.7.1	{d}szul-gi-re	Szulgir[1]	RN	_	_	ETCSLLine=c242a.7|ETCSLForm={d}cul-gi-re|Det={d}|ePSD2=Šulgir[1]RN|Damaged={d}szul,gi
+a.7.2	eridu{ki}-sze3	Eridug[1]	SN	_	_	ETCSLLine=c242a.7|ETCSLForm=eridug{ki}-ce3|Det={ki}|ePSD2=Eridug[1]SN
+a.7.3	na-gen	gen[go]	V	_	_	ETCSLLine=c242a.7|ETCSLForm=na-jen|ePSD2=ŋen[go]V/i
+# sent_id=t242a.p2.s4
+# sent_lines=8
+a.8.1	nun	nun[prince]	N	_	_	ETCSLLine=c242a.8|ePSD2=nun[prince]N
+a.8.2	gal	gal[big]	V	_	_	ETCSLLine=c242a.8|ePSD2=gal[big]V/i
+a.8.3	a-a	aya[father]	N	_	_	ETCSLLine=c242a.8|ePSD2=aya[father]N
+a.8.4	{d}en-ki	Enki[1]	DN	_	_	ETCSLLine=c242a.8|Det={d}|ePSD2=Enki[1]DN|Damaged={d}en
+a.8.5	hul2-la-a	hul[rejoice]	V	_	_	ETCSLLine=c242a.8|ePSD2=hul[rejoice]V/i
+# sent_id=t242a.p3.s1
+# sent_lines=9
+a.9.1	lugal-gu10	lugal[king]	N	_	_	ETCSLLine=c242a.9|ETCSLForm=lugal-ju10|ePSD2=lugal[king]N|Damaged=gu10
+a.9.2	nibru{ki}-sze3	Nibru[1]	SN	_	_	ETCSLLine=c242a.9|ETCSLForm=nibru{ki}-ce3|Det={ki}|ePSD2=Nibru[1]SN|Damaged=nibru{ki}
+a.9.3	na-gen	gen[go]	V	_	_	ETCSLLine=c242a.9|ETCSLForm=na-jen|ePSD2=ŋen[go]V/i|Damaged=gen
+# sent_id=t242a.p3.s2
+# sent_lines=10
+a.10.1	kur	kur[mountain]	N	_	_	ETCSLLine=c242a.10|ePSD2=kur[mountain]N|Damaged=kur
+a.10.2	gal	gal[big]	V	_	_	ETCSLLine=c242a.10|ePSD2=gal[big]V/i|Damaged=gal
+a.10.3	a-a	aya[father]	N	_	_	ETCSLLine=c242a.10|ePSD2=aya[father]N|Damaged=a,a
+a.10.4	{d}en-lil2	Enlil[1]	DN	_	_	ETCSLLine=c242a.10|Det={d}|ePSD2=Enlil[1]DN|Damaged={d}en,lil2
+a.10.5	hul2-la-a	hul[rejoice]	V	_	_	ETCSLLine=c242a.10|ePSD2=hul[rejoice]V/i|Damaged=hul2,la,a
+# sent_id=t242a.p3.s3
+# sent_lines=11
+a.11.1	{d}szul-gi-re	Szulgir[1]	RN	_	_	ETCSLLine=c242a.11|ETCSLForm={d}cul-gi-re|Det={d}|ePSD2=Šulgir[1]RN|Damaged={d}szul,gi,re
+a.11.2	nibru{ki}-sze3	Nibru[1]	SN	_	_	ETCSLLine=c242a.11|ETCSLForm=nibru{ki}-ce3|Det={ki}|ePSD2=Nibru[1]SN|Damaged=nibru{ki}
+a.11.3	na-gen	gen[go]	V	_	_	ETCSLLine=c242a.11|ETCSLForm=na-jen|ePSD2=ŋen[go]V/i
+# sent_id=t242a.p3.s4
+# sent_lines=12
+a.12.1	kur	kur[mountain]	N	_	_	ETCSLLine=c242a.12|ePSD2=kur[mountain]N
+a.12.2	gal	gal[big]	V	_	_	ETCSLLine=c242a.12|ePSD2=gal[big]V/i
+a.12.3	a-a	aya[father]	N	_	_	ETCSLLine=c242a.12|ePSD2=aya[father]N
+a.12.4	{d}en-lil2	Enlil[1]	DN	_	_	ETCSLLine=c242a.12|Det={d}|ePSD2=Enlil[1]DN
+a.12.5	hul2-la-a	hul[rejoice]	V	_	_	ETCSLLine=c242a.12|ePSD2=hul[rejoice]V/i
+# sent_id=t242a.p4.s1
+# sent_lines=13
+a.13.1	lugal-gu10	lugal[king]	N	_	_	ETCSLLine=c242a.13|ETCSLForm=lugal-ju10|ePSD2=lugal[king]N
+a.13.2	e2-szu-me-sza4-sze3	Eszumesza[1]	TN	_	_	ETCSLLine=c242a.13|ETCSLForm=e2-cu-me-ca4-ce3|ePSD2=Ešumeša[1]TN|Damaged=sza4
+a.13.3	na-gen	gen[go]	V	_	_	ETCSLLine=c242a.13|ETCSLForm=na-jen|ePSD2=ŋen[go]V/i
+# sent_id=t242a.p4.s2
+# sent_lines=14
+a.14.1	en	en[lord]	N	_	_	ETCSLLine=c242a.14|ePSD2=en[lord]N
+a.14.2	{d}nin-urta-ke4	Ninurtak[1]	DN	_	_	ETCSLLine=c242a.14|Det={d}|ePSD2=Ninurtak[1]DN
+a.14.3	hul2-la-a	hul[rejoice]	V	_	_	ETCSLLine=c242a.14|ePSD2=hul[rejoice]V/i
+# sent_id=t242a.p4.s3
+# sent_lines=15
+a.15.1	{d}szul-gi-re	Szulgir[1]	RN	_	_	ETCSLLine=c242a.15|ETCSLForm={d}cul-gi-re|Det={d}|ePSD2=Šulgir[1]RN|Damaged=re
+a.15.2	e2-szu-me-sza4-sze3	Eszumesza[1]	TN	_	_	ETCSLLine=c242a.15|ETCSLForm=e2-cu-me-ca4-ce3|ePSD2=Ešumeša[1]TN|Damaged=sza4
+a.15.3	na-gen	gen[go]	V	_	_	ETCSLLine=c242a.15|ETCSLForm=na-jen|ePSD2=ŋen[go]V/i
+# sent_id=t242a.p4.s4
+# sent_lines=16
+a.16.1	en	en[lord]	N	_	_	ETCSLLine=c242a.16|ePSD2=en[lord]N
+a.16.2	{d}nin-urta-ke4	Ninurtak[1]	DN	_	_	ETCSLLine=c242a.16|Det={d}|ePSD2=Ninurtak[1]DN|Damaged=urta
+a.16.3	hul2-la-NI	hul[rejoice]	V	_	_	ETCSLLine=c242a.16|ePSD2=hul[rejoice]V/i
+# sent_id=t242a.p5.s1
+# sent_lines=17-18
+a.17.1	lugal-gu10	lugal[king]	N	_	_	ETCSLLine=c242a.17|ETCSLForm=lugal-ju10|ePSD2=lugal[king]N|Damaged=lugal,gu10
+a.17.2	kesz3{ki}-sze3	Kesz[1]	SN	_	_	ETCSLLine=c242a.17|ETCSLForm=kec3{ki}-ce3|Det={ki}|ePSD2=Keš[1]SN|Damaged=kesz3{ki},sze3
+a.17.3	na-gen	gen[go]	V	_	_	ETCSLLine=c242a.17|ETCSLForm=na-jen|ePSD2=ŋen[go]V/i
+a.18.1	{d}nin-sumun2-zi-gal-an-na	nin-sumun2-zid-gal-an-na[Ninsumun-zid-gal-ana]	DN	_	_	ETCSLLine=c242a.18|ETCSLForm={d}nin-sumun2-zid-gal-an-na|Det={d}|Damaged=sumun2,zi,na
+a.18.2	hul2-la-a	hul[rejoice]	V	_	_	ETCSLLine=c242a.18|ePSD2=hul[rejoice]V/i
+# sent_id=t242a.p5.s2
+# sent_lines=19
+a.19.1	{d}szul-gi-re	Szulgir[1]	RN	_	_	ETCSLLine=c242a.19|ETCSLForm={d}cul-gi-re|Det={d}|ePSD2=Šulgir[1]RN|Damaged={d}szul,re
+a.19.2	kesz3{ki}-sze3	Kesz[1]	SN	_	_	ETCSLLine=c242a.19|ETCSLForm=kec3{ki}-ce3|Det={ki}|ePSD2=Keš[1]SN|Damaged=kesz3{ki}
+a.19.3	na-gen	gen[go]	V	_	_	ETCSLLine=c242a.19|ETCSLForm=na-jen|ePSD2=ŋen[go]V/i
+# sent_id=t242a.p5.s3
+# sent_lines=20
+a.20.1	{d}nin-sumun2-zi-gal-an-na	nin-sumun2-zid-gal-an-na[Ninsumun-zid-gal-ana]	DN	_	_	ETCSLLine=c242a.20|ETCSLForm={d}nin-sumun2-zid-gal-an-na|Det={d}|Damaged=sumun2,na
+a.20.2	hul2-la-a	hul[rejoice]	V	_	_	ETCSLLine=c242a.20|ePSD2=hul[rejoice]V/i
+# sent_id=t242a.p6.s1
+# sent_lines=21
+a.21.1	lugal-gu10	lugal[king]	N	_	_	ETCSLLine=c242a.21|ETCSLForm=lugal-ju10|ePSD2=lugal[king]N|Damaged=gu10
+a.21.2	uri2-sze3	Urim[1]	SN	_	_	ETCSLLine=c242a.21|ETCSLForm=urim2-ce3|ePSD2=Urim[1]SN|Damaged=urim2,sze3
+a.21.3	na-gen	gen[go]	V	_	_	ETCSLLine=c242a.21|ETCSLForm=na-jen|ePSD2=ŋen[go]V/i|Damaged=na,gen
+# sent_id=t242a.p6.s2
+# sent_lines=22
+a.22.1	en	en[lord]	N	_	_	ETCSLLine=c242a.22|ePSD2=en[lord]N|Damaged=en
+a.22.2	{d}asz-im2-babbar	asz-im2-babbar2[Aszimbabbar]	DN	_	_	ETCSLLine=c242a.22|ETCSLForm={d}ac-im4-babbar|Det={d}|Damaged={d}asz,im4
+a.22.3	hul2-la-a	hul[rejoice]	V	_	_	ETCSLLine=c242a.22|ePSD2=hul[rejoice]V/i
+# sent_id=t242a.p6.s3
+# sent_lines=23
+a.23.1	{d}szul-gi-re	Szulgir[1]	RN	_	_	ETCSLLine=c242a.23|ETCSLForm={d}cul-gi-re|Det={d}|ePSD2=Šulgir[1]RN|Damaged=re
+a.23.2	uri2{ki}-sze3	Urim[1]	SN	_	_	ETCSLLine=c242a.23|ETCSLForm=urim2{ki}-ce3|Det={ki}|ePSD2=Urim[1]SN
+a.23.3	na-gen	gen[go]	V	_	_	ETCSLLine=c242a.23|ETCSLForm=na-jen|ePSD2=ŋen[go]V/i
+# sent_id=t242a.p6.s4
+# sent_lines=24
+a.24.1	en	en[lord]	N	_	_	ETCSLLine=c242a.24|ePSD2=en[lord]N
+a.24.2	{d}asz-im2-babbar	asz-im2-babbar2[Aszimbabbar]	DN	_	_	ETCSLLine=c242a.24|ETCSLForm={d}ac-im4-babbar|Det={d}|Damaged=im4
+a.24.3	hul2-la-a	hul[rejoice]	V	_	_	ETCSLLine=c242a.24|ePSD2=hul[rejoice]V/i
+# sent_id=t242a.p7.s1
+# sent_lines=25
+a.25.1	lugal-gu10	lugal[king]	N	_	_	ETCSLLine=c242a.25|ETCSLForm=lugal-ju10|ePSD2=lugal[king]N
+a.25.2	e2-babbar2-sze3	Ebabbar[1]	TN	_	_	ETCSLLine=c242a.25|ETCSLForm=e2-babbar2-ce3|ePSD2=Ebabbar[1]TN|Damaged=babbar2
+a.25.3	na-gen	gen[go]	V	_	_	ETCSLLine=c242a.25|ETCSLForm=na-jen|ePSD2=ŋen[go]V/i|Damaged=gen
+# sent_id=t242a.p7.s2
+# sent_lines=26
+a.26.1	su6	sum[beard]	N	_	_	ETCSLLine=c242a.26|ePSD2=sum[beard]N|Damaged=sun4
+a.26.2	za-gin3	zagin[lapis]	N	_	_	ETCSLLine=c242a.26|ePSD2=zagin[lapis]N|Damaged=za,gin3
+a.26.3	BA	BA[BA]	_	_	_	ETCSLLine=c242a.26|Damaged=BA
+a.26.4	x	_[_]	_	_	_	ETCSLLine=c242a.26|Damaged=x
+a.26.5	hul2-la-a	hul[rejoice]	V	_	_	ETCSLLine=c242a.26|ePSD2=hul[rejoice]V/i|Damaged=hul2,la
+# sent_id=t242a.p7.s3
+# sent_lines=27
+a.27.1	{d}szul-gi-re	Szulgir[1]	RN	_	_	ETCSLLine=c242a.27|ETCSLForm={d}cul-gi-re|Det={d}|ePSD2=Šulgir[1]RN|Damaged={d}szul
+a.27.2	e2-babbar2-sze3	Ebabbar[1]	TN	_	_	ETCSLLine=c242a.27|ETCSLForm=e2-babbar2-ce3|ePSD2=Ebabbar[1]TN
+a.27.3	na-gen	gen[go]	V	_	_	ETCSLLine=c242a.27|ETCSLForm=na-jen|ePSD2=ŋen[go]V/i|Damaged=gen
+# sent_id=t242a.p7.s4
+# sent_lines=28
+a.28.1	su6	sum[beard]	N	_	_	ETCSLLine=c242a.28|ePSD2=sum[beard]N|Damaged=sun4
+a.28.2	za-gin3	zagin[lapis]	N	_	_	ETCSLLine=c242a.28|ePSD2=zagin[lapis]N|Damaged=za,gin3
+a.28.3	BA	BA[BA]	_	_	_	ETCSLLine=c242a.28|Damaged=BA
+a.28.4	x	_[_]	_	_	_	ETCSLLine=c242a.28|Damaged=x
+a.28.5	hul2-la-a	hul[rejoice]	V	_	_	ETCSLLine=c242a.28|ePSD2=hul[rejoice]V/i|Damaged=hul2,la,a
+# sent_id=t242a.p8.s1
+# sent_lines=29-30
+a.29.1	lugal-gu10	lugal[king]	N	_	_	ETCSLLine=c242a.29|ETCSLForm=lugal-ju10|ePSD2=lugal[king]N|Damaged=lugal,gu10
+a.29.2	kul-aba4{ki}-sze3	Kulaba[1]	SN	_	_	ETCSLLine=c242a.29|ETCSLForm=kul-aba4{ki}-ce3|Det={ki}|ePSD2=Kulaba[1]SN|Damaged=kul,aba4{ki}
+a.29.3	na-gen	gen[go]	V	_	_	ETCSLLine=c242a.29|ETCSLForm=na-jen|ePSD2=ŋen[go]V/i
+a.30.1	{d}nin-iri12-gal-ke4	Ninirigalak[1]	DN	_	_	ETCSLLine=c242a.30|Det={d}|ePSD2=Ninirigalak[1]DN|Damaged=ke4
+a.30.2	hul2-la-a	hul[rejoice]	V	_	_	ETCSLLine=c242a.30|ePSD2=hul[rejoice]V/i
+# sent_id=t242a.p8.s2
+# sent_lines=31
+a.31.1	{d}szul-gi-re	Szulgir[1]	RN	_	_	ETCSLLine=c242a.31|ETCSLForm={d}cul-gi-re|Det={d}|ePSD2=Šulgir[1]RN
+a.31.2	kul-aba4{ki}-sze3	Kulaba[1]	SN	_	_	ETCSLLine=c242a.31|ETCSLForm=kul-aba4{ki}-ce3|Det={ki}|ePSD2=Kulaba[1]SN
+a.31.3	na-gen	gen[go]	V	_	_	ETCSLLine=c242a.31|ETCSLForm=na-jen|ePSD2=ŋen[go]V/i
+# sent_id=t242a.p8.s3
+# sent_lines=32
+a.32.1	{d}nin-iri12-gal-ke4	Ninirigalak[1]	DN	_	_	ETCSLLine=c242a.32|Det={d}|ePSD2=Ninirigalak[1]DN
+a.32.2	hul2-la-a	hul[rejoice]	V	_	_	ETCSLLine=c242a.32|ePSD2=hul[rejoice]V/i
+# sent_id=t242a.p9.s1
+# sent_lines=33
+a.33.1	lugal-gu10	lugal[king]	N	_	_	ETCSLLine=c242a.33|ETCSLForm=lugal-ju10|ePSD2=lugal[king]N|Damaged=gu10
+a.33.2	ki	ki[place]	N	_	_	ETCSLLine=c242a.33|ePSD2=ki[place]N|Damaged=ki
+a.33.3	zabala2{ki}-sze3	Zabalam[1]	SN	_	_	ETCSLLine=c242a.33|ETCSLForm=zabalam2{ki}-ce3|Det={ki}|ePSD2=Zabalam[1]SN|Damaged=zabalam2{ki}
+a.33.4	na-gen	gen[go]	V	_	_	ETCSLLine=c242a.33|ETCSLForm=na-jen|ePSD2=ŋen[go]V/i
+# sent_id=t242a.p9.s2
+# sent_lines=34
+a.34.1	...	_[_]	_	_	_	ETCSLLine=c242a.34
+a.34.2	{d}inanna-ke4	Inanak[1]	DN	_	_	ETCSLLine=c242a.34|Det={d}|ePSD2=Inanak[1]DN
+a.34.3	hul2-la-a	hul[rejoice]	V	_	_	ETCSLLine=c242a.34|ePSD2=hul[rejoice]V/i
+# sent_id=t242a.p9.s3
+# sent_lines=35
+a.35.1	{d}szul-gi-re	Szulgir[1]	RN	_	_	ETCSLLine=c242a.35|ETCSLForm={d}cul-gi-re|Det={d}|ePSD2=Šulgir[1]RN|Damaged={d}szul
+a.35.2	ki	ki[place]	N	_	_	ETCSLLine=c242a.35|ePSD2=ki[place]N
+a.35.3	zabala2{ki}-sze3	Zabalam[1]	SN	_	_	ETCSLLine=c242a.35|ETCSLForm=zabalam2{ki}-ce3|Det={ki}|ePSD2=Zabalam[1]SN|Damaged=zabalam2{ki}
+a.35.4	na-gen	gen[go]	V	_	_	ETCSLLine=c242a.35|ETCSLForm=na-jen|ePSD2=ŋen[go]V/i
+# sent_id=t242a.p9.s4
+# sent_lines=36
+a.36.1	...	_[_]	_	_	_	ETCSLLine=c242a.36
+a.36.2	{d}inanna-ke4	Inanak[1]	DN	_	_	ETCSLLine=c242a.36|Det={d}|ePSD2=Inanak[1]DN
+a.36.3	hul2-la-a	hul[rejoice]	V	_	_	ETCSLLine=c242a.36|ePSD2=hul[rejoice]V/i
